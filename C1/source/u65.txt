@@ -1,0 +1,507 @@
+# {C1, урок 65: Власть и память||C1 unit 65: Power and memory}
+
+{Уровень C1 начинается с трудного разговора: как общество помнит, забывает и пересматривает прошлое. После урока вы сможете понимать публицистику, комментировать её и сплетать действия в одну фразу. В уроке 130 новых слов, цепочки неличных форм: **mačiau minią renkantis aikštėje**, «я видел, как толпа собирается на площади», и частицы точности: **bene, kone, vargu ar**.||Level C1 opens with a hard conversation: how a society remembers, forgets and rethinks its past. After this unit you can follow commentary, respond to it and weave several actions into one sentence. The unit has 130 new words, chains of non-finite forms: **mačiau minią renkantis aikštėje**, "I saw the crowd gathering in the square", and particles of precision: **bene, kone, vargu ar**.}
+
+## {130 новых слов||130 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (34)
+nugriáuti, nugriáuna, nugrióvė|снести, разрушить|to pull down|
+pašãlinti, pašãlina, pašãlino|устранить, исключить|to remove, to expel|
+pérvadinti, pérvadina, pérvadino|переименовать|to rename|
+pérvertinti, pérvertina, pérvertino|переоценить|to reassess; to overestimate|
+pérrašyti, pérrašo, pérrašė|переписать|to rewrite|
+klastóti, klastója, klastójo|фальсифицировать|to falsify|
+pasislė̃pti, pasìslepia, pasìslėpė|спрятаться|to hide oneself|
+užverbúoti, užverbúoja, užverbãvo|завербовать|to recruit (as an agent)|
+įskų́sti, įskùndžia, įskùndė|донести на кого-то|to inform on|
+dáuginti, dáugina, daũgino|размножать|to duplicate, to multiply|
+areštúoti, areštúoja, areštãvo|арестовать|to arrest|
+tárdyti, tárdo, tárdė|допрашивать|to interrogate|
+reabilitúoti, reabilitúoja, reabilitãvo|реабилитировать|to rehabilitate, to exonerate|
+nuskriaũsti, nuskriaũdžia, nùskriaudė|обидеть|to wrong|
+atgailáuti, atgailáuja, atgailãvo|каяться|to repent|
+šlóvinti, šlóvina, šlóvino|прославлять|to glorify|
+éngti, éngia, éngė|угнетать|to oppress|
+pavérgti, pavérgia, pàvergė|поработить|to enslave|
+maištáuti, maištáuja, maištãvo|бунтовать|to rebel|
+paklùsti, paklū̃sta, paklùso|подчиниться|to obey|
+báimintis, báiminasi, báiminosi|опасаться|to be apprehensive|
+padrą́sinti, padrą́sina, padrą́sino|приободрить|to encourage|
+kùrstyti, kùrsto, kùrstė|разжигать, подстрекать|to stir up, to incite|
+įbaugìnti, įbaugìna, įbaugìno|запугать|to intimidate|
+spáusti, spáudžia, spáudė|давить, жать|to press, to pressure|
+primèsti, prìmeta, prìmetė|навязать|to impose|
+viẽšinti, viẽšina, viẽšino|предавать огласке|to make public|
+išslãptinti, išslãptina, išslãptino|рассекретить|to declassify|
+atvérti, àtveria, atvė́rė|открыть, раскрыть|to open up|
+demaskúoti, demaskúoja, demaskãvo|разоблачить|to expose, to unmask|
+atgìmti, atgìmsta, àtgimė|возродиться|to be reborn|
+apmąstýti, apmą̃sto, apmą̃stė|осмыслить|to reflect on|
+įžvel̃gti, įžvel̃gia, įžvel̃gė|усмотреть, разглядеть|to discern|
+įsiámžinti, įsiámžina, įsiámžino|сняться на память|to have one's picture taken; to immortalise oneself|
+G {Люди||People} (18)
+saugumiẽtis, saugumiẽtė (E5)|сотрудник госбезопасности|state security officer|saugumiečio saugumietį saugumiečiai saugumiečių saugumiečiui
+ageñtas, ageñtė|агент|agent|
+informãtorius, informãtorė|осведомитель|informer|
+skundìkas, skundìkė|доносчик|snitch, informer|
+kolaborántas, kolaborántė|коллаборационист|collaborator|
+talkiniñkas, talkiniñkė|помощник, пособник|helper; accomplice|
+bùdelis, bùdelė (E1)|палач|executioner|budelio budelį budeliai budelių budeliui
+disideñtas, disideñtė|диссидент|dissident|
+tárdytojas, tárdytoja|следователь|interrogator|
+skriaudìkas, skriaudìkė|обидчик|wrongdoer, bully|
+tirõnas, tirõnė|тиран|tyrant|
+engė́jas, engė́ja|угнетатель|oppressor|
+vérgas, vérgė|раб|slave|
+maĩštininkas, maĩštininkė|бунтарь|rebel|
+publicìstas, publicìstė|публицист|commentator, essayist|
+eseìstas, eseìstė|эссеист|essay writer|
+analìtikas, analìtikė|аналитик|analyst|
+valdantỹsis, valdančióji|правящий|one in power|valdančiojo valdantįjį valdantieji valdančiųjų valdantiesiems valdančiuosius
+G {Память||Memory} (22)
+memoriãlas|мемориал|memorial|
+obelìskas|обелиск|obelisk|
+postameñtas|постамент|pedestal|
+bareljèfas|барельеф|bas-relief|
+ùžrašas|надпись|inscription|
+įámžinimas|увековечение|commemoration|
+užmarštìs (E3)|забвение|oblivion|užmaršties užmarštį užmarštyje
+pógrindis (E1)|подполье|the underground|pogrindžio pogrindį pogrindyje
+krònika|хроника|chronicle, newsreel|
+atsišaukìmas|воззвание, листовка|proclamation, appeal|
+lapẽlis (E1)|листок|leaflet, slip|lapelio lapelį lapeliai lapelių lapelius
+są́rašas|список|list|
+kartotekà|картотека|card index|
+nutylė́jimas|умолчание|passing over in silence|
+tabù (E10)|табу|taboo|
+rándas|шрам|scar|
+akìstata|очная ставка, встреча лицом к лицу|confrontation, facing|
+į́žvalga|проницательность, прозрение|insight|
+laĩkmetis (E5)|эпоха, время|era, times|laikmečio laikmetį laikmečiai laikmečių
+kaità|смена, изменение|change, succession|
+viešùmas|гласность|openness, publicity|
+atvirùmas|открытость|frankness|
+G {Власть и неволя||Power and bondage} (28)
+suėmìmas|арест, задержание|detention|
+tárdymas|допрос|interrogation|
+lãgeris (E1)|лагерь (заключения)|prison camp|lagerio lagerį lageryje lageriai lagerių lageriuose
+Sìbiras|Сибирь|Siberia|
+barãkas|барак|barrack hut|
+ešelònas|эшелон|trainload (of deportees)|
+amnèstija|амнистия|amnesty|
+skriaudà|обида, несправедливость|wrong, injury|
+atgailà|раскаяние|repentance|
+garbė̃|честь|honour|
+stãbas|идол|idol|
+kùltas|культ|cult|
+asmenýbė|личность|personality|
+tironijà|тирания|tyranny|
+príespauda|гнёт|oppression|
+vergijà|рабство|slavery|
+maĩštas|бунт|revolt|
+paklusnùmas|послушание, покорность|obedience|
+spaudìmas|давление|pressure|
+príevarta|насилие, принуждение|coercion|
+savìvalė|произвол|arbitrary rule|
+neteisýbė|несправедливость, неправда|injustice|
+teisýbė|правда|truth|
+pérmainos (E4)|перемены|changes|permainų permainas permainoms
+hierárchija|иерархия|hierarchy|
+elìtas|элита|elite|
+įsãkymas|приказ|order|
+pótvarkis (E1)|распоряжение|directive|potvarkio potvarkį potvarkiai potvarkių
+G {Какой? Какая?||What kind?} (16)
+užmaršùs, užmaršì|забывчивый|forgetful|
+memoriãlinis, memoriãlinė|мемориальный|memorial|
+pogrindìnis, pogrindìnė|подпольный|underground|
+negarbìngas, negarbìnga|бесчестный|dishonourable|
+paklusnùs, paklusnì|послушный|obedient|
+nepaklusnùs, nepaklusnì|непокорный|disobedient|
+nuolankùs, nuolankì|смиренный|humble, submissive|
+beteĩsis, beteĩsė|бесправный|without rights|
+bejė̃gis, bejė̃gė|бессильный|powerless|
+bevar̃dis, bevar̃dė|безымянный|nameless|
+simbòlinis, simbòlinė|символический|symbolic|
+kolektỹvinis, kolektỹvinė|коллективный|collective|
+dvilỹpis, dvilỹpė|двойственный|twofold, ambivalent|
+įžvalgùs, įžvalgì|проницательный|perceptive|
+tuometìnis, tuometìnė|тогдашний|of that time|
+vėlèsnis, vėlèsnė|более поздний|later|
+G {Частицы и наречия||Particles and adverbs} (12)
+benè|едва ли не, пожалуй|arguably, perhaps|
+konè|почти, чуть ли не|almost|
+bemàž|почти|nearly|
+tar̃tum|словно|as if|
+lýg ir|как будто, вроде|sort of, seemingly|
+vargù ar̃|вряд ли|hardly, it is doubtful whether|
+ródos|кажется|it seems|
+kõ gẽro|чего доброго, пожалуй|quite possibly|
+anuõmet|в ту пору|in those days|
+anàs, anà|тот (далёкий)|that (distant)|
+ilgám|надолго|for long|
+akìmirksniu|мгновенно|in an instant|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {женский род на -is||feminine in -is} | **užmarštis** | **užmaršties, užmarštį** |
+| E5 | {-tis с -čio||-tis with -čio} | **laikmetis, saugumietis** | **laikmečio, saugumiečio** |
+| E10 | {не меняется||never changes} | **tabu** | **apie šį tabu** |
+| {прич.||participle} | {склоняется как прилагательное||declines like an adjective} | **valdantysis** | **valdančiojo, valdantieji, valdančiųjų** |
+
+## {Шаг 1. Разминка: урок 64 и раньше||Step 1. Warm-up: unit 64 and earlier}
+
+__{Читаем вслух: слова урока 64||Read aloud: words of unit 64}__
+
+**Konkurso žiuri aptarė mano esė. Pirmininkas, mano manymu, demagogas, akcentavo aiškumą, nuoseklumą ir kablelį. „Tekstas rišlus, – pasisakė jis, – įžanga glausta, dėstymas logiškas, tačiau žanras neaiškus.“ Moderatorė įsiterpė: „Konkrečiai?“ – „Konkretus trūkumas: per daug ironijos, ironiška užuomina kiekvienoje pastraipoje, retorinis klausimas po retorinio klausimo.“ Kita vertus, populistas iš antros eilės plojo: jo pritarimas manęs nedžiugino. Viena vertus, kritika pagrįsta; be to, juodraštis tikrai buvo geresnis. Maža to, kontrargumentas, kuriuo rėmiausi, pasirodė klaidingas: remtis reikėjo faktais. Regis, tezė drąsi, bet prielaida nepagrįsta, tad argumentas silpnas. Pranešėja perfrazavo mano frazę, susiejo ją su politika, nukrypo, ėmė įrodinėti, kad logika – ne esmė. „Tai manipuliacija!“ – atsikirtau. Ji manipuliuoja, aš debatuoju. Polemika, replika po replikos! Vienas narys, nuosaikus, santūrus, priminė: „Apibrėžkime sąvokas. Apibrėžimas, veiksnys, reiškinys, aspektas – tai pagrindas.“ Kitas, kraštutinis, išvardijo klaidas, kritiškas ir subjektyvus. Veikiausiai jie visi teisūs, iš esmės. Tarkime, kad aš klydau; akivaizdu, kad persigalvojau. Atvirai kalbant, požiūris keičiasi: išankstinis įsitikinimas, nuostata, pažiūra – ne akmuo. Įsitikinęs žmogus irgi gali įsiklausyti. Kitaip tariant, neabejotinai verta sutrumpinti, papildyti, pagrįsti, iliustruoti, kaip antai pavyzdžiu iš gyvenimo. Pakartojau savo argumentus, argumentavau ramiai, išsakiau, ką galvoju. Mano galva, abipusis sutarimas – retas paradoksas: priešinga pusė išnagrinėja tavo klaidą, o tu jai dėkoji. Trumpai tariant, apibendrinimas toks: populizmas ir demagogija – kraštutinumas, retorika – įrankis, prieštaravimas – dovana. Perkeltine prasme, tai yra ne pažodžiui. Iš tiesų laimėjau trečią vietą, juolab kad dalyvavo trys. Esminis pasisakymas buvo neoficialus, prie kavos. Taigi rašau toliau.**
+
+{Слова к тексту: **džiuginti (nedžiugino)** радовать; **imti, ima, ėmė** начать; **galvoti (galvoju)** думать; **pažodžiui** буквально; **irgi** тоже; **toliau** дальше.||Words for the text: **džiuginti (nedžiugino)** to please; **imti, ima, ėmė** to begin; **galvoti (galvoju)** to think; **pažodžiui** literally; **irgi** also; **toliau** further.}
+
+EX 1 3 {Вставьте связку||Put in the linker} 1 **Pigu, … vertus, toli.** 2 **Pavėlavo, … to, neatsiprašė.** 3 **Trumpai …, nepavyko.** 4 **Neisiu, … kad lyja.**
+
+EX 2 3 {Что ваш город помнит, а о чём молчит? Назовите один памятник и одну забытую историю||What does your town remember and what does it keep quiet about? Name one monument and one forgotten story}.
+
+{Слова к тексту: **pigu** дёшево.||Words for the text: **pigu** cheap.}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Пустой постамент||Dialogue 1. The empty pedestal}__
+
+- **Kas čia anuomet stovėjo?**
+- **Vadas. Nukėlė per vieną naktį.**
+- **O kodėl postamentas liko?**
+- **Dėl jo taryba ginčijasi bemaž trisdešimt metų.**
+- **Kas gi dabar ant jo stovi?**
+- **Balandžiai. Bene vieninteliai, dėl kurių niekas neprieštarauja.**
+
+{Слова к тексту: **balandis (balandžiai)** голубь.||Words for the text: **balandis (balandžiai)** pigeon.}
+
+__{Диалог 2. Переименование||Dialogue 2. Renaming}__
+
+- **Mūsų gatvę vėl pervadino.**
+- **Kelintą kartą?**
+- **Penktą. Prosenelė gyveno Bažnyčios, senelė – Lenino, mama – Laisvės gatvėje.**
+- **Visos skirtinguose namuose?**
+- **Tame pačiame bute.**
+- **Paštininkas, ko gero, nusipelnė paminklo.**
+
+{Слова к тексту: **kelintas (kelintą)** который (по счёту); **skirtingas (skirtinguose)** разный; **paštininkas** почтальон; **nusipelnyti, nusipelno, nusipelnė** заслужить; **Leninas (Lenino)** Ленин.||Words for the text: **kelintas (kelintą)** which (in order); **skirtingas (skirtinguose)** different; **paštininkas** postman; **nusipelnyti, nusipelno, nusipelnė** to deserve; **Leninas (Lenino)** Lenin.}
+
+__{Диалог 3. Архив||Dialogue 3. The archive}__
+
+- **Norėčiau pamatyti tėvo bylą.**
+- **Ar tikrai? Ją tik ką išslaptino.**
+- **Baiminuosi, bet noriu.**
+- **Vieni išeina iš čia verkdami, kiti – nesisveikindami su kaimynais.**
+- **O yra tokių, kurie persigalvoja?**
+- **Yra. Jie grįžta kitą dieną.**
+
+{Слова к тексту: **pamatyti, pamato** увидеть; **tik ką** только что; **sveikintis (nesisveikindami)** здороваться.||Words for the text: **pamatyti, pamato** to see; **tik ką** just now; **sveikintis (nesisveikindami)** to greet.}
+
+__{Диалог 4. Старый диссидент||Dialogue 4. An old dissident}__
+
+- **Kaip dauginote „Kroniką“?**
+- **Rašomąja mašinėle, po penkis egzempliorius.**
+- **O jei išgirsdavo kaimynai?**
+- **Žmona tuo metu dainuodavo.**
+- **Ar ji gerai dainavo?**
+- **Siaubingai. Vargu ar režimas būtų žlugęs be jos balso.**
+
+{Слова к тексту: **rašomoji mašinėlė (rašomąja mašinėle)** пишущая машинка; **egzempliorius** экземпляр; **išgirsti (išgirsdavo)** услышать; **būtų žlugęs** рухнул бы.||Words for the text: **rašomoji mašinėlė (rašomąja mašinėle)** typewriter; **egzempliorius** copy; **išgirsti (išgirsdavo)** to hear; **būtų žlugęs** would have collapsed.}
+
+__{Диалог 5. Публицист||Dialogue 5. The commentator}__
+
+- **Jūsų straipsnis kursto aistras!**
+- **Aš tik uždaviau klausimą.**
+- **Kokį?**
+- **„Kas pasirašė potvarkį?“**
+- **Tai jau atsakymas.**
+- **Matote, koks įžvalgus skaitytojas.**
+
+
+__{Диалог 6. Экскурсия||Dialogue 6. A school trip}__
+
+- **Čia tardė, čia laikė, o čia buvo saugumiečių bufetas.**
+- **Jie čia pietavo?**
+- **Taip. Rodos, neblogai.**
+- **Ir girdėjo?**
+- **Girdėjo.**
+- **Mokytoja, ar galime išeiti į kiemą?**
+
+{Слова к тексту: **bufetas** буфет.||Words for the text: **bufetas** canteen.}
+
+__{Текст. Дело № 11 406||Text. File no. 11 406}__
+
+**Tėvą Vilhelmina prisiminė tylų. Sekmadieniais, nuėmęs laikrodį ir atsiraitojęs rankoves, jis taisydavo svetimus dviračius, o paklaustas apie jaunystę atsakydavo: „Nebuvo ten ko pasakoti.“ Tėvui mirus, dukra rado voką su užrašu „Nedeginti“. Viduje gulėjo lapelis: bylos numeris. Archyve ji praleido tris dienas. Pirmąją skaitė apie suėmimą, tardymą, lagerį už pogrindinius atsišaukimus. Didžiavosi, jautė rankas drebant. Antrąją aptiko kitokią rašyseną: agentas „Laikrodininkas“, užverbuotas po amnestijos, kas mėnesį pranešdavo, ką girdėjo kaimynus kalbant.**
+
+**Trečią dieną ji tik sėdėjo. Tuometiniai pranešimai buvo keisti. „Kaimynas K. gyrė derlių.“ „Mokytoja P. skundėsi reumatu.“ „Kunigas nieko įtartino nesakė, prašė pataisyti ratą.“ Aštuoneri metai, bemaž šimtas lapų ir nė vieno, dėl kurio kas nors būtų nukentėjęs. Paraštėje tardytojo ranka: „Šaltinis bevertis. Spausti.“ Kitoje eilutėje: „Spaudžiamas. Rezultato nėra.“ O paskui, bylą uždarant: „Bukas arba labai gudrus.“**
+
+**Publicistai mėgsta žodžius „didvyris“ ir „išdavikas“; hierarchija aiški, postamentas laukia. Vilhelmina parašė esė, kurios niekas nenorėjo spausdinti: vieniems ji pasirodė per daug atlaidi, kitiems – per daug negailestinga. „Aš nežinau, kas buvo mano tėvas, – baigėsi tekstas. – Bet žinau, ką jis veikė sekmadieniais. Penki iš tų dviračių, kuriuos jis taisė, priklausė žmonėms iš jo pranešimų. Už darbą jis niekada neėmė pinigų.“**
+
+{Слова к тексту: **nuimti (nuėmęs)** снять; **atsiraitoti (atsiraitojęs)** закатать; **dukra** дочь; **deginti (nedeginti)** сжигать; **viduje** внутри; **drebėti (drebant)** дрожать; **aptikti, aptinka, aptiko** обнаружить; **kitoks (kitokią)** другой, иной; **rašysena (rašyseną)** почерк; **laikrodininkas** часовщик; **pranešimas (pranešimai)** донесение; **girti, giria, gyrė** хвалить; **aštuoneri** восемь; **reumatas (reumatu)** ревматизм; **paraštė (paraštėje)** поле страницы; **eilutė (eilutėje)** строка; **bevertis** бесполезный; **spaudžiamas** на которого давят; **bukas** тупой; **pasirodyti, pasirodė** показаться; **atlaidus (atlaidi)** снисходительный; **negailestingas (negailestinga)** беспощадный; **būtų nukentėjęs** пострадал бы; **Vilhelmina** Вильгельмина.||Words for the text: **nuimti (nuėmęs)** to take off; **atsiraitoti (atsiraitojęs)** to roll up; **dukra** daughter; **deginti (nedeginti)** to burn; **viduje** inside; **drebėti (drebant)** to tremble; **aptikti, aptinka, aptiko** to come across; **kitoks (kitokią)** different; **rašysena (rašyseną)** handwriting; **laikrodininkas** watchmaker; **pranešimas (pranešimai)** report; **girti, giria, gyrė** to praise; **aštuoneri** eight; **reumatas (reumatu)** rheumatism; **paraštė (paraštėje)** margin; **eilutė (eilutėje)** line; **bevertis** worthless; **spaudžiamas** being pressured; **bukas** dull-witted; **pasirodyti, pasirodė** to seem; **atlaidus (atlaidi)** lenient; **negailestingas (negailestinga)** merciless; **būtų nukentėjęs** would have suffered; **Vilhelmina** Vilhelmina.}
+
+__{Читаем вслух: видел, слышал, чувствовал||Read aloud: saw, heard, felt}__
+
+| {Глагол восприятия||Verb of perception} | {Кого, что: винительный||Whom, what: accusative} | {Что делает: -ant, -int||Doing what: -ant, -int} |
+|---|---|---|
+| **mačiau** | **minią** | **renkantis aikštėje** |
+| **girdėjo** | **kaimynus** | **kalbant** |
+| **jautė** | **rankas** | **drebant** |
+| **pastebėjome** | **valdančiuosius** | **nerimaujant** |
+
+{Слова к тексту: **drebėti (drebant)** дрожать; **rinktis (renkantis)** собираться; **nerimauti (nerimaujant)** тревожиться.||Words for the text: **drebėti (drebant)** to tremble; **rinktis (renkantis)** to gather; **nerimauti (nerimaujant)** to worry.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Nugriovė paminklą. Nugriauna seną tvorą. Neskubėkite nugriauti! Pašalino iš partijos. Pašalina klaidas. Kas mane pašalins? Pervadino gatvę. Pervadina stotį. Pervadinkime mokyklą. Pervertino savo jėgas. Pervertina praeitį. Reikia pervertinti istoriją. Perrašė vadovėlius. Perrašo sutartį. Perrašyk švariai! Klastojo rinkimus. Klastoja dokumentus. Istorijos neklastok.**
+- **Pasislėpė rūsyje. Pasislepia už durų. Nuo savęs nepasislėpsi. Užverbavo studentą. Užverbuoja naujus narius. Buvo užverbuotas. Įskundė kaimyną. Įskundžia brolį. Bijojo, kad įskųs. Daugino lapelius naktį. Daugina kopijas. Kas daugins atsišaukimus? Areštavo poetą. Areštuoja sąskaitą. Areštuotas be įrodymų. Tardė visą naktį. Tardo liudytoją. Tardytas tris kartus.**
+- **Reabilitavo po mirties. Teismas reabilituoja. Reabilituoti tremtinius. Nuskriaudė vaiką. Kas tave nuskriaudė? Nenuskriausk silpnesnio! Atgailavo per vėlai. Neatgailauja. Laikas atgailauti. Šlovino vadą. Šlovina darbą. Nustokite šlovinti! Engė valstiečius. Engia mažumas. Niekas mūsų neengs. Pavergė tautą. Televizorius pavergia. Pavergtos valstybės.**
+- **Paaugliai maištauja. Maištavo prieš tėvus. Gana maištauti! Pakluso įsakymui. Nenorom paklūsta. Šuo pakluso. Baiminasi karo. Baiminosi dėl vaikų. Nesibaimink! Padrąsino draugą. Šypsena padrąsina. Padrąsinkite ją! Kursto neapykantą. Kurstė ugnį. Nekurstyk ginčo! Įbaugino liudytoją. Įbaugina vaikus. Mūsų neįbauginsi! Spaudžia batai. Spaudė ranką. Nespausk manęs!**
+- **Primetė savo valią. Primeta nuomonę. Neprimesk skonio! Viešina pažymius. Viešino sąrašus. Verta viešinti? Išslaptino archyvą. Išslaptina bylas. Kada išslaptins? Atvėrė duris. Atveria žaizdas. Atverkite langą! Demaskavo agentą. Demaskuoja melą. Bijo, kad demaskuos. Miestas atgimė. Pavasarį viskas atgimsta. Viltis atgimė. Apmąsto praeitį. Apmąstė savo žodžius. Reikia apmąstyti.**
+- **Įžvelgė klaidą. Čia įžvelgiu grėsmę. Nieko blogo neįžvelgė. Įsiamžino prie jūros. Turistai įsiamžina visur. Įsiamžinkime kartu! Buvęs saugumietis. Saugumiečių sąrašas. Saugumietė užrašinėjo. Slaptasis agentas. Agento slapyvardis. Agentė dingo. Policijos informatorius. Informatorių tinklas. Informatorė prabilo. Klasės skundikas. Skundikų nemėgsta. Skundikė gudri.**
+- **Vietos kolaborantas. Kolaborantų teismas. Kolaborantė pabėgo. Mamos talkininkas. Okupantų talkininkai. Mano talkininkė virtuvėje. Budelis be veido. Budelio kirvis. Budelių vardai. Rusų disidentas. Disidentų laiškai. Disidentė emigravo. Griežtas tardytojas. Tardytojo kabinetas. Tardytoja tyli. Mano skriaudikas. Skriaudikų nebijo. Atleido skriaudikei.**
+- **Žiaurus tironas. Tirono baimė. Namų tironė. Svetimas engėjas. Engėjų valdžia. Engėja atsiprašė. Mados vergas. Vergų turgus. Vergė pabėgo. Jaunas maištininkas. Maištininkų gauja. Maištininkė iš prigimties. Aštrus publicistas. Publicistų polemika. Publicistė atsako. Žinomas eseistas. Eseistė rašo ranka. Eseisto stilius. Rinkos analitikas. Analitikų prognozės. Analitikė abejoja. Valdantysis sluoksnis. Valdančiųjų pažadai. Kritikavo valdančiuosius.**
+- **Tylus memorialas. Memorialo siena. Aukų memorialas. Aukštas obeliskas. Obelisko šešėlis. Obeliskas aikštėje. Tuščias postamentas. Postamento kraštas. Ant postamento. Bronzinis bareljefas. Bareljefo autorius. Bareljefai ant sienos. Neaiškus užrašas. Užrašo raidės. Užrašas ant kapo. Aukų įamžinimas. Įamžinimo būdai. Laukia įamžinimo.**
+- **Gili užmarštis. Užmaršties kaina. Nugrimzdo į užmarštį. Gyveno pogrindyje. Pogrindžio spauda. Pasitraukė į pogrindį. Šeimos kronika. Karo kronika. Kronikos puslapis. Spausdino atsišaukimus. Atsišaukimas į tautą. Atsišaukimų autorius. Mažas lapelis. Balti lapeliai. Lapelių pilna gatvė. Ilgas sąrašas. Sąrašo gale. Sąraše jo nėra. Slapta kartoteka. Kartotekos stalčius. Sudegino kartoteką.**
+- **Ilgas nutylėjimas. Nutylėjimo kultūra. Nutylėjimai šeimoje. Senas tabu. Tai nebe tabu. Tabu temos. Gilus randas. Rando nebematyti. Karo randai. Skaudi akistata. Akistata su praeitimi. Akistatos bijojo. Netikėta įžvalga. Įžvalgų knyga. Gili įžvalga. Permainų laikmetis. Laikmečio dvasia. Kitas laikmetis. Valdžios kaita. Klimato kaita. Kartų kaitos ženklai. Reikia viešumo. Viešumo bijo. Viešumas padeda. Vaiko atvirumas. Dėkoju už atvirumą. Per didelis atvirumas.**
+- **Naktinis suėmimas. Po suėmimo. Suėmimų banga. Ilgas tardymas. Tardymo protokolas. Po tardymo. Sibiro lageris. Lagerio tvora. Mirė lageryje. Tolimas Sibiras. Išvežė į Sibirą. Sibiro žiema. Šaltas barakas. Barako siena. Gyveno barakuose. Tremtinių ešelonas. Ešelonai į rytus. Ešelono vagonai. Paskelbė amnestiją. Amnestija kaliniams. Po amnestijos.**
+- **Sena skriauda. Skriaudos nepamiršo. Skriaudų sąrašas. Nuoširdi atgaila. Atgailos nėra. Laukia atgailos. Garbės žodis. Kario garbė. Man didelė garbė. Minios stabas. Stabų laikai. Nugriovė stabą. Vado kultas. Kūno kultas. Kulto aukos. Stipri asmenybė. Asmenybės kultas. Garsi asmenybė. Tironijos pabaiga. Tironija žlugo. Be tironijos.**
+- **Tautos priespauda. Priespaudos metai. Be priespaudos. Moderni vergija. Vergijos pabaiga. Pateko į vergiją. Studentų maištas. Maišto dvasia. Maištas numalšintas. Aklas paklusnumas. Paklusnumo moko. Paklusnumas ar pagarba? Kraujo spaudimas. Politinis spaudimas. Daro spaudimą. Prievarta šeimoje. Be prievartos. Prievartos aukos. Valdininkų savivalė. Savivalės nepakęsime. Savivalė baigėsi.**
+- **Skaudi neteisybė. Neteisybės pilna. Kovojo su neteisybe. Sakyk teisybę! Teisybės ieškotojas. Teisybė skaudi. Didelės permainos. Permainų vėjas. Bijo permainų. Griežta hierarchija. Hierarchijos viršūnė. Šeimos hierarchija. Politinis elitas. Elito vaikai. Elitas nesupranta. Vado įsakymas. Įsakymo nesuprato. Raštiškas įsakymas. Ministro potvarkis. Potvarkio tekstas. Naujas potvarkis.**
+- **Užmaršus senelis. Užmarši visuomenė. Užmaršūs mes. Memorialinė lenta. Memorialinis muziejus. Memorialinės lentos. Pogrindinė spauda. Pogrindinis laikraštis. Pogrindinė mokykla. Negarbingas elgesys. Negarbinga taika. Negarbingi žaidėjai. Paklusnus šuo. Paklusni mokinė. Per daug paklusnūs. Nepaklusnus vaikas. Nepaklusni tauta. Nepaklusnūs plaukai.**
+- **Nuolankus prašymas. Nuolanki šypsena. Nuolankiai nusilenkė. Beteisis vergas. Beteisė moteris. Beteisiai žmonės. Bejėgis pyktis. Bejėgė valdžia. Bejėgiai gydytojai. Bevardis kapas. Bevardė upė. Bevardžiai didvyriai. Simbolinė kaina. Simbolinis gestas. Simboliniai vartai. Kolektyvinė atmintis. Kolektyvinis darbas. Kolektyvinė kaltė.**
+- **Dvilypis jausmas. Dvilypė prigimtis. Dvilypiai vertinimai. Įžvalgus analitikas. Įžvalgi pastaba. Įžvalgūs skaitytojai. Tuometinis premjeras. Tuometinė valdžia. Tuometiniai laikraščiai. Vėlesnis autobusas. Vėlesnė knyga. Vėlesni tyrimai.**
+- **Bene geriausias. Bene svarbiausia. Tai bene vienintelis. Kone visi. Kone verkė. Kone kasdien. Bemaž šimtas. Bemaž pusė. Bemaž neįmanoma. Tylėjo, tartum nesuprastų. Tartum sapne. Lyg ir sutiko. Lyg ir pažįstamas. Lyg ir taip. Vargu ar ateis. Vargu ar verta. Vargu ar kas žino.**
+- **Rodos, lis. Rodos, viskas. Tu, rodos, pavargai. Ko gero, taip. Ko gero, pavėlavome. Ko gero, jis teisus. Anuomet buvo kitaip. Anuomet jauni. Kaip anuomet. Anas laikas. Anais laikais. Ana pusė. Išvyko ilgam. Neilgam. Atsiminsiu ilgam. Akimirksniu nutilo. Akimirksniu dingo. Viskas įvyko akimirksniu.**
+
+{Слова к тексту: **švariai** чисто; **gana** хватит; **nenorom** нехотя; **buvęs** бывший; **užrašinėti, užrašinėjo** записывать; **slapyvardis** кличка; **prabilti, prabilo** заговорить; **mada (mados)** мода; **gauja** банда; **prigimtis (prigimties)** натура; **sluoksnis** слой; **bronzinis** бронзовый; **nugrimzti, nugrimzdo** погрузиться; **stalčius** ящик; **patekti, pateko** попасть; **numalšinti (numalšintas)** подавить; **aklas** слепой; **pakęsti (nepakęsime)** терпеть; **ieškotojas** искатель; **raštiškas** письменный; **gestas** жест; **sapnas (sapne)** сон; **nebe, nebematyti** уже не.||Words for the text: **švariai** cleanly; **gana** enough; **nenorom** reluctantly; **buvęs** former; **užrašinėti, užrašinėjo** to take notes; **slapyvardis** code name; **prabilti, prabilo** to begin to speak; **mada (mados)** fashion; **gauja** gang; **prigimtis (prigimties)** nature; **sluoksnis** layer; **bronzinis** bronze; **nugrimzti, nugrimzdo** to sink; **stalčius** drawer; **patekti, pateko** to fall into; **numalšinti (numalšintas)** to put down; **aklas** blind; **pakęsti (nepakęsime)** to put up with; **ieškotojas** seeker; **raštiškas** written; **gestas** gesture; **sapnas (sapne)** dream; **nebe, nebematyti** no longer.}
+
+EX 3 1 {Послушайте комментарий на радио. Запишите||Listen to the radio commentary. Write down}: {какой памятник обсуждают, кто его автор, две точки зрения, что предлагает комментатор||which monument is discussed, who made it, the two points of view, what the commentator suggests}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **memorialas · obeliskas · bareljefas · potvarkis**
+2. **agentas · informatorius · skundikas · eseistas**
+3. **lageris · barakas · ešelonas · elitas**
+4. **bene · kone · bemaž · anuomet**
+5. **priespauda · vergija · tironija · atvirumas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Dėl postamento sutarta greitai.** ({диалог 1||dialogue 1})
+2. **Prosenelė, senelė ir mama gyveno tame pačiame bute.** ({диалог 2||dialogue 2})
+3. **Žmona dainuodavo, kad kaimynai negirdėtų mašinėlės.** ({диалог 4||dialogue 4})
+4. **Dėl tėvo pranešimų nukentėjo mokytoja.** ({текст||text})
+5. **Vilhelmina tekste tėvą aiškiai pasmerkė.** ({текст||text})
+
+{Слова к тексту: **mašinėlė (mašinėlės)** машинка; **pranešimas (pranešimų)** донесение; **Vilhelmina** Вильгельмина.||Words for the text: **mašinėlė (mašinėlės)** typewriter; **pranešimas (pranešimų)** report; **Vilhelmina** Vilhelmina.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Видел, как: винительный + падалывис||Saw someone doing: accusative + padalyvis}
+
+{После глаголов **matyti, girdėti, jausti, pastebėti** деятель стоит в винительном, а действие в неизменяемой форме **-ant, -int**.||After **matyti, girdėti, jausti, pastebėti** the doer is in the accusative and the action in the unchanging form **-ant, -int**.}
+
+| {С **kaip**||With **kaip**} | {Короче и книжнее||Shorter and more bookish} |
+|---|---|
+| **Mačiau, kaip minia rinkosi.** | **Mačiau minią renkantis.** |
+| **Girdėjo, kaip kaimynai kalba.** | **Girdėjo kaimynus kalbant.** |
+| **Jaučiau, kaip dreba rankos.** | **Jaučiau rankas drebant.** |
+
+{Сравните||Compare}: **Mačiau stovintį vyrą** {(какого? стоящего)||(which man? the standing one)}, **mačiau vyrą stovint** {(что он делал? стоял)||(what was he doing? standing)}.
+
+### {Цепочка действий в одной фразе||A chain of actions in one sentence}
+
+| {Когда||When} | {Тот же деятель||Same doer} | {Другой деятель: дательный||Another doer: dative} |
+|---|---|---|
+| {раньше||earlier} | **Nuėmęs laikrodį, jis taisė dviratį.** | **Tėvui mirus, dukra rado voką.** |
+| {одновременно||at the same time} | **Taisydamas dviratį, jis tylėjo.** | **Mamai dainuojant, tėvas daugino lapelius.** |
+| {потом||later} | **Atsikėlęs, apsirengęs, papusryčiavęs, išėjo.** | **Saulei nusileidus, visi išsiskirstė.** |
+
+### {Частицы точности||Particles of precision}
+
+| {Частица||Particle} | {Сколько уверенности||How sure} | {Пример||Example} |
+|---|---|---|
+| **bene** | {пожалуй, самый||arguably the most} | **bene geriausias tekstas** |
+| **kone, bemaž** | {почти||almost} | **kone visi, bemaž pusė** |
+| **lyg ir** | {вроде бы||sort of} | **Lyg ir sutiko.** |
+| **ko gero** | {похоже, что да||quite possibly} | **Ko gero, vėluos.** |
+| **vargu ar** | {вряд ли||hardly} | **Vargu ar jis ateis.** |
+
+{Слова к тексту: **drebėti, dreba (drebant)** дрожать; **rinktis (rinkosi, renkantis)** собираться; **nuimti (nuėmęs)** снять; **papusryčiauti (papusryčiavęs)** позавтракать; **nusileisti (nusileidus)** зайти (о солнце); **išsiskirstyti, išsiskirstė** разойтись; **dukra** дочь.||Words for the text: **drebėti, dreba (drebant)** to tremble; **rinktis (rinkosi, renkantis)** to gather; **nuimti (nuėmęs)** to take off; **papusryčiauti (papusryčiavęs)** to have breakfast; **nusileisti (nusileidus)** to set; **išsiskirstyti, išsiskirstė** to disperse; **dukra** daughter.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Mačiau žmones / žmonės renkantis prie memorialo.**
+2. **Girdėjome kaimyną dainuojant / dainuodamas.**
+3. **Tėvui / Tėvas mirus, byla buvo išslaptinta.**
+4. **Perskaičiusi / Perskaičius bylą, dukra ilgai tylėjo.**
+5. **Tai bene / vargu ar geriausia jo knyga.**
+6. **Bene / Vargu ar kas nors tuo patikės.**
+
+{Слова к тексту: **rinktis (renkantis)** собираться; **dukra** дочь.||Words for the text: **rinktis (renkantis)** to gather; **dukra** daughter.}
+
+EX 7 3 {Сократите с падалывисом||Shorten with a padalyvis}. **Mačiau, kaip jis eina. → Mačiau jį einant.** 1 **Girdėjau, kaip ji verkia.** 2 **Matėme, kaip griauna paminklą. (paminklas griūva)** 3 **Jaučiau, kaip auga įtampa.** 4 **Pastebėjo, kaip agentas rašo.**
+
+EX 8 3 {Соедините в одну фразу без союзов||Join into one sentence without conjunctions} 1 **Ji atvėrė voką. Ji pravirko.** 2 **Režimas žlugo. Bylas išslaptino.** 3 **Jis klausėsi radijo. Jis daugino lapelius.** 4 **Tėvas grįžo. Vaikai nutilo.**
+
+{Слова к тексту: **griauti, griauna** сносить.||Words for the text: **griauti, griauna** to pull down.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Mūsų gatvę vėl …** (pervadinti, {прошлое||past})
+2. **Poetą … vidury nakties.** (areštuoti, {прошлое||past})
+3. **Neleisk kitiems … savo valios!** (primesti)
+4. **Paaugliai visada …** (maištauti, {сейчас||now})
+5. **Po penkiasdešimties metų archyvus …** (išslaptinti, {прошлое||past})
+6. **Jis nenoriai …** (paklusti, {прошлое||past})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Grimzta į …** (užmarštis)
+2. **Rašė … spauda.** (pogrindis)
+3. **… pažadai** (valdantysis, {много||plural})
+4. **Bijo …** (permainos)
+5. **Kalbame apie seną …** (tabu)
+6. **Mirė Sibiro …** (lageris, {где||where})
+
+{Слова к тексту: **nenoriai** неохотно; **grimzti, grimzta** погружаться.||Words for the text: **nenoriai** unwillingly; **grimzti, grimzta** to sink.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **minią / aikštėje / mačiau / renkantis**
+2. **mirus / rado / tėvui / lapelį / dukra**
+3. **vargu ar / patikės / kas nors / tuo**
+4. **geriausia / bene / knyga / tai / jo**
+5. **kaimynus / girdėjome / ginčijantis / naktį**
+
+{Слова к тексту: **rinktis (renkantis)** собираться; **dukra** дочь.||Words for the text: **rinktis (renkantis)** to gather; **dukra** daughter.}
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я видел, как толпа собирается на площади.||I saw the crowd gathering in the square.}
+2. {Мы слышали, как он поёт.||We heard him singing.}
+3. {Вряд ли он придёт.||He is hardly likely to come.}
+4. {Это, пожалуй, лучшая его книга.||This is arguably his best book.}
+5. {Когда отец умер, дочь нашла письмо.||After her father died, the daughter found a letter.}
+6. {Нашу улицу переименовали.||Our street has been renamed.}
+
+{Слова к тексту: **rinktis (renkantis)** собираться; **dukra** дочь.||Words for the text: **rinktis (renkantis)** to gather; **dukra** daughter.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Mačiau minia renkantis.
+2. Girdėjome jį dainuodamas.
+3. Tėvas mirus, dukra rado laišką.
+4. Vargu ar ateis tikrai.
+5. Kalbame apie šitą tabų.
+
+{Слова к тексту: **dukra** дочь; **rinktis (renkantis)** собираться.||Words for the text: **dukra** daughter; **rinktis (renkantis)** to gather.}
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Что делать с памятником||What to do with the monument}. {Вчетвером: историк, внук ссыльного, скульптор, мэр. В городе стоит памятник писателю, сотрудничавшему с режимом. Снести, перенести, поставить рядом табличку? Используйте частицы точности и уступку. Мэр подводит итог.||In fours: a historian, a deportee's grandson, a sculptor, the mayor. The town has a monument to a writer who worked with the regime. Pull it down, move it, add a plaque? Use particles of precision and concession. The mayor sums up.}
+
+EX 16 5 {Публицистический комментарий||A commentary}. {Напишите 180–200 слов: **Ar visuomenė turi teisę pamiršti?** Начните со сцены (кто что видел или слышал), затем тезис, довод, возражение, вывод. Две конструкции **mačiau ką darant**, одна цепочка из трёх неличных форм, три частицы точности.||Write 180 to 200 words: **Ar visuomenė turi teisę pamiršti?** Open with a scene (who saw or heard what), then a thesis, an argument, an objection, a conclusion. Use two **mačiau ką darant** constructions, one chain of three non-finite forms and three particles of precision.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {После **mačiau, girdėjau**: винительный и **-ant**||After **mačiau, girdėjau**: the accusative and **-ant**}
+- {Другой деятель в дательном: **tėvui mirus**||Another doer is in the dative: **tėvui mirus**}
+- {Тот же деятель: **-damas, -ęs**||Same doer: **-damas, -ęs**}
+- {**Bene** и **vargu ar** не смешаны||**Bene** and **vargu ar** are not mixed up}
+- {Факт отделён от оценки||Fact is kept apart from judgement}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 66.** Задания 15–20 повторяют уроки 1–64.||20 items, one point each. **16 points open unit 66.** Items 15 to 20 repeat units 1 to 64.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что сделали с архивом?||What was done with the archive?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что она слышала?||What did she hear?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pogrindis**?||What does **pogrindis** mean?} | 1 | {Слова||Words} |
+| 4 | {Тот, кто доносит||One who informs on others}: **skundikas / budelis / eseistas** | 1 | {Слова||Words} |
+| 5 | **Mačiau brolį / brolis einant.** | 2 | {Восприятие||Perception} |
+| 6 | **Girdėjau juos ginčijantis / besiginčydami.** | 2 | {Восприятие||Perception} |
+| 7 | **… grįžus, vaikai nutilo.** (tėvas) | 3 | {Цепочка действий||A chain of actions} |
+| 8 | **… laišką, ji pravirko.** (perskaityti) | 3 | {Цепочка действий||A chain of actions} |
+| 9 | **… ar jis ateis.** ({вряд ли||hardly}) | 3 | {Частицы||Particles} |
+| 10 | **Tai … geriausias filmas.** ({пожалуй||arguably}) | 3 | {Частицы||Particles} |
+| 11 | **… dvasia** (laikmetis) | 3 | {Слова-исключения||Special words} |
+| 12 | **Gatvę …** (pervadinti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **jį / girdėjome / dainuojant** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Почти все молчали».||In Lithuanian: *Almost everyone was silent.*} | 4 | {Фразы||Phrases} |
+| 15 | **Mano …, jūs klystate.** ({мнению||opinion}) | 3 | {Урок 64||Unit 64} |
+| 16 | **Mes … faktais.** (remtis, {сейчас||now}) | 3 | {Урок 64||Unit 64} |
+| 17 | **Nepaisant …, minia stovėjo.** (pavojus) | 3 | {Урок 63||Unit 63} |
+| 18 | **Laukėme … mėnesio.** (1,5) | 3 | {Урок 62||Unit 62} |
+| 19 | **Tai … ne pabaiga.** ({отнюдь||by no means}) | 3 | {Урок 61||Unit 61} |
+| 20 | **… gauti leidimą, reikia prašymo.** (norėti) | 3 | {Урок 56||Unit 56} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Видел, как толпа собирается» короче: **mačiau minią renkantis**. Форма **-ant** не меняется.
+- «Когда отец умер» → **tėvui mirus**: дательный вместо придаточного.
+- **Tardytojas** следователь на допросе, **tyrėjas** тот, кто расследует.
+- **Teisybė** «правда» в разговоре, **tiesa** «истина, правда» шире.
+- **Vargu ar** всегда с **ar** и без отрицания.
+@en
+- *I saw the crowd gathering* is almost word for word **mačiau minią renkantis**: accusative plus **-ant**.
+- *Her father having died* → **tėvui mirus**: the dative does the work of the English absolute.
+- **Pervertinti** means both *to reassess* and *to overestimate*; the context decides.
+- **Vargu ar** *hardly* always keeps **ar** and takes no negative.
+- **Anas** is *that* far away in time or space: **anais laikais**, in those days.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Sostinės taryba svarsto, ką daryti su paminklu tuometinio režimo poetui. Jo autorius – skulptorius, pats kalėjęs lageryje. Vieni reikalauja paminklą nugriauti, kiti tikina, kad perrašyti istorijos neįmanoma. Mano galva, verta palikti postamentą ir nukelti tik užrašą: tegu praeiviai klausia.** |
+| 11 | 1 **Mačiau minią renkantis aikštėje.** · 2 **Tėvui mirus, dukra rado lapelį.** · 3 **Vargu ar kas nors tuo patikės.** · 4 **Tai bene geriausia jo knyga.** · 5 **Girdėjome kaimynus ginčijantis.** |
+| {Тест||Test} 1 | **Pernai saugumo archyvą išslaptino.** |
+| {Тест||Test} 2 | **Naktį ji girdėjo kažką verkiant.** |
+
+{Слова к тексту: **kalėti (kalėjęs)** сидеть в тюрьме; **tikinti, tikina** уверять; **praeivis (praeiviai)** прохожий; **dukra** дочь; **rinktis (renkantis)** собираться.||Words for the text: **kalėti (kalėjęs)** to be imprisoned; **tikinti, tikina** to assure; **praeivis (praeiviai)** passer-by; **dukra** daughter; **rinktis (renkantis)** to gather.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **kita (antra)** · 2 **maža** · 3 **tariant** · 4 **juolab** |
+| 2 | {возможный ответ||a possible answer}: **Mūsų mieste stovi paminklas kunigaikščiui, bet niekas nekalba apie sinagogą, kuri sudegė 1941 metais. Jos vietoje dabar automobilių aikštelė.** |
+| 3 | {памятник поэту времён режима · скульптор, бывший узник лагеря · снести или не переписывать историю · оставить постамент, убрать только надпись||a monument to a poet of the regime · a sculptor who had been in a prison camp himself · pull it down or do not rewrite history · keep the pedestal and remove only the inscription} |
+| 4 | 1 **potvarkis** · 2 **eseistas** · 3 **elitas** · 4 **anuomet** · 5 **atvirumas** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 неверно||1 false · 2 true · 3 true · 4 false · 5 false} |
+| 6 | 1 **žmones** · 2 **dainuojant** · 3 **Tėvui** · 4 **Perskaičiusi** · 5 **bene** · 6 **Vargu ar** |
+| 7 | 1 **Girdėjau ją verkiant.** · 2 **Matėme paminklą griūvant.** · 3 **Jaučiau įtampą augant.** · 4 **Pastebėjo agentą rašant.** |
+| 8 | 1 **Atvėrusi voką, ji pravirko.** · 2 **Režimui žlugus, bylas išslaptino.** · 3 **Klausydamasis radijo, jis daugino lapelius.** · 4 **Tėvui grįžus, vaikai nutilo.** |
+| 9 | 1 **pervadino** · 2 **areštavo** · 3 **primesti** · 4 **maištauja** · 5 **išslaptino** · 6 **pakluso** |
+| 10 | 1 **užmarštį** · 2 **pogrindžio** · 3 **valdančiųjų** · 4 **permainų** · 5 **tabu** · 6 **lageryje** |
+| 12 | 1 **Mačiau minią renkantis aikštėje.** · 2 **Tėvui mirus, dukra rado lapelį.** · 3 **Vargu ar kas nors tuo patikės.** · 4 **Tai bene geriausia jo knyga.** · 5 **Naktį girdėjome kaimynus ginčijantis.** |
+| 13 | 1 **Mačiau minią renkantis aikštėje.** · 2 **Girdėjome jį dainuojant.** · 3 **Vargu ar jis ateis.** · 4 **Tai bene geriausia jo knyga.** · 5 **Tėvui mirus, dukra rado laišką.** · 6 **Mūsų gatvę pervadino.** |
+| 14 | 1 **Mačiau minią renkantis.** · 2 **Girdėjome jį dainuojant.** · 3 **Tėvui mirus, dukra rado laišką.** · 4 **Vargu ar ateis.** · 5 **Kalbame apie šį tabu.** |
+| {Тест||Test} | 1) {рассекретили||it was declassified} · 2) {как кто-то плачет||someone crying} · 3) {подполье||the underground} · 4) **skundikas** · 5) **brolį** · 6) **ginčijantis** · 7) **Tėvui** · 8) **Perskaičiusi** · 9) **Vargu** · 10) **bene** · 11) **laikmečio** · 12) **pervadino** · 13) **Girdėjome jį dainuojant.** · 14) **Kone (Bemaž) visi tylėjo.** · 15) **manymu** · 16) **remiamės** · 17) **pavojaus** · 18) **pusantro** · 19) **anaiptol** · 20) **Norint** |
+
+{Слова к тексту: **aikštelė** стоянка; **dukra** дочь.||Words for the text: **aikštelė** car park; **dukra** daughter.}
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

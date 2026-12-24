@@ -1,0 +1,405 @@
+# {A1, урок 10: В кафе||A1 unit 10: In a café}
+
+{После этого урока вы сможете найти место в кафе, заказать еду и напитки, сказать, вкусно ли вам, и попросить счёт. В уроке 50 новых слов, su с творительным падежом, be с родительным и слова типа skanu.||After this unit you can find a seat in a café, order food and drinks, say whether it is tasty and ask for the bill. The unit has 50 new words, su with the instrumental, be with the genitive and words like skanu.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Напитки||Drinks} (6)
+gė́rimas|напиток|drink|
+kakavà|какао|cocoa|
+minerãlinis vanduõ|минеральная вода|mineral water|mineralinio mineralinį vandens vandenį
+limonãdas|лимонад|lemonade|
+alùs|пиво|beer|
+vỹnas|вино|wine|
+G {Меню||The menu} (14)
+meniù (E7)|меню|menu|
+pãtiekalas|блюдо|dish|
+deser̃tas|десерт|dessert|
+salõtos (E4)|салат (только множественное)|salad (plural only)|salotų salotas
+šaltìbarščiai (E4)|холодный борщ (только множественное)|cold beetroot soup (plural only)|šaltibarščių šaltibarščius
+cepelìnas|цепелин, большая картофельная клёцка|cepelinas, a large potato dumpling|
+blỹnas|блин|pancake|
+kepsnỹs|жаркое, стейк|roast, steak|
+makarõnai (E4)|макароны (только множественное)|pasta (plural only)|makaronų makaronus
+kõšė|каша|porridge|
+pãdažas|соус|sauce|
+pyrãgas|пирог|pie|
+ledaĩ (E4)|мороженое (только множественное)|ice cream (plural only)|ledų ledus
+uogiẽnė|варенье|jam|
+G {На столике||On the table} (5)
+staliùkas|столик|café table|
+šáukštas|ложка|spoon|
+peĩlis|нож|knife|
+stiklìnė|стакан|glass|
+servetė̃lė|салфетка|napkin|
+G {Счёт||The bill} (3)
+są́skaita|счёт|bill|
+arbãtpinigiai (E4)|чаевые (только множественное)|tip (plural only)|arbatpinigių arbatpinigius
+grynaĩsiais|наличными|in cash|
+G {Глаголы||Verbs} (5)
+užsakýti, užsãko|заказывать|to order|
+im̃ti, ìma (E8)|брать|to take|
+ragáuti, ragáuja|пробовать|to taste|
+atnèšti, àtneša|приносить|to bring|
+rekomendúoti, rekomendúoja|советовать|to recommend|
+G {Вежливо||Politely} (5)
+norė́čiau|я хотел бы, хотела бы|I would like|
+gál galė́tumėte|не могли бы вы|could you please|gal galėtumėte
+mielaĩ|с удовольствием|gladly|
+žìnoma|конечно|of course|
+į̃ sveikãtą!|на здоровье! (тост)|cheers!|sveikatą į
+G {Какой вкус? Какая еда?||What does it taste like?} (5)
+šil̃tas, šiltà|тёплый, тёплая|warm|
+sūrùs, sūrì|солёный, солёная|salty|
+rūgštùs, rūgštì|кислый, кислая|sour|
+kartùs, kartì|горький, горькая|bitter|
+aštrùs, aštrì|острый, острая|spicy; sharp|
+G {Гость и место||The guest and the seat} (5)
+álkanas, álkana|голодный, голодная|hungry|alkani alkanos
+laĩsvas, laisvà|свободный, свободная|free|laisvi laisvos laisva
+vegetãras, vegetãrė|вегетарианец, вегетарианка|vegetarian (man, woman)|
+vietà|место|place, seat|
+pòrcija|порция|portion|
+G {С чем и без чего||With and without} (2)
+sù|с (с чем?)|with|
+bè|без|without|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Что?||What?} | {с…||with…} | {без…||without…} |
+|---|---|---|---|---|
+| E7 | {не меняется||never changes} | **meniu** | **su meniu** | **be meniu** |
+| E3 | {-imi в творительном||-imi in the instrumental} | **žuvis** | **su žuvimi** | **be žuvies** |
+| E1 | {основа удлиняется||the stem grows} | **vanduo** | **su vandeniu** | **be vandens** |
+| E1 | {основа удлиняется||the stem grows} | **sesuo, duktė, šuo** | **su seserimi, su dukterimi, su šunimi** | **be sesers, be dukters, be šuns** |
+| E4 | {только множественное||plural only} | **ledai, salotos, makaronai** | | **be ledų, be salotų, be makaronų** |
+| E8 | {**ima**, но **imti**||**ima**, but **imti**} | **imti** | {**imu, imi, ima**||**imu, imi, ima**} | |
+
+## {Шаг 1. Разминка: урок 9 и раньше||Step 1. Warm-up: unit 9 and earlier}
+
+__{Читаем вслух: слова урока 9||Read aloud: words of unit 9}__
+
+**Pirkėja ieško kepyklos ir knygyno prekybos centre. Prie kiosko eilė, o kasoje mažai žmonių. Ji perka daug: kilogramą svogūnų, du šimtus gramų varškės, litrą pieno, kelis grybus, gabalą sūrio, dėžutę grietinės, stiklainį medaus, butelį vandens, pakelį druskos, kopūstą ir truputį sviesto. Vaisiai pigūs: braškės, kriaušės, vynuogės, slyvos, vyšnios ir citrinos. Tik medus brangus. Maišelis kainuoja dešimt centų, bandelė pusę euro. Kokia kaina? Iš viso trisdešimt eurų, nuolaida trys eurai. Ji moka: čia kortelė, čia čekis. Tūkstantis eurų? Ne, pinigų ji turi mažai. Prašom, dvi bandelės už vieną eurą. Viskas!**
+
+EX 1 3 {После kilogramas||After kilogramas}: **bulvė, svogūnas, vyšnia, obuolys, grybas**
+
+EX 2 3 {Напишите словами||Write in words}: 4 + **euras**, 12 + **kiaušinis**, 20 + **centas**, 3 + **bandelė**, 100 + **gramas**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Есть ли место?||Dialogue 1. Is there a seat?}__
+
+- **Laba diena! Ar staliukas prie lango laisvas?**
+- **Taip, laisvas. Prašom, čia meniu.**
+- **Ačiū! Aš labai alkanas. O tu?**
+- **Aš taip pat alkana. Čia gera vieta!**
+- **Žinoma! Čia visada yra laisva vieta.**
+
+__{Диалог 2. Заказ||Dialogue 2. The order}__
+
+- **Ką užsakote?**
+- **Norėčiau šaltibarščių ir cepelino su mėsa.**
+- **Mielai. Cepelinas su grietine? Yra ir padažas.**
+- **Su grietine, bet be padažo.**
+- **O koks gėrimas?**
+- **Mineralinis vanduo su citrina.**
+
+__{Диалог 3. Без мяса||Dialogue 3. Without meat}__
+
+- **Ar imate kepsnį? Kepsnys labai skanus.**
+- **Ne, ačiū. Aš vegetaras, o mano žmona vegetarė. Ką rekomenduojate?**
+- **Rekomenduoju makaronus su sūriu. Padažas aštrus.**
+- **Aštrus padažas man nepatinka.**
+- **Dar yra blynai su varške, košė su uogiene ir salotos.**
+- **Gerai! Aš imu blynus, o žmona ima salotas.**
+
+__{Диалог 4. Пробуем||Dialogue 4. Tasting}__
+
+- **Ar ragauji mano sriubą? Kaip?**
+- **Skanu! Bet truputį sūru.**
+- **O mano pyragas su citrina rūgštus.**
+- **Kava karšta, bet karti. Kava be cukraus visada karti.**
+- **Žinoma! Aš geriu kakavą su pienu. Kakava šilta ir saldi.**
+
+__{Диалог 5. Счёт||Dialogue 5. The bill}__
+
+- **Atsiprašau, gal galėtumėte atnešti sąskaitą?**
+- **Mielai. Ar mokate kortele?**
+- **Ne, grynaisiais. Kiek iš viso?**
+- **Dvidešimt trys eurai.**
+- **Prašom, čia pinigai, o čia arbatpinigiai.**
+- **Labai ačiū! Iki!**
+
+__{Диалог 6. Чего не хватает||Dialogue 6. What is missing}__
+
+- **Gal galėtumėte atnešti šaukštą ir peilį?**
+- **Žinoma. Šaukštai, peiliai ir servetėlės yra čia.**
+- **Ir norėčiau stiklinės vandens be citrinos.**
+- **Mielai! O jūs? Vynas, alus, limonadas?**
+- **Aš imu limonadą, o brolis ima alų.**
+- **Prašom. Į sveikatą!**
+
+__{Текст. Кафе у моста||Text. The café by the bridge}__
+
+**Mūsų kavinė yra prie tilto. Čia dešimt staliukų, bet laisva tik viena vieta. Penktadienį vakarieniauju čia su draugu ir su seserimi. Sesuo yra vegetarė, ji ima makaronus be mėsos. Draugas labai alkanas: jis užsako šaltibarščius, kepsnį su padažu ir porciją blynų. Porcijos čia didelės! Aš visada imu cepeliną su varške. Padavėja atneša lėkštes, šaukštus, peilius ir servetėles. Desertas taip pat geras: ledai su uogiene, šiltas pyragas ir kakava. Mes ragaujame pyragą. Skanu! Draugas geria alų, sesuo geria vyną, o aš geriu limonadą su citrina. Čia pigu: viskas kainuoja trisdešimt eurų. Sesuo moka kortele, aš moku grynaisiais. Arbatpinigiai taip pat čia.**
+
+__{Читаем вслух: меню кафе||Read aloud: the café menu}__
+
+| {Блюдо||Dish} | {Цена||Price} |
+|---|---|
+| **Šaltibarščiai su kiaušiniu** | 4 € |
+| **Salotos su vištiena** | 7 € |
+| **Kepsnys su padažu, porcija** | 11 € |
+| **Makaronai su grietine ir sūriu** | 8 € |
+| **Košė su uogiene ir sviestu** | 3 € |
+| **Blynai su medumi, porcija** | 5 € |
+| **Desertas: ledai su kakava** | 4 € |
+| **Gėrimas: stiklinė limonado** | 2 € |
+| **Mineralinis vanduo, butelis** | 2 € |
+| **Alus, vynas** | 5 € |
+
+__{Читаем вслух: вкус||Read aloud: taste}__
+
+- **Koks patiekalas čia aštrus? – Makaronai su padažu. Labai aštru!**
+- **Kokie patiekalai šilti? – Kepsnys, cepelinai ir košė.**
+- **Ar tau patinka rūgšti uogienė? – Ne, man patinka saldi.**
+- **Ar šaltibarščiai šilti? – Ne, žinoma! Šaltibarščiai visada šalti.**
+- **Ar žuvis sūri? – Taip, truputį sūri. Geriu daug vandens.**
+- **Ką rekomenduoji? – Rekomenduoju desertą. Ragauju ledus: labai skanu!**
+- **Koks gėrimas kartus? – Alus. Koks rūgštus? – Limonadas.**
+- **Ar gėrimai brangūs? – Vynas brangus, alus pigus.**
+- **Mielai užsakau patiekalą be mėsos. Gal galėtumėte atnešti meniu?**
+- **Norėčiau vyno. – Mielai! Prašom, stiklinė ir servetėlė. – Ačiū, į sveikatą! – Į sveikatą!**
+- **Ar mineralinis vanduo šiltas? – Ne, mineralinis vanduo šaltas.**
+- **Kur sąskaita? – Sąskaita čia. Ar mokate grynaisiais? – Taip, grynaisiais. – O arbatpinigiai? – Arbatpinigiai čia.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Ar užsakote desertą? – Žinoma! Užsakome porciją ledų.**
+- **Ar esi alkana? – Taip, labai! – Ar yra laisva vieta? – Vieta yra prie lango.**
+- **Ar jau ragaujate padažą? – Taip, ragaujame. Padažas aštrus, o salotos rūgščios.**
+- **Koks gėrimas ir koks patiekalas tau patinka?**
+- **Koks desertas čia skanus? – Rekomenduoju pyragą.**
+- **Vegetaras ragauja sriubą be mėsos.**
+- **Kur mano šaukštas, stiklinė ir servetėlė?**
+- **Mes alkani ir užsakome pietus. Į sveikatą!**
+
+EX 3 1 {Послушайте. Что она заказывает?||Listen. What does she order?} {Пять деталей||Five details}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **alus · vynas · limonadas · peilis**
+2. **šaukštas · padažas · peilis · šakutė**
+3. **sūrus · rūgštus · laisvas · kartus**
+4. **blynas · cepelinas · servetėlė · kepsnys**
+5. **sąskaita · arbatpinigiai · pinigai · košė**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Staliukas prie lango laisvas.** ({диалог 1||dialogue 1})
+2. **Vyras yra vegetaras.** ({диалог 3||dialogue 3})
+3. **Kakava karti.** ({диалог 4||dialogue 4})
+4. **Iš viso trisdešimt trys eurai.** ({диалог 5||dialogue 5})
+5. **Draugas geria alų.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {С чем? su и творительный падеж||With what? su and the instrumental}
+
+| {Что?||What?} | {С чем?||With what?} | {Окончание||Ending} |
+|---|---|---|
+| **pienas, draugas** | **su pienu, su draugu** | **-as → -u** |
+| **sūris, kepsnys** | **su sūriu, su kepsniu** | **-is, -ys → -iu** |
+| **medus, cukrus** | **su medumi, su cukrumi** | **-us → -umi** |
+| **citrina, mėsa** | **su citrina, su mėsa** | **-a → -a** |
+| **grietinė, varškė** | **su grietine, su varške** | **-ė → -e** |
+
+{Перед -iu **t** меняется на **č**, **d** на **dž**: **dviratis → su dviračiu, medis → su medžiu**. Пока говорим так только об одном предмете.||Before -iu **t** turns into **č** and **d** into **dž**: **dviratis → su dviračiu, medis → su medžiu**. For now use it for one thing only.}
+
+{Без **su** творительный отвечает на вопрос «чем?»: **moku kortele**.||Without **su** the instrumental says "by means of": **moku kortele**.}
+
+### {Без чего? be и родительный падеж||Without what? be and the genitive}
+
+**su cukrumi – be cukraus · su pienu – be pieno · su mėsa – be mėsos · su grietine – be grietinės**
+
+### {Вкусно, дорого||It is tasty, it is expensive}
+
+{Когда вы говорите не о предмете, а обо всём сразу, прилагательное теряет **-s**.||When you speak about everything at once, not about one thing, the adjective loses its **-s**.}
+
+| {Какой? Какая?||What kind?} | {Как здесь?||What is it like?} |
+|---|---|
+| **skanus pyragas, skani sriuba** | **Skanu!** |
+| **brangus kepsnys, brangi žuvis** | **Čia brangu.** |
+| **pigus alus** | **Čia pigu.** |
+| **šiltas patiekalas, šilta košė** | **Čia šilta.** |
+| **šaltas vanduo** | **Čia šalta.** |
+
+### {Вежливая просьба||A polite request}
+
+{После **norėčiau** называют то, чего хотят, в родительном падеже: **Norėčiau kavos. Norėčiau ledų.** После **gal galėtumėte** стоит начальная форма глагола: **Gal galėtumėte atnešti sąskaitą?** Другие формы этих глаголов сейчас учить не нужно.||After **norėčiau** the thing you want is in the genitive: **Norėčiau kavos. Norėčiau ledų.** After **gal galėtumėte** use the basic form of the verb: **Gal galėtumėte atnešti sąskaitą?** You do not need other forms of these verbs yet.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **kava su pienu / pieno**
+2. **arbata be cukrumi / cukraus**
+3. **Čia labai skanus / skanu.**
+4. **sriuba su mėsa / mėsos**
+5. **Norėčiau kavos / kava.**
+6. **Moku kortelė / kortele.**
+
+EX 7 3 {С чем?||With what?} **Su…**: **citrina, medus, sviestas, uogienė, žuvis**
+
+EX 8 3 {Без…||Without…} {Образец||Example}: **su cukrumi → be cukraus**
+
+1. **su pienu**
+2. **su varške**
+3. **su druska**
+4. **su padažu**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Fill in the verb}
+
+1. **Ką jūs …?** (rekomenduoti)
+2. **Aš … sriubą.** (ragauti)
+3. **Mes … staliuką.** (užsakyti)
+4. **Padavėja … sąskaitą.** (atnešti)
+5. **Ar tu … kepsnį?** (imti)
+6. **Jie … grynaisiais.** (mokėti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **blynai su …** (grietinė)
+2. **kava be …** (cukrus)
+3. **Norėčiau …** (ledai)
+4. **duona su …** (sūris)
+5. **Pietauju su …** (brolis)
+6. **vanduo be …** (citrina)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **atnešti / galėtumėte / meniu / gal**
+2. **su / norėčiau / pienu / kavos**
+3. **laisvas / staliukas / ar / lango / prie**
+4. **be / sesuo / mėsos / valgo / cepelinus / mano**
+5. **labai / čia / brangu**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я хотел бы чай с мёдом.||I would like tea with honey.}
+2. {Не могли бы вы принести счёт?||Could you please bring the bill?}
+3. {Здесь вкусно.||It is tasty here.}
+4. {Я плачу картой.||I am paying by card.}
+5. {Суп без соли.||Soup without salt.}
+6. {Что вы советуете?||What do you recommend?}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Geriu kavą su pienas.
+2. Norėčiau arbatos be cukrus.
+3. Čia labai brangus.
+4. Norėčiau kava.
+5. Valgau blynus su medu.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {В кафе||In a café}. {Один гость, другой официант. Найдите место, закажите блюдо и напиток, скажите, с чем и без чего, оцените еду и попросите счёт.||One of you is the guest, the other the waiter. Find a seat, order a dish and a drink, say with what and without what, comment on the food and ask for the bill.}
+
+EX 16 5 {Напишите меню своего кафе||Write the menu of your own café}. {Шесть блюд и напитков с ценами, у четырёх есть **su** или **be**. Добавьте два предложения о том, что вы советуете.||Six dishes and drinks with prices, four of them with **su** or **be**. Add two sentences about what you recommend.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы шесть блюд или напитков||Six dishes or drinks are named}
+- {После **su** три раза верная форма||The form after **su** is right three times}
+- {После **be** стоит родительный падеж||The genitive follows **be**}
+- {Есть **norėčiau** или **gal galėtumėte**||**Norėčiau** or **gal galėtumėte** is used}
+- {Есть **skanu**, **brangu** или **pigu**||**Skanu**, **brangu** or **pigu** is used}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 11.** Задания 15–20 повторяют уроки 1–9.||20 items, one point each. **16 points open unit 11.** Items 15 to 20 repeat units 1 to 9.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что он заказывает?||What does he order?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Как она платит?||How does she pay?} | 1 | {Слова||Words} |
+| 3 | {Что значит **sąskaita**?||What does **sąskaita** mean?} | 1 | {Слова||Words} |
+| 4 | {Чем едят суп||What you eat soup with}: **peilis / šaukštas / servetėlė** | 1 | {Слова||Words} |
+| 5 | **arbata su medumi / medaus** | 2 | su |
+| 6 | **kepsnys be padažu / padažo** | 2 | be |
+| 7 | **Čia labai pigus / pigu.** | 2 | {Вкусно, дорого||It is tasty} |
+| 8 | **su** + varškė → … | 3 | su |
+| 9 | **su** + sūris → … | 3 | su |
+| 10 | **su** + žuvis → … | 3 | {Слова-исключения||Special words} |
+| 11 | **norėčiau** + ledai → … | 3 | {Просьба||Request} |
+| 12 | **Mes … pyragą.** (ragauti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **galėtumėte / sąskaitą / gal / atnešti** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Кофе без сахара».||In Lithuanian: *Coffee without sugar.*} | 4 | {Фразы||Phrases} |
+| 15 | **daug** + bandelė → … | 3 | {Урок 9||Unit 9} |
+| 16 | **Kainuoja penki / penkis eurus.** | 2 | {Урок 9||Unit 9} |
+| 17 | **Man … saldūs obuoliai.** (patikti) | 3 | {Урок 8||Unit 8} |
+| 18 | {Много||Many}: **moteris** → … | 3 | {Урок 7||Unit 7} |
+| 19 | {К кому?||To whose place?} **sesuo** → **pas …** | 3 | {Урок 6||Unit 6} |
+| 20 | **prie** + bažnyčia → … | 3 | {Урок 4||Unit 4} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **-a после su не меняется на письме:** **citrina** и **su citrina**. Ударение может сместиться, но это пока не важно.
+- **«Чем» и «с чем»** различаются: **moku kortele** (картой), **kava su pienu** (с молоком).
+- **Norėčiau** подходит и мужчине, и женщине: «хотел бы» и «хотела бы».
+- **Салат, макароны и мороженое** в литовском множественного числа: **ledai skanūs, salotos šviežios**.
+- **Šilta** значит «тепло», а **karšta** «горячо» или «жарко».
+- **Не путайте:** **karti** (горькая) и **karšta** (горячая), **sūris** (сыр) и **sūrus** (солёный).
+@en
+- **Words in -a look the same after su:** **citrina, su citrina**. Only the case is different.
+- **"By" and "with" differ:** **moku kortele** has no **su**, but **kava su pienu** does.
+- **Skanu** needs no "it is": the one word is a whole sentence.
+- **Salad, pasta and ice cream are plural:** **ledai skanūs, salotos šviežios**.
+- **Prašom** is "please", "here you are" and "you are welcome"; waiters say it often.
+- **Do not mix up** **karti** (bitter) and **karšta** (hot), **sūris** (cheese) and **sūrus** (salty).
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena! Norėčiau šaltibarščių, pyrago su uogiene ir kakavos be cukraus.** |
+| 11 | 1 **Ar staliukas laisvas?** · 2 **Norėčiau blynų su grietine.** · 3 **Čia labai skanu!** · 4 **Gal galėtumėte atnešti peilį?** · 5 **Aš moku grynaisiais.** |
+| {Тест||Test} 1 | **Norėčiau kepsnio be padažo ir stiklinės limonado.** |
+| {Тест||Test} 2 | **Prašom sąskaitą. Aš moku kortele.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **bulvių, svogūnų, vyšnių, obuolių, grybų** |
+| 2 | **keturi eurai, dvylika kiaušinių, dvidešimt centų, trys bandelės, šimtas gramų** |
+| 3 | {холодный борщ, пирог, с вареньем, какао, без сахара||cold beetroot soup, pie, with jam, cocoa, without sugar} |
+| 4 | 1 **peilis** · 2 **padažas** · 3 **laisvas** · 4 **servetėlė** · 5 **košė** |
+| 5 | {1 верно · 2 верно · 3 неверно · 4 неверно · 5 верно||1 true · 2 true · 3 false · 4 false · 5 true} |
+| 6 | 1 **pienu** · 2 **cukraus** · 3 **skanu** · 4 **mėsa** · 5 **kavos** · 6 **kortele** |
+| 7 | **su citrina, medumi, sviestu, uogiene, žuvimi** |
+| 8 | 1 **be pieno** · 2 **be varškės** · 3 **be druskos** · 4 **be padažo** |
+| 9 | 1 **rekomenduojate** · 2 **ragauju** · 3 **užsakome** · 4 **atneša** · 5 **imi** · 6 **moka** |
+| 10 | 1 **grietine** · 2 **cukraus** · 3 **ledų** · 4 **sūriu** · 5 **broliu** · 6 **citrinos** |
+| 12 | 1 **Gal galėtumėte atnešti meniu?** · 2 **Norėčiau kavos su pienu.** · 3 **Ar staliukas prie lango laisvas?** · 4 **Mano sesuo valgo cepelinus be mėsos.** · 5 **Čia labai brangu.** |
+| 13 | 1 **Norėčiau arbatos su medumi.** · 2 **Gal galėtumėte atnešti sąskaitą?** · 3 **Čia skanu.** · 4 **Moku kortele.** · 5 **Sriuba be druskos.** · 6 **Ką rekomenduojate?** |
+| 14 | 1 **Geriu kavą su pienu.** · 2 **Norėčiau arbatos be cukraus.** · 3 **Čia labai brangu.** · 4 **Norėčiau kavos.** · 5 **Valgau blynus su medumi.** |
+| {Тест||Test} | 1) {жаркое без соуса и лимонад||a steak without sauce and a lemonade} · 2) {картой||by card} · 3) {счёт||bill} · 4) **šaukštas** · 5) **medumi** · 6) **padažo** · 7) **pigu** · 8) **varške** · 9) **sūriu** · 10) **žuvimi** · 11) **ledų** · 12) **ragaujame** · 13) **Gal galėtumėte atnešti sąskaitą?** · 14) **Kava be cukraus.** · 15) **bandelių** · 16) **penkis** · 17) **patinka** · 18) **moterys** · 19) **seserį** · 20) **bažnyčios** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

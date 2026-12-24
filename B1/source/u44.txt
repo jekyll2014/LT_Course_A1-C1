@@ -1,0 +1,506 @@
+# {B1, урок 44: Книги и медиа||B1 unit 44: Books and media}
+
+{После этого урока вы сможете рассказать о книге или фильме, обсудить новости и отличить факт от слуха. В уроке 90 новых слов и причастие «который сейчас делает»: **berniukas, skaitantis knygą**, «мальчик, читающий книгу», во всех падежах. Ещё неопределённые слова: **kažkas** «кто-то», **kas nors** «кто-нибудь», **bet kas** «кто угодно». После урока вас ждёт контрольная 11.||After this unit you can talk about a book or a film, discuss the news and tell a fact from a rumour. The unit has 90 new words and the participle for "who is doing": **berniukas, skaitantis knygą**, "a boy reading a book", in every case. Plus indefinite words: **kažkas** "someone", **kas nors** "anyone, some or other", **bet kas** "just anyone". Checkpoint 11 comes after this unit.}
+
+## {90 новых слов||90 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (22)
+publikúoti, publikúoja, publikãvo|публиковать|to publish|
+transliúoti, transliúoja, transliãvo|транслировать|to broadcast|
+filmúoti, filmúoja, filmãvo|снимать (видео, кино)|to film|
+sukùrti, sùkuria, sukū́rė|создать|to create|
+aprašýti, aprãšo, aprãšė|описать|to describe|
+vaizdúoti, vaizdúoja, vaizdãvo|изображать|to depict, to portray|
+komentúoti, komentúoja, komentãvo|комментировать|to comment|
+pasidalýti, pasidalìja, pasidalìjo|поделиться|to share|
+sèkti, sẽka, sẽkė|следить; следовать|to follow|
+prenumerúoti, prenumerúoja, prenumerãvo|выписывать, быть подписанным|to subscribe to|
+skleĩsti, skleĩdžia, skleĩdė|распространять|to spread|
+nustẽbinti, nustẽbina, nustẽbino|удивить|to surprise|
+sudõminti, sudõmina, sudõmino|заинтересовать|to interest|
+sujáudinti, sujáudina, sujáudino|растрогать|to move, to touch|
+kritikúoti, kritikúoja, kritikãvo|критиковать|to criticise|
+citúoti, citúoja, citãvo|цитировать|to quote|
+redagúoti, redagúoja, redagãvo|редактировать|to edit|
+įkélti, į̃kelia, įkė́lė|загрузить, выложить|to upload|
+paspáusti, paspáudžia, paspáudė|нажать|to press, to click|
+tikė́tis, tìkisi, tikė́josi|надеяться, ожидать|to hope, to expect|
+įtìkinti, įtìkina, įtìkino|убедить|to convince|
+keĩstis, keĩčiasi, keĩtėsi|меняться|to change|
+G {Книги||Books} (20)
+kūrinỹs|произведение|work (of art)|
+apsãkymas|рассказ|short story|
+eilė́raštis (E5)|стихотворение|poem|eilėraščio eilėraštį eilėraščiai eilėraščių eilėraščius
+poèzija|поэзия|poetry|
+prozà|проза|prose|
+detektỹvas|детектив|detective story|
+fantãstika|фантастика|science fiction, fantasy|
+memuãrai (E4)|мемуары|memoirs|
+veikė́jas, veikė́ja|персонаж; деятель|character; public figure|
+heròjus, heròjė|герой|hero|
+áutorius, áutorė|автор|author|
+poètas, poètė|поэт|poet|
+skaitýtojas, skaitýtoja|читатель|reader|
+klausýtojas, klausýtoja|слушатель|listener|
+leidyklà|издательство|publishing house|
+viršẽlis|обложка|cover|
+ìštrauka|отрывок|extract|
+turinỹs|содержание|contents|
+siužètas|сюжет|plot|
+klãsika|классика|classics|
+G {Медиа||Media} (22)
+žurnalìstas, žurnalìstė|журналист|journalist|
+añtraštė|заголовок|headline|
+redãktorius, redãktorė|редактор|editor|
+redãkcija|редакция|editorial office|
+žiniãsklaida|СМИ|the media|
+televìzija|телевидение|television|
+kanãlas|канал|channel|
+seriãlas|сериал|TV series|
+scenãrijus|сценарий|script|
+sociãliniai tinklaĩ (E4)|социальные сети|social networks|socialinių tinklų socialiniuose tinkluose socialinius tinklus
+sekė́jas, sekė́ja|подписчик|follower|
+komentãras|комментарий|comment|
+tinklãraštis (E5)|блог|blog|tinklaraščio tinklaraštį tinklaraštyje tinklaraščiai
+melagíena|фейк|fake news|
+naujíenos (E4)|новости|news|
+interviù|интервью|interview|
+receñzija|рецензия|review|
+krìtikas, krìtikė|критик|critic|
+gerbė́jas, gerbė́ja|поклонник|fan|
+įžymýbė|знаменитость|celebrity|
+gañdas|слух|rumour|
+leidinỹs|издание|publication|
+G {Какой? Какая?||What kind?} (12)
+šiuolaikìnis, šiuolaikìnė|современный|contemporary|
+klasikìnis, klasikìnė|классический|classical|
+prieštarìngas, prieštarìnga|противоречивый|controversial|
+originalùs, originalì|оригинальный|original|
+įtìkinamas, įtìkinama|убедительный|convincing|
+skaitmenìnis, skaitmenìnė|цифровой|digital|
+juokìngas, juokìnga|смешной|funny|
+išgalvótas, išgalvóta|вымышленный|fictional|
+grõžinis, grõžinė|художественный (о литературе)|literary, of fiction|
+keĩstas, keistà|странный|strange|
+dokumeñtinis, dokumeñtinė|документальный|documentary|
+į̃temptas, įtemptà|напряжённый|tense|
+G {Кто-то, кто-нибудь, кто угодно||Someone, anyone, whoever} (14)
+kažkàs|кто-то, что-то|someone, something|
+kažkur̃|где-то|somewhere|
+kažkadà|когда-то|once, at some time|
+kažkaĩp|как-то|somehow|
+kažkóks, kažkokià|какой-то|some, a certain|
+kàs nórs|кто-нибудь, что-нибудь|anyone, anything|ko nors kam nors ką nors kuo nors
+kur̃ nórs|где-нибудь|anywhere, somewhere|
+kadà nórs|когда-нибудь|ever, some day|
+kóks nórs, kokià nórs|какой-нибудь|some, any|kokį nors kokią nors kokio nors
+bèt kàs|кто угодно, что угодно|just anyone, anything|bet ko bet kam bet ką bet kuo
+bèt kur̃|где угодно|anywhere at all|
+bèt kóks, bèt kokià|любой, какой угодно|any at all|bet kokį bet kokią bet kokiu
+tiesiógiai|напрямую, в прямом эфире|directly, live|
+atmintinaĩ|наизусть|by heart|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E5 | {-tis с родительным -čio||-tis with the genitive -čio} | **eilėraštis, tinklaraštis** | **eilėraščio, eilėraščiai; tinklaraščio, tinklaraštyje** |
+| E4 | {только множественное||plural only} | **memuarai, naujienos, socialiniai tinklai** | **memuarų; naujienų; socialiniuose tinkluose** |
+| E10 | {не изменяется||never changes} | **interviu** | **duoti interviu, du interviu** |
+
+## {Шаг 1. Разминка: урок 43 и раньше||Step 1. Warm-up: unit 43 and earlier}
+
+__{Читаем вслух: слова урока 43||Read aloud: words of unit 43}__
+
+**Šeimos posėdis dėl biudžeto. Tėvas, taupus ekonomikos mokytojas, nupiešė lentelę: „Mūsų išlaidos viršija pajamas! Vidutinis metinis nuostolis: tūkstantis eurų. Trečdalis sumos: paskola ir palūkanos, ketvirtadalis: būstas, penktadalis: maistas, dešimtadalis: prenumerata, reklama, kiti pirkiniai.“ Mama, šiek tiek išlaidi, sako: „Infliacija! Viskas brangsta, tik televizoriai pinga.“ „Pastebėjau, kad skaičius „pirkiniai internetu“ padvigubėjo“, – atsako tėvas. Diagrama rodo staigų pokytį lapkritį. „Tai buvo akcija! Perpus pigiau!“ „Ar verta? Ar tikrai mums reikia dvigubai daugiau batų.“ Sūnus siūlo investuoti santaupas į verslą: naudotų telefonų rinka spartėja, poreikis didėja, pelnas milijonas, o gal milijardas! „Kiek apskaičiavai?“ „Apytiksliai.“ Duktė siūlo mažinti cukraus kiekį ir didinti labdarą: „Turtas yra tada, kai užtenka. Kuo mažiau švaistome, tuo daugiau galime aukoti. Skurdas mažėja lėtai, jis šalia: apklausa rodo, kad kas penktas vaikas…“ Visi tyli. Palyginti su kaimynais, jie gyvena gerai: finansinis lygis pastovus, skola nedidelė, indėlis banke, nors ne prabangus. „Sudarykime planą, – sako tėvas. – Vidutiniškai sutaupyti du šimtus. Grynieji voke, kortele neatsiskaitome, nesiskoliname, nieko išsimokėtinai.“ „O kas kontroliuoja?“ „Aš pervesiu pinigus, o vaikai apklaus mane.“ Duomenys po mėnesio: kainos svyruoja, pajamos krinta, bet jie sutaupė tiek, kiek norėjo. Tendencija gera, ekonominis stebuklas! Vertingas procentas: šimtas procentų juoko, trigubai daugiau kalbų. Prekyba nukentėjo, vartotojas laimėjo. Vidurkis? Daugiausia nemokamai: vakarai drauge, spartus dviratis, skurdi, bet skani sriuba.**
+
+{Слова к тексту: **nupiešti, nupiešia, nupiešė** нарисовать; **būstas** жильё; **spartėti, spartėja, spartėjo** ускоряться; **stebuklas** чудо; **nukentėti, nukenčia, nukentėjo** пострадать.||Words for the text: **nupiešti, nupiešia, nupiešė** to draw; **būstas** housing; **spartėti, spartėja, spartėjo** to speed up; **stebuklas** miracle; **nukentėti, nukenčia, nukentėjo** to suffer.}
+
+EX 1 3 {Скажите долю словами||Say the share in words}: **1/3 (žmonės), 2/3 (pajamos), 1/4 (suma), 20 % (studentai), 1 % (vartotojai)**
+
+EX 2 3 {Соедините через **kuo … tuo**||Join with **kuo … tuo**}. 1 **Daug skaitai, daug žinai.** 2 **Mažai miegi, blogai dirbi.** 3 **Anksti ateini, gerai matai.** 4 **Toli eini, įdomu.**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Найденная книга||Dialogue 1. A book left behind}__
+
+- **Žiūrėk, kažkas paliko knygą ant suolelio.**
+- **Kokią? Gal ten yra vardas?**
+- **Vardo nėra. Knyga, pasakojanti apie salą.**
+- **Ir ką darysime? Autobusas jau atvažiuoja.**
+- **Parašykime skelbimą socialiniuose tinkluose.**
+- **Arba pirma perskaitykime. Viršelis toks gražus!**
+
+__{Диалог 2. В книжном||Dialogue 2. In the bookshop}__
+
+- **Ar turite ką nors apie Vilnių?**
+- **Romaną ar memuarus?**
+- **Ką nors lengvo. Skaitysiu traukinyje.**
+- **Štai detektyvas. Autorė gyvena Užupyje.**
+- **Ar siužetas įtemptas?**
+- **Taip. Pervažiavau savo stotelę du kartus.**
+
+__{Диалог 3. Новость или слух?||Dialogue 3. News or rumour?}__
+
+- **Girdėjai? Mokyklą uždaro!**
+- **Kas sakė?**
+- **Kažkas parašė komentarą. Jau šimtas žmonių pasidalijo.**
+- **O šaltinis? Redakcija? Autorius?**
+- **Nežinau… Kažkokia Birutė.**
+- **Vadinasi, melagiena. Neskleisk gandų.**
+
+__{Диалог 4. Интервью||Dialogue 4. The interview}__
+
+- **Ar galite duoti interviu mūsų kanalui?**
+- **Tiesiogiai? Oi, bijau.**
+- **Tik du klausimai žmogui, gyvenančiam prie upės.**
+- **Gerai. Bet nefilmuokite mano daržo.**
+- **Kaip keičiasi jūsų gyvenimas po potvynio?**
+- **Kaip? Anksčiau žvejojau upėje, dabar virtuvėje.**
+
+__{Диалог 5. Сериал||Dialogue 5. The series}__
+
+- **Ar kada nors matei šitą serialą?**
+- **Mačiau pradžią. Veikėjai keisti, scenarijus silpnas.**
+- **Kritikams jis patinka!**
+- **Kritikai, negalintys užmigti. O aš užmigau.**
+- **Tau patinka tik dokumentiniai filmai.**
+- **Nes ten ledynai nešneka kvailysčių.**
+
+__{Диалог 6. Стихи||Dialogue 6. Poetry}__
+
+- **Močiute, kiek eilėraščių moki atmintinai?**
+- **Gal trisdešimt. Maironį, Salomėją Nėrį…**
+- **Kam mokytis? Bet ką galima rasti internete.**
+- **O jeigu interneto nėra? Ligoninėje, miške, naktį?**
+- **Tada… nežinau.**
+- **O aš žinau. Paklausyk.**
+
+{Слова к тексту: **suolelis** скамейка; **pervažiuoti, pervažiuoja, pervažiavo** проехать мимо; **daržas** огород; **potvynis** наводнение; **žvejoti, žvejoja, žvejojo** рыбачить; **ledynas** ледник; **kvailystė (kvailysčių)** глупость; **močiutė** бабушка; **šitas (šitą)** этот вот; **Užupis (Užupyje)** Ужупис, район Вильнюса; **Maironis (Maironį)** Майронис; **Salomėja Nėris (Salomėją Nėrį)** Саломея Нерис.||Words for the text: **suolelis** bench; **pervažiuoti, pervažiuoja, pervažiavo** to go past; **daržas** vegetable garden; **potvynis** flood; **žvejoti, žvejoja, žvejojo** to fish; **ledynas** glacier; **kvailystė (kvailysčių)** nonsense; **močiutė** grandma; **šitas (šitą)** this one; **Užupis (Užupyje)** Užupis, a Vilnius quarter; **Maironis (Maironį)** Maironis; **Salomėja Nėris (Salomėją Nėrį)** Salomėja Nėris.}
+
+__{Текст. Сто подписчиков||Text. A hundred followers}__
+
+**Prieš trejus metus Ugnė, dirbanti gydytoja mažame miestelyje, pradėjo rašyti tinklaraštį apie knygas. Pirmąjį mėnesį jį skaitė du žmonės: mama ir kažkoks vyras iš Australijos. Ugnė niekada nesitikėjo tapti įžymybe. Ji tiesiog aprašydavo kiekvieną perskaitytą kūrinį: siužetą, veikėjus, vieną ištrauką, kuri ją sujaudino. Nekritikavo autorių, neskleidė gandų, necitavo garsių kritikų. Vieną vakarą ji įkėlė recenziją apie pamirštą apsakymų knygą, išleistą 1968 metais. Ryte telefonas nustojo skambėti tik išjungtas. Kažkas iš televizijos pasidalijo įrašu, žurnalistai prašė interviu, leidykla nusprendė knygą išleisti iš naujo. Rašytojos, gyvenančios senelių namuose, niekas nebuvo prisiminęs dvidešimt metų. Dabar skaitytojai, rašantys jai laiškus, klausia, ką ji mananti apie šiuolaikinę prozą. „Ją reikia skaityti lėtai, – atsako ji. – Kaip ir bet kokią kitą.“ Ugnė toliau dirba ligoninėje. Sekėjų turi tūkstančius, bet rašo taip, lyg skaitytų tik du: mama ir žmogus, sėdintis kažkur Australijoje. Beje, jis tos knygos vertėjas.**
+
+{Слова к тексту: **Ugnė** Угне; **Australija** Австралия; **pamirštas** забытый; **manantis (mananti)** думающий; **lyg** как будто; **tiesiog** просто; **pradėti, pradeda, pradėjo** начать.||Words for the text: **Ugnė** Ugnė; **Australija** Australia; **pamirštas** forgotten; **manantis (mananti)** thinking; **lyg** as if; **tiesiog** simply; **pradėti, pradeda, pradėjo** to begin.}
+
+__{Читаем вслух: читающий во всех падежах||Read aloud: reading, in every case}__
+
+| {Падеж||Case} | {Он||He} | {Она||She} |
+|---|---|---|
+| {кто?||who?} | **skaitantis vyras** | **skaitanti moteris** |
+| {чей?||whose?} | **skaitančio vyro** | **skaitančios moters** |
+| {кому?||to whom?} | **skaitančiam vyrui** | **skaitančiai moteriai** |
+| {кого?||whom?} | **skaitantį vyrą** | **skaitančią moterį** |
+| {с кем?||with whom?} | **su skaitančiu vyru** | **su skaitančia moterimi** |
+| {они||they} | **skaitantys vyrai** | **skaitančios moterys** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Leidykla publikuoja romanus. Laiškus publikavo sūnus. Publikuok savo eilėraščius!**
+- **Koncertą transliuoja tiesiogiai. Rungtynes transliavo trys kanalai. Kas transliuos?**
+- **Filmuojame vestuves. Nefilmuokite manęs! Filmavo visą vasarą. Kas filmavo?**
+- **Sukūrė dainą. Kas sukūrė pasaulį? Sukurk ką nors! Sukūrėme grupę.**
+- **Aprašyk savo kambarį. Aprašiau kelionę. Autorius aprašo karą. Aprašyta viskas.**
+- **Paveikslas vaizduoja jūrą. Rašytojas vaizdavo kaimą. Nevaizduok herojaus! Ką vaizduoja?**
+- **Nekomentuosiu. Žiūrovai komentuoja. Rungtynes komentavo buvęs sportininkas. Komentuokite mandagiai!**
+- **Pasidalyk su broliu! Pasidalijome tortu. Kas pasidalijo nuotrauka? Noriu pasidalyti džiaugsmu.**
+- **Sekite naujienas! Šuo seka mane. Kas tave seka? Sekėme žemėlapiu.**
+- **Prenumeruoju žurnalą. Ką prenumeruoji? Prenumeravome laikraštį. Prenumeruokite mūsų kanalą!**
+- **Neskleisk melo! Skleiskite tiesą! Kas skleidė gandus? Gėlės skleidžia kvapą.**
+- **Nustebinai mane! Pabaiga nustebino visus. Kuo mane nustebinsi? Niekas jos nenustebina.**
+- **Knyga sudomino vaikus. Kaip sudominti skaitytoją? Antraštė sudomina. Tema mane sudomino.**
+- **Laiškas mane sujaudino. Filmas sujaudins kiekvieną. Sujaudinta mama verkė. Jos žodžiai sujaudino.**
+- **Nekritikuok! Kritikas kritikuoja. Valdžią kritikavo visi. Lengva kritikuoti.**
+- **Cituoju mokytoją. Cituok tiksliai! Meras citavo poetą. Ką cituoji?**
+- **Kas redaguoja tekstą? Redaguoju pats. Redagavome naktį. Reikia redaguoti.**
+- **Įkelk nuotrauką! Įkėliau vaizdo įrašą. Kas įkėlė? Negaliu įkelti.**
+- **Paspausk mygtuką! Paspaudžiau nuorodą. Batai paspaudė. Paspauskite čia.**
+- **Tikiuosi, ateisi. Ko tikiesi? Tikėjomės geresnės pabaigos. Nesitikėjau tavęs!**
+- **Įtikinai mane. Neįtikinsi! Tėvus įtikino. Kaip įtikinti?**
+- **Viskas keičiasi. Oras keitėsi. Žmonės keičiasi lėtai. Ar keisiesi?**
+- **Muzikos kūrinys, meno kūriniai. Kūrinio autorius. Geriausias kūrinys.**
+- **Trumpas apsakymas. Apsakymų knyga. Rašau apsakymą. Apsakymo pabaiga.**
+- **Mokausi eilėraštį. Eilėraščiai apie meilę. Ilgas eilėraštis. Eilėraščio autorius.**
+- **Poezijos vakaras. Poezija sunki. Skaitau poeziją. Poezijos nesuprantu.**
+- **Proza ir poezija. Trumpoji proza. Šiuolaikinė proza. Prozos skyrius.**
+- **Fantastika man nepatinka. Mokslinė fantastika. Fantastikos gerbėjas. Skaito tik fantastiką.**
+- **Skaitau detektyvą. Detektyvo pabaiga. Detektyvai plonais viršeliais. Skandinavų detektyvas.**
+- **Aktorės memuarai. Prezidento memuaruose. Rašo memuarus. Memuarų skyrius.**
+- **Pagrindinis veikėjas miršta. Veikėja įsimyli. Istorijos veikėjai. Veikėjų daug.**
+- **Knygos herojus. Mano vaikystės herojus. Herojė drąsi. Herojui sunku.**
+- **Knygos autorius, straipsnio autorė. Autoriaus teisės. Autoriui moka mažai.**
+- **Poetas rašo naktį. Jauna poetė. Poeto namas. Poetai skaito parke.**
+- **Mielas skaitytojau! Skaitytojai rašo. Skaitytoja klausia. Skaitytojų klubas.**
+- **Radijo klausytojai. Klausytojas paskambino. Klausytoja iš Alytaus. Klausytojų klausimai.**
+- **Leidyklos stendas. Maža leidykla. Dirbu leidykloje. Leidyklai siunčiu romaną.**
+- **Žalias viršelis. Knyga be viršelio. Ant viršelio katė. Viršelį piešė brolis.**
+- **Perskaityk ištrauką. Ištrauka iš romano. Graži ištrauka. Ištraukos trumpos.**
+- **Knygos turinys. Turinio nerandu. Turinys pabaigoje. Laiško turinys.**
+- **Paprastas siužetas. Siužeto nėra. Kokio filmo siužetas? Siužetas keistas.**
+- **Lietuvių klasika. Klasikos koncertas. Skaitau klasiką. Klasika nesensta.**
+- **Žurnalistas klausia. Žurnalistė ieško tiesos. Žurnalistų klausimai. Garsus žurnalistas.**
+- **Didelė antraštė. Antraštės meluoja. Skaitau tik antraštes. Antraštė juokinga.**
+- **Redaktorius taiso. Redaktorė griežta. Laikraščio redaktorius. Redaktoriaus pastaba.**
+- **Redakcijos adresas. Redakcija tyli. Rašau redakcijai. Redakcijoje triukšmas.**
+- **Žiniasklaida rašo. Žiniasklaidos laisvė. Žiniasklaidos dėmesys. Vietos žiniasklaida.**
+- **Dirbu televizijoje. Televizijos laida. Televizija vakare. Televizijos studija.**
+- **Pirmasis kanalas. Perjunk kanalą! Kanalo naujienos. Vaikų kanalas.**
+- **Naujas serialas. Serialo pabaiga. Žiūriu serialą. Serialai ima laiką.**
+- **Filmo scenarijus. Parašė scenarijų. Scenarijaus autorė. Pagal scenarijų.**
+- **Socialiniai tinklai vargina. Radau socialiniuose tinkluose. Socialinių tinklų įtaka. Socialiniai tinklai ne vaikams.**
+- **Turiu šimtą sekėjų. Naujas sekėjas. Sekėja iš Rygos. Sekėjai klausia.**
+- **Pikti komentarai. Komentaras ištrintas. Komentaro nerašyk. Komentarų daug.**
+- **Rašau tinklaraštį. Tinklaraščio skaitytojai. Kelionių tinklaraštis. Tinklaraštyje receptai.**
+- **Melagiena plinta. Netikėk melagienomis! Kas yra melagiena? Melagienų daug.**
+- **Vakaro naujienos. Geros naujienos! Naujienų laida. Sporto naujienos.**
+- **Ilgas interviu. Davė interviu radijui. Interviu su aktore. Skaitau interviu.**
+- **Knygos recenzija. Gera recenzija. Recenziją parašė studentas. Recenzijos naudingos.**
+- **Filmų kritikas. Kritikė juokėsi. Kritikai ginčijasi. Kritiko nuomonė.**
+- **Grupės gerbėjai. Didelis gerbėjas. Gerbėja prašo parašo. Gerbėjų minia.**
+- **Vietos įžymybė. Įžymybės gyvenimas. Įžymybių nuotraukos. Tapo įžymybe.**
+- **Eina gandas. Gandai netiesa. Gandų nesiklausau. Kas paleido gandą?**
+- **Naujas leidinys. Leidinio kaina. Skaitmeninis leidinys. Leidinyje penki straipsniai.**
+- **Šiuolaikinis menas. Šiuolaikinė šeima. Šiuolaikiniai rašytojai. Šiuolaikinis teatras.**
+- **Klasikinė muzika. Klasikinis romanas. Klasikinė klaida. Klasikinis pavyzdys.**
+- **Prieštaringas filmas. Prieštaringa nuomonė. Prieštaringi jausmai. Prieštaringas ministras.**
+- **Originali idėja. Originalus paveikslas. Originali dovana. Originalus kūrinys.**
+- **Įtikinamas herojus. Įtikinama istorija. Neįtikinamas paaiškinimas. Kalbi įtikinamai.**
+- **Skaitmeninė nuotrauka. Skaitmeniniai įgūdžiai. Skaitmeninis parašas. Skaitmeninė biblioteka.**
+- **Juokingas nutikimas. Juokinga kepurė. Kas čia juokinga? Labai juokingas filmas.**
+- **Išgalvotas vardas. Išgalvota šalis. Istorija išgalvota. Išgalvoti veikėjai.**
+- **Grožinė literatūra. Grožinis kūrinys. Skaitau grožinę literatūrą. Grožiniai tekstai.**
+- **Keistas garsas. Keista svajonė. Keisti žmonės. Kaip keista!**
+- **Dokumentinis filmas. Dokumentinė proza. Dokumentiniai kadrai. Žiūriu dokumentinį filmą.**
+- **Įtempta diena. Įtemptas žvilgsnis. Įtempti metai. Įtemptas siužetas.**
+- **Kažkas skambina. Kažkas skanaus. Kažkas dainuoja. Kažkas atsitiko. Girdžiu kažką.**
+- **Kažkur mačiau. Raktai kažkur čia. Kažkur loja šuo. Išvyko kažkur.**
+- **Kažkada čia buvo miškas. Kažkada draugavome. Kažkada skaičiau. Tai buvo kažkada seniai.**
+- **Kažkaip susitvarkysime. Kažkaip liūdna. Kažkaip pavyko. Kažkaip pagyvensime.**
+- **Kažkoks vyras laukia. Kažkokia klaida. Kažkokie žmonės. Skambino kažkoks Petras.**
+- **Ar kas nors žino? Pasakyk ką nors! Paprašyk ko nors. Paskambink kam nors. Kas nors padės.**
+- **Eikime kur nors. Ar buvai kur nors? Kur nors šilta. Kur nors rasime.**
+- **Kada nors suprasi. Ar kada nors skridai? Kada nors grįšiu. Gal kada nors.**
+- **Turi kokį nors planą? Duok kokią nors knygą. Ar yra koks nors autobusas? Koks nors gydytojas?**
+- **Bet kas gali suklysti. Valgau bet ką. Neduok bet kam. Bet kas tai padarys.**
+- **Miegu bet kur. Sėskis bet kur. Bet kur geriau negu čia. Nepalik bet kur!**
+- **Bet koks darbas geras. Bet kokia proga. Tinka bet koks oras. Imk bet kokį puodelį.**
+- **Kalbėk tiesiogiai su vadovu. Transliuojama tiesiogiai. Perku tiesiogiai iš ūkininko. Sakyk tiesiogiai!**
+- **Moku atmintinai. Išmok atmintinai! Atmintinai pasakė visą eilėraštį. Numerį žinau atmintinai.**
+
+{Слова к тексту: **kvapas** запах; **tekstas** текст; **mygtukas** кнопка; **skandinavas (skandinavų)** скандинав; **įsimylėti, įsimyli, įsimylėjo** влюбиться; **Alytus (Alytaus)** Алитус; **stendas** стенд; **senti, sensta, seno** стареть; **pastaba** замечание; **studija** студия; **perjungti, perjungia, perjungė** переключить; **varginti, vargina, vargino** утомлять; **įtaka** влияние; **ištrinti, ištrina, ištrynė** удалить, стереть; **plisti, plinta, plito** распространяться; **minia** толпа; **jausmas** чувство; **nutikimas** случай; **literatūra** литература; **kadras** кадр; **žvilgsnis** взгляд; **atsitikti, atsitinka, atsitiko** случиться; **loti, loja, lojo** лаять; **susitvarkyti, susitvarko, susitvarkė** справиться; **paleisti, paleidžia, paleido** пустить; **draugauti, draugauja, draugavo** дружить; **pagyventi, pagyvena, pagyveno** пожить.||Words for the text: **kvapas** smell; **tekstas** text; **mygtukas** button; **skandinavas (skandinavų)** Scandinavian; **įsimylėti, įsimyli, įsimylėjo** to fall in love; **Alytus (Alytaus)** Alytus; **stendas** stand; **senti, sensta, seno** to age; **pastaba** remark; **studija** studio; **perjungti, perjungia, perjungė** to switch; **varginti, vargina, vargino** to tire; **įtaka** influence; **ištrinti, ištrina, ištrynė** to delete; **plisti, plinta, plito** to spread; **minia** crowd; **jausmas** feeling; **nutikimas** incident; **literatūra** literature; **kadras** frame, shot; **žvilgsnis** look; **atsitikti, atsitinka, atsitiko** to happen; **loti, loja, lojo** to bark; **susitvarkyti, susitvarko, susitvarkė** to manage; **paleisti, paleidžia, paleido** to let go; **draugauti, draugauja, draugavo** to be friends; **pagyventi, pagyvena, pagyveno** to live for a while.}
+
+EX 3 1 {Послушайте радиопередачу. Запишите||Listen to the radio programme. Write down}: {название передачи, гость, о чём его новая книга, где её купить, во сколько повтор||the name of the programme, the guest, what the new book is about, where to buy it, the time of the repeat}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **poezija · proza · fantastika · televizija**
+2. **poetas · autorius · redaktorius · gandas**
+3. **kažkas · kažkur · kažkada · atmintinai**
+4. **viršelis · turinys · ištrauka · sekėjas**
+5. **redaguoti · publikuoti · cituoti · keistis**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Knygoje parašytas savininko vardas.** ({диалог 1||dialogue 1})
+2. **Žinia apie mokyklą yra melagiena.** ({диалог 3||dialogue 3})
+3. **Vyras serialo nežiūrėjo iki pabaigos.** ({диалог 5||dialogue 5})
+4. **Močiutė moka daug eilėraščių atmintinai.** ({диалог 6||dialogue 6})
+5. **Ugnė paliko darbą ligoninėje.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Читающий: причастие вместо kuris||Reading: a participle instead of kuris}
+
+{Возьмите форму «они делают» и замените окончание.||Take the "they do" form and change the ending.}
+
+| {Они||They} | {Он||He} | {Она||She} | {Чей? он, она||Whose? he, she} |
+|---|---|---|---|
+| **skaito** | **skaitantis** | **skaitanti** | **skaitančio, skaitančios** |
+| **dirba** | **dirbantis** | **dirbanti** | **dirbančio, dirbančios** |
+| **tyli** | **tylintis** | **tylinti** | **tylinčio, tylinčios** |
+| **laukia** | **laukiantis** | **laukianti** | **laukiančio, laukiančios** |
+
+{Причастие стоит либо перед словом (**miegantis vaikas**), либо после, с запятой (**vaikas, miegantis vežimėlyje**). Падеж всегда как у слова: **matau vaiką, miegantį vežimėlyje**.||The participle stands before the noun (**miegantis vaikas**) or after it, with a comma (**vaikas, miegantis vežimėlyje**). It always takes the case of the noun: **matau vaiką, miegantį vežimėlyje**.}
+
+### {Кто-то, кто-нибудь, кто угодно||Someone, anyone, whoever}
+
+| {Ряд||Set} | {Смысл||Meaning} | {Пример||Example} |
+|---|---|---|
+| **kažkas, kažkur, kažkada** | {есть, но я не знаю||it exists, but I do not know which} | **Kažkas skambino.** |
+| **kas nors, kur nors, kada nors** | {всё равно какой, вопрос, просьба||any one, questions, requests} | **Ar kas nors skambino?** |
+| **bet kas, bet kur, bet koks** | {любой без исключения||every one without exception} | **Bet kas tai žino.** |
+
+{Склоняется только **kas**: **ko nors, kam nors, ką nors; bet ko, bet kam**. У **kažkas** окончание в конце: **kažko, kažkam, kažką**.||Only **kas** declines: **ko nors, kam nors, ką nors; bet ko, bet kam**. **Kažkas** changes at the end: **kažko, kažkam, kažką**.}
+
+{Слова к тексту: **vežimėlis** коляска.||Words for the text: **vežimėlis** pram.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Matau merginą, skaitanti / skaitančią laišką.**
+2. **Padėk moteriai, nešančią / nešančiai krepšį.**
+3. **Ar kažkas / kas nors turi rašiklį?**
+4. **Kažkas / Bet kas pavogė mano dviratį!**
+5. **Tai knyga, pasakojantis / pasakojanti apie meilę.**
+6. **Paskambink bet kada / kažkada, visada esu namie.**
+
+{Слова к тексту: **krepšys (krepšį)** сумка; **bet kada** когда угодно.||Words for the text: **krepšys (krepšį)** bag; **bet kada** any time.}
+
+EX 7 3 {Скажите причастием||Say it with a participle}. **Vyras, kuris dirba banke → vyras, dirbantis banke** 1 **moteris, kuri gyvena kaime** 2 **vaikai, kurie žaidžia kieme** 3 **šuo, kuris miega** 4 **merginos, kurios šoka**
+
+EX 8 3 {Вставьте **kažkas, kas nors, bet kas**||Put in **kažkas, kas nors, bet kas**} 1 **Ar … skambino?** 2 **… beldžiasi į duris.** 3 **Tai lengva, … gali tai padaryti.** 4 **Duok man … gerti.**
+
+{Слова к тексту: **belstis, beldžiasi, beldėsi** стучаться.||Words for the text: **belstis, beldžiasi, beldėsi** to knock.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar draugė … nuotrauką.** (įkelti)
+2. **Filmo pabaiga mus …** (nustebinti, {вчера||in the past})
+3. **… čia, jeigu sutinkate.** (paspausti, jūs)
+4. **Laikai …, papročiai taip pat.** (keistis, {сейчас||now})
+5. **Aš …, kad ateisi.** (tikėtis, {сейчас||now})
+6. **Kas … šį vaizdo įrašą?** (filmuoti, {прошлое||past})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Kalbėjau su vyru, … traukinio.** (laukiantis)
+2. **Skaitau …** (memuarai)
+3. **Moku penkis …** (eilėraštis)
+4. **Pažįstu moterį, … tris kates.** (turinti)
+5. **Netikėk …** (gandas, {много||plural})
+6. **Ar turi … klausimą?** (koks nors)
+
+{Слова к тексту: **pažinti, pažįsta, pažino** знать (кого-то).||Words for the text: **pažinti, pažįsta, pažino** to know (someone).}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **knygą / paliko / kažkas / salą / pasakojančią / apie**
+2. **kas / skambino / ar / nors / man**
+3. **pagrindinis / mane / sujaudino / veikėjas**
+4. **atmintinai / moka / eilėraštį / ji / šį**
+5. **melagienų / internete / neskleiskite**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Кто-то оставил книгу.||Someone left a book.}
+2. {Кто-нибудь звонил?||Did anyone call?}
+3. {Это может сделать кто угодно.||Anyone can do it.}
+4. {Я вижу мальчика, читающего книгу.||I see a boy reading a book.}
+5. {Я знаю это стихотворение наизусть.||I know this poem by heart.}
+6. {Не верь всему, что пишут.||Do not believe everything they write.}
+
+{Слова к тексту: **viskuo** всему.||Words for the text: **viskuo** everything (after to believe).}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Matau vaiką, žaidžiantis kieme.
+2. Ar kažkas turi klausimų?
+3. Moteris, gyvenantis čia, serga.
+4. Kalbėjau su žurnalistu, rašantį apie sportą.
+5. Tikiuosi gerą pabaigą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Книжный клуб||The book club}. {Один рассказывает о книге или фильме, не называя: кто герои, где всё происходит, чем удивило. Другой задаёт вопросы и угадывает, потом решает, стоит ли читать.||One describes a book or film without naming it: the characters, the place, what was surprising. The other asks questions, guesses, then decides whether it is worth reading.}
+
+EX 16 5 {Рецензия||A review}. {Напишите двенадцать предложений о книге, фильме или сериале: автор, сюжет без конца, персонажи, что понравилось и не понравилось, кому посоветуете.||Write twelve sentences about a book, film or series: the author, the plot without the ending, the characters, what you liked and did not like, whom you would recommend it to.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Три причастия на **-antis, -intis** в двух падежах||Three participles in **-antis, -intis** in two cases}
+- {Есть **kažkas** и **kas nors**, не перепутаны||**kažkas** and **kas nors** are used and not mixed up}
+- {Названы автор, сюжет, персонаж||The author, plot and a character are named}
+- {**Tikėtis** с родительным, **tikėti** с творительным||**Tikėtis** takes the genitive, **tikėti** the instrumental}
+- {Есть мнение и совет||There is an opinion and a recommendation}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 11.** Задания 15–20 повторяют уроки 1–43.||20 items, one point each. **16 points open checkpoint 11.** Items 15 to 20 repeat units 1 to 43.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {О чём книга?||What is the book about?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Кто даст интервью?||Who will give an interview?} | 1 | {Слова||Words} |
+| 3 | {Что значит **gandas**?||What does **gandas** mean?} | 1 | {Слова||Words} |
+| 4 | {Человек, который пишет стихи||Someone who writes poems}: **poetas / kritikas / sekėjas** | 1 | {Слова||Words} |
+| 5 | **Girdžiu dainuojančią / dainuojanti moterį.** | 2 | **-antis** |
+| 6 | **Ar kas nors / kažkas nori arbatos?** | 2 | {Неопределённые||Indefinite} |
+| 7 | **Kažkas / Bet kas vakar tavęs ieškojo.** | 2 | {Неопределённые||Indefinite} |
+| 8 | **Vyras, … prie lango, mano dėdė.** (sėdėti) | 3 | **-antis** |
+| 9 | **Padėjau moteriai, … duris.** (dažyti, {сейчас||at that moment}) | 3 | **-antis** |
+| 10 | **Paklausk ko …** ({кого-нибудь||anyone}) | 3 | {Неопределённые||Indefinite} |
+| 11 | **penki** + eilėraštis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Brolis vakar … komentarą.** (įkelti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **atmintinai / eilėraštį / moku / šį** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Кто-то звонил»||In Lithuanian: *Someone called*} | 4 | {Фразы||Phrases} |
+| 15 | **Kuo daugiau skaitau, … daugiau žinau.** | 3 | {Урок 43||Unit 43} |
+| 16 | **Trečdalis … taupo.** (gyventojas) | 3 | {Урок 43||Unit 43} |
+| 17 | **Žmogus, … laukiu, vėluoja.** (kuris) | 3 | {Урок 42||Unit 42} |
+| 18 | **Ačiū už …** (dėmesys) | 3 | {Урок 41||Unit 41} |
+| 19 | **Jis pasveiko gydytojų …** ({благодаря||thanks to}) | 3 | {Урок 40||Unit 40} |
+| 20 | **… metais gimė duktė.** (trečias, {тот самый||definite}) | 3 | {Урок 37||Unit 37} |
+
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Skaitantis** «читающий». В русском такие причастия книжные, в литовском обычные: **miegantis vaikas**, «спящий ребёнок».
+- Падеж причастия совпадает с падежом слова: **vaiką, miegantį**.
+- **Kažkas** «кто-то», **kas nors** «кто-нибудь», **bet kas** «кто угодно»: три ряда совпадают с русскими **-то, -нибудь, угодно**.
+- **Kažkas** значит и «кто-то», и «что-то».
+- **Tikėtis** (надеяться) с родительным, **tikėti** (верить) с творительным: **tikiu tavimi**.
+@en
+- **A boy reading a book** is **berniukas, skaitantis knygą**. English **-ing** never changes; the Lithuanian form takes the case of its noun.
+- **Someone** is **kažkas** when it is a fact, **kas nors** in questions and requests.
+- **Anyone** in **anyone can do it** is **bet kas**.
+- **Kažkas** and **kas nors** cover both people and things.
+- **To hope for** is **tikėtis** with the genitive; **to believe in** is **tikėti** with the instrumental.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, mieli klausytojai! Tai laida „Knygų lentyna“. Šiandien mūsų svečias rašytojas Andrius Balčiūnas. Jo naujas romanas pasakoja apie žmones, gyvenančius saloje. Knygą galite pirkti leidyklos svetainėje. Laidą pakartosime šeštadienį dešimtą valandą.** |
+| 11 | 1 **Kažkas paliko knygą, pasakojančią apie salą.** · 2 **Ar kas nors žino autorių?** · 3 **Neskleiskite gandų socialiniuose tinkluose.** · 4 **Mano močiutė moka šį eilėraštį atmintinai.** · 5 **Filmo pabaiga mane nustebino.** |
+| {Тест||Test} 1 | **Skaitau romaną, vaizduojantį karo metus.** |
+| {Тест||Test} 2 | **Vakare per televiziją interviu duos garsus poetas.** |
+
+{Слова к тексту: **Andrius** Андрюс; **Balčiūnas** Бальчюнас; **svetainė** сайт; **pakartoti, pakartoja, pakartojo** повторить.||Words for the text: **Andrius** Andrius; **Balčiūnas** Balčiūnas; **svetainė** website; **pakartoti, pakartoja, pakartojo** to repeat.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **trečdalis žmonių, du trečdaliai pajamų, ketvirtadalis sumos, dvidešimt procentų studentų, vienas procentas vartotojų** |
+| 2 | 1 **Kuo daugiau skaitai, tuo daugiau žinai.** · 2 **Kuo mažiau miegi, tuo blogiau dirbi.** · 3 **Kuo anksčiau ateini, tuo geriau matai.** · 4 **Kuo toliau eini, tuo įdomiau.** |
+| 3 | {«Книжная полка» · писатель Андрюс Бальчюнас · о людях, живущих на острове · на сайте издательства · в субботу в десять||"The Bookshelf" · the writer Andrius Balčiūnas · people living on an island · on the publisher's website · Saturday at ten} |
+| 4 | 1 **televizija** · 2 **gandas** · 3 **atmintinai** · 4 **sekėjas** · 5 **keistis** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 верно · 5 неверно||1 false · 2 true · 3 true · 4 true · 5 false} |
+| 6 | 1 **skaitančią** · 2 **nešančiai** · 3 **kas nors** · 4 **Kažkas** · 5 **pasakojanti** · 6 **bet kada** |
+| 7 | 1 **moteris, gyvenanti kaime** · 2 **vaikai, žaidžiantys kieme** · 3 **miegantis šuo** · 4 **šokančios merginos** |
+| 8 | 1 **kas nors** · 2 **Kažkas** · 3 **bet kas** · 4 **ko nors** |
+| 9 | 1 **įkėlė** · 2 **nustebino** · 3 **Paspauskite** · 4 **keičiasi** · 5 **tikiuosi** · 6 **filmavo** |
+| 10 | 1 **laukiančiu** · 2 **memuarus** · 3 **eilėraščius** · 4 **turinčią** · 5 **gandais** · 6 **kokį nors** |
+| 12 | 1 **Kažkas paliko knygą, pasakojančią apie salą.** · 2 **Ar kas nors man skambino?** · 3 **Mane sujaudino pagrindinis veikėjas.** · 4 **Ji moka šį eilėraštį atmintinai.** · 5 **Neskleiskite melagienų internete.** |
+| 13 | 1 **Kažkas paliko knygą.** · 2 **Ar kas nors skambino?** · 3 **Bet kas gali tai padaryti.** · 4 **Matau berniuką, skaitantį knygą.** · 5 **Moku šį eilėraštį atmintinai.** · 6 **Netikėk viskuo, ką rašo.** |
+| 14 | 1 **Matau vaiką, žaidžiantį kieme.** · 2 **Ar kas nors turi klausimų?** · 3 **Moteris, gyvenanti čia, serga.** · 4 **Kalbėjau su žurnalistu, rašančiu apie sportą.** · 5 **Tikiuosi geros pabaigos.** |
+| {Тест||Test} | 1) {о годах войны||the war years} · 2) {известный поэт||a famous poet} · 3) {слух||a rumour} · 4) **poetas** · 5) **dainuojančią** · 6) **kas nors** · 7) **Kažkas** · 8) **sėdintis** · 9) **dažančiai** · 10) **nors** · 11) **eilėraščiai** · 12) **įkėlė** · 13) **Moku šį eilėraštį atmintinai.** · 14) **Kažkas skambino.** · 15) **tuo** · 16) **gyventojų** · 17) **kurio** · 18) **dėmesį** · 19) **dėka** · 20) **Trečiaisiais** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

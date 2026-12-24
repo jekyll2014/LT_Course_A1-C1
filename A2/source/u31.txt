@@ -1,0 +1,441 @@
+# {A2, урок 31: Путешествие||A2 unit 31: Travelling}
+
+{После этого урока вы сможете забронировать номер, зарегистрироваться на рейс, решить проблему в пути и рассказать о поездке. В уроке 60 новых слов, предложения с **kuris, kuri**, «который», особые числа для слов без единственного (**dvejos durys, trejos žirklės**) и годы: **du tūkstančiai dvidešimt šeštais metais**.||After this unit you can book a room, check in for a flight, solve a problem on the way and tell people about a trip. The unit has 60 new words, clauses with **kuris, kuri**, "who, which", special numbers for plural-only words (**dvejos durys, trejos žirklės**), and years: **du tūkstančiai dvidešimt šeštais metais**.}
+
+## {60 новых слов||60 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (15)
+rezervúoti, rezervúoja, rezervãvo|бронировать|to book|
+atšaũkti, atšaũkia, àtšaukė|отменить|to cancel|
+apsistóti, apsistója, apsistójo|остановиться (в гостинице)|to stay (at a hotel)|
+pasiklỹsti, pasiklýsta, pasiklýdo|заблудиться|to get lost|
+pavėlúoti, pavėlúoja, pavėlãvo|опоздать|to be late, to miss|
+praléisti, praléidžia, praléido|провести (время); пропустить|to spend (time); to miss|
+susikráuti, susikráuna, susikróvė|собрать (вещи)|to pack|
+nusiléisti, nusiléidžia, nusiléido|приземлиться|to land|
+pakìlti, pakỹla, pakìlo|подняться, взлететь|to rise, to take off|
+įspė́ti, įspė́ja, įspė́jo|предупредить|to warn|
+patìkrinti, patìkrina, patìkrino|проверить|to check (finish)|
+atostogáuti, atostogáuja, atostogãvo|отдыхать в отпуске|to be on holiday|
+pasíekti, pasíekia, pasíekė|достичь, добраться|to reach|
+baĩgtis, baĩgiasi, baĩgėsi|закончиться|to end, to be over|
+diñgti, diñgsta, diñgo|пропасть, исчезнуть|to disappear, to go missing|
+G {Гостиница||The hotel} (14)
+nakvýnė|ночлег|overnight stay|
+vienviẽtis kambarỹs|одноместный номер|single room|vienviečio vienvietį vienviečiai
+dviviẽtis kambarỹs|двухместный номер|double room|dviviečio dvivietį dviviečiai
+administrãtorius, administrãtorė|администратор|receptionist|
+svečių̃ namaĩ (E4)|гостевой дом|guest house|
+dáiktas|вещь|thing, belonging|
+kondicioniẽrius|кондиционер|air conditioner|
+seĩfas|сейф|safe|
+registrãcija|регистрация|registration, check-in|
+pãtalynė|постельное бельё|bed linen|
+rezervãcija|бронь|reservation|
+są́lyga|условие|condition|
+pasiū́lymas|предложение|offer|
+póilsis|отдых|rest|
+G {В пути||On the way} (17)
+vizà|виза|visa|
+skrỹdis|полёт, рейс|flight|
+įlaipìnimas|посадка (в самолёт)|boarding|
+užsieniẽtis, užsieniẽtė|иностранец|foreigner|
+ambasadà|посольство|embassy|
+valiutà|валюта|currency|
+kryptìs (E3)|направление|direction|krypties kryptį krypčių kryptys kryptimi
+maršrùtas|маршрут|route|
+atstùmas|расстояние|distance|
+kilomètras|километр|kilometre|
+kéltas|паром|ferry|
+úostas|порт|port, harbour|
+agentūrà|агентство|agency|
+núotykis|приключение|adventure|
+pasáulis|мир, свет|world|
+Europà|Европа|Europe|
+vandenýnas|океан|ocean|
+G {Какой? Какая?||What kind?} (6)
+tarptautìnis, tarptautìnė|международный|international|
+viẽtinis, viẽtinė|местный|local|
+pìlnas, pilnà|полный|full|
+vìsas, vìsa|весь|whole, all|
+tólimas, tolimà|далёкий|distant, far|
+ar̃timas, artimà|близкий|near, close|
+G {Коротко||Short words} (8)
+kurìs, kurì|который|who, which, that|
+vienerì, víenerios|один (для слов без единственного)|one (with plural-only words)|
+dvejì, dvẽjos|двое, две пары|two (with plural-only words)|
+trejì, trẽjos|трое, три пары|three (with plural-only words)|
+gãlima|можно|it is possible, one may|
+iš añksto|заранее|in advance|
+láimei|к счастью|fortunately|
+kasmẽt|каждый год|every year|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {-is с родительным -ies||-is with the genitive -ies} | **kryptis** | **krypties, kryptį; kryptys, krypčių** |
+| E4 | {слова без единственного числа требуют особых чисел||plural-only words take special numbers} | **durys, metai, žirklės** | **dvejos durys, treji metai, vienerios žirklės** |
+
+{**Siena** это и «стена», и «граница».||**Siena** is both "wall" and "border".}
+
+## {Шаг 1. Разминка: урок 30 и раньше||Step 1. Warm-up: unit 30 and earlier}
+
+__{Читаем вслух: слова урока 30||Read aloud: words of unit 30}__
+
+**Sportininkai treniruojasi visus metus: vasarą plaukimas ir tenisas, žiemą jie slidinėja ir čiuožia. Treneris nusipirko naują slidę ir pačiūžą, bet abi lūžo per pirmą treniruotę! Per varžybas ir rungtynes sirgaliai stebi kamuolį, ploja, dainuoja. Rezultatas: pralaimėjo, bet stengėsi. Kitą kartą laimės medalį, tada bus pergalė! Tinklinis populiarus, ypač sportiškų merginų. Ne tik sportas, bet ir menas: vakare klubo salėje renginys, kuriame dalyvauja garsus choras. Scenoje pianinas, žiūrovai laukia. Baletas, opera ar komedija? Režisierė jauna ir talentinga, vaidmuo ilgas, aktoriai vaidina puikiai. Rašytojas papasakojo apie save ir savo romaną. Kultūros festivalis, teatro būrelis: naujienas naršome socialiniuose tinkluose, štai įrašas. Jaučiuosi laiminga! Rytoj aplankysime vienas kitą.**
+
+EX 1 3 {Поставьте местоимение в нужную форму||Put the pronoun into the right form}: **be** (aš), **su** (tu), **matau** (jie), **padedu** (ji), **apie** (mes)
+
+EX 2 3 {Иду… Поставьте в родительный||I am going to… Use the genitive}: **einu** (pirkti – laikraštis), (ieškoti – šuo), (lankyti – seserys), (valgyti – ledai), (klausyti – koncertas)
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Бронь||Dialogue 1. A booking}__
+
+- **Laba diena, norėčiau rezervuoti kambarį trims naktims.**
+- **Vienvietį ar dvivietį?**
+- **Dvivietį, su vaizdu į jūrą, jeigu galima.**
+- **Vienas dar laisvas. Ar reikia pusryčių?**
+- **Taip. Ar galima atšaukti rezervaciją?**
+- **Galima, jeigu įspėsite iš anksto, prieš dvi dienas.**
+
+__{Диалог 2. Администратор||Dialogue 2. At reception}__
+
+- **Laba diena, turime rezervaciją. Petraičiai.**
+- **Sveiki! Prašom pasus. Registracija trumpa.**
+- **Ar kambaryje yra kondicionierius ir seifas?**
+- **Taip. O štai raktas, kuris atidaro ir baseino duris.**
+- **Patalynė švari? Kitame viešbutyje buvo blogai.**
+- **Žinoma! Mūsų viešbutis geriausias mieste.**
+
+__{Диалог 3. Аэропорт||Dialogue 3. At the airport}__
+
+- **Lagaminas, kurį pasiėmiau, per sunkus?**
+- **Dvidešimt trys kilogramai. Viskas gerai.**
+- **Kada įlaipinimas?**
+- **Pusę aštuntos. Skrydis šiek tiek vėluoja.**
+- **O jeigu pavėluosiu į kitą lėktuvą?**
+- **Laimei, atstumas mažas. Kiti vartai čia pat.**
+
+__{Диалог 4. Багаж||Dialogue 4. Lost luggage}__
+
+- **Mano lagaminas dingo!**
+- **Koks jis?**
+- **Didelis, mėlynas, vienerių metų. Lagaminas, kuriame visi mano drabužiai!**
+- **Kur apsistojote?**
+- **Svečių namuose prie uosto.**
+- **Kai rasime, pristatysime. Čia mūsų telefonas.**
+
+__{Диалог 5. Заблудились||Dialogue 5. Lost}__
+
+- **Manau, kad mes pasiklydome.**
+- **Ne! Maršrutas aiškus: važiuojame į šiaurę.**
+- **Šiaurė kita kryptimi! Kiek kilometrų iki kelto?**
+- **Dvidešimt… arba šimtas.**
+- **Klauskime vietinio žmogaus, kuris stovi prie parduotuvės.**
+- **Gerai. Tai bus mūsų nuotykis!**
+
+__{Диалог 6. Граница||Dialogue 6. At the border}__
+
+- **Laba diena, muitinė. Kokius daiktus turite?**
+- **Tik drabužius ir dvejus akinius.**
+- **O tas maišelis, kuris stovi kairėje?**
+- **Medus tetai, kuri gyvena Vokietijoje.**
+- **Ar turite vizą?**
+- **Man vizos nereikia. Turiu Lietuvos pilietybę.**
+
+__{Текст. Отпуск, который запомнился||Text. A holiday to remember}__
+
+**Du tūkstančiai dvidešimt ketvirtais metais mūsų šeima atostogavo Portugalijoje. Kelionę, kurią siūlė agentūra, planavome visą žiemą. Skrydis, kuris turėjo pakilti rytą, pakilo tik vakare. Kai nusileidome Lisabonoje, dingo lagaminas, kuriame buvo visi vaikų drabužiai. Viešbutis, kurį rezervavome iš anksto, buvo pilnas! Laimei, administratorė rado mums svečių namus prie vandenyno. Namas, kuriame apsistojome, turėjo dvejas duris: vienos į gatvę, kitos į paplūdimį. Šeimininkas, kuriam buvo aštuoniasdešimt metų, kasdien mums kepė žuvį ir pasakojo apie tolimas keliones. Lagaminą pristatė po trijų dienų, bet niekas dėl jo nebepyko. Vaikai visas dienas praleido su vietiniais draugais, kurių kalbos nesuprato. „Koks buvo geriausias nuotykis?“ – klausiu jų dabar. „Dienos be lagamino!“ – atsako abu.**
+
+__{Читаем вслух: который||Read aloud: who, which}__
+
+| {Два предложения||Two sentences} | {Одно||One} |
+|---|---|
+| **Tai vyras. Jis dirba čia.** | **Tai vyras, kuris dirba čia.** |
+| **Tai vyras. Aš jį prisimenu.** | **Tai vyras, kurį prisimenu.** |
+| **Tai vyras. Aš jam padedu.** | **Tai vyras, kuriam padedu.** |
+| **Tai moteris. Aš su ja kalbu.** | **Tai moteris, su kuria kalbu.** |
+| **Tai namas. Jame gyvename.** | **Tai namas, kuriame gyvename.** |
+| **Tai žmonės. Jų neprisimenu.** | **Tai žmonės, kurių neprisimenu.** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Agentūra siūlo kelionę aplink pasaulį. Pasaulis didelis, o atostogos trumpos!**
+- **Kokios sąlygos? – Sąlygos geros: nakvynė, pusryčiai, ekskursijos.**
+- **Pasiūlymas geras, bet skaitykite visas sąlygas. Pasiūlymų daug.**
+- **Nakvynė brangi? – Nakvynė vienviečiame kambaryje pigesnė.**
+- **Vienvietis kambarys su balkonu, dvivietis be balkono.**
+- **Brangus viešbutis, o kondicionierius neveikia!**
+- **Seifas spintoje, seifo kodas paprastas. Pinigai seife.**
+- **Švari patalynė kasdien. Patalynę keičiame ir rankšluosčius taip pat.**
+- **Registracija baigėsi! Skubėkite, registracijos langelis dešinėje.**
+- **Rezervacijos nėra? Patikrinkite dar kartą!**
+- **Administratorius patikrino ir rado mūsų rezervaciją.**
+- **Patikrinkime bilietus, patikrinkime pasus, tada važiuojame.**
+- **Susikroviau lagaminą. Ar jau susikrovei daiktus? – Susikrausiu rytoj.**
+- **Lėktuvas pakilo dešimtą, nusileido dvyliktą. Skrydžio metu miegojau.**
+- **Lėktuvas pakils laiku. Lėktuvas nusileis Kaune.**
+- **Įlaipinimas baigėsi, skrydis prasideda.**
+- **Pavėlavau į autobusą! Nepavėluokite į įlaipinimą.**
+- **Pasiklydau mieste, kuriame gyvenu. Pasiklysti lengva!**
+- **Dingo raktas, dingo ir žemėlapis. Kas dar dings?**
+- **Kokia šalies valiuta? – Valiuta euras. Valiutą galima keisti banke.**
+- **Užsieniečiai kreipiasi į ambasadą. Ambasada netoli uosto.**
+- **Užsienietė pametė vizą, ambasadoje jai padėjo.**
+- **Kur mano viza? Vizos kaina šešiasdešimt eurų.**
+- **Keltas plaukia iš Klaipėdos uosto. Kelte galima valgyti ir miegoti.**
+- **Uoste daug laivų. Atstumas iki uosto vienas kilometras.**
+- **Atstumas tarp Vilniaus ir Kauno šimtas kilometrų.**
+- **Maršrutas ilgas, bet gražus. Kas planavo maršrutą?**
+- **Gera kryptis! Kokia kryptimi važiuojame?**
+- **Atostogaujame kasmet prie jūros. Kasmet tas pats viešbutis.**
+- **Kasmet į Lietuvą atvyksta daugiau užsieniečių.**
+- **Kur praleidai vasarą? – Praleidau kaime. Geriausias poilsis!**
+- **Poilsis prie vandenyno brangus. Vandenynas šaltas, bet gražus.**
+- **Poilsiui reikia dviejų savaičių.**
+- **Europa sena, Europoje daug šalių, per Europą keliavome traukiniu.**
+- **Pasaulyje daug kalbų. Visas pasaulis kalba angliškai? Ne visas!**
+- **Tarptautinis oro uostas, tarptautinė komanda, tarptautinis festivalis.**
+- **Vietiniai žmonės malonūs, vietinis maistas skanus, vietinė duona šviežia.**
+- **Tolima šalis, tolimas kelias. Artimas draugas, artima giminaitė.**
+- **Autobusas pilnas, lagaminas pilnas, piniginė ne pilna.**
+- **Pasiekėme kalną per tris valandas! Kaip pasiekti senamiestį?**
+- **Įspėkite mus, jeigu vėluosite. Įspėjau du kartus!**
+- **Atšaukė skrydį! Kodėl atšaukia traukinius? Dėl audros.**
+- **Laimei, turėjau draudimą. Laimei, telefonas nedingo.**
+- **Iš anksto pirkti pigiau. Bilietus pirkome iš anksto.**
+- **Vieneri metai, dveji metai, treji metai: laikas greitas!**
+- **Vienerios durys, dvejos žirklės, trejos kelnės.**
+- **Turiu dvejus džinsus ir trejas kelnes. Vieneri akiniai jau dingo.**
+- **Ar čia galima rūkyti? – Ne! Galima tik lauke.**
+- **Nuotykis baigėsi gerai. Mėgstu nuotykius!**
+- **Apsistokite pas mus! Pernai apsistojome pas draugus.**
+- **Kur apsistosite? – Dar nežinome. Apsistoti galima svečių namuose.**
+- **Nepasiklyskite! Vakar du turistai pasiklydo miške.**
+- **Daiktų daug, bet lagaminas mažas. Susikrauk tik svarbiausius daiktus!**
+- **Vairuotojas įspėjo: kelias pavojingas. Kas mus įspės?**
+- **Atostogauti mėgstu kalnuose. Pernai atostogavome du kartus.**
+- **Pasieksime uostą vakare. Laivas pasiekė krantą.**
+- **Administratorė laukia svečių. Administratoriau, kambaryje karšta: kondicionierius sugedo!**
+- **Registracija prasideda antrą, baigiasi vakare.**
+- **Agentūros pasiūlymas: poilsis prie jūros, trys naktys. Kita agentūra pigesnė.**
+- **Įlaipinimas prasidėjo, o užsienietis dar miega!**
+- **Trumpas maršrutas, mažas atstumas: tik penki kilometrai.**
+- **Koks atstumas iki viešbučio? Koks jūsų pasiūlymas?**
+- **Europa maža, valiuta viena. Kasmet keliaujame per Europą.**
+- **Tarptautiniai skrydžiai, tolimi kraštai, artimi žmonės. Artimas kaimynas geriau negu tolimas brolis.**
+- **Gimiau tūkstantis devyni šimtai devyniasdešimt trečiais metais.**
+
+EX 3 1 {Послушайте. Заполните бронь||Listen. Fill in the booking}: {имя, номер на сколько человек, с какого числа, сколько ночей, что ещё нужно||name, room for how many, from which date, how many nights, what else}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **viza · pasas · bilietas · kalnas**
+2. **patalynė · seifas · kondicionierius · keltas**
+3. **uostas · oro uostas · stotis · sąlyga**
+4. **vandenynas · jūra · ežeras · ambasada**
+5. **pakilti · nusileisti · skrydis · nakvynė**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Kambarį rezervuoja trims naktims.** ({диалог 1||dialogue 1})
+2. **Skrydis vėluoja.** ({диалог 3||dialogue 3})
+3. **Lagaminas buvo raudonas.** ({диалог 4||dialogue 4})
+4. **Teta gyvena Vokietijoje.** ({диалог 6||dialogue 6})
+5. **Šeima gyveno viešbutyje, kurį rezervavo.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Который: kuris, kuri||Who, which, that: kuris, kuri}
+
+| | {он||masculine} | {она||feminine} | {они||plural} |
+|---|---|---|---|
+| {именительный||nominative} | **kuris** | **kuri** | **kurie, kurios** |
+| {родительный||genitive} | **kurio** | **kurios** | **kurių** |
+| {дательный||dative} | **kuriam** | **kuriai** | **kuriems, kurioms** |
+| {винительный||accusative} | **kurį** | **kurią** | **kuriuos, kurias** |
+| {творительный||instrumental} | **kuriuo** | **kuria** | **kuriais, kuriomis** |
+| {местный||locative} | **kuriame** | **kurioje** | **kuriuose, kuriose** |
+
+{Род берём от слова, к которому относится **kuris**, а падеж от глагола рядом: **Butas, kurį užsakėme** (заказали что?). Перед **kuris** всегда запятая.||The gender comes from the noun, the case from the verb inside the clause: **Butas, kurį užsakėme** ("which we booked", so accusative). There is always a comma before **kuris**.}
+
+### {Двое, трое||Special numbers}
+
+| {Обычные слова||Ordinary words} | {Слова без единственного||Plural-only words} |
+|---|---|
+| **vienas stalas, viena knyga** | **vieneri metai, vienerios durys** |
+| **du stalai, dvi knygos** | **dveji metai, dvejos durys** |
+| **trys stalai** | **treji metai, trejos durys** |
+| **matau du, tris stalus** | **turiu dvejus, trejus akinius; dvejas, trejas kelnes** |
+
+### {В каком году?||In which year?}
+
+{Меняется только последнее число, оно порядковое, в творительном множественного: **du tūkstančiai dvidešimt šeštais metais**.||Only the last number changes: it is an ordinal in the instrumental plural: **du tūkstančiai dvidešimt šeštais metais**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Filmas, kuris / kurį žiūrėjome, buvo ilgas.**
+2. **Moteris, kuri / kurią čia dirba, mano kaimynė.**
+3. **Turiu dvi / dvejas žirkles.**
+4. **Miestas, kurį / kuriame gyvenu, nedidelis.**
+5. **Dirbu čia trys / trejus metus.**
+6. **Draugas, su kuriuo / kuriam keliavau, serga.**
+
+EX 7 3 {Соедините с **kuris**||Join with **kuris**}
+
+1. **Tai viešbutis. Jį rezervavome.**
+2. **Tai moteris. Ji kalba lietuviškai.**
+3. **Tai kambarys. Jame yra seifas.**
+4. **Tai draugai. Aš jiems padedu.**
+
+EX 8 3 {Двое, трое||Use the special numbers}: **2 – durys, 3 – metai, 1 – žirklės, 2 – marškiniai, 3 – kelnės**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar lėktuvas … laiku.** (nusileisti)
+2. **Kur jūs … kitą savaitę?** (apsistoti)
+3. **Ar jau … kambarį?** (rezervuoti, tu, {вчера||yesterday})
+4. **Vaikystėje mes … pas senelius.** (atostogauti, {раньше||used to})
+5. **Jeigu neturėčiau žemėlapio, …** (pasiklysti)
+6. **Vakar … mano piniginė.** (dingti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Butas, … gyvenome, buvo mažas.** (kuris)
+2. **Knyga, … skaitau, įdomi.** (kuris)
+3. **Žmonės, … čia dirba, malonūs.** (kuris)
+4. **Reikia dviejų …** (viza)
+5. **Važiuojame gera …** (kryptis)
+6. **Praleidome ten … savaitę.** (visas)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **rezervuoti / kambarį / norėčiau / dvivietį**
+2. **kurį / lagaminas / dingo / nusipirkau**
+3. **metus / gyvenu / dvejus / Lietuvoje**
+4. **galima / rezervaciją / ar / atšaukti**
+5. **anksto / pirkome / iš / bilietus**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я хотел бы забронировать одноместный номер.||I would like to book a single room.}
+2. {Мой чемодан пропал.||My suitcase has gone missing.}
+3. {Город, в котором я живу, маленький.||The town where I live is small.}
+4. {Мы заблудились.||We are lost.}
+5. {Здесь можно фотографировать?||May one take photos here?}
+6. {Я живу здесь три года.||I have lived here for three years.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Viešbutis, kuris rezervavome, pilnas.
+2. Turiu du akinius.
+3. Gyvenu čia trys metai.
+4. Moteris, su kuri kalbėjau, gydytoja.
+5. Gimiau du tūkstančiai pirmi metai.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Проблема в гостинице||A problem at the hotel}. {Гость приехал, а бронь не нашли, или в номере что-то не работает. Администратор ищет решение. Используйте три фразы с **kuris**. Потом поменяйтесь ролями.||A guest arrives and the booking cannot be found, or something in the room does not work. The receptionist looks for a solution. Use three phrases with **kuris**. Then change roles.}
+
+EX 16 5 {Моё путешествие||My trip}. {Напишите восемь-десять предложений: в каком году и куда вы ездили, где остановились, что видели, какая случилась проблема и чем всё закончилось.||Write eight to ten sentences: the year and place, where you stayed, what you saw, what problem you had and how it ended.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Два раза верно стоит **kuris** в падеже||**kuris** is in the right case twice}
+- {Есть **dveji, treji** или **vieneri**||**dveji, treji** or **vieneri** is used}
+- {Год назван верно||The year is given correctly}
+- {Перед **kuris** стоит запятая||There is a comma before **kuris**}
+- {Названы проблема и решение||A problem and its solution are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 32.** Задания 15–20 повторяют уроки 1–30.||20 items, one point each. **16 points open unit 32.** Items 15 to 20 repeat units 1 to 30.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Какой номер нужен?||What kind of room is needed?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что пропало?||What has gone missing?} | 1 | {Слова||Words} |
+| 3 | {Что значит **atstumas**?||What does **atstumas** mean?} | 1 | {Слова||Words} |
+| 4 | {Там помогают гражданам за границей||It helps citizens abroad}: **ambasada / patalynė / agentūra** | 1 | {Слова||Words} |
+| 5 | **Žmogus, kuris / kurį matau, mano dėdė.** | 2 | **kuris** |
+| 6 | **Nusipirkau dvejus / du marškinius.** | 2 | {Числа||Numbers} |
+| 7 | **Namas, kurį / kuriame gyvename, senas.** | 2 | **kuris** |
+| 8 | **Draugė, … laukiu, vėluoja.** (kuris, {родительный||genitive}) | 3 | **kuris** |
+| 9 | **Vaikai, … padedu, mokosi.** (kuris, {дательный||dative}) | 3 | **kuris** |
+| 10 | **Dirbu čia … metus.** (treji) | 3 | {Числа||Numbers} |
+| 11 | **be** + kryptis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar mes … į traukinį.** (pavėluoti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **kuri / tai / moteris / dirba / čia** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Мы заблудились»||In Lithuanian: *We are lost*} | 4 | {Фразы||Phrases} |
+| 15 | **Papasakok man apie …** (tu, {себя||yourself}) | 3 | {Урок 30||Unit 30} |
+| 16 | **Einu pirkti …** (bilietai) | 3 | {Урок 30||Unit 30} |
+| 17 | **Ieškome … viešbučio.** (pigesnis) | 3 | {Урок 29||Unit 29} |
+| 18 | **Nors … , jis dirbo.** (sirgti, {вчера||yesterday}) | 3 | {Урок 28||Unit 28} |
+| 19 | **Dirbau ten …** (keturi mėnesiai, {как долго||how long}) | 3 | {Урок 26||Unit 26} |
+| 20 | **Jaučiuosi …** (gerai) **negu vakar.** | 3 | {Урок 25||Unit 25} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Kuris** как «который»: род от предмета, падеж от глагола рядом. Перед ним запятая.
+- **Dveji, treji** похожи на «двое, трое», но нужны только для слов без единственного: **dvejos durys, treji metai**.
+- **Metai** «год» всегда во множественном: **vieneri metai**, «один год».
+- **Pavėluoti** требует **į**: **pavėlavau į traukinį**, «опоздал на поезд».
+- **Galima** с инфинитивом: «можно»; «нельзя» будет **negalima**.
+- **Praleisti** и «провести время», и «пропустить».
+@en
+- **Who, which, that** are all **kuris / kuri**. It cannot be left out: "the hotel we booked" is **viešbutis, kurį rezervavome**.
+- **There is always a comma** before **kuris**.
+- **Plural-only words take their own numbers:** **dvejos durys** (two doors), **treji metai** (three years).
+- **One year** is **vieneri metai**, a plural form.
+- **To miss a train** is **pavėluoti į traukinį**, literally "be late to the train".
+- **In 2026** is **du tūkstančiai dvidešimt šeštais metais**: only the last number changes.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, čia Darius Kazlauskas. Norėčiau rezervuoti dvivietį kambarį nuo liepos dešimtos dienos, keturioms naktims. Taip pat reikia vietos automobiliui.** |
+| 11 | 1 **Butas, kurį užsakėme, turi dvejas duris.** · 2 **Ar galima atšaukti rezervaciją?** · 3 **Lagaminas, kuriame buvo dokumentai, dingo.** · 4 **Gyvename Lietuvoje jau trejus metus.** · 5 **Lėktuvas pakilo laiku ir nusileido Rygoje.** |
+| {Тест||Test} 1 | **Laba diena, norėčiau rezervuoti vienvietį kambarį.** |
+| {Тест||Test} 2 | **Mano pasas, kuris buvo kuprinėje, dingo.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **be manęs, su tavimi, matau juos, padedu jai, apie mus** |
+| 2 | **pirkti laikraščio, ieškoti šuns, lankyti seserų, valgyti ledų, klausyti koncerto** |
+| 3 | {Дарюс Казлаускас · двухместный · с 10 июля · четыре ночи · место для машины||Darius Kazlauskas · a double room · from 10 July · four nights · a parking space} |
+| 4 | 1 **kalnas** · 2 **keltas** · 3 **sąlyga** · 4 **ambasada** · 5 **nakvynė** |
+| 5 | {1 верно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 true · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **kurį** · 2 **kuri** · 3 **dvejas** · 4 **kuriame** · 5 **trejus** · 6 **kuriuo** |
+| 7 | 1 **Tai viešbutis, kurį rezervavome.** · 2 **Tai moteris, kuri kalba lietuviškai.** · 3 **Tai kambarys, kuriame yra seifas.** · 4 **Tai draugai, kuriems padedu.** |
+| 8 | **dvejos durys, treji metai, vienerios žirklės, dveji marškiniai, trejos kelnės** |
+| 9 | 1 **nusileido** · 2 **apsistosite** · 3 **rezervavai** · 4 **atostogaudavome** · 5 **pasiklysčiau** · 6 **dingo** |
+| 10 | 1 **kuriame** · 2 **kurią** · 3 **kurie** · 4 **vizų** · 5 **kryptimi** · 6 **visą** |
+| 12 | 1 **Norėčiau rezervuoti dvivietį kambarį.** · 2 **Lagaminas, kurį nusipirkau, dingo.** · 3 **Gyvenu Lietuvoje dvejus metus.** · 4 **Ar galima atšaukti rezervaciją?** · 5 **Bilietus pirkome iš anksto.** |
+| 13 | 1 **Norėčiau rezervuoti vienvietį kambarį.** · 2 **Mano lagaminas dingo.** · 3 **Miestas, kuriame gyvenu, mažas.** · 4 **Mes pasiklydome.** · 5 **Ar čia galima fotografuoti?** · 6 **Gyvenu čia trejus metus.** |
+| 14 | 1 **Viešbutis, kurį rezervavome, pilnas.** · 2 **Turiu dvejus akinius.** · 3 **Gyvenu čia trejus metus.** · 4 **Moteris, su kuria kalbėjau, gydytoja.** · 5 **Gimiau du tūkstančiai pirmais metais.** |
+| {Тест||Test} | 1) {одноместный||a single room} · 2) {паспорт||the passport} · 3) {расстояние||distance} · 4) **ambasada** · 5) **kurį** · 6) **dvejus** · 7) **kuriame** · 8) **kurios** · 9) **kuriems** · 10) **trejus** · 11) **krypties** · 12) **pavėlavome** · 13) **Tai moteris, kuri dirba čia.** · 14) **Mes pasiklydome.** · 15) **save** · 16) **bilietų** · 17) **pigesnio** · 18) **sirgo** · 19) **keturis mėnesius** · 20) **geriau** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

@@ -1,0 +1,537 @@
+# {B1, урок 47: Лес и его жители||B1 unit 47: Forest and wildlife}
+
+{После этого урока вы сможете рассказать о лесе, деревьях, грибах и животных, предупредить об опасности и объяснить, как беречь природу. В уроке 95 новых слов, места на **-ynas** (**beržas → beržynas**), сложные слова (**ilgas + ausis → ilgaausis**), детёныши (**lapė → lapiukas**) и пара **kol … tol** «пока … до тех пор». А ещё узнаете, как «говорят» звери по-литовски.||After this unit you can talk about the forest, trees, mushrooms and animals, warn of danger and explain how to protect nature. The unit has 95 new words, places in **-ynas** (**beržas → beržynas**), compound words (**ilgas + ausis → ilgaausis**), young animals (**lapė → lapiukas**) and the pair **kol … tol** "as long as". You will also learn how animals "speak" in Lithuanian.}
+
+## {95 новых слов||95 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (24)
+grybáuti, grybáuja, grybãvo|собирать грибы|to pick mushrooms|
+uogáuti, uogáuja, uogãvo|собирать ягоды|to pick berries|
+slė̃ptis, slẽpiasi, slė̃pėsi|прятаться|to hide|
+šokinė́ti, šokinė́ja, šokinė́jo|прыгать|to jump about|
+šliaũžti, šliaũžia, šliaũžė|ползти|to crawl|
+skraidýti, skraĩdo, skraĩdė|летать|to fly about|
+kukúoti, kukúoja, kukãvo|куковать|to cuckoo|
+õšti, õšia, õšė|шуметь (о лесе, море)|to murmur (of forest, sea)|
+šlamė́ti, šlãma, šlamė́jo|шелестеть|to rustle|
+traškė́ti, trãška, traškė́jo|трещать, хрустеть|to crackle, to crunch|
+ur̃gzti, ur̃zgia, ur̃zgė|рычать|to growl|
+lóti, lója, lójo|лаять|to bark|
+stū́gauti, stū́gauja, stū́gavo|выть|to howl|
+zvim̃bti, zvim̃bia, zvim̃bė|жужжать|to buzz|
+maitĩntis, maitìnasi, maitìnosi|питаться|to feed on|
+žiemóti, žiemója, žiemójo|зимовать|to spend the winter|
+išnỹkti, išnỹksta, išnỹko|исчезнуть, вымереть|to disappear, to die out|
+atsiràsti, atsirañda, atsirãdo|появиться|to appear|
+gráužti, gráužia, gráužė|грызть|to gnaw|
+kir̃sti, ker̃ta, kir̃to|рубить; пересекать|to chop; to cross|
+pasodìnti, pasodìna, pasodìno|посадить|to plant|
+įką́sti, įkánda, įkándo|укусить|to bite|
+įgélti, į̃gelia, įgė́lė|ужалить|to sting|
+išgą̃sdinti, išgą̃sdina, išgą̃sdino|испугать|to frighten|
+G {Деревья и растения||Trees and plants} (17)
+ẽglė|ель|spruce|
+klẽvas|клён|maple|
+úosis|ясень|ash tree|
+drebulė̃|осина|aspen|
+krū́mas|куст|bush|
+kamíenas|ствол|trunk|
+žievė̃|кора|bark (of a tree)|
+spyglỹs|колючка, иголка|needle, thorn|
+kankórėžis|шишка|cone|
+gìlė|жёлудь|acorn|
+sãmanos (E4)|мох|moss|
+papar̃tis (E5)|папоротник|fern|paparčio papartį paparčiai paparčių paparčius
+dilgėlė̃|крапива|nettle|
+kélmas|пень|tree stump|
+žémuogė|земляника|wild strawberry|
+laukỹmė|поляна|clearing|
+tankmė̃|чаща|thicket|
+G {Леса и места||Woods and places} (5)
+beržýnas|березняк|birch wood|
+pušýnas|сосновый бор|pine wood|
+eglýnas|ельник|spruce wood|
+ąžuolýnas|дубрава|oak wood|
+skruzdėlýnas|муравейник|anthill|
+G {Грибы||Mushrooms} (3)
+raudonìkis|подосиновик|red-capped scaber stalk|
+voveráitė|лисичка (гриб); белочка|chanterelle; little squirrel|
+mùsmirė|мухомор|fly agaric|
+G {Звери, птицы, насекомые||Animals, birds, insects} (22)
+stìrna|косуля|roe deer|
+élnias|олень|deer|
+šérnas|кабан|wild boar|
+lokỹs|медведь|bear|
+voverė̃|белка|squirrel|
+ežỹs|ёж|hedgehog|
+bẽbras|бобр|beaver|
+pelė̃|мышь|mouse|
+žvėrìs (E3)|зверь|wild animal|žvėries žvėrį žvėrys žvėrių žvėris žvėrims
+genỹs|дятел|woodpecker|
+gegùtė|кукушка|cuckoo|
+gérvė|журавль|crane|
+erẽlis|орёл|eagle|
+pelė́da|сова|owl|
+várna|ворона|crow|
+lakštiñgala|соловей|nightingale|
+ántis (E3)|утка|duck|anties antį antys ančių antis antims
+úodas|комар|mosquito|
+érkė|клещ|tick|
+skruzdė̃|муравей|ant|
+gyvãtė|змея, гадюка|snake, viper|
+varlė̃|лягушка|frog|
+G {У зверей||Of animals} (8)
+lìzdas|гнездо|nest|
+olà|нора, пещера|den, cave|
+uodegà|хвост|tail|
+spar̃nas|крыло|wing|
+snãpas|клюв|beak|
+káilis|мех, шкура|fur|
+pė́dsakas|след|footprint, trace|
+rū́šis (E3)|вид, сорт|species, kind|rūšies rūšį rūšys rūšių rūšis
+G {Детёныши||Young animals} (6)
+lapiùkas|лисёнок|fox cub|
+ančiùkas|утёнок|duckling|
+ežiùkas|ежонок, ёжик|baby hedgehog|
+kačiùkas|котёнок|kitten|
+viščiùkas|цыплёнок|chick|
+lokiùkas|медвежонок|bear cub|
+G {Какой? Какая?||What kind?} (6)
+tánkus, tánki|густой, частый|dense|
+nuodìngas, nuodìnga|ядовитый|poisonous|
+válgomas, válgoma|съедобный|edible|
+baikštùs, baikštì|пугливый|shy, timid|
+plėšrùs, plėšrì|хищный|predatory|
+spygliúotas, spygliúota|колючий|prickly|
+G {Коротко||Short words} (4)
+kõl … tõl|пока … до тех пор|as long as, until|
+iš tõlo|издалека|from afar|
+aukštỹn|вверх|up, upwards|
+žemỹn|вниз|down, downwards|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {мужской род на -is, склоняется как женский||masculine in -is that declines like a feminine} | **žvėris** | **žvėries, žvėrį; žvėrys, žvėrių** |
+| E3 | {женский род на -is||feminine in -is} | **antis, rūšis** | **anties, ančių; rūšies, rūšių** |
+| E4 | {только множественное||plural only} | **samanos** | **samanų, samanose** |
+| E5 | {-tis с родительным -čio||-tis with the genitive -čio} | **papartis** | **paparčio, paparčiai** |
+
+{**Voveraitė** это и гриб лисичка, и белочка. **Žievė** кора дерева, а **loti** «лаять».||**Voveraitė** is both a chanterelle and a little squirrel. **Žievė** is the bark of a tree; to bark is **loti**.}
+
+## {Шаг 1. Разминка: урок 46 и раньше||Step 1. Warm-up: unit 46 and earlier}
+
+__{Читаем вслух: слова урока 46||Read aloud: words of unit 46}__
+
+**Prasidėjus adventui, močiutė pasakoja apie šventes. „Anksčiau gavėnia buvo gavėnia: pasninkavome, meldėmės. Per Žolinę nešėme laiminti gėlių, per atlaidus visa parapija giedojo, skambėjo varpas, vyskupas atvykdavo, o kartą net popiežius! Mišios, malda, altorius… Religija buvo gyva.“ „O burtai?“ – klausia anūkė, visiškai netikinti prietarais. „Be abejo! Merginos būrė, šienas po staltiese, kalėdaitis, pasaga virš durų. Prietaringa buvau ir aš. Tikintysis žmogus, katalikas, o vis dėlto bijo velnio, laumės, miško dvasios!“ Senelis juokiasi: „Tiesą sakant, ir angelas, ir velnias gyvena žmoguje.“ Tada kalba apie vestuves: sutuoktuvės bažnyčioje, jaunasis kuklus, jaunoji su margu vainiku, piršlys melagis, pamergė, pabrolys, krikšto mama ir krikšto tėvas. „Kunigas pamiršo, matyt, žiedus! Vaje!“ „Oho! O kas toliau?“ „Vis tiek susituokėme. Dievas laimino.“ Mirus kaimynui, visi laidojo drauge: gedulas, laidotuvės, liaudiškos apeigos, kapas po eglėmis. Atsisveikino, pagerbė, gedėjo metus. „Miręs nėra pamirštas“, – sako močiutė. Paskui linksmiau: vaikai persirengia raganomis, ridena ratą, degina laužą, išvaro žiemą; mugė, verba, kaukė, Kalėdų senelis dalija dovanas. „Nors ir neturtingi buvome, atšvęsti mokėjome. Ak, amžinas laikas!“ Anūkė papuošia eglutę: kalėdinis žaisliukas sudaužytas, turbūt katė. „Valio, stebuklas: širdelė liko sveika! Nelaimė? Ne, tikriausiai laimė.“ Vienuolis šventasis, kurį garbina kaimas, šypsosi iš paveikslo; šventykla rami. „Pavalgyti saldainį per adventą nuodėmė?“ „Mano nuomone, ne. Laikykis saiko.“ Per vardadienį jie kepa pyragą. Religingas ar ne, kiekvienas tuokiasi, krikštija, gyvena… Paparčio žiedas? Dar ieškome. Šventas dalykas.**
+
+{Слова к тексту: **parapija** приход (церковный); **močiutė** бабушка; **pamirštas** забытый; **neturtingas (neturtingi)** небогатый; **širdelė** сердечко; **šypsotis, šypsosi, šypsojosi** улыбаться; **saldainis** конфета; **pavalgyti, pavalgo, pavalgė** поесть; **netikintis (netikinti)** неверующий.||Words for the text: **parapija** parish; **močiutė** grandma; **pamirštas** forgotten; **neturtingas (neturtingi)** not rich; **širdelė** little heart; **šypsotis, šypsosi, šypsojosi** to smile; **saldainis** sweet; **pavalgyti, pavalgo, pavalgė** to have a meal; **netikintis (netikinti)** who does not believe.}
+
+EX 1 3 {Соедините через **nors**||Join with **nors**} 1 **Šalta. Maudomės.** 2 **Jis serga. Jis dirba.** 3 **Brangu. Pirksiu.** 4 **Buvo tamsu. Radome kelią.**
+
+EX 2 3 {**Visi, kiekvienas, niekas**||**Visi, kiekvienas, niekas**} 1 **… nežino, kur jis.** 2 **… mokinys gavo knygą.** 3 **Padėkojau …** 4 **Su … nekalbėjau.**
+
+{Слова к тексту: **padėkoti, padėkoja, padėkojo** поблагодарить.||Words for the text: **padėkoti, padėkoja, padėkojo** to thank.}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. По грибы||Dialogue 1. Mushroom picking}__
+
+- **Žiūrėk, koks gražus raudonikis!**
+- **Sustok, čia musmirė. Nuodinga!**
+- **O kuo skiriasi?**
+- **Musmirė su baltais taškais. Raudonikis be jų ir valgomas.**
+- **O tos geltonos po samanomis?**
+- **Voveraitės! Imk visas, vakare kepsime.**
+
+__{Диалог 2. Клещ||Dialogue 2. The tick}__
+
+- **Oi, man kažkas įkando į koją!**
+- **Uodas ar erkė?**
+- **Mažas, juodas, su kojytėmis…**
+- **Erkė. Nejudėk, ištrauksiu.**
+- **Ar tai pavojinga?**
+- **Kol temperatūros nėra, tol nesijaudink. Bet stebėk.**
+
+__{Диалог 3. Следы||Dialogue 3. Tracks}__
+
+- **Tss! Kieno čia pėdsakai?**
+- **Stirnos. Matai, mažučiai, du nagai.**
+- **O šitie dideli?**
+- **Šerno. Eime iš čia.**
+- **Kodėl? Šernas gi baikštus.**
+- **Baikštus, kol neturi mažylių.**
+
+__{Диалог 4. Ёжик||Dialogue 4. The baby hedgehog}__
+
+- **Mama, radau ežiuką! Ar galiu pasiimti namo?**
+- **Ne, jis laukinis. Jam reikia miško.**
+- **Bet jis toks mažas! Duosiu pieno.**
+- **Nuo pieno jam skaudės pilvą. Ežiai minta vabalais.**
+- **O kur jo mama?**
+- **Tikriausiai slepiasi krūme ir laukia, kol mes išeisime.**
+
+__{Диалог 5. Кукушка||Dialogue 5. The cuckoo}__
+
+- **Ku-kū, ku-kū… Girdi? Gegutė!**
+- **Ar turi pinigų kišenėje?**
+- **Kam?**
+- **Jeigu gegutei kukuojant kišenėje yra pinigų, visus metus jų nepritrūks.**
+- **Turiu tik banko kortelę.**
+- **Nežinau, ar gegutė tai supranta.**
+
+__{Диалог 6. Рубят лес||Dialogue 6. Felling the forest}__
+
+- **Kur dingo ąžuolynas?**
+- **Iškirto. Liko tik kelmai.**
+- **O paukščiai? Ten buvo erelio lizdas!**
+- **Išskrido. Kai kurios rūšys pas mus jau išnyko.**
+- **Ką galime padaryti?**
+- **Rudenį pasodinsime tūkstantį medžių. Ateik ir tu.**
+
+{Слова к тексту: **kojytė** ножка; **judėti, juda, judėjo** двигаться; **ištraukti, ištraukia, ištraukė** вытащить; **šitas (šitie)** этот вот; **gi** же; **mažylis** малыш; **misti, minta, mito** питаться; **vabalas** жук; **pritrūkti, pritrūksta, pritrūko** не хватить; **iškirsti, iškerta, iškirto** вырубить; **išskristi, išskrenda, išskrido** улететь; **eime** пойдём; **tss** тсс; **kai kurie, kai kurios** некоторые.||Words for the text: **kojytė** little leg; **judėti, juda, judėjo** to move; **ištraukti, ištraukia, ištraukė** to pull out; **šitas (šitie)** this one; **gi** but, you see; **mažylis** little one; **misti, minta, mito** to feed on; **vabalas** beetle; **pritrūkti, pritrūksta, pritrūko** to run short; **iškirsti, iškerta, iškirto** to cut down; **išskristi, išskrenda, išskrido** to fly away; **eime** let's go; **tss** shh; **kai kurie, kai kurios** some.}
+
+__{Текст. Утро в березняке||Text. A morning in the birch wood}__
+
+**Penktą ryto miškas dar tamsus, bet jau ne tylus. Biologė Austėja sėdi beržyne ant kelmo ir klauso. Kol žmonės miega, tol dirba ji: skaičiuoja paukščius. Pirma prabyla lakštingala, paskui gegutė, galiausiai genys: tuk tuk tuk į sausą kamieną. Virš laukymės ratu skraido erelis. Tankmėje kažkas traška. Austėja nejuda. Iš eglyno išeina stirna, paskui ją dvi mažos, šlapiais kailiais. Baikščios ausys aukštyn, snukiai žemyn, prie žolės. Viena voverė šokinėja nuo šakos ant šakos, nešdamasi kankorėžį. „Kol sėdi ramiai, tol tu esi miško dalis, – rašo Austėja užrašuose. – Kai pakyli, tampi žmogumi.“ Per dvidešimt metų ji suskaičiavo šimtą dvylika rūšių. Aštuonios išnyko, trys atsirado naujos: šiltėjant žiemoms, jos atskrenda iš pietų. „Miškas nemoka skaityti įstatymų, – sako ji. – Todėl juos turime skaityti mes.“ Šeštą valandą ji išgeria arbatos, išgąsdina varlę po koja, atsiprašo jos ir eina namo miegoti.**
+
+{Слова к тексту: **biologas, biologė** биолог; **Austėja** Аустея; **prabilti, prabyla, prabilo** заговорить; **judėti, juda, judėjo** двигаться; **snukis (snukiai)** морда; **neštis, nešasi, nešėsi** нести с собой; **užrašai (užrašuose)** заметки; **suskaičiuoti, suskaičiuoja, suskaičiavo** сосчитать; **šiltėti, šiltėja, šiltėjo** теплеть; **atskristi, atskrenda, atskrido** прилететь; **tuk** тук.||Words for the text: **biologas, biologė** biologist; **Austėja** Austėja; **prabilti, prabyla, prabilo** to begin to speak; **judėti, juda, judėjo** to move; **snukis (snukiai)** muzzle; **neštis, nešasi, nešėsi** to carry along; **užrašai (užrašuose)** notes; **suskaičiuoti, suskaičiuoja, suskaičiavo** to count; **šiltėti, šiltėja, šiltėjo** to get warmer; **atskristi, atskrenda, atskrido** to fly in; **tuk** knock (sound).}
+
+__{Читаем вслух: кто как говорит||Read aloud: who says what}__
+
+| {Кто||Who} | {Звук||Sound} | {Глагол||Verb} |
+|---|---|---|
+| **šuo** | **au au** | **loja** |
+| **katė** | **miau** | **miaukia** |
+| **gegutė** | **ku-kū** | **kukuoja** |
+| **varna** | **kar kar** | **krankia** |
+| **antis** | **kre kre** | **krykia** |
+| **uodas** | **zzz** | **zvimbia** |
+| **vilkas** | **auu** | **stūgauja** |
+
+{Слова к тексту: **au** гав; **miau** мяу; **kar** кар; **kre** кря; **auu** у-у; **zzz** з-з; **miaukti, miaukia, miaukė** мяукать; **krankti, krankia, krankė** каркать; **krykti, krykia, krykė** крякать.||Words for the text: **au** woof; **miau** miaow; **kar** caw; **kre** quack; **auu** howl (sound); **zzz** bzz; **miaukti, miaukia, miaukė** to miaow; **krankti, krankia, krankė** to caw; **krykti, krykia, krykė** to quack.}
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Rudenį grybaujame. Grybavau su seneliu. Einame grybauti! Grybavo ir pasiklydo.**
+- **Vasarą uogaujame. Uogavo pelkėje. Eime uogauti! Uogaudama dainavo.**
+- **Katė slepiasi. Kur slepiesi? Slėpėmės po egle. Nesislėpk! Saulė slepiasi.**
+- **Voverės šokinėja. Vaikai šokinėjo lovoje. Nešokinėk! Šokinėti ant vienos kojos.**
+- **Gyvatė šliaužia. Skruzdė šliaužė ranka. Šliaužiame po krūmu. Rūkas šliaužia.**
+- **Skraido paukščiai. Skraidė aukštai. Noriu skraidyti! Drugeliai skraido.**
+- **Gegutė kukuoja. Kiek kartų kukavo? Kukuoja pavasarį. Kukavo visą rytą.**
+- **Ošia miškas. Jūra ošė. Pušys ošia. Tyliai ošia.**
+- **Lapai šlama. Šlamėjo drebulė. Žolė šlama. Kas ten šlama?**
+- **Ledas traška. Šaka traškėjo. Sniegas traška po kojomis. Traškėjo laužas.**
+- **Šuo urzgia. Lokys urzgė. Neurgzk! Pilvas urzgia.**
+- **Kaimyno šuo loja. Lojo visą naktį. Nelok! Kodėl loja?**
+- **Vilkai stūgauja. Stūgavo vėjas. Naktį stūgavo. Kas stūgauja?**
+- **Zvimbia uodai. Bitė zvimbė prie ausies. Zvimbia ir neleidžia miegoti. Zvimbia telefonas.**
+- **Kuo maitinasi voverės? Maitinasi giliomis. Maitinosi uogomis. Maitinkis sveikai!**
+- **Gandrai žiemoja Afrikoje. Lokys žiemoja oloje. Žiemojome kaime. Kur žiemoja ežiai?**
+- **Rūšis išnyko. Išnyksta drugeliai. Kalba gali išnykti. Pėdsakai išnyko.**
+- **Atsirado problema. Iš kur atsiradai? Atsiranda grybų. Raktai atsirado!**
+- **Pelė graužia sūrį. Bebras graužė medį. Negraužk nagų! Graužia riešutus.**
+- **Kirto malkas. Kertame gatvę. Nekirsk eglės! Mišką kerta.**
+- **Pasodinau klevą. Pasodinkime ąžuolą! Kas pasodino? Pasodins gėlių.**
+- **Šuo įkando paštininkui. Neįkąsk! Įkando uodas. Gali įkąsti.**
+- **Bitė įgėlė. Įgėlė į pirštą. Ar įgels? Dilgėlė įgelia.**
+- **Išgąsdinai mane! Neišgąsdink paukščių. Išgąsdino vaiką. Triukšmas išgąsdina žvėris.**
+- **Aukšta eglė. Eglės kvapas. Po egle. Eglės spygliai.**
+- **Raudonas klevas. Klevo lapas. Po klevu. Klevai rudenį.**
+- **Senas uosis. Uosio kamienas. Uosiai serga. Prie uosio.**
+- **Drebulė dreba. Drebulės lapai. Drebulių šlamesys. Bebrai mėgsta drebules.**
+- **Už krūmo. Krūme lizdas. Krūmai tankūs. Uogų krūmas.**
+- **Storas kamienas. Prie kamieno. Ant kamieno. Beržo kamienas baltas.**
+- **Beržo žievė. Žievės gabalėlis. Žievę graužia bebras. Sena žievė.**
+- **Spyglys piršte. Eglės spyglys. Rožės spygliai. Be spyglių.**
+- **Radau kankorėžį. Kankorėžiai krinta. Pušies kankorėžis. Kankorėžių krepšys.**
+- **Krinta gilės. Gilių kava. Šernai ėda giles. Gilė sudygo.**
+- **Minkštos samanos. Samanų kvapas. Guliu ant samanų. Žalios samanos.**
+- **Paparčiai aukšti. Paparčio lapas. Po paparčiu. Papartis nežydi.**
+- **Dilgėlių sriuba. Dilgėlė gelia. Dilgėlės prie tvoros. Dilgėlių arbata.**
+- **Sėdžiu ant kelmo. Kelmas senas. Kelmučiai auga ant kelmo. Kelmai pūva.**
+- **Kvepia žemuogės. Žemuogių saldainis. Rinkome žemuoges. Žemuogė ant smilgos.**
+- **Šviesi laukymė. Laukymėje stirnos. Laukymės žolė. Miško laukymė.**
+- **Miško tankmė. Tankmėje tamsu. Iš tankmės. Tankmė baugina.**
+- **Šviesus beržynas. Beržyno takas. Beržyne voveraitės. Vaikštome beržyne.**
+- **Kvepia pušynas. Pušynas prie jūros. Pušyno oras. Pušyne raudonikiai.**
+- **Tamsus eglynas. Eglyne šlapia. Eglyno kvapas. Už eglyno.**
+- **Kauno ąžuolynas. Ąžuolyne gilės. Ąžuolyno parkas. Senas ąžuolynas.**
+- **Didelis skruzdėlynas. Skruzdėlyno neliesk! Prie skruzdėlyno. Skruzdėlynas kruta.**
+- **Radau raudonikį! Du raudonikiai. Raudonikio kepurė. Raudonikis po drebule.**
+- **Keptos voveraitės. Voveraičių padažas. Voveraitė slepiasi. Renkame voveraites.**
+- **Musmirė graži. Neliesk musmirės! Musmirių daug. Raudona musmirė.**
+- **Stirna baikšti. Stirnos ausys. Stirną matėme. Stirnų būrys.**
+- **Elnio ragai. Elnias laukymėje. Elniai rudenį. Šiaurės elnias.**
+- **Šernas pavojingas. Šerno pėdsakai. Šernai lauke. Šerną medžiojo.**
+- **Rudas lokys. Lokio letena. Lokiai mėgsta medų. Pamatė lokį.**
+- **Voverės uodega. Voverė graužia. Voverę pamaitinome. Voverių parke daug.**
+- **Ežys spygliuotas. Ežio nosis. Ežiai naktį. Radau ežį.**
+- **Bebro dantys. Bebrai kerta medžius. Bebras plaukia. Bebrų namas.**
+- **Pilka pelė. Pelės uodega. Pelės bijo katės. Pagavo pelę.**
+- **Plėšrus žvėris. Žvėries akys. Miško žvėrys. Žvėrių takas. Bijau žvėrių.**
+- **Margas genys. Genio snapas. Genys beldžia. Girdžiu genį.**
+- **Gegutės balsas. Gegutė deda kiaušinius svetur. Gegutės laikrodis. Pilka gegutė.**
+- **Gervės išskrenda. Gervių balsai. Gervė šoka. Pilkos gervės.**
+- **Erelio sparnai. Erelis aukštai. Ereliai reti. Erelį saugo įstatymas.**
+- **Išmintinga pelėda. Pelėdos akys. Pelėda medžioja. Pelėdų naktis.**
+- **Juoda varna. Balta varna. Varnos krankia. Varnų lizdai.**
+- **Lakštingalos daina. Lakštingala čiulba. Lakštingalų naktis. Klausomės lakštingalos.**
+- **Laukinė antis. Antys tvenkinyje. Anties snapas. Ančių lizdas.**
+- **Uodai kanda. Uodo įkandimas. Uodų debesis. Uodas ausyje.**
+- **Bijau erkių. Erkės žolėje. Erkė pavojinga. Nuo erkių skiepai.**
+- **Skruzdė neša spyglį. Skruzdės dirba. Skruzdžių kelias. Skruzdę matai?**
+- **Gyvatė nuodinga. Gyvatės kelyje. Gyvatės oda. Pamatė gyvatę.**
+- **Žalia varlė. Varlės kvarkia. Varlių koncertas. Varlė šokinėja.**
+- **Paukščio lizdas. Lizde kiaušiniai. Tuščias lizdas. Suka lizdą.**
+- **Tamsi ola. Lapės ola. Oloje šilta. Iš olos.**
+- **Ilga uodega. Lapės uodega. Uodegos spalva. Katė su uodega.**
+- **Platūs sparnai. Lūžo sparnas. Be sparnų. Lėktuvo sparnas.**
+- **Ilgas snapas. Gandro snapas. Raudonu snapu. Snape varlė.**
+- **Šiltas kailis. Lapės kailis. Kailio spalva. Žieminis kailis.**
+- **Pėdsakai sniege. Pėdsakų nėra. Vilko pėdsakas. Be pėdsako.**
+- **Reta rūšis. Augalų rūšys. Naujos rūšies. Trys sūrio rūšys.**
+- **Žaidžia lapiukai. Lapiukas olos krašte. Lapiuko uodega. Rudas lapiukas.**
+- **Geltoni ančiukai. Bjaurusis ančiukas. Ančiuko pėdos. Ančiukai plaukia.**
+- **Ežiukas miega. Ežiuko nosis. Ežiukas rūke. Maži ežiukai.**
+- **Baltas kačiukas. Kačiukai žaidžia. Kačiuką radau. Kačiuko vardas.**
+- **Išsirito viščiukas. Viščiukai cypia. Viščiuko pūkai. Geltonas viščiukas.**
+- **Lokiukas su mama. Lokiukai žaidžia. Lokiuko nelieskite! Minkštas lokiukas.**
+- **Tankus miškas. Tanki žolė. Tankūs plaukai. Tankus rūkas.**
+- **Nuodingas grybas. Nuodinga gyvatė. Nuodingos uogos. Ar jis nuodingas?**
+- **Valgomas grybas. Valgomos uogos. Nevalgoma. Valgomi žiedai.**
+- **Baikštus žvėris. Baikštus vaikas. Baikšti stirna. Baikštūs paukščiai.**
+- **Plėšrus paukštis. Plėšri žuvis. Plėšrūs žvėrys. Vilkas plėšrus.**
+- **Spygliuotas kaktusas. Spygliuota viela. Spygliuoti krūmai. Spygliuota rožė.**
+- **Kol šilta, tol maudysimės. Kol gyvas, tol mokaisi. Tol lauksiu, kol ateis. Kol lyja, tol grybai auga.**
+- **Matau iš tolo. Iš tolo girdisi. Pažino iš tolo. Iš tolo gražu.**
+- **Žiūrėk aukštyn! Lipame aukštyn. Kainos eina aukštyn. Aukštyn ir žemyn.**
+- **Žemyn laiptais. Lapas krinta žemyn. Žiūri žemyn. Bėgo žemyn.**
+- **Ilgaausis kiškis. Juodaakė mergaitė. Ilgakojis gandras. Baltakamienis beržas.**
+
+{Слова к тексту: **drugelis** бабочка; **Afrika (Afrikoje)** Африка; **malkos** дрова; **paštininkas** почтальон; **drebėti, dreba, drebėjo** дрожать; **šlamesys** шелест; **krepšys** корзина; **ėsti, ėda, ėdė** есть (о животных); **sudygti, sudygsta, sudygo** прорасти; **gelti, gelia, gėlė** жалить; **kelmučiai** опята; **pūti, pūva, puvo** гнить; **kvepėti, kvepia, kvepėjo** пахнуть; **saldainis** конфета; **rinkti, renka, rinko** собирать; **smilga** травинка; **bauginti, baugina, baugino** пугать; **liesti, liečia, lietė** трогать; **krutėti, kruta, krutėjo** шевелиться; **būrys** стая, группа; **ragas** рог; **letena** лапа; **pamaitinti, pamaitina, pamaitino** покормить; **pagauti, pagauna, pagavo** поймать; **belsti, beldžia, beldė** стучать; **svetur** на чужбине, у чужих; **išmintingas** мудрый; **tvenkinys** пруд; **kąsti, kanda, kando** кусать; **įkandimas** укус; **kvarkti, kvarkia, kvarkė** квакать; **lūžti, lūžta, lūžo** сломаться; **žieminis** зимний; **bjaurusis** гадкий; **pėda** ступня; **išsiristi, išsirita, išsirito** вылупиться; **cypti, cypia, cypė** пищать; **pūkai** пух; **kaktusas** кактус; **viela** проволока; **pamatyti, pamato, pamatė** увидеть; **girdėtis, girdisi, girdėjosi** быть слышным; **pažinti, pažįsta, pažino** узнать; **ilgaausis** длинноухий; **juodaakis, juodaakė** черноглазый; **ilgakojis** длинноногий; **baltakamienis** белоствольный; **augalas** растение.||Words for the text: **drugelis** butterfly; **Afrika (Afrikoje)** Africa; **malkos** firewood; **paštininkas** postman; **drebėti, dreba, drebėjo** to tremble; **šlamesys** rustle; **krepšys** basket; **ėsti, ėda, ėdė** to eat (of animals); **sudygti, sudygsta, sudygo** to sprout; **gelti, gelia, gėlė** to sting; **kelmučiai** honey mushrooms; **pūti, pūva, puvo** to rot; **kvepėti, kvepia, kvepėjo** to smell; **saldainis** sweet; **rinkti, renka, rinko** to gather; **smilga** blade of grass; **bauginti, baugina, baugino** to scare; **liesti, liečia, lietė** to touch; **krutėti, kruta, krutėjo** to stir; **būrys** flock, group; **ragas** horn; **letena** paw; **pamaitinti, pamaitina, pamaitino** to feed; **pagauti, pagauna, pagavo** to catch; **belsti, beldžia, beldė** to knock; **svetur** in a strange place; **išmintingas** wise; **tvenkinys** pond; **kąsti, kanda, kando** to bite; **įkandimas** bite; **kvarkti, kvarkia, kvarkė** to croak; **lūžti, lūžta, lūžo** to break; **žieminis** winter (adj.); **bjaurusis** ugly (the); **pėda** foot; **išsiristi, išsirita, išsirito** to hatch; **cypti, cypia, cypė** to squeak; **pūkai** down (feathers); **kaktusas** cactus; **viela** wire; **pamatyti, pamato, pamatė** to see; **girdėtis, girdisi, girdėjosi** to be heard; **pažinti, pažįsta, pažino** to recognise; **ilgaausis** long-eared; **juodaakis, juodaakė** black-eyed; **ilgakojis** long-legged; **baltakamienis** white-trunked; **augalas** plant.}
+
+EX 3 1 {Послушайте лесника. Запишите||Listen to the forester. Write down}: {куда идти нельзя и почему, что можно собирать, кого не трогать, куда звонить||where you must not go and why, what you may pick, what you must not touch, the number to call}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **eglė · klevas · uosis · genys**
+2. **stirna · šernas · lokys · lizdas**
+3. **raudonikis · voveraitė · musmirė · žemuogė**
+4. **lapiukas · ežiukas · ančiukas · krūmas**
+5. **loti · urgzti · stūgauti · grybauti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Raudonikis nuodingas.** ({диалог 1||dialogue 1})
+2. **Šernas pavojingas, kai turi mažylių.** ({диалог 3||dialogue 3})
+3. **Ežiams tinka karvės pienas.** ({диалог 4||dialogue 4})
+4. **Ąžuolyną iškirto.** ({диалог 6||dialogue 6})
+5. **Austėja skaičiuoja paukščius vakare.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Лес из берёз: -ynas||A wood of birches: -ynas}
+
+| {Дерево или предмет||Tree or thing} | {Много в одном месте||Many in one place} |
+|---|---|
+| **beržas, pušis, eglė, ąžuolas** | **beržynas, pušynas, eglynas, ąžuolynas** |
+| **knyga, žodis, akmuo** | **knygynas, žodynas, akmenynas** |
+
+### {Детёныши: -iukas||Young animals: -iukas}
+
+| {Взрослый||Adult} | {Маленький||Young} |
+|---|---|
+| **lapė, ežys, lokys** | **lapiukas, ežiukas, lokiukas** |
+| **katė, antis, višta** | **kačiukas, ančiukas, viščiukas** {(**t** меняется на **č**)||(**t** becomes **č**)} |
+| **karvė, arklys** | **veršiukas, kumeliukas** {(другое слово)||(a different word)} |
+
+### {Два слова в одном||Two words in one}
+
+| {Части||Parts} | {Слово||Word} |
+|---|---|
+| **ilgas + ausis** | **ilgaausis kiškis** |
+| **žemė + uoga** | **žemuogė** |
+| **lietus + sargas** | **lietsargis** |
+| **ranka + darbas** | **rankdarbis** |
+
+### {Пока… до тех пор||As long as}
+
+| {Литовский||Lithuanian} | {Смысл||Meaning} |
+|---|---|
+| **Kol lijo, (tol) beržyne laukėme saulės.** | {пока шёл||while it was raining} |
+| **Tol ieškojo, kol rado.** | {до тех пор, пока не: по-литовски без «не»||until: no "not" in Lithuanian} |
+
+{Слова к тексту: **akmenynas** место, заваленное камнями; **veršiukas** телёнок; **kumeliukas** жеребёнок; **lietsargis** зонт; **rankdarbis** рукоделие; **sargas** сторож.||Words for the text: **akmenynas** stony place; **veršiukas** calf; **kumeliukas** foal; **lietsargis** umbrella; **rankdarbis** handicraft; **sargas** guard.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Grybavome beržyne / berže.**
+2. **Lapės vaikas yra lapiukas / lapynas.**
+3. **Kol / Tol lyja, sėdėsime namie.**
+4. **Uodas / Šuo zvimbia.**
+5. **Lauk tol, kol grįšiu / negrįšiu.**
+6. **Katės vaikas yra katiukas / kačiukas.**
+
+EX 7 3 {Назовите лес или место||Name the wood or place}: **eglė, ąžuolas, pušis, beržas, skruzdėlė**. {Назовите детёныша||Name the young}: **katė, ežys, antis, lokys, višta**
+
+EX 8 3 {Соедините через **kol … tol**||Join with **kol … tol**} 1 **Lyja. Laukiame beržyne.** 2 **Ieškojome. Radome raktą.** 3 **Šalta. Lokys miega.** 4 **Sėdi tyliai. Stirna nebijo.**
+
+{Слова к тексту: **skruzdėlė** муравьишка.||Words for the text: **skruzdėlė** ant (little).}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar bitė … broliui į ranką.** (įgelti)
+2. **Rudenį mes … Dzūkijoje.** (grybauti, {обычно||usually})
+3. **Naktį toli … vilkai.** (stūgauti, {прошлое||past})
+4. **Lokys … oloje.** (žiemoti, {сейчас||now})
+5. **Ši rūšis … prieš šimtą metų.** (išnykti)
+6. **Ne… medžių!** (kirsti, jūs)
+
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Sėdžiu ant minkštų …** (samanos)
+2. **Miške gyvena daug …** (žvėris)
+3. **Tvenkinyje plaukia penkios …** (antis)
+4. **Radome lapės …** (pėdsakas, {много||plural})
+5. **Genys turi stiprų …** (snapas)
+6. **Tai reta augalų …** (rūšis)
+
+{Слова к тексту: **tvenkinys** пруд.||Words for the text: **tvenkinys** pond.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **lijo / saulės / kol / laukėme / beržyne**
+2. **musmirė / grybas / nuodingas / yra**
+3. **šokinėja / šakos / voverė / ant / šakos / nuo**
+4. **pasodinsime / medžių / rudenį / tūkstantį**
+5. **iš / matyti / tolo / lizdas / erelio**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Пока шёл дождь, мы ждали в березняке.||While it was raining, we waited in the birch wood.}
+2. {Осторожно, это ядовитый гриб!||Careful, that is a poisonous mushroom!}
+3. {Меня укусил комар.||A mosquito bit me.}
+4. {Смотри, следы косули!||Look, roe deer tracks!}
+5. {Котёнок прячется в кустах.||The kitten is hiding in the bushes.}
+6. {Этот вид исчез.||This species has died out.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Tol lijo, laukėme beržyne.
+2. Bijau žvėris.
+3. Man įkando erkę.
+4. Mažas katiukas miega.
+5. Lauk, kol aš negrįšiu.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Лесной поход||A walk in the forest}. {Один опытный грибник, другой в лесу впервые. Покажите деревья и грибы, предупредите об опасном, послушайте птиц, решите, что делать со следами кабана.||One is an experienced mushroom picker, the other is in the forest for the first time. Point out trees and mushrooms, warn of dangers, listen to birds, decide what to do about boar tracks.}
+
+EX 16 5 {Мой лес||My forest}. {Напишите двенадцать предложений: какой лес есть рядом с вами, кто в нём живёт, что слышно, что изменилось, как его беречь.||Write twelve sentences: what forest is near you, who lives there, what you can hear, what has changed, how to protect it.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Два слова на **-ynas**||Two words in **-ynas**}
+- {Есть детёныш на **-iukas**||A young animal in **-iukas**}
+- {**Kol … tol** использовано верно||**Kol … tol** used correctly}
+- {Четыре животных с глаголом или звуком||Four animals with a verb or a sound}
+- {Есть предупреждение: **Atsargiai! Neliesk!**||There is a warning: **Atsargiai! Neliesk!**}
+
+{Слова к тексту: **liesti, liečia, lietė** трогать.||Words for the text: **liesti, liečia, lietė** to touch.}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 48.** Задания 15–20 повторяют уроки 1–46.||20 items, one point each. **16 points open unit 48.** Items 15 to 20 repeat units 1 to 46.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Кто их испугал?||What frightened them?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Где они нашли лисички?||Where did they find chanterelles?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pėdsakas**?||What does **pėdsakas** mean?} | 1 | {Слова||Words} |
+| 4 | {Птица, которая стучит по дереву||A bird that taps on trees}: **genys / varna / gervė** | 1 | {Слова||Words} |
+| 5 | **Pušų miškas yra pušynas / pušiukas.** | 2 | **-ynas** |
+| 6 | **Višta turi septynis viščiukus / vištynus.** | 2 | **-iukas** |
+| 7 | **Kol / Tol snigo, sėdėjome prie židinio.** | 2 | **kol … tol** |
+| 8 | **ąžuolas** → … ({лес||a wood}) | 3 | **-ynas** |
+| 9 | **lokys** → … ({детёныш||the young}) | 3 | **-iukas** |
+| 10 | **Tol skambinau, … atsiliepė.** | 3 | **kol … tol** |
+| 11 | **daug** + žvėris → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar man … uodas.** (įkąsti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **paukščių / neišgąsdink / miške** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Этот гриб съедобный?»||In Lithuanian: *Is this mushroom edible?*} | 4 | {Фразы||Phrases} |
+| 15 | **… lijo, visi atėjo.** ({хотя||although}) | 3 | {Урок 46||Unit 46} |
+| 16 | **Niekas … tiesos.** (žinoti, {сейчас||now}) | 3 | {Урок 46||Unit 46} |
+| 17 | **Bulvėms …, supjaustykite svogūną.** (virti) | 3 | {Урок 45||Unit 45} |
+| 18 | **Ar … matė mano raktus?** ({кто-нибудь||anyone}) | 3 | {Урок 44||Unit 44} |
+| 19 | **Kuo toliau į mišką, tuo … medžių.** (daug) | 3 | {Урок 43||Unit 43} |
+| 20 | **Vaikas verkia … skausmo.** ({предлог||preposition}) | 3 | {Урок 40||Unit 40} |
+
+{Слова к тексту: **atsiliepti, atsiliepia, atsiliepė** ответить (по телефону).||Words for the text: **atsiliepti, atsiliepia, atsiliepė** to answer the phone.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **-ynas** совпадает по смыслу с русскими «-няк, -ник»: **beržynas** «березняк», **eglynas** «ельник».
+- **-iukas** как «-ёнок»: **lapiukas** «лисёнок», **kačiukas** «котёнок».
+- «Ждал, пока не пришёл»: по-литовски без «не»: **laukiau, kol atėjo**.
+- **Žvėris** мужского рода, но склоняется как **pilis**: **žvėries, žvėrį**.
+- **Įkąsti** (комар, собака, змея) и **įgelti** (пчела, крапива): кому? дательный: **man įkando**.
+@en
+- **-ynas** names a place full of something: **beržynas** is a birch wood, **žodynas** a dictionary, "a place of words".
+- **-iukas** makes young animals: **kačiukas** kitten, **ančiukas** duckling.
+- **Until he came** has no extra "not": **laukiau, kol atėjo**.
+- **Žvėris** is masculine but declines like **pilis**: **žvėries, žvėrį**.
+- **A mosquito bit me** puts the person in the dative: **man įkando uodas**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Gerbiami lankytojai, į šiaurinį eglyną eiti draudžiama: ten kertame medžius. Uogauti ir grybauti galima visur kitur. Radę stirnos mažylį, jo nelieskite, mama netoli. Jeigu matote dūmus, skambinkite numeriu 112.** |
+| 11 | 1 **Kol lijo, beržyne laukėme saulės.** · 2 **Atsargiai, ši gyvatė nuodinga!** · 3 **Voverė slepiasi eglės viršūnėje.** · 4 **Tol ieškojome, kol radome raudonikių.** · 5 **Lapiukai žaidžia prie olos.** |
+| {Тест||Test} 1 | **Mus išgąsdino šernas, išėjęs iš tankmės.** |
+| {Тест||Test} 2 | **Voveraičių radome beržyne, po samanomis.** |
+
+{Слова к тексту: **liesti, liečia, lietė** трогать; **viršūnė** верхушка; **kitur** в другом месте; **dūmai (dūmus)** дым.||Words for the text: **liesti, liečia, lietė** to touch; **viršūnė** top; **kitur** elsewhere; **dūmai (dūmus)** smoke.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Nors šalta, maudomės.** · 2 **Nors jis serga, dirba.** · 3 **Nors brangu, pirksiu.** · 4 **Nors buvo tamsu, radome kelią.** |
+| 2 | 1 **Niekas** · 2 **Kiekvienas** · 3 **visiems (kiekvienam)** · 4 **niekuo** |
+| 3 | {в северный ельник, там рубят деревья · ягоды и грибы · детёныша косули · 112||the northern spruce wood, trees are being felled · berries and mushrooms · a young roe deer · 112} |
+| 4 | 1 **genys** · 2 **lizdas** · 3 **žemuogė** · 4 **krūmas** · 5 **grybauti** |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 false · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **beržyne** · 2 **lapiukas** · 3 **Kol** · 4 **Uodas** · 5 **grįšiu** · 6 **kačiukas** |
+| 7 | **eglynas, ąžuolynas, pušynas, beržynas, skruzdėlynas · kačiukas, ežiukas, ančiukas, lokiukas, viščiukas** |
+| 8 | 1 **Kol lyja, tol laukiame beržyne.** · 2 **Tol ieškojome, kol radome raktą.** · 3 **Kol šalta, tol lokys miega.** · 4 **Kol sėdi tyliai, tol stirna nebijo.** |
+| 9 | 1 **įgėlė** · 2 **grybaujame** · 3 **stūgavo** · 4 **žiemoja** · 5 **išnyko** · 6 **nekirskite** |
+| 10 | 1 **samanų** · 2 **žvėrių** · 3 **antys** · 4 **pėdsakų (pėdsakus)** · 5 **snapą** · 6 **rūšis** |
+| 12 | 1 **Kol lijo, beržyne laukėme saulės.** · 2 **Musmirė yra nuodingas grybas.** · 3 **Voverė šokinėja nuo šakos ant šakos.** · 4 **Rudenį pasodinsime tūkstantį medžių.** · 5 **Iš tolo matyti erelio lizdas.** |
+| 13 | 1 **Kol lijo, laukėme beržyne.** · 2 **Atsargiai, šis grybas nuodingas!** · 3 **Man įkando uodas.** · 4 **Žiūrėk, stirnos pėdsakai!** · 5 **Kačiukas slepiasi krūmuose.** · 6 **Ši rūšis išnyko.** |
+| 14 | 1 **Kol lijo, laukėme beržyne.** · 2 **Bijau žvėrių.** · 3 **Man įkando erkė.** · 4 **Mažas kačiukas miega.** · 5 **Lauk, kol grįšiu.** |
+| {Тест||Test} | 1) {кабан||a wild boar} · 2) {в березняке, подо мхом||in the birch wood, under the moss} · 3) {след||a footprint} · 4) **genys** · 5) **pušynas** · 6) **viščiukus** · 7) **Kol** · 8) **ąžuolynas** · 9) **lokiukas** · 10) **kol** · 11) **žvėrių** · 12) **įkando** · 13) **Miške neišgąsdink paukščių.** · 14) **Ar šis grybas valgomas?** · 15) **Nors** · 16) **nežino** · 17) **verdant** · 18) **kas nors** · 19) **daugiau** · 20) **iš (nuo)** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

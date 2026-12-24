@@ -1,0 +1,37 @@
+mark,group,lemma,learn_forms,gender,first_unit
+E1,stem grows,sesuo,sesuo sesers seserį seserys,f,A1.5
+E1,stem grows,duktė,duktė dukters dukterį dukterys,f,A1.5
+E1,stem grows,šuo,šuo šuns šunį šunys,m,A1.5
+E1,stem grows,vanduo,vanduo vandens vandenį vandenys,m,A1.8
+E1,stem grows,ruduo,ruduo rudens rudenį rudenys,m,A1.15
+E1,stem grows,asmuo,asmuo asmens asmenį asmenys,m,A2.12
+E1,stem grows,akmuo,akmuo akmens akmenį akmenys,m,A2.13
+E2,two stems,žmogus,žmogus žmogaus žmonės žmonių,m,A1.7
+E2,two stems,mėnuo,mėnuo mėnesio mėnesį mėnesiai,m,A1.15
+E3,-is with -ies,moteris,moteris moters moterį moterys,f,A1.7
+E3,-is with -ies,žuvis,žuvis žuvies žuvį žuvys,f,A1.8
+E3,-is with -ies,stotis,stotis stoties stotį stotys,f,A1.12
+E3,-is with -ies,akis,akis akies akį akys,f,A1.14
+E3,-is with -ies,ausis,ausis ausies ausį ausys,f,A1.14
+E3,-is with -ies,dantis,dantis danties dantį dantys,m,A1.14
+E3,-is with -ies,naktis,naktis nakties naktį naktys,f,A1.6
+E3,-is with -ies,pilis,pilis pilies pilį pilys,f,A2.2
+E3,-is with -ies,debesis,debesis debesies debesį debesys,m,A2.13
+E4,plural only,metai,metai metų metus,m,A1.5
+E4,plural only,pietūs,pietūs pietų pietus,m,A1.8
+E4,plural only,durys,durys durų duris,f,A1.13
+E4,plural only,kelnės,kelnės kelnių kelnes,f,A1.15
+E4,plural only,marškiniai,marškiniai marškinių marškinius,m,A1.15
+E4,plural only,akiniai,akiniai akinių akinius,m,A1.15
+E5,plural changes meaning,namas,namas namo namai namų,m,A1.13
+E6,ending hides gender,dėdė,dėdė dėdės dėdę dėdės,m,A1.5
+E6,ending hides gender,kolega,kolega kolegos kolegą kolegos,m,A1.3
+E6,ending hides gender,marti,marti marčios marčią marčios,f,A2.1
+E7,never changes,taksi,taksi,n,A1.12
+E7,never changes,meniu,meniu,n,A1.10
+E8,irregular verb,būti,būti yra buvo,,A1.2
+E8,irregular verb,eiti,eiti eina ėjo,,A1.6
+E8,irregular verb,duoti,duoti duoda davė,,A1.12
+E8,irregular verb,imti,imti ima ėmė,,A1.10
+E9,irregular comparison,didelis,didelis didesnis didžiausias,,A1.13
+E9,irregular comparison,daug,daug daugiau daugiausia,,A1.13

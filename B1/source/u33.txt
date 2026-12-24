@@ -1,0 +1,457 @@
+# {B1, урок 33: Истории жизни||B1 unit 33: Life stories}
+
+{Начинается уровень B1. После этого урока вы сможете рассказать биографию: где человек вырос, что выбрал, что изменилось, о чём он жалеет. В уроке 70 новых слов и составные времена с причастием: **esu gyvenęs, esu gyvenusi** «мне доводилось жить», **buvau matęs** «я уже видел раньше», а ещё приставки **tebe-** «всё ещё» и **nebe-** «больше не».||Level B1 starts here. After this unit you can tell a life story: where someone grew up, what they chose, what changed, what they regret. The unit has 70 new words and the compound tenses with a participle: **esu gyvenęs, esu gyvenusi** "I have lived", **buvau matęs** "I had seen", plus the prefixes **tebe-** "still" and **nebe-** "no longer".}
+
+## {70 новых слов||70 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (22)
+užáugti, užáuga, užáugo|вырасти|to grow up|
+ištekė́ti, ìšteka, ištekė́jo|выйти замуж|to get married (of a woman)|
+vèsti, vẽda, vẽdė|жениться; вести|to marry (of a man); to lead|
+išsiskìrti, išsìskiria, išsiskýrė|развестись, расстаться|to divorce, to part|
+mir̃ti, mìršta, mìrė|умереть|to die|
+pasiriñkti, pasìrenka, pasiriñko|выбрать|to choose|
+nusprę́sti, nuspréndžia, nuspréndė|решить|to decide|
+pasikeĩsti, pasikeĩčia, pasìkeitė|измениться|to change|
+lìkti, liẽka, lìko|остаться|to stay, to remain|
+palìkti, paliẽka, palìko|оставить|to leave (behind)|
+sugrį̃žti, sugrį̃žta, sugrį̃žo|вернуться|to come back|
+įgýti, įgỹja, įgìjo|приобрести|to gain, to acquire|
+pasisèkti, pasìseka, pasìsekė|удаться, повезти|to succeed, to be lucky|
+suklýsti, suklýsta, suklýdo|ошибиться|to make a mistake|
+gailė́tis, gaĩlisi, gailė́josi|жалеть|to regret, to be sorry|
+áuklėti, áuklėja, áuklėjo|воспитывать|to bring up|
+tarnáuti, tarnáuja, tarnãvo|служить|to serve|
+emigrúoti, emigrúoja, emigrãvo|эмигрировать|to emigrate|
+įkùrti, į̃kuria, įkū́rė|основать|to found|
+patìrti, patìria, patýrė|испытать, пережить|to experience|
+pavỹkti, pavỹksta, pavỹko|получиться|to work out, to manage|
+bandýti, bañdo, bañdė|пробовать, пытаться|to try|
+G {Жизнь и судьба||Life and fate} (27)
+biogrãfija|биография|biography|
+likìmas|судьба|fate|
+pósūkis|поворот|turn, turning point|
+sprendìmas|решение|decision|
+galimýbė|возможность|opportunity|
+tìkslas|цель|goal|
+ìššūkis|вызов, трудная задача|challenge|
+senãtvė|старость|old age|
+mirtìs (E3)|смерть|death|mirties mirtį
+gimìmas|рождение|birth|
+kartà|поколение|generation|
+prótėvis|предок|ancestor|
+palikìmas|наследство|inheritance|
+našlỹs, našlė̃|вдовец, вдова|widower, widow|
+tėvỹnė|родина|homeland|
+emigrántas, emigrántė|эмигрант|emigrant|
+kariúomenė|армия|army|
+ãmatas|ремесло|craft, trade|
+į́vykis|событие|event|
+laikótarpis|период|period|
+išsilãvinimas|образование|education|
+skyrýbos (E4)|развод|divorce|
+pradžià|начало|beginning|
+pabaigà|конец|end|
+vienãtvė|одиночество|loneliness|
+projèktas|проект|project|
+saviniñkas, saviniñkė|владелец|owner|
+G {Какой? Какая?||What kind?} (8)
+vyrèsnis, vyrèsnė|старший|older, elder|
+netikė́tas, netikė́ta|неожиданный|unexpected|
+núosavas, nuosavà|собственный|one's own|
+turtìngas, turtìnga|богатый|rich|
+drąsùs, drąsì|смелый|brave|
+víenišas, vienišà|одинокий|lonely|
+sėkmìngas, sėkmìnga|успешный|successful|
+ankstèsnis, ankstèsnė|прежний|former, earlier|
+G {Коротко||Short words} (13)
+ką̃ tìk|только что|just now|
+võs|едва, как только|hardly, as soon as|
+tebe-|всё ещё (приставка)|still (prefix)|
+vìs dar|всё ещё|still|
+ikì šiõl|до сих пор|until now|
+galų̃ galè|в конце концов|in the end|
+po trupùtį|понемногу|little by little|
+tuomèt|тогда|at that time, then|
+neseniaĩ|недавно|recently|
+seniaĩ|давно|long ago, for a long time|
+ilgaĩniui|со временем|in time, over time|
+amžinaĩ|вечно|forever|
+niẽkaip|никак|in no way|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {-is с родительным -ies||-is with the genitive -ies} | **mirtis** | **mirties, mirtį** |
+| E4 | {только множественное||plural only} | **skyrybos** | **po skyrybų, prieš skyrybas** |
+
+{О мужчине говорят **vedė, vedęs**, о женщине **ištekėjo, ištekėjusi**. Слова **susituokė** и **išsiskyrė** подходят обоим.||A man **vedė** and is **vedęs**; a woman **ištekėjo** and is **ištekėjusi**. **Susituokė** and **išsiskyrė** work for both.}
+
+## {Шаг 1. Разминка: урок 32 и раньше||Step 1. Warm-up: unit 32 and earlier}
+
+__{Читаем вслух: слова урока 32||Read aloud: words of unit 32}__
+
+**Šiemet mūsų šeimoje daug progų švęsti! Per Užgavėnes linksminomės kaime, per Velykas marginome margučius: gražiausias margutis buvo tetos. Per Jonines uždegėme laužą, merginos puošė galvas vainikais. Vasarą susituokė mano brolis: jaunikis iškilmingas, nuotaka su rožių puokšte, visur daina ir meilė. Pasveikinome juos, palinkėjome laimės ir sėkmės, įteikėme dovaną: padovanojome tautinį kilimą, tokia mūsų tradicija. Staigmena jiems patiko! Rudenį buvo krikštynos ir senelio jubiliejus: linkėjimai, džiaugsmas, šventinė nuotaika. Per Vėlines susirinkome kapinėse. Tylėjome drauge ir minėjome senelio brolį. Kadaise jis kovojo kare, buvo laisvės gynėjas ir žuvo. Jo atmintis mums svarbi. Nuo tada senelis sako: „Taika brangiausia.“ Lietuva yra nepriklausoma, taiki valstybė: per valstybinę šventę keliame vėliavą, dainuojame himną ir švenčiame nepriklausomybę. O gruodį Kūčios, eglutė… Gražus paprotys! Su šventėmis!**
+
+EX 1 3 {Пожелайте||Wish}. **Linkiu tau…**: **didelė laimė, ramus vakaras, geros atostogos, stipri sveikata, daug draugų**
+
+EX 2 3 {Когда? Поставьте дату||When? Give the date}: **vasario 16, kovo 11, liepos 6, gruodžio 24, sausio 1**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Старые знакомые||Dialogue 1. Old acquaintances}__
+
+- **Vytautai! Kiek metų!**
+- **Labai seniai! Ką veiki? Ar vis dar gyveni Kaune?**
+- **Nebegyvenu. Neseniai sugrįžau iš Airijos.**
+- **Tu buvai emigravęs? Nežinojau!**
+- **Taip, dirbau ten dešimt metų. O tu ar vedęs?**
+- **Buvau vedęs, bet išsiskyrėme. Ilga istorija.**
+
+__{Диалог 2. Опыт||Dialogue 2. Experience}__
+
+- **Ar esate dirbusi užsienyje?**
+- **Taip, esu gyvenusi trijose šalyse.**
+- **O ar esate vadovavusi komandai?**
+- **Esu. Tai buvo didelis iššūkis, bet pavyko.**
+- **Koks jūsų tikslas dabar?**
+- **Noriu įkurti nuosavą įmonę.**
+
+__{Диалог 3. Бабушка рассказывает||Dialogue 3. Grandmother's story}__
+
+- **Senele, kur jūs užaugote?**
+- **Kaime prie Utenos. Mus, šešis vaikus, auklėjo mama.**
+- **O tėvas?**
+- **Mirė jaunas. Mama liko našlė, bet buvo drąsi moteris.**
+- **Ar jūs buvote turtingi?**
+- **Oi ne! Bet vienatvės nepatyrėme niekada.**
+
+__{Диалог 4. Трудное решение||Dialogue 4. A hard decision}__
+
+- **Nusprendžiau palikti darbą.**
+- **Ar gerai pagalvojai? Tokia galimybė reta.**
+- **Bandžiau, bet niekaip nepavyksta čia priprasti.**
+- **O jeigu suklysi?**
+- **Geriau suklysti negu visą gyvenimą gailėtis.**
+- **Gal ir tiesa. Kiekviena pabaiga yra ir pradžia.**
+
+__{Диалог 5. Только что||Dialogue 5. Just now}__
+
+- **Ar Jonas namie?**
+- **Ne, jis ką tik išėjo. Vos spėjo pavalgyti.**
+- **O mes buvome susitarę!**
+- **Jis amžinai skuba. Paskambinkite jam.**
+- **Jau bandžiau. Telefonas neveikia.**
+- **Tuomet palaukite: jis tuoj sugrįš.**
+
+__{Диалог 6. Наследство||Dialogue 6. An inheritance}__
+
+- **Gavau netikėtą palikimą: senelio dirbtuves!**
+- **Pasisekė! Koks buvo senelio amatas?**
+- **Jis buvo laikrodžių meistras. Tai mūsų šeimos amatas.**
+- **Ir ką dabar darysi?**
+- **Mokysiuosi. Po truputį viską suprasiu.**
+- **Tavo protėviai būtų laimingi!**
+
+__{Текст. Три поворота||Text. Three turns}__
+
+**Elena Vaitkutė gimė 1948 metais mažame kaime. Tuomet laikotarpis buvo sunkus: jos vyresnis brolis tarnavo kariuomenėje, dėdė buvo emigravęs į Ameriką, ir apie jo likimą niekas nieko nežinojo. Elena užaugo su seneliais. Pirmas jos gyvenimo posūkis buvo studijos: kaimo mergaitė nusprendė tapti gydytoja. Niekas netikėjo, kad jai pasiseks. Pasisekė! Ji įgijo išsilavinimą ir pradėjo dirbti Šiauliuose. Ten ištekėjo, užaugino du sūnus. Antras posūkis buvo liūdnas: vyras mirė, kai vaikams buvo dešimt ir dvylika metų. „Esu patyrusi didelę vienatvę, – pasakoja ji, – bet vaikus reikėjo auklėti.“ Trečias posūkis buvo netikėtas. Kai Lietuva tapo nepriklausoma, atėjo laiškas iš Čikagos. Dėdė tebegyveno! Jis norėjo sugrįžti į tėvynę ir pamatyti namus, kuriuos buvo palikęs prieš penkiasdešimt metų. „Oro uoste vos jį pažinau, – prisimena Elena. – Jis verkė ir juokėsi.“ Dabar Elenai beveik aštuoniasdešimt. Ji nebedirba, bet tebegyvena savo name ir iki šiol gydo kaimynus… patarimais. Ar ji ko nors gailisi? „Esu suklydusi daug kartų. Bet nesigailiu. Mano karta išmoko džiaugtis kiekviena diena.“**
+
+{Слова к тексту: **Airija** Ирландия; **pagalvoti** подумать; **priprasti, pripranta, priprato** привыкнуть; **kelti** поднимать; **užauginti, užaugina, užaugino** вырастить; **pažinti, pažįsta, pažino** узнать; **pamatyti** увидеть; **džiaugtis** радоваться.||Words for the text: **Airija** Ireland; **pagalvoti** to think; **priprasti, pripranta, priprato** to get used to; **kelti** to raise; **užauginti, užaugina, užaugino** to raise; **pažinti, pažįsta, pažino** to recognise; **pamatyti** to see; **džiaugtis** to be glad.}
+
+__{Читаем вслух: причастия||Read aloud: the participles}__
+
+| | {он||he} | {она||she} | {они||they} |
+|---|---|---|---|
+| **gyveno** | **gyvenęs** | **gyvenusi** | **gyvenę, gyvenusios** |
+| **matė** | **matęs** | **mačiusi** | **matę, mačiusios** |
+| **buvo** | **buvęs** | **buvusi** | **buvę, buvusios** |
+| **išvyko** | **išvykęs** | **išvykusi** | **išvykę, išvykusios** |
+| **mokėsi** | **mokęsis** | **mokiusis** | **mokęsi, mokiusios** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Esu skaitęs jo biografiją. Biografija ilga, bet įdomi.**
+- **Ar esi buvusi Romoje? – Nesu buvusi, bet svajoju.**
+- **Tokio likimo nelinkiu niekam. Likimas kartais juokiasi iš mūsų.**
+- **Kiekviena biografija turi pradžią, posūkių ir pabaigą.**
+- **Gyvenimo posūkiai netikėti. Už posūkio sustokite!**
+- **Sprendimas sunkus, bet geras. Sprendimą priėmėme drauge.**
+- **Galimybių daug, laiko mažai. Tokios galimybės nepraleisk!**
+- **Mano tikslas aiškus. Be tikslo sunku gyventi.**
+- **Iššūkiai jam patinka: kiekvienas iššūkis yra galimybė.**
+- **Senatvė ateina po truputį. Senatvėje svarbūs draugai.**
+- **Rašytojo mirtis buvo netikėta. Po mirties jo knygos tapo garsios.**
+- **Gimimo data, gimimo vieta, parašas. Sūnaus gimimas pakeitė viską.**
+- **Mūsų karta ir jūsų karta skiriasi. Kartos kalbasi mažai.**
+- **Mano protėviai buvo ūkininkai. Protėvių namas tebestovi.**
+- **Palikimas mažas, bet palikimo dokumentų daug.**
+- **Našlys augina tris vaikus. Našlė gyvena viena.**
+- **Tėvynė viena, o namų gali būti daug. Tėvynę prisimena kiekvienas emigrantas.**
+- **Emigrantai sugrįžta. Emigrantė rašo laiškus namo.**
+- **Ar esi tarnavęs kariuomenėje? – Taip, tarnavau metus.**
+- **Kariuomenė saugo šalį. Brolis tebetarnauja.**
+- **Senas amatas miršta, kai niekas jo nesimoko.**
+- **Svarbiausias mano gyvenimo įvykis? Vaikų gimimas! Įvykių buvo daug.**
+- **Laikotarpis po karo buvo sunkus. Šiuo laikotarpiu daug kas pasikeitė.**
+- **Koks jūsų išsilavinimas? – Esu įgijęs teisininko išsilavinimą.**
+- **Skyrybos sunkus laikas. Po skyrybų jis paliko miestą.**
+- **Pradžia visada sunki. Pradžioje nesupratau nieko.**
+- **Filmo pabaiga liūdna. Pabaigoje visi miršta!**
+- **Vienatvė ir laisvė: kartais jos labai artimos.**
+- **Vyresnis brolis vedęs, vyresnė sesuo ištekėjusi, o aš laisvas.**
+- **Netikėtas svečias, netikėta žinia, netikėtas skambutis.**
+- **Turime nuosavą namą. Nuosavas butas brangus.**
+- **Turtingas žmogus ne tas, kuris turi pinigų. Turtinga kalba!**
+- **Drąsus sprendimas! Drąsūs žmonės taip pat bijo.**
+- **Vienišas senelis, vieniša moteris: aplankykime juos.**
+- **Ar tu ištekėjusi? – Buvau ištekėjusi, dabar esu išsiskyrusi.**
+- **Ona ištekėjo už Tomo, Tomas vedė Oną.**
+- **Vedęs žmogus skuba namo. Kada vesi, sūnau?**
+- **Sėkminga karjera, sėkmingas projektas… Sėkmingas žmogus tas, kuris laimingas.**
+- **Ankstesnis darbas buvo geresnis. Ankstesnė savininkė mirė.**
+- **Ką tik atvažiavome. Ką tik buvau čia!**
+- **Vos įėjau, suskambėjo telefonas. Vos vos nepavėlavau.**
+- **Ar vis dar lyja? – Vis dar. Tebelyja.**
+- **Tebemiega! Tebeserga! Tebedirba!**
+- **Iki šiol prisimenu tą dieną. Iki šiol nesuprantu, kodėl jis emigravo.**
+- **Galų gale viskas pavyko. Galų gale jie susituokė.**
+- **Po truputį pripratau. Ilgainiui viskas pasikeičia.**
+- **Ilgainiui jis tapo garsus. Tuomet dar niekas jo nepažinojo.**
+- **Neseniai įkūrėme klubą. Kas įkūrė šią mokyklą?**
+- **Seniai norėjau paklausti: kodėl pasirinkai šį amatą?**
+- **Pasirinkti sunku. Ji pasirinko teisę.**
+- **Amžinai šaltas kambarys! Amžinai vėluoji!**
+- **Niekaip nepavyksta! Niekaip neprisimenu jo vardo.**
+- **Užaugau mieste, o senatvėje gyvensiu kaime. Užaugsi, suprasi.**
+- **Pradėk iš pradžių. Kada pradedame?**
+- **Palikau raktus namie. Nepalikite vaikų vienų!**
+- **Įgijau patirties, įgysiu ir draugų.**
+- **Gailiuosi, kad taip pasakiau. Nesigailėk!**
+- **Kaip auklėjate vaikus? – Auklėjame kantriai.**
+- **Nuspręsk pats! Vakar nusprendėme: liekame.**
+- **Kaimas pasikeitė. Ar aš pasikeičiau? – Tu nepasikeisi!**
+- **Patyrėme nuotykį. Ką patirsi, to nepamirši. Bandyk dar kartą, bandykite visi!**
+- **Šis įvykis svarbus. Ankstesni įvykiai mažiau svarbūs.**
+- **Ankstesnis sprendimas buvo klaida. Ji nebėra vieniša.**
+- **Projektas pavyko! Kas projekto savininkas? Savininkė aš.**
+- **Naujas savininkas pradėjo naują projektą. Projekto tikslas aiškus.**
+- **Šuo laukia savininko. Kas liko, tas liko.**
+- **Emigruoti ar likti? Daug jaunų žmonių emigruoja.**
+
+EX 3 1 {Послушайте рассказ. Запишите||Listen to the story. Write down}: {где вырос, профессия, сколько лет за границей, женат ли, чего хочет||where he grew up, his job, how many years abroad, whether he is married, what he wants}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **vesti · ištekėti · susituokti · tarnauti**
+2. **našlys · emigrantas · protėvis · amatas**
+3. **gimimas · senatvė · mirtis · kariuomenė**
+4. **tikslas · iššūkis · galimybė · skyrybos**
+5. **neseniai · seniai · tuomet · niekaip**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Vytautas tebegyvena Kaune.** ({диалог 1||dialogue 1})
+2. **Moteris yra dirbusi užsienyje.** ({диалог 2||dialogue 2})
+3. **Senelės tėvas mirė jaunas.** ({диалог 3||dialogue 3})
+4. **Jonas laukia namie.** ({диалог 5||dialogue 5})
+5. **Elena nesigaili.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Причастие прошедшего времени||The past active participle}
+
+{Берём прошедшее время без окончания: **gyven-o → gyven-ęs, gyven-usi**. У глаголов на **-yti** с прошедшим на **-ė** в женском роде **-iusi**: **matė → mačiusi, sakė → sakiusi**.||Take the past tense without its ending: **gyven-o → gyven-ęs, gyven-usi**. Verbs in **-yti** with the past in **-ė** have **-iusi** in the feminine: **matė → mačiusi, sakė → sakiusi**.}
+
+| {Когда||When} | {Форма||Form} | {Смысл||Meaning} |
+|---|---|---|
+| **esu gyvenęs, gyvenusi** | {būti сейчас||būti, present} | {есть такой опыт||experience up to now} |
+| **buvau išėjęs, išėjusi** | {būti в прошлом||būti, past} | {раньше другого события||earlier than another past event} |
+| **nesu matęs, mačiusi** | {с отрицанием||negative} | {ни разу не видел||never so far} |
+
+{Причастие согласуется с человеком: **jis yra gyvenęs, ji yra gyvenusi, mes esame gyvenę**.||The participle agrees with the person: **jis yra gyvenęs, ji yra gyvenusi, mes esame gyvenę**.}
+
+### {Всё ещё, уже не, только что||Still, no longer, just}
+
+| {Слово||Word} | {Пример||Example} | {Смысл||Meaning} |
+|---|---|---|
+| **tebe-** | **Jis tebedirba.** | {всё ещё работает||he still works} |
+| **nebe-** | **Jis nebedirba.** | {больше не работает||he no longer works} |
+| **ką tik** | **Ji ką tik išėjo.** | {только что ушла||she has just left} |
+| **vos** | **Vos grįžau, jis paskambino.** | {едва, как только||as soon as} |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Ona yra gyvenęs / gyvenusi Paryžiuje.**
+2. **Kai atėjau, jie jau yra / buvo išvykę.**
+3. **Senelis dar tebedirba / nebedirba, jis nenori ilsėtis.**
+4. **Tomas ištekėjo / vedė pernai.**
+5. **Mes nesame matęs / matę šio filmo.**
+6. **Ji ką tik / seniai išėjo, dar pasivysi.**
+
+{Слова к тексту: **pasivyti, pasiveja, pasivijo** догнать.||Words for the text: **pasivyti, pasiveja, pasivijo** to catch up with.}
+
+EX 7 3 {Причастие: он, она||The participle: he, she}: **būti, dirbti, matyti, skaityti, išvykti, mokytis**
+
+EX 8 3 {Скажите об опыте||Say it as experience}. **Dirbau Vokietijoje. → Esu dirbęs (dirbusi) Vokietijoje.** 1 **Ji mokėsi japonų kalbos.** 2 **Mes buvome Romoje.** 3 **Jis nevairavo sunkvežimio.** 4 **Jos matė jūrą.**
+
+{Слова к тексту: **japonas** японец.||Words for the text: **japonas** Japanese person.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте причастие||Put in the participle}
+
+1. **Ar jūs, Ona, esate … šiame viešbutyje?** (apsistoti)
+2. **Kai grįžome, svečiai jau buvo …** (išeiti)
+3. **Brolis nėra … kariuomenėje.** (tarnauti)
+4. **Mama yra … daug knygų.** (perskaityti)
+5. **Mes niekada nesame taip …** (juoktis)
+6. **Ji buvo … raktus.** (pamesti)
+
+{Слова к тексту: **perskaityti, perskaito, perskaitė** прочитать.||Words for the text: **perskaityti, perskaito, perskaitė** to read through.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Po … jis paliko miestą.** (skyrybos)
+2. **Gaila … žmonių.** (vienišas)
+3. **Gyvename … name.** (nuosavas)
+4. **Jis pasirinko … kelią.** (drąsus)
+5. **Prisimenu gyvenimo …** (pradžia)
+6. **Kalbėjome apie …** (mirtis)
+
+{Слова к тексту: **gaila** жаль.||Words for the text: **gaila** it is a pity.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **esu / trijose / gyvenusi / šalyse**
+2. **išėjo / tik / jis / ką**
+3. **jau / kai / buvo / atėjome / prasidėjęs / filmas**
+4. **šiol / prisimenu / iki / dieną / tą**
+5. **senelis / dirbtuvėse / tebedirba / savo**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я никогда не был (не была) в Африке.||I have never been to Africa.}
+2. {Он всё ещё живёт с родителями.||He still lives with his parents.}
+3. {Она только что ушла.||She has just left.}
+4. {Я не жалею.||I have no regrets.}
+5. {В конце концов всё получилось.||In the end it all worked out.}
+6. {Он женат, она замужем.||He is married, she is married.}
+
+{Слова к тексту: **Afrika** Африка.||Words for the text: **Afrika** Africa.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Mano sesuo yra gyvenęs Ispanijoje.
+2. Jis ištekėjo pernai.
+3. Mes esame buvęs Rygoje.
+4. Senelis nebe dirba.
+5. Ji yra matusi šį filmą.
+
+{Слова к тексту: **Ispanija** Испания.||Words for the text: **Ispanija** Spain.}
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Интервью||An interview}. {Один журналист, другой человек с интересной судьбой. Пять вопросов «Ar esate…?», два вопроса о поворотах в жизни и один о цели. Потом поменяйтесь ролями.||One of you is a journalist, the other has an interesting life. Ask five questions with "Ar esate…?", two about turning points and one about goals. Then change roles.}
+
+EX 16 5 {Биография||A life story}. {Напишите десять-двенадцать предложений о своём родственнике или о себе: где вырос, образование, семья, три поворота, что изменилось, что осталось прежним.||Write ten to twelve sentences about a relative or yourself: where the person grew up, education, family, three turning points, what changed and what stayed the same.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Три раза верно использовано **esu** или **buvau** с причастием||**esu** or **buvau** with a participle is used correctly three times}
+- {Причастие согласовано с человеком||The participle agrees with the person}
+- {Есть **tebe-** или **nebe-**||**tebe-** or **nebe-** is used}
+- {События идут по порядку: **tuomet, ilgainiui, galų gale**||The events are in order: **tuomet, ilgainiui, galų gale**}
+- {**Vedė** и **ištekėjo** не перепутаны||**Vedė** and **ištekėjo** are not mixed up}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 34.** Задания 15–20 повторяют уроки 1–32.||20 items, one point each. **16 points open unit 34.** Items 15 to 20 repeat units 1 to 32.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Где она жила?||Where has she lived?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что случилось только что?||What has just happened?} | 1 | {Слова||Words} |
+| 3 | {Что значит **galimybė**?||What does **galimybė** mean?} | 1 | {Слова||Words} |
+| 4 | {Женщина, у которой умер муж||A woman whose husband has died}: **našlė / karta / nuotaka** | 1 | {Слова||Words} |
+| 5 | **Tėvas yra dirbęs / dirbusi Norvegijoje.** | 2 | {Причастие||Participle} |
+| 6 | **Kai atvykome, traukinys jau yra / buvo išvykęs.** | 2 | {Времена||Tenses} |
+| 7 | **Ji nebemiega / tebemiega, kalbėkite tyliai.** | 2 | **tebe-, nebe-** |
+| 8 | **Ar tu, Rūta, esi … šį filmą?** (matyti) | 3 | {Причастие||Participle} |
+| 9 | **Mes nesame … Romoje.** (būti) | 3 | {Причастие||Participle} |
+| 10 | **Jis buvo … raktus namie.** (palikti) | 3 | {Причастие||Participle} |
+| 11 | **po** + mirtis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar jie … emigruoti.** (nuspręsti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **tik / ką / sugrįžome / mes** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Он всё ещё работает»||In Lithuanian: *He still works*} | 4 | {Фразы||Phrases} |
+| 15 | **Linkiu jums …** (ilgas gyvenimas) | 3 | {Урок 32||Unit 32} |
+| 16 | **Ačiū už …** (pagalba) | 3 | {Урок 32||Unit 32} |
+| 17 | **Draugas, su … keliavau, serga.** (kuris) | 3 | {Урок 31||Unit 31} |
+| 18 | **Papasakok man apie …** (jie) | 3 | {Урок 30||Unit 30} |
+| 19 | **Šis kalnas … už aną.** (aukštas, {сравнительная||comparative}) | 3 | {Урок 29||Unit 29} |
+| 20 | **Jeigu … laiko, padėčiau.** (turėti, aš) | 3 | {Урок 23||Unit 23} |
+
+{Слова к тексту: **Norvegija** Норвегия; **anas** тот (дальний).||Words for the text: **Norvegija** Norway; **anas** that one over there.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Esu buvęs** и **buvau** не одно и то же: **buvau Romoje pernai** (когда), **esu buvęs Romoje** (есть такой опыт).
+- **Buvau išėjęs**: одно прошлое раньше другого. В русском это видно по слову «уже».
+- Причастие меняет род: мужчина **esu gyvenęs**, женщина **esu gyvenusi**.
+- **Tebe-** и **nebe-** пишутся слитно: **tebedirba, nebedirba**.
+- **Vesti** о мужчине, **ištekėti** о женщине, как «жениться» и «выйти замуж».
+@en
+- **I have been to Rome** is **esu buvęs / buvusi Romoje**. With a time word use the simple past: **buvau Romoje pernai**.
+- **I had left** is **buvau išėjęs / išėjusi**.
+- **The participle agrees with the speaker:** a man says **esu gyvenęs**, a woman **esu gyvenusi**.
+- **Still** is the prefix **tebe-**, **no longer** is **nebe-**, written as one word with the verb.
+- **To marry** depends on who: **jis vedė, ji ištekėjo**. For a couple use **jie susituokė**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Mano vardas Rimas. Užaugau kaime prie Alytaus. Esu elektrikas. Septynerius metus dirbau Danijoje, bet pernai sugrįžau. Nesu vedęs. Dabar mano tikslas įkurti nuosavą įmonę.** |
+| 11 | 1 **Esu gyvenusi trijose šalyse.** · 2 **Kai atvykome, svečiai jau buvo išėję.** · 3 **Senelis tebedirba savo dirbtuvėse.** · 4 **Ji ištekėjo, o po metų išsiskyrė.** · 5 **Galų gale viskas pavyko.** |
+| {Тест||Test} 1 | **Mano teta yra gyvenusi Kanadoje ir Prancūzijoje.** |
+| {Тест||Test} 2 | **Ką tik skambino Jonas: jam gimė sūnus!** |
+
+{Слова к тексту: **Danija** Дания.||Words for the text: **Danija** Denmark.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **didelės laimės, ramaus vakaro, gerų atostogų, stiprios sveikatos, daug draugų** |
+| 2 | **vasario šešioliktą, kovo vienuoliktą, liepos šeštą, gruodžio dvidešimt ketvirtą, sausio pirmą** |
+| 3 | {деревня у Алитуса · электрик · семь лет · не женат · основать свою фирму||a village near Alytus · an electrician · seven years · not married · to found his own company} |
+| 4 | 1 **tarnauti** · 2 **amatas** · 3 **kariuomenė** · 4 **skyrybos** · 5 **niekaip** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 верно||1 false · 2 true · 3 true · 4 false · 5 true} |
+| 6 | 1 **gyvenusi** · 2 **buvo** · 3 **tebedirba** · 4 **vedė** · 5 **matę** · 6 **ką tik** |
+| 7 | **buvęs, buvusi; dirbęs, dirbusi; matęs, mačiusi; skaitęs, skaičiusi; išvykęs, išvykusi; mokęsis, mokiusis** |
+| 8 | 1 **Ji yra mokiusis japonų kalbos.** · 2 **Mes esame buvę Romoje.** · 3 **Jis nėra vairavęs sunkvežimio.** · 4 **Jos yra mačiusios jūrą.** |
+| 9 | 1 **apsistojusi** · 2 **išėję** · 3 **tarnavęs** · 4 **perskaičiusi** · 5 **juokęsi** · 6 **pametusi** |
+| 10 | 1 **skyrybų** · 2 **vienišų** · 3 **nuosavame** · 4 **drąsų** · 5 **pradžią** · 6 **mirtį** |
+| 12 | 1 **Esu gyvenusi trijose šalyse.** · 2 **Jis ką tik išėjo.** · 3 **Kai atėjome, filmas jau buvo prasidėjęs.** · 4 **Iki šiol prisimenu tą dieną.** · 5 **Senelis tebedirba savo dirbtuvėse.** |
+| 13 | 1 **Niekada nesu buvęs (buvusi) Afrikoje.** · 2 **Jis tebegyvena su tėvais.** · 3 **Ji ką tik išėjo.** · 4 **Nesigailiu.** · 5 **Galų gale viskas pavyko.** · 6 **Jis vedęs, ji ištekėjusi.** |
+| 14 | 1 **Mano sesuo yra gyvenusi Ispanijoje.** · 2 **Jis vedė pernai.** · 3 **Mes esame buvę Rygoje.** · 4 **Senelis nebedirba.** · 5 **Ji yra mačiusi šį filmą.** |
+| {Тест||Test} | 1) {в Канаде и во Франции||in Canada and France} · 2) {у Йонаса родился сын||Jonas's son was born} · 3) {возможность||opportunity} · 4) **našlė** · 5) **dirbęs** · 6) **buvo** · 7) **tebemiega** · 8) **mačiusi** · 9) **buvę** · 10) **palikęs** · 11) **mirties** · 12) **nusprendė** · 13) **Mes ką tik sugrįžome.** · 14) **Jis tebedirba.** · 15) **ilgo gyvenimo** · 16) **pagalbą** · 17) **kuriuo** · 18) **juos** · 19) **aukštesnis** · 20) **turėčiau** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

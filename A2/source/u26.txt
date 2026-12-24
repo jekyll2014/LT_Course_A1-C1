@@ -1,0 +1,411 @@
+# {A2, урок 26: Работа||A2 unit 26: Work}
+
+{После этого урока вы сможете рассказать, кем и сколько вы работаете, назвать обязанности и зарплату, пройти простое собеседование. В уроке 55 новых слов, числительные в падежах (**su dviem kolegomis, trijuose biuruose**), «сколько времени» и «на какой срок» (**dirbu tris dienas**, **išvyko trims dienoms**).||After this unit you can say what you do and for how long, name duties and pay, and manage a simple job interview. The unit has 55 new words, numerals in the cases (**su dviem kolegomis, trijuose biuruose**), and "how long" against "for how long" (**dirbu tris dienas**, **išvyko trims dienoms**).}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (13)
+uždìrbti, uždìrba, uždìrbo|зарабатывать|to earn|
+įsidárbinti, įsidárbina, įsidárbino|устроиться на работу|to get a job|
+samdýti, sam̃do, sam̃dė|нанимать|to hire|
+atléisti, atléidžia, atléido|уволить|to dismiss, to fire|
+tàpti, tam̃pa, tãpo|стать (кем)|to become|
+kùrti, kùria, kū́rė|создавать|to create|
+supràsti, suprañta, suprãto|понимать|to understand|
+manýti, mãno, mãnė|думать, полагать|to think, to believe|
+spáusdinti, spáusdina, spáusdino|печатать|to print, to type|
+vadováuti, vadováuja, vadovãvo|руководить (+ дат.)|to lead, to manage (+ dat.)|
+pavadúoti, pavadúoja, pavadãvo|замещать|to stand in for|
+užtrùkti, užtruñka, užtrùko|занять (время), задержаться|to take (time)|
+tę̃sti, tę̃sia, tę̃sė|продолжать|to continue|
+G {Люди на работе||People at work} (11)
+darbúotojas, darbùotoja|работник|employee|
+darbdavỹs, darbdavė̃|работодатель|employer|
+vir̃šininkas, vir̃šininkė|начальник|boss|
+dirèktorius, dirèktorė|директор|director, head|
+vadýbininkas, vadýbininkė|менеджер|manager|
+buhálteris, buhálterė|бухгалтер|accountant|
+sekretõrius, sekretòrė|секретарь|secretary|
+statýbininkas, statýbininkė|строитель|builder|
+téisininkas, téisininkė|юрист|lawyer|
+ū́kininkas, ū́kininkė|фермер|farmer|
+bedar̃bis, bedar̃bė|безработный|unemployed person|
+G {На работе||At work} (20)
+į́monė|предприятие, фирма|company|
+gamyklà|завод|factory|
+skỹrius|отдел|department|
+profèsija|профессия|profession|
+pareigà|обязанность|duty|
+atlýginimas|зарплата|salary, pay|
+dárbo sutartìs (E3)|трудовой договор|employment contract|
+vir̃švalandis|сверхурочный час|hour of overtime|
+pamainà|смена|shift|
+pértrauka|перерыв|break|
+pósėdis|совещание|meeting|
+atãskaita|отчёт|report|
+patirtìs (E3)|опыт|experience|patirties patirtį patirčiai
+gyvẽnimo aprãšymas|резюме|CV|gyvenimas gyvenimą
+dárbo pókalbis|собеседование|job interview|pokalbiai pokalbių
+kománda|команда|team|
+karjerà|карьера|career|
+peñsija|пенсия|pension|
+téisė|право|right, law|
+kar̃tas|раз|time (once, twice)|
+G {Какой? Какая?||What kind?} (5)
+atsakìngas, atsakìnga|ответственный|responsible|
+punktualùs, punktualì|пунктуальный|punctual|
+nuotolìnis, nuotolìnė|удалённый|remote|
+naktìnis, naktìnė|ночной|night (as in night shift)|
+nuolatìnis, nuolatìnė|постоянный|permanent, constant|
+G {Коротко||Short words} (6)
+taĩ|это; значит|this, that; so|to
+niẽkas|никто; ничто|nobody; nothing|nieko niekam nieką niekuo
+pàts, patì|сам|oneself, by oneself|patys
+pérnai|в прошлом году|last year|
+màžiau|меньше|less, fewer|
+todė̃l kad|потому что|because|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {-is с родительным -ies||-is with the genitive -ies} | **patirtis, darbo sutartis** | **patirties, patirtį; darbo sutarties** |
+| — | {**niekas** с двойным отрицанием||**niekas** with a second "not"} | **niekas** | **Niekas nežino. Nieko nežinau.** |
+
+{Новые женские названия профессий здесь даны парами: **viršininkas – viršininkė**.||Jobs are given in pairs, man and woman: **viršininkas – viršininkė**.}
+
+## {Шаг 1. Разминка: урок 25 и раньше||Step 1. Warm-up: unit 25 and earlier}
+
+__{Читаем вслух: слова урока 25||Read aloud: words of unit 25}__
+
+**Šeimos gydytoja dirba poliklinikoje jau penkiolika metų. Registratūroje daug ligonių, telefonas skamba. Vienas vyras karščiuoja ir čiaudi: galbūt angina arba plaučių uždegimas, būtinas tyrimas. Moteris nukrito, susižeidė petį, kelį ir pėdą: žaizda, kraujas, bet lūžio nėra. Slaugytoja duoda pleistrą, tvarstį, tepalą. Berniukui skauda kaklą ir skrandį, jis alergiškas antibiotikams. Senelį gydo nuo kraujospūdžio, senelė gydosi po operacijos. „Kokie simptomai?“ – „Stresas, nuovargis, nemiga. Man rūpi mano kūnas!“ – „Meskite rūkyti, dažniau vaikščiokite, rečiau gerkite kavą, vartokite vaistus. Plaučiai stiprūs, kvėpuokite!“ Kas susirgo, tas pasveiks. Jeigu įvyksta trauma, greitoji pagalba atvažiuoja per dešimt minučių. Draudimas moka už gydymą ir skiepus. Vakare gydytoja išrašo receptus. Alergijos ji neturi, nagai trumpi, darbas mielas.**
+
+EX 1 3 {Дательный множественного||The dative plural}: **padedu** (draugas), **alergiškas** (katė), **dėkoju** (gydytoja), **patariu** (svečias), **reikia** (vaikas)
+
+EX 2 3 {Сравните||Compare}: **gerai → geriau, dažnai → …, greitai → …, anksti → …, blogai → …, daug → …**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Кем ты работаешь?||Dialogue 1. What do you do?}__
+
+- **Kuo tu dirbi?**
+- **Dirbu vadybininku didelėje įmonėje. O tu?**
+- **Aš buhalterė, bet noriu tapti teisininke.**
+- **Įdomu! Ar daug uždirbi?**
+- **Atlyginimas geras, tik daug viršvalandžių.**
+- **Suprantu. Mūsų skyriuje viršvalandžių mažiau.**
+
+__{Диалог 2. Собеседование||Dialogue 2. The interview}__
+
+- **Laba diena, jūs atėjote į darbo pokalbį?**
+- **Taip. Čia mano gyvenimo aprašymas.**
+- **Kokią patirtį turite?**
+- **Pernai dirbau sekretore gamykloje.**
+- **Kodėl norite dirbti mūsų įmonėje?**
+- **Todėl kad čia puiki komanda. Taip manau.**
+
+__{Диалог 3. Смены||Dialogue 3. Shifts}__
+
+- **Kiek dienų per savaitę dirbate?**
+- **Penkias dienas, po aštuonias valandas.**
+- **O naktinės pamainos?**
+- **Du kartus per mėnesį. Pertrauka viena valanda.**
+- **Ar tai nuolatinis darbas?**
+- **Taip, darbo sutartis nuolatinė.**
+
+__{Диалог 4. Начальник||Dialogue 4. The boss}__
+
+- **Kur viršininkė? Mes jau pradėjome posėdį!**
+- **Ji išvyko dviem dienoms į Rygą.**
+- **O kas ją pavaduoja?**
+- **Niekas nežino. Gal direktorius pats?**
+- **Kiek užtruks posėdis?**
+- **Manau, valandą. Ataskaitą jau spausdinu.**
+
+__{Диалог 5. Увольнение||Dialogue 5. Losing a job}__
+
+- **Brolį atleido iš darbo. Dabar jis bedarbis.**
+- **Oi! Ką jis dabar daro?**
+- **Ieško darbo ir tęsia paskaitas universitete.**
+- **Mano darbdavys samdo statybininkus.**
+- **Koks atlyginimas?**
+- **Tegul jis pats klausia! Čia numeris.**
+
+__{Диалог 6. Удалённо||Dialogue 6. Working remotely}__
+
+- **Ar tavo darbas nuotolinis?**
+- **Tris dienas dirbu namie, dvi biure.**
+- **Ir niekas netrukdo?**
+- **Tik katė! Ji guli ant kompiuterio.**
+- **Kokios tavo pareigos?**
+- **Kuriu svetaines internete ir vadovauju keturiems žmonėms.**
+
+__{Текст. Три поколения||Text. Three generations}__
+
+**Senelis Antanas visada buvo ūkininkas. Jis dirbo septynias dienas per savaitę ir niekada nesakė: „Tai per sunku.“ Dabar jis turi pensiją, bet be darbo negali: sode daug daržovių, senelis pats jas neša į turgų. Tėvas Romas dirba gamykloje. Pradėjo paprastu darbuotoju, o dabar vadovauja skyriui, jo komandoje trisdešimt žmonių. „Patirtis svarbi“, – mano jis. Anūkė Ieva baigė universitetą ir įsidarbino mažoje įmonėje. Jos darbas nuotolinis: dvi valandas per dieną ji kalba su klientais, šešias valandas kuria svetaines. Ieva punktuali ir atsakinga, viršininkas laimingas. Senelis nesupranta: „Sėdi namie ir uždirba daugiau negu tėvas!“ „Seneli, tai nelengva, – sako Ieva. – Kartais užtrunku iki vidurnakčio.“ Vasarą Ieva atvažiuoja trims savaitėms į kaimą. Niekas neskambina, posėdžių nėra. Ji pavaduoja senelį sode ir mano: „Gal tapti ūkininke?“**
+
+__{Читаем вслух: числа в падежах||Read aloud: numbers in the cases}__
+
+| | **du, dvi** | **trys** | **keturi, keturios** |
+|---|---|---|---|
+| {чего? нет||genitive} | **dviejų** | **trijų** | **keturių** |
+| {кому?||dative} | **dviem** | **trims** | **keturiems, keturioms** |
+| {вижу||accusative} | **du, dvi** | **tris** | **keturis, keturias** |
+| {с кем?||instrumental} | **dviem** | **trimis** | **keturiais, keturiomis** |
+| {где?||locative} | **dviejuose, dviejose** | **trijuose, trijose** | **keturiuose, keturiose** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Statybininkas stato namus, ūkininkas parduotuvei siūlo bulves, teisininkas rašo sutartis.**
+- **Buhalteris tikrina sąskaitas, sekretorė spausdina laiškus, direktorius sėdi posėdyje.**
+- **Mano profesija statybininkas, žmonos profesija buhalterė. O tavo profesija?**
+- **Darbą pradedame penktą, pertrauka septintą. Pamaina trumpa.**
+- **Viršininkas punktualus, darbuotojai taip pat punktualūs. Niekas nevėluoja!**
+- **Darbdavys samdo tris darbuotojus. Darbdavio pareiga mokėti laiku.**
+- **Bedarbis ieško darbo, bedarbė jau įsidarbino. Įsidarbinau ir aš!**
+- **Darbuotojo teisės ir pareigos yra darbo sutartyje.**
+- **Turite teisę į pertrauką ir atostogas. Tai jūsų teisė!**
+- **Teisininkė aiškina darbuotojams jų teises. Teisininkas kainuoja brangiai.**
+- **Pamaina naktinė, atlyginimas didesnis.**
+- **Už viršvalandžius moka daugiau. Šį mėnesį turėjau penkis viršvalandžius.**
+- **Atlyginimą moka du kartus per mėnesį.**
+- **Kiek uždirba vadybininkė? – Daugiau negu sekretorius, mažiau negu direktorė.**
+- **Kuo norėtum tapti? – Tapsiu gydytoju. Sesuo tapo mokytoja.**
+- **Komanda kuria naują svetainę. Mūsų komandoje penki žmonės, komandai vadovauja Rasa.**
+- **Karjera ar šeima? – Ir karjera, ir šeima! Karjerą tęsiu.**
+- **Mano mamos karjera gamykloje buvo ilga. Gamykla didelė, gamykloje dirba du tūkstančiai žmonių.**
+- **Pensija maža, todėl senelis dar dirba.**
+- **Kas tave pavaduos per atostogas? – Pavaduos kolegė. Aš ją pavadavau birželį.**
+- **Kompiuteris neveikia! Nieko negaliu spausdinti.**
+- **Ataskaita ilga. Ataskaitą rašiau pati, niekas nepadėjo.**
+- **Ar supratote? – Nieko nesupratau, nes direktorius kalbėjo greitai.**
+- **Darbo pokalbis užtruko pusę valandos. Kitas darbo pokalbis rytoj.**
+- **Ar siuntei gyvenimo aprašymą? – Siunčiau tris kartus! Mano gyvenimo aprašymas trumpas.**
+- **Patirties nėra, bet esu atsakingas ir darbštus. Patirtį turėsiu po metų.**
+- **Nuolatinis darbas ar nuotolinis? – Nuolatinis ir nuotolinis!**
+- **Atleido skyrių. Kodėl atleidžia žmones? Todėl kad įmonė neuždirba.**
+- **Atsakinga darbuotoja, punktualus viršininkas, patyrusi vadybininkė.**
+- **Tęskime posėdį! Kas nori tęsti? Niekas!**
+- **Ūkininkė pati vairuoja sunkvežimį ir pati jį taiso.**
+- **Manau, kad mažiau posėdžių, daugiau darbo: tai gerai.**
+- **Pernai įsidarbinau gamykloje, bet pernai mane ir atleido. Darbdavė samdė, darbdavė atleido!**
+- **Sekretoriau, spausdinkite ataskaitą! – Sekretorius serga, ataskaitas spausdina sekretorė.**
+- **Naktinis darbas ne man. Naktinės pamainos sunkios. Kitą savaitę kita pamaina.**
+- **Ūkininkas kuria naują įmonę. Pernai jis buvo bedarbis, bedarbio dienos ilgos!**
+- **Pareigos: tikrinti ataskaitas, vadovauti pamainai, kurti planus. Kitos pareigos vadybininko.**
+- **Kokia profesija gera? – Gera profesija ta, kur daug žmonių! Profesijų daug.**
+- **Mažiau kavos, mažiau viršvalandžių, daugiau atostogų. Tęsk planą!**
+- **Nuotolinis posėdis dešimtą. Nuotolinė komanda dirba iš trijų miestų.**
+- **Karjera svarbi, bet sveikata svarbiausia. Atsakingas žmogus tai supranta.**
+- **Senelė taip pat turi pensiją, bet dirba ir uždirba.**
+- **Samdau elektriką dviem dienoms. Kiek užtruktų darbas? – Neužtruks ilgai.**
+
+EX 3 1 {Послушайте. Заполните анкету||Listen. Fill in the form}: {профессия, опыт, дни работы, часы, зарплата||job, experience, working days, hours, pay}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **buhalteris · teisininkas · statybininkas · pertrauka**
+2. **gamykla · įmonė · skyrius · bedarbis**
+3. **atlyginimas · pensija · pinigai · posėdis**
+4. **punktualus · atsakingas · darbštus · nuolatinis**
+5. **įsidarbinti · samdyti · atleisti · spausdinti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Buhalterė nori tapti teisininke.** ({диалог 1||dialogue 1})
+2. **Moteris dirbo mokykloje.** ({диалог 2||dialogue 2})
+3. **Viršininkė išvyko savaitei.** ({диалог 4||dialogue 4})
+4. **Programuotojas vadovauja trims žmonėms.** ({диалог 6||dialogue 6})
+5. **Ieva uždirba daugiau negu tėvas.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Кем? Работа в творительном||As what? The job in the instrumental}
+
+{**Dirbu vairuotoju. Ji dirba mokytoja. Tapo direktoriumi. Noriu būti gydytoja.** Как по-русски: «работаю водителем».||**Dirbu vairuotoju. Ji dirba mokytoja. Tapo direktoriumi. Noriu būti gydytoja.** Lithuanian says "I work by-means-of driver": no word for "as".}
+
+### {Числа 2–9 в падежах||The numbers 2 to 9 in the cases}
+
+| | **du, dvi** | **trys** | **penki, penkios** |
+|---|---|---|---|
+| {родительный||genitive} | **dviejų** | **trijų** | **penkių** |
+| {дательный||dative} | **dviem** | **trims** | **penkiems, penkioms** |
+| {винительный||accusative} | **du, dvi** | **tris** | **penkis, penkias** |
+| {творительный||instrumental} | **dviem** | **trimis** | **penkiais, penkiomis** |
+| {местный||locative} | **dviejuose, dviejose** | **trijuose, trijose** | **penkiuose, penkiose** |
+
+{Числа 6–9 меняются как **penki**. После **dešimt**, **dvidešimt** и так далее идёт родительный: **su dešimt žmonių**.||The numbers 6 to 9 change like **penki**. After **dešimt**, **dvidešimt** and so on the noun stands in the genitive: **su dešimt žmonių**.}
+
+### {Как долго? На какой срок?||How long? For how long?}
+
+| {Вопрос||Question} | {Падеж||Case} | {Пример||Example} |
+|---|---|---|
+| {Как долго?||How long?} | {винительный||accusative} | **Dirbau dvi savaites.** |
+| {На какой срок?||For what planned time?} | {дательный||dative} | **Išvykau dviem savaitėms.** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Dirbu vairuotojas / vairuotoju.**
+2. **Kalbėjau su dviem / dviejų kolegomis.**
+3. **Išvykstu trims dienoms / tris dienas.** ({на три дня||for three days})
+4. **Vakar laukiau dviem valandoms / dvi valandas.** ({ждал два часа||waited two hours})
+5. **Niekas žino / nežino atsakymo.**
+6. **Ji tapo direktorė / direktore.**
+
+EX 7 3 {Кем он или она работает?||What is their job?} **Dirba…**: **gydytojas, buhalterė, statybininkas, mokytoja, direktorius**
+
+EX 8 3 {Поставьте число и слово в нужную форму||Put the number and the noun into the right form}
+
+1. **su** (du draugai)
+2. **be** (trys kolegos)
+3. **padedu** (keturi žmonės)
+4. **dirbu** (dvi įmonės, {где?||where?})
+5. **turiu** (penkios tetos)
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Pernai jis … viršininku.** (tapti)
+2. **Kiek jūs … per mėnesį?** (uždirbti)
+3. **Atsiprašau, aš … jūsų klausimo.** (nesuprasti)
+4. **Vakar posėdis … tris valandas.** (užtrukti)
+5. **Rytoj kolegė mane …** (pavaduoti)
+6. **Jeigu turėčiau pinigų, … daugiau žmonių.** (samdyti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Dirbu …** (vadybininkas)
+2. **Neturiu …** (patirtis)
+3. **Išvažiavo …** ({на||for} dvi savaitės)
+4. **Dirbau ten …** (keturi mėnesiai, {как долго||how long})
+5. **Ji vadovauja …** (skyrius)
+6. **Du … per savaitę plaukiu.** (kartas)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **dirba / jis / įmonėje / vadybininku**
+2. **dienas / per / penkias / savaitę / dirbu**
+3. **išvyko / savaitėms / direktorius / dviem**
+4. **nieko / apie / nežinau / tai**
+5. **norėtum / tapti / kuo**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я работаю бухгалтером.||I work as an accountant.}
+2. {Я уезжаю на две недели.||I am going away for two weeks.}
+3. {Никто не понимает.||Nobody understands.}
+4. {У меня нет опыта.||I have no experience.}
+5. {Она работает четыре дня в неделю.||She works four days a week.}
+6. {Я думаю, что это хорошая работа.||I think that it is a good job.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Dirbu kaip mokytojas mokykloje.
+2. Kalbėjau su trys kolegomis.
+3. Niekas atėjo į posėdį.
+4. Dirbau ten du savaites.
+5. Aš tapau viršininkas.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Собеседование||A job interview}. {Работодатель спрашивает об опыте, прежней работе, качествах и желаемой зарплате. Кандидат отвечает и спрашивает о часах, перерыве и отпуске. Поменяйтесь ролями.||The employer asks about experience, earlier jobs, personal qualities and expected pay. The candidate answers and asks about hours, breaks and holidays. Change roles.}
+
+EX 16 5 {Моя работа||My job}. {Напишите восемь-десять предложений: кем вы работаете или хотите работать, где, сколько дней и часов, какие обязанности, с кем работаете, что нравится и что нет.||Write eight to ten sentences: what you do or want to do, where, how many days and hours, your duties, who you work with, what you like and what you do not.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Профессия стоит в творительном||The job is in the instrumental}
+- {Число стоит в верном падеже два раза||Numbers are in the right case twice}
+- {Названы дни или часы работы||Working days or hours are given}
+- {Есть **niekas** или **nieko** с отрицанием при глаголе||**niekas** or **nieko** is used with a negative verb}
+- {Названы две обязанности||Two duties are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 27.** Задания 15–20 повторяют уроки 1–25.||20 items, one point each. **16 points open unit 27.** Items 15 to 20 repeat units 1 to 25.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Кем она работает?||What is her job?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {На сколько он уехал?||How long is he away for?} | 1 | {Слова||Words} |
+| 3 | {Что значит **atlyginimas**?||What does **atlyginimas** mean?} | 1 | {Слова||Words} |
+| 4 | {У него нет работы||He has no job}: **bedarbis / darbdavys / ūkininkas** | 1 | {Слова||Words} |
+| 5 | **Brolis dirba virėju / virėjas.** | 2 | {Творительный||Instrumental} |
+| 6 | **Dirbau dvi savaites / dviem savaitėms.** ({две недели||two weeks long}) | 2 | {Время||Duration} |
+| 7 | **Nieko nežinau / žinau.** | 2 | **niekas** |
+| 8 | **be** + du darbuotojai → … | 3 | {Числа||Numbers} |
+| 9 | **su** + trys sekretorės → … | 3 | {Числа||Numbers} |
+| 10 | **Išvykstu** {на||for} + penkios dienos → … | 3 | {Время||Duration} |
+| 11 | **be** + patirtis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar ji … banke.** (įsidarbinti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **dvi / dirbame / per / dienas / savaitę** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Я не понимаю»||In Lithuanian: *I do not understand*} | 4 | {Фразы||Phrases} |
+| 15 | **Esu alergiškas** + braškės → … | 3 | {Урок 25||Unit 25} |
+| 16 | **Kosėju.** {«больше не»||no longer} → … | 3 | {Урок 25||Unit 25} |
+| 17 | **Perku** + šios ilgos kelnės → … | 3 | {Урок 24||Unit 24} |
+| 18 | **Aš … kavos.** (gerti, {«бы»||conditional}) | 3 | {Урок 23||Unit 23} |
+| 19 | **šalia** + modernus daugiabutis → … | 3 | {Урок 22||Unit 22} |
+| 20 | **Kava** {без||without} **…** (cukrus) | 3 | {Урок 10||Unit 10} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Работаю кем**: **dirbu mokytoju**, творительный, как по-русски. Слово **kaip** здесь не нужно.
+- **Как долго** винительный: **dvi savaites**. **На какой срок** дательный без предлога: **dviem savaitėms**.
+- **Du** для мужского рода, **dvi** для женского; **tris** одно для обоих.
+- **Niekas** значит и «никто», и «ничто»; при глаголе всегда **ne-**: **niekas nežino**.
+- **Tai** «это» не меняется по родам: **Tai mano brolis. Tai mano sesuo.**
+- **Skyrius** это и «отдел», и «глава» в книге.
+@en
+- **I work as a teacher** is **dirbu mokytoju**: the instrumental alone, without **kaip**.
+- **How long** (already spent) takes the accusative: **dvi savaites**. **For how long** (planned) takes the dative: **dviem savaitėms**.
+- **Numbers 2 to 9 change with the noun:** **su dviem kolegomis**, "with two colleagues".
+- **Niekas** needs a second negative: **Niekas nežino**, literally "nobody doesn't know".
+- **Tai** means "this is, that is" for any gender: **Tai mano brolis. Tai mano sesuo.**
+- **Kartas** is "time" when you count: **du kartus**, "twice". **Laikas** is time on the clock.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, ieškau darbo. Esu virėja, dirbau penkiuose restoranuose. Galėčiau dirbti keturias dienas per savaitę, po dešimt valandų. Norėčiau uždirbti tūkstantį penkis šimtus eurų.** |
+| 11 | 1 **Dirbu buhaltere didelėje įmonėje.** · 2 **Direktorius išvyko dviem savaitėms.** · 3 **Niekas nesupranta šios ataskaitos.** · 4 **Uždirbu daugiau negu brolis.** · 5 **Pertrauka tik pusė valandos.** |
+| {Тест||Test} 1 | **Mano sesuo dirba teisininke savivaldybėje.** |
+| {Тест||Test} 2 | **Viršininkas išvažiavo trims dienoms į Kauną.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **draugams, katėms, gydytojoms, svečiams, vaikams** |
+| 2 | **dažniau, greičiau, anksčiau, blogiau, daugiau** |
+| 3 | {повар · пять ресторанов · четыре дня в неделю · по 10 часов · 1500 евро||cook · five restaurants · four days a week · 10 hours a day · 1500 euros} |
+| 4 | 1 **pertrauka** · 2 **bedarbis** · 3 **posėdis** · 4 **nuolatinis** · 5 **spausdinti** |
+| 5 | {1 верно · 2 неверно · 3 неверно · 4 неверно · 5 верно||1 true · 2 false · 3 false · 4 false · 5 true} |
+| 6 | 1 **vairuotoju** · 2 **dviem** · 3 **trims dienoms** · 4 **dvi valandas** · 5 **nežino** · 6 **direktore** |
+| 7 | **gydytoju, buhaltere, statybininku, mokytoja, direktoriumi** |
+| 8 | 1 **su dviem draugais** · 2 **be trijų kolegų** · 3 **padedu keturiems žmonėms** · 4 **dirbu dviejose įmonėse** · 5 **turiu penkias tetas** |
+| 9 | 1 **tapo** · 2 **uždirbate** · 3 **nesuprantu** · 4 **užtruko** · 5 **pavaduos** · 6 **samdyčiau** |
+| 10 | 1 **vadybininku** · 2 **patirties** · 3 **dviem savaitėms** · 4 **keturis mėnesius** · 5 **skyriui** · 6 **kartus** |
+| 12 | 1 **Jis dirba vadybininku įmonėje.** · 2 **Dirbu penkias dienas per savaitę.** · 3 **Direktorius išvyko dviem savaitėms.** · 4 **Nieko nežinau apie tai.** · 5 **Kuo norėtum tapti?** |
+| 13 | 1 **Dirbu buhalteriu (buhaltere).** · 2 **Išvažiuoju dviem savaitėms.** · 3 **Niekas nesupranta.** · 4 **Neturiu patirties.** · 5 **Ji dirba keturias dienas per savaitę.** · 6 **Manau, kad tai geras darbas.** |
+| 14 | 1 **Dirbu mokytoju mokykloje.** · 2 **Kalbėjau su trimis kolegomis.** · 3 **Niekas neatėjo į posėdį.** · 4 **Dirbau ten dvi savaites.** · 5 **Aš tapau viršininku (viršininke).** |
+| {Тест||Test} | 1) {юрист||a lawyer} · 2) {на три дня||for three days} · 3) {зарплата||salary, pay} · 4) **bedarbis** · 5) **virėju** · 6) **dvi savaites** · 7) **nežinau** · 8) **dviejų darbuotojų** · 9) **su trimis sekretorėmis** · 10) **penkioms dienoms** · 11) **patirties** · 12) **įsidarbino** · 13) **Dirbame dvi dienas per savaitę.** · 14) **Aš nesuprantu.** · 15) **braškėms** · 16) **Nebekosėju.** · 17) **šias ilgas kelnes** · 18) **gerčiau** · 19) **modernaus daugiabučio** · 20) **cukraus** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

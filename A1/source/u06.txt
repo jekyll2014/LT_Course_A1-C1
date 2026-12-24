@@ -1,0 +1,377 @@
+# {A1, урок 6: Мой день и моя неделя||A1 unit 6: My day and week}
+
+{После этого урока вы сможете рассказать о своём дне и неделе, сказать, когда и куда вы идёте, и договориться о дне и часе. В уроке 45 новых слов. Новых окончаний нет: винительный падеж из урока 5 получает две новые работы.||After this unit you can talk about your day and your week, say when and where you are going, and agree on a day and an hour. The unit has 45 new words. There are no new endings: the accusative from unit 5 gets two new jobs.}
+
+## {45 новых слов||45 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Дни недели||Days of the week} (7)
+pirmãdienis|понедельник|Monday|
+antrãdienis|вторник|Tuesday|
+trečiãdienis|среда|Wednesday|
+ketvirtãdienis|четверг|Thursday|
+penktãdienis|пятница|Friday|
+šeštãdienis|суббота|Saturday|
+sekmãdienis|воскресенье|Sunday|
+G {Время||Time} (4)
+naktìs (E3)|ночь|night|nakties naktį
+saváitė|неделя|week|
+saváitgalis|выходные|weekend|
+valandà|час|hour, o'clock|
+G {Который час: готовые фразы||At what time: ready phrases} (6)
+pìrmą vãlandą|в час|at one o'clock|
+šẽštą vãlandą|в шесть часов|at six o'clock|
+septiñtą vãlandą|в семь часов|at seven o'clock|
+aštuñtą vãlandą|в восемь часов|at eight o'clock|
+deviñtą vãlandą|в девять часов|at nine o'clock|
+dešim̃tą vãlandą|в десять часов|at ten o'clock|
+G {Когда?||When?} (9)
+kadà?|когда?|when?|
+šiañdien|сегодня|today|
+rytój|завтра|tomorrow|
+visadà|всегда|always|
+kar̃tais|иногда|sometimes|
+kasdiẽn|каждый день|every day|
+ankstì|рано|early|
+vėlaĩ|поздно|late|
+paskuĩ|потом|then, afterwards|
+G {Глаголы||Verbs} (12)
+eĩti, eĩna (E8)|идти|to go, to walk|
+važiúoti, važiúoja|ехать|to go (by car, bus), to drive|
+grį̃žti, grį̃žta|возвращаться|to come back|
+miegóti, miẽga|спать|to sleep|
+pusryčiáuti, pusryčiáuja|завтракать|to have breakfast|
+vakarieniáuti, vakarieniáuja|ужинать|to have dinner|
+sportúoti, sportúoja|заниматься спортом|to do sport|
+gérti, gẽria|пить|to drink|
+pradė́ti, pràdeda|начинать|to start|
+baĩgti, baĩgia|заканчивать|to finish|
+keliúosi, kelíesi, kẽliasi|встаю, встаёшь, встаёт|I get up, you get up, he or she gets up|
+mókausi, mókaisi, mókosi|учусь, учишься, учится|I study, you study, he or she studies|
+G {Куда?||Where to?} (3)
+į̃|в, на (куда?)|to, into|
+pàs|к (человеку)|to somebody's place|
+namõ|домой|home (going home)|
+G {Дела||Things to do} (4)
+dárbas|работа|work|
+paskaità|лекция|lecture|
+kìnas|кино, кинотеатр|cinema|
+fìlmas|фильм|film|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Формы||Forms} |
+|---|---|---|
+| E3 | {на -is, но женский род и родительный на -ies||ends in -is but is feminine, with the genitive in -ies} | **naktis, nakties, naktį** |
+| E8 | {в настоящем времени обычный глагол, прошедшее время будет другим||regular in the present; the past will look different} | **eiti: einu, eini, eina, einame, einate** |
+
+{Слова **keliuosi** и **mokausi** имеют частицу -si, как русское «-сь». Пока учим три готовые формы. Вся таблица будет позже.||The words **keliuosi** and **mokausi** carry the particle -si. For now learn three ready forms. The full table comes later.}
+
+## {Шаг 1. Разминка: урок 5 и раньше||Step 1. Warm-up: unit 5 and earlier}
+
+__{Читаем вслух: слова урока 5||Read aloud: words of unit 5}__
+
+- **Kieno čia nuotrauka?**
+- **Mano. Čia mūsų šeima. Senelis sėdi, berniukas ir mergaitė stovi. Berniukas yra mano brolis Rytis. Dabar jis jau vedęs, o jo sesuo Marta ištekėjusi.**
+- **Ar čia tavo dviratis? O jūsų šuo guli šalia ir žiūri… Ar jis myli paukštį?**
+- **Taip, labai!**
+- **Kiek tau metų čia?**
+- **Man tik dešimt metų.**
+
+EX 1 3 {После turiu и после neturiu||After turiu and after neturiu}: **brolis, katė, sūnus, automobilis, sesuo**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Неделя||The week}__
+
+- **pirmadienis, antradienis, trečiadienis, ketvirtadienis, penktadienis, šeštadienis, sekmadienis**
+- **sekmadienis, šeštadienis, penktadienis, ketvirtadienis, trečiadienis, antradienis, pirmadienis**
+
+{Подсказка: в названиях спрятаны числа. **Pirmadienis** это день номер один, **penktadienis** пятый.||A hint: numbers hide in the names. **Pirmadienis** is day one, **penktadienis** is day five.}
+
+__{Диалог 1. Когда ты встаёшь?||Dialogue 1. When do you get up?}__
+
+- **Kada tu keliesi?**
+- **Keliuosi anksti, šeštą valandą. Paskui pusryčiauju ir geriu kavą.**
+- **O kada pradedi darbą?**
+- **Darbą pradedu aštuntą valandą, o baigiu vėlai.**
+- **Ar vakare sportuoji?**
+- **Kartais. Mano žmona sportuoja kasdien.**
+
+__{Диалог 2. Куда ты идёшь?||Dialogue 2. Where are you going?}__
+
+- **Labas, Lukai! Kur eini?**
+- **Einu į paskaitą. O tu?**
+- **Aš jau einu namo. Šiandien darbą baigiu anksti.**
+- **O rytoj? Ar eini į darbą?**
+- **Ne, rytoj sekmadienis! Sekmadienį važiuoju pas mamą į kaimą.**
+
+__{Диалог 3. Идём в кино||Dialogue 3. Going to the cinema}__
+
+- **Egle, ar šeštadienį tu namie?**
+- **Rytą mokausi, o vakare ne. O kas?**
+- **Tomas ir Ona eina į kiną. Aš taip pat einu. Ar eini kartu?**
+- **Taip! Kada filmas?**
+- **Septintą valandą.**
+- **O paskui kartu vakarieniaujame?**
+- **Gerai! Iki, Egle!**
+
+__{Диалог 4. Ночная работа||Dialogue 4. Working at night}__
+
+- **Kada dirba Marta?**
+- **Naktį. Ji yra gydytoja, dirba ligoninėje. Darbą pradeda dešimtą valandą.**
+- **O kada ji miega?**
+- **Dieną. Grįžta namo anksti, pusryčiauja, geria pieną ir paskui miega.**
+- **Ar visada?**
+- **Ne, savaitgalį Marta nedirba. Savaitgalį ji važiuoja pas brolį.**
+
+__{Текст. Неделя Рютиса||Text. Rytis's week}__
+
+**Aš esu Rytis. Mano savaitė: pirmadienį, trečiadienį ir penktadienį einu į darbą. Darbą pradedu devintą valandą, o baigiu šeštą valandą. Antradienį ir ketvirtadienį mokausi universitete. Paskaita yra dešimtą valandą. Pirmą valandą pietauju, paskui einu į biblioteką. Vakare sportuoju parke, o devintą valandą vakarieniauju. Šeštadienį visada keliuosi vėlai. Sekmadienį važiuoju pas tėvą ir mamą. Savaitgalį nedirbu!**
+
+__{Читаем вслух: расписание||Read aloud: a timetable}__
+
+{Прочитайте строку, потом спросите партнёра: **Kada jis keliasi? Kada pusryčiauja?**||Read the line, then ask your partner: **Kada jis keliasi? Kada pusryčiauja?**}
+
+| {Кто||Who} | {Утром||In the morning} | {Днём||During the day} | {Вечером||In the evening} |
+|---|---|---|---|
+| **Jonas** | **keliasi šeštą valandą, pusryčiauja septintą valandą** | **pradeda darbą aštuntą valandą, pietauja pirmą valandą** | **grįžta namo šeštą valandą, vakarieniauja aštuntą valandą** |
+| **Emma** | **keliasi aštuntą valandą, geria arbatą** | **mokosi, paskaita dešimtą valandą** | **sportuoja septintą valandą, grįžta vėlai, dešimtą valandą** |
+| **Paulius** | **miega, keliasi vėlai, devintą valandą** | **važiuoja į darbą pirmą valandą** | **baigia darbą devintą valandą, grįžta namo dešimtą valandą** |
+
+__{Текст. Сегодня и завтра||Text. Today and tomorrow}__
+
+**Šiandien ketvirtadienis. Jonas šiandien dirba, o vakare eina į kiną. Kinas yra centre, filmas yra šeštą valandą. Rytoj penktadienis. Rytoj Jonas pusryčiauja vėlai, paskaita yra tik pirmą valandą. Kartais jis vakarieniauja namie, kartais vakarieniauja kavinėje. O kokia Emmos savaitė? Emma taip pat mokosi. Šeštadienį ji eina į kiną, bet filmas yra vėlai, dešimtą valandą.**
+
+__{Вопросы партнёру||Questions for your partner}__
+
+- **Kokia tavo savaitė? Ar savaitgalį dirbi? Kur eini šiandien? O rytoj?**
+- **Kada pusryčiauji? Kada vakarieniauji? Ar dažnai eini į kiną?**
+- **O kokia mamos savaitė? Kokia tėvo savaitė? Kada jūs vakarieniaujate kartu?**
+
+EX 2 1 {Послушайте и запишите день и час||Listen and write the day and the hour}: {пять строк||five lines}.
+
+EX 3 1 {Соедините||Match}
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| 1) **Kur važiuoji?** | a) **Taip, visada.** |
+| 2) **Kada keliesi?** | b) **Pas tetą.** |
+| 3) **Ar kasdien geri kavą?** | c) **Ne, jau einu namo.** |
+| 4) **Ar dar dirbi?** | d) **Filmas.** |
+| 5) **Kas yra vakare?** | e) **Septintą valandą.** |
+
+EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? Dialogues 1 to 4}
+
+1. **Žmona sportuoja kasdien.** ({диалог 1||dialogue 1})
+2. **Lukas eina namo.** ({диалог 2||dialogue 2})
+3. **Eglė mokosi šeštadienį rytą.** ({диалог 3||dialogue 3})
+4. **Filmas yra aštuntą valandą.** ({диалог 3||dialogue 3})
+5. **Marta miega dieną.** ({диалог 4||dialogue 4})
+
+{**Итог шага:** 90% (18 из 20). За упражнение 2 по два балла за строку.||**Step result:** 90% (18 of 20). Exercise 2 gives two points per line.}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Когда? Винительный падеж||When? The accusative}
+
+{Дни, ночь, неделя и час стоят в винительном падеже, без предлога.||Days, the night, the week and the hour stand in the accusative, with no small word before them.}
+
+| {Что?||What?} | {Когда?||When?} |
+|---|---|
+| **pirmadienis, sekmadienis** | **pirmadienį, sekmadienį** |
+| **savaitgalis** | **savaitgalį** |
+| **naktis** | **naktį** |
+| **diena, rytas** | **dieną, rytą** |
+| **aštunta valanda** | **aštuntą valandą** |
+
+{«Вечером» обычно говорят в местном падеже: **vakare**. «Утром» можно двумя способами: **rytą** или **ryte**.||For "in the evening" people usually say **vakare**, in the locative. "In the morning" can be **rytą** or **ryte**.}
+
+### {Куда? į и pas||Where to? į and pas}
+
+| {Вопрос||Question} | {Место||Place} | {Человек||Person} |
+|---|---|---|
+| **Kur eini?** | **į banką, į mokyklą, į darbą** | **pas brolį, pas Oną, pas gydytoją** |
+
+{**Į** и **pas** берут винительный падеж. С местом всегда **į**, с человеком всегда **pas**. Домой одним словом: **namo**.||**Į** and **pas** take the accusative. Use **į** with a place and **pas** with a person. Going home is one word: **namo**.}
+
+### {Где, куда, откуда||Where, where to, where from}
+
+| {Где?||Where?} | {Куда?||Where to?} | {Откуда?||Where from?} |
+|---|---|---|
+| **banke** | **į banką** | **iš banko** |
+| **mokykloje** | **į mokyklą** | **iš mokyklos** |
+| **parduotuvėje** | **į parduotuvę** | **iš parduotuvės** |
+| **namie** | **namo** | |
+
+### {Четыре глагола||Four verbs}
+
+| | **važiuoti** | **gerti** | **baigti** | **eiti** |
+|---|---|---|---|---|
+| **aš** | **važiuoju** | **geriu** | **baigiu** | **einu** |
+| **tu** | **važiuoji** | **geri** | **baigi** | **eini** |
+| **jis, ji, jie, jos** | **važiuoja** | **geria** | **baigia** | **eina** |
+| **mes** | **važiuojame** | **geriame** | **baigiame** | **einame** |
+| **jūs** | **važiuojate** | **geriate** | **baigiate** | **einate** |
+
+{Это обычные глаголы на -a. Буква **i** в **geriu, geriame** показывает мягкий согласный, как в **laukiu**.||These are ordinary -a verbs. The **i** in **geriu, geriame** shows a soft consonant, as in **laukiu**.}
+
+EX 5 2 {**Į** или **pas**?||**Į** or **pas**?} … **teatrą,** … **tėvą,** … **Vilnių,** … **kirpėją,** … **turgų**
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Antradienis / Antradienį dirbu.**
+2. **Einu į parką / parke.**
+3. **Dirbu biurą / biure.**
+4. **Grįžtu iš darbo / darbą.**
+5. **Grįžtu namie / namo.**
+
+EX 7 3 {Когда?||When?}: **trečiadienis, penktadienis, šeštadienis, savaitgalis, naktis**
+
+EX 8 3 {Куда? į + …||Where to? į + …}: **bankas, kavinė, bažnyčia, muziejus, viešbutis**
+
+{**Итог шага:** 80% (16 из 20).||**Step result:** 80% (16 of 20).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Fill in the verb}
+
+1. **Aš … namo.** (eiti)
+2. **Mes … arbatą.** (gerti)
+3. **Jūs … darbą anksti?** (baigti)
+4. **Jie … į Klaipėdą.** (važiuoti)
+5. **Tu … labai anksti.** (keltis)
+6. **Aš … bibliotekoje.** (mokytis)
+7. **Vaikas dar …** (miegoti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Einu pas …** (sesuo)
+2. **Važiuojame į …** (kaimas)
+3. **Rytoj einu į …** (paskaita)
+4. **Ji dirba …** (naktis)
+5. **Kartais pietauju …** (kavinė)
+6. **Paskui važiuoju pas …** (dėdė)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **eini / kur / šiandien**
+2. **pas / važiuoja / savaitgalį / senelę / jie**
+3. **keliuosi / valandą / septintą / kasdien**
+4. **darbą / ji / pirmadienį / pradeda**
+5. **namo / vėlai / grįžta / kartais / vyras**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Завтра я иду в кино.||Tomorrow I am going to the cinema.}
+2. {Когда ты завтракаешь?||When do you have breakfast?}
+3. {В среду мы едем к бабушке.||On Wednesday we are going to our grandmother's (by car).} ({без «наша»||leave out "our"})
+4. {Она всегда встаёт рано.||She always gets up early.}
+5. {Он начинает работу в девять.||He starts work at nine.}
+6. {Потом я ужинаю.||Then I have dinner.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Einu į mama.
+2. Penktadienis važiuoju į Kauną.
+3. Dirbu į banką.
+4. Einu į namo.
+5. Mes gerime kavą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Найдите время||Find a time}. {У каждого свой план на неделю: четыре дела с днём и часом. Не показывая план, найдите день и час, чтобы пойти вместе в кино: **Ar tu dirbi antradienį? Kada baigi?**||Each partner has a plan for the week with four things to do, each with a day and an hour. Without showing it, find a day and an hour to go to the cinema together: **Ar tu dirbi antradienį? Kada baigi?**}
+
+EX 16 5 {Напишите о своём обычном дне||Write about your ordinary day}. {Восемь предложений, от утра до ночи.||Eight sentences, from morning to night.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы три дня или часа в винительном падеже||Three days or hours are given in the accusative}
+- {**Į** с местом, **pas** с человеком||**Į** with a place, **pas** with a person}
+- {Есть **keliuosi** или **mokausi**||**Keliuosi** or **mokausi** is used}
+- {Есть **paskui** и одно из слов **visada**, **kartais**, **kasdien**||**Paskui** and one of **visada**, **kartais**, **kasdien** are used}
+- {Глаголы стоят в нужном лице||Verbs are in the right person}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 7.** Задания 15–20 повторяют уроки 1–5.||20 items, one point each. **16 points open unit 7.** Items 15 to 20 repeat units 1 to 5.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте. В какой день он едет?||Listen. On which day does he go?} | 1 | {Дни||Days} |
+| 2 | {Послушайте. Во сколько она встаёт?||Listen. At what time does she get up?} | 1 | {Часы||Hours} |
+| 3 | {Что значит **kartais**?||What does **kartais** mean?} | 1 | {Слова||Words} |
+| 4 | {Какой день после **trečiadienis**?||Which day comes after **trečiadienis**?} | 1 | {Дни||Days} |
+| 5 | **Einu į / pas brolį.** | 2 | į, pas |
+| 6 | **Važiuoju į Kauną / Kaune.** | 2 | {Куда||Where to} |
+| 7 | **Dirbu naktis / naktį.** | 2 | {Слова-исключения||Special words} |
+| 8 | {Когда?||When?} **penktadienis** → … | 3 | {Когда||When} |
+| 9 | **į** + mokykla → … | 3 | {Куда||Where to} |
+| 10 | **pas** + sūnus → … | 3 | {Куда||Where to} |
+| 11 | **Mes … namo.** (eiti) | 3 | {Глаголы||Verbs} |
+| 12 | **Aš … arbatą.** (gerti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **keliesi / kada / tu** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «В субботу я не работаю».||In Lithuanian: *I do not work on Saturday.*} | 4 | {Фразы||Phrases} |
+| 15 | **neturiu** + duktė → … | 3 | {Урок 5||Unit 5} |
+| 16 | **Jie … šunį.** (turėti) | 3 | {Урок 5||Unit 5} |
+| 17 | {По-литовски: «Сколько ему лет?»||In Lithuanian: *How old is he?*} | 4 | {Урок 5||Unit 5} |
+| 18 | **šalia** + tiltas → … | 3 | {Урок 4||Unit 4} |
+| 19 | {Где?||Where?} **universitetas** → … | 3 | {Урок 3||Unit 3} |
+| 20 | {Что значит **bet**?||What does **bet** mean?} | 1 | {Урок 2||Unit 2} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **«В понедельник»** без предлога: **pirmadienį**. Слово **į** здесь лишнее.
+- **«В» бывает двух видов:** где? **banke**, куда? **į banką**.
+- **К врачу, к маме:** только **pas**. **Pas gydytoją** значит и «к врачу», и «у врача».
+- **Дома и домой:** **namie** и **namo**.
+- **Идти и ехать** различаются, как в русском: **eiti** и **važiuoti**.
+- **Mokausi и studijuoju:** **mokausi** говорит любой, кто учится; **studijuoju** только студент.
+@en
+- **No word for "on" or "at" with time:** **pirmadienį** is "on Monday", **aštuntą valandą** is "at eight".
+- **"In" and "into" look different:** **banke** is "in the bank", **į banką** is "to the bank".
+- **People take pas:** **pas gydytoją** is "to the doctor's" and also "at the doctor's".
+- **Home has two words:** **namie** is "at home", **namo** is "(going) home".
+- **Go on foot or by transport:** **eiti** is to walk, **važiuoti** is to go by car, bus or train.
+- **The present covers plans:** **Rytoj einu į kiną** means "I am going to the cinema tomorrow".
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 2 | 1 **Paskaita yra pirmadienį, devintą valandą.** · 2 **Filmas šeštadienį, šeštą valandą.** · 3 **Ketvirtadienį pietaujame pirmą valandą.** · 4 **Antradienį sportuoju aštuntą valandą.** · 5 **Sekmadienį keliuosi dešimtą valandą.** |
+| 11 | 1 **Šiandien einu pas gydytoją.** · 2 **Kada grįžti namo?** · 3 **Mes važiuojame į Vilnių.** · 4 **Naktį vaikas miega.** · 5 **Savaitgalį visada sportuoju.** |
+| {Тест||Test} 1 | **Trečiadienį Tomas važiuoja pas sūnų.** |
+| {Тест||Test} 2 | **Oksana kasdien keliasi septintą valandą.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **turiu brolį, katę, sūnų, automobilį, seserį; neturiu brolio, katės, sūnaus, automobilio, sesers** |
+| 2 | {1 понедельник, 9 · 2 суббота, 6 · 3 четверг, 1 · 4 вторник, 8 · 5 воскресенье, 10||1 Monday, 9 · 2 Saturday, 6 · 3 Thursday, 1 · 4 Tuesday, 8 · 5 Sunday, 10} |
+| 3 | 1b · 2e · 3a · 4c · 5d |
+| 4 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 true · 2 false · 3 true · 4 false · 5 true} |
+| 5 | **į teatrą, pas tėvą, į Vilnių, pas kirpėją, į turgų** |
+| 6 | 1 **Antradienį** · 2 **į parką** · 3 **biure** · 4 **iš darbo** · 5 **namo** |
+| 7 | **trečiadienį, penktadienį, šeštadienį, savaitgalį, naktį** |
+| 8 | **į banką, į kavinę, į bažnyčią, į muziejų, į viešbutį** |
+| 9 | 1 **einu** · 2 **geriame** · 3 **baigiate** · 4 **važiuoja** · 5 **keliesi** · 6 **mokausi** · 7 **miega** |
+| 10 | 1 **seserį** · 2 **kaimą** · 3 **paskaitą** · 4 **naktį** · 5 **kavinėje** · 6 **dėdę** |
+| 12 | 1 **Kur eini šiandien?** · 2 **Savaitgalį jie važiuoja pas senelę.** · 3 **Kasdien keliuosi septintą valandą.** · 4 **Pirmadienį ji pradeda darbą.** · 5 **Kartais vyras grįžta namo vėlai.** |
+| 13 | 1 **Rytoj einu į kiną.** · 2 **Kada tu pusryčiauji?** · 3 **Trečiadienį važiuojame pas senelę.** · 4 **Ji visada keliasi anksti.** · 5 **Jis pradeda darbą devintą valandą.** · 6 **Paskui vakarieniauju.** |
+| 14 | 1 **Einu pas mamą.** · 2 **Penktadienį važiuoju į Kauną.** · 3 **Dirbu banke.** · 4 **Einu namo.** · 5 **Mes geriame kavą.** |
+| {Тест||Test} | 1) {в среду||Wednesday} · 2) 7 · 3) {иногда||sometimes} · 4) **ketvirtadienis** · 5) **pas** · 6) **Kauną** · 7) **naktį** · 8) **penktadienį** · 9) **į mokyklą** · 10) **pas sūnų** · 11) **einame** · 12) **geriu** · 13) **Kada tu keliesi?** · 14) **Šeštadienį nedirbu.** · 15) **dukters** · 16) **turi** · 17) **Kiek jam metų?** · 18) **šalia tilto** · 19) **universitete** · 20) {но||but} |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

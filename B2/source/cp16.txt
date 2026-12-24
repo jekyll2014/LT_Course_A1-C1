@@ -1,0 +1,172 @@
+# {B2, контрольная 16: уроки 61–64||B2 checkpoint 16: units 61 to 64}
+
+{Контрольная проверяет уроки 61–64. Новых слов и правил здесь нет. Время: 50 минут, без словаря и таблиц.||This checkpoint covers units 61 to 64. It has no new words or rules. Time: 50 minutes, without a dictionary or tables.}
+
+## {Как считать баллы||How it is marked}
+
+{Всего 60 баллов в семи частях. Урок 65 открыт, если выполнены оба условия:||There are 60 points in seven parts. Unit 65 is open when both conditions are met:}
+
+1. {всего не меньше 45 баллов (75%)||at least 45 points in total (75%)}
+2. {в каждой части не меньше 60%||at least 60% in every part}
+
+| {Часть||Part} | {Тема||Topic} | {Баллы||Points} | {Минимум||Minimum} | {Если меньше, повторите||If below, repeat} |
+|---|---|---|---|---|
+| A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 61–64||dialogues of units 61 to 64} |
+| B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 61–64||word lists of units 61 to 64} |
+| C | {Порядок слов, частицы, связки||Word order, particles, linkers} | 10 | 6 | {шаг 3 уроков 61 и 64||step 3 of units 61 and 64} |
+| D | {Согласование, приложение, числа||Agreement, apposition, numbers} | 10 | 6 | {шаг 3 урока 62||step 3 of unit 62} |
+| E | {Уступка, глаголы, слова-исключения||Concession, verbs, special words} | 10 | 6 | {шаг 3 урока 63 и таблицы слов-исключений||step 3 of unit 63 and the tables of special words} |
+| F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 61–64||step 5 of units 61 to 64} |
+| G | {Разговор||Speaking} | 6 | 4 | {диалоги и шаг 5 уроков 61–64||dialogues and step 5 of units 61 to 64} |
+
+## {Часть A. Слушаем (8)||Part A. Listening (8)}
+
+{Каждый текст звучит два раза.||Each text is played twice.}
+
+__{Текст 1. Заполните карточку||Text 1. Fill in the card}__ (5)
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| {Что обсуждал совет?||What did the council discuss?} | 1. … |
+| {Кто председательствовал?||Who chaired?} | 2. … |
+| {Сколько голосов «за»?||How many votes in favour?} | 3. … |
+| {Каков главный довод против?||What was the main argument against?} | 4. … |
+| {Когда решение вступит в силу?||When will the decision come into force?} | 5. … |
+
+__{Текст 2. Верно или неверно?||Text 2. True or false?}__ (3)
+
+6. **Paulius gyveno Norvegijoje pusantrų metų.**
+7. **Jis grįžo dėl darbo.**
+8. **Sūnus greitai pritapo naujoje mokykloje.**
+
+## {Часть B. Читаем (10)||Part B. Reading (10)}
+
+**Pasienio miestelyje, kuriame per šimtmetį penkis kartus keitėsi vėliava, stovi neįprastas paminklas: tuščia kėdė. Jį sukūrė skulptorė Ieva, buvusio tremtinio dukterėčia. Taryba projektą svarstė trejus metus. Vieni norėjo didvyrio su šautuvu, kiti – signataro su knyga, treti įrodinėjo, kad pinigų nėra ir nebus. Nors polemika buvo aštri, sutarimas vis dėlto rastas netikėtai. Per minėjimą šimtametė Zofija, kurios šeimą išvežė kareiviai, atsisėdo ant paprastos virtuvės kėdės vidury aikštės. „Ši kėdė, – tarė ji, – liko prie stalo, kai mus išsivežė. Mama nespėjo atsisėsti.“ Minia nutilo. Po savaitės taryba balsavo: dvidešimt vienas už, nė vieno prieš. Šiandien prie kėdės dega žvakutės, bet niekas ant jos nesėda, nors draudimo nėra. Tiktai vaikai kartais klausia, kieno ji. „Kaip tik to, – sako Ieva, – aš ir norėjau.“**
+
+{Слова к тексту: **neįprastas** необычный; **buvęs (buvusio)** бывший; **dukterėčia** племянница; **tretieji (treti)** третьи; **šimtametis (šimtametė)** столетний; **atsisėsti, atsisėda, atsisėdo** сесть; **tarti, taria, tarė** сказать; **išsivežti, išsivežė** увезти; **degti, dega** гореть; **draudimas (draudimo)** запрет; **kieno** чей; **Ieva** Ева; **Zofija** Зофия; **rastas** найденный; **sėsti, sėda** садиться.||Words for the text: **neįprastas** unusual; **buvęs (buvusio)** former; **dukterėčia** niece; **tretieji (treti)** others still; **šimtametis (šimtametė)** hundred-year-old; **atsisėsti, atsisėda, atsisėdo** to sit down; **tarti, taria, tarė** to say; **išsivežti, išsivežė** to take away; **degti, dega** to burn; **draudimas (draudimo)** ban; **kieno** whose; **Ieva** Ieva; **Zofija** Zofija; **rastas** found; **sėsti, sėda** to sit down.}
+
+__{Верно, неверно или не сказано?||True, false or not said?}__ (5)
+
+1. **Paminklas vaizduoja sėdintį didvyrį.**
+2. **Taryba balsavo vieningai.**
+3. **Ant kėdės sėsti uždrausta.**
+4. **Zofijos mama žuvo tremtyje.**
+5. **Skulptorė nori, kad žmonės klaustų.**
+
+{Слова к тексту: **sėdintis (sėdintį)** сидящий; **sėsti** садиться; **Zofija (Zofijos)** Зофия.||Words for the text: **sėdintis (sėdintį)** sitting; **sėsti** to sit down; **Zofija (Zofijos)** Zofija.}
+
+__{Найдите лишнее слово||Find the odd one out}__ (5)
+
+6. **parlamentas · frakcija · koalicija · relikvija**
+7. **pabėgėlis · išeivis · atvykėlis · moderatorius**
+8. **blokada · invazija · įžanga · agresija**
+9. **pastraipa · tezė · juodraštis · sirena**
+10. **pritapti · prigyti · integruotis · bombarduoti**
+
+## {Часть C. Главное в конце и связный текст (10)||Part C. The main point last and a linked text (10)}
+
+{1–3: выберите ответ с верным порядком слов||1 to 3: choose the answer with the right word order}
+
+1. **Kas renka Seimą? a) Piliečiai renka Seimą. b) Seimą renka piliečiai.**
+2. **Kada įsigaliojo įstatymas? a) Įstatymas įsigaliojo sausį. b) Sausį įsigaliojo įstatymas.**
+3. **Kur gyveno karalienė? a) Pilyje gyveno karalienė. b) Karalienė gyveno pilyje.**
+
+{4–10: одно слово||4 to 10: one word}
+
+4. **Plojo … oponentai.** ({даже||even})
+5. **Tai … ne pabaiga.** ({отнюдь||by no means})
+6. **… čia pasirašyta sutartis.** ({именно||exactly})
+7. **Viena vertus, pigu, … vertus, toli.**
+8. **Pavėlavo, … to, neatsiprašė.** ({мало того||what is more})
+9. **Trumpai …, projektas žlugo.**
+10. **Neisiu, … kad lyja.** ({тем более||all the more so})
+
+{Слова к тексту: **pigu** дёшево.||Words for the text: **pigu** cheap.}
+
+## {Часть D. Кто, с кем, сколько (10)||Part D. Who, with whom, how many (10)}
+
+{Поставьте в нужную форму||Put into the right form}
+
+1. **Dauguma emigrantų …** (grįžti, {прошлое||past})
+2. **Kalbėjau su proseneliu, …** (muitininkas)
+3. **Rašau prosenelei, kaimo …** (mokytoja)
+4. **Laukėme … valandos.** (1,5)
+5. **Tai truko … mėnesio.** (1,5)
+6. **Atvyko 21 …** (pabėgėlis)
+7. **su … tautiečiais** (32)
+8. **Ponia Ona, ar jūs … iš Trakų?** (kilti)
+9. **mano … kalba** ({родной||native})
+10. **Skaičiau laikraštyje „…“.** („Draugas“)
+
+
+## {Часть E. Вопреки и всё-таки (10)||Part E. Despite and all the same (10)}
+
+{1–5: одно слово||1 to 5: one word}
+
+1. **… lietaus, minia stovėjo.** ({несмотря на||despite})
+2. **… bijojo, vis dėlto liko.** ({хотя||although})
+3. **Kad ir kas …, nepasiduosime.** (būti)
+4. **Brangu, … saugu.** ({зато||but at least})
+5. **… jis kalba.** ({пусть||let})
+
+{6–10: слова-исключения||6 to 10: special words}
+
+6. **klaidos** + praeitis → …
+7. **Paskelbtos …** (paliaubos)
+8. **Rado seną …** (sprogmuo)
+9. **juodraštis** + esė → …
+10. **sprendimas** + žiuri → …
+
+{Слова к тексту: **brangu** дорого; **saugu** безопасно.||Words for the text: **brangu** expensive; **saugu** safe.}
+
+## {Часть F. Пишем (6)||Part F. Writing (6)}
+
+{Напишите эссе, 130–150 слов: **Ar jaunimas turi domėtis praeitimi?** Вступление с тезисом, два довода с примерами из истории вашей семьи или страны, одно возражение и ответ, вывод.||Write an essay, 130 to 150 words: **Ar jaunimas turi domėtis praeitimi?** An introduction with a thesis, two arguments with examples from the history of your family or country, one objection with a reply, a conclusion.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {четыре части в правильном порядке||four parts in the right order}
+- {пять разных связок||five different linkers}
+- {одна уступка с **nors** или **nepaisant**||one concession with **nors** or **nepaisant**}
+- {одна выделительная частица перед своим словом||one focus particle right before its word}
+- {вводные обороты в запятых||opinion phrases set off by commas}
+- {литовские буквы на месте, не больше трёх ошибок||Lithuanian letters are in place, with at most three mistakes}
+
+## {Часть G. Говорим (6)||Part G. Speaking (6)}
+
+{Шесть минут, вдвоём. Город решает, на что потратить деньги: общежитие для беженцев, памятник или спортивный зал. Каждый защищает свой проект, потом вы находите компромисс и формулируете решение официальным тоном.||Six minutes, in pairs. The town must decide how to spend its money: a hostel for refugees, a monument or a sports hall. Each defends one project, then you find a compromise and word the decision in a formal tone.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {тезис и два довода||a thesis and two arguments}
+- {**viena vertus…, kita vertus…**||**viena vertus…, kita vertus…**}
+- {ответ на возражение||a reply to an objection}
+- {уступка в одном пункте||giving way on one point}
+- {официальная формулировка решения||a formally worded decision}
+- {вас понимают без перевода||you are understood without translation}
+
+## {Мой результат||My result}
+
+| {Часть||Part} | A | B | C | D | E | F | G | {Всего||Total} |
+|---|---|---|---|---|---|---|---|---|
+| {Баллы||Points} | … /8 | … /10 | … /10 | … /10 | … /10 | … /6 | … /6 | … /60 |
+| {Минимум||Minimum} | 5 | 6 | 6 | 6 | 6 | 4 | 4 | 45 |
+
+{Если одна часть ниже минимума, повторите указанный шаг и через два-три дня пройдите только эту часть. Если всего меньше 45, повторите шаги 4 и 6 самого слабого урока и напишите контрольную ещё раз.||If one part is below its minimum, repeat the step shown and take only that part again after two or three days. If the total is below 45, repeat steps 4 and 6 of your weakest unit and take the checkpoint again.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+- {Текст 1||Text 1}: **Vakar miesto taryba apsvarstė naują parko projektą. Posėdžiui pirmininkavo Rasa Kalnienė. Už balsavo dvidešimt trys nariai, prieš – aštuoni. Oponentų manymu, projektas per brangus. Sprendimas įsigalios gegužės pirmąją.**
+- {Текст 2||Text 2}: **Paulius Norvegijoje dirbo pusantrų metų. Uždarbis buvo geras, tačiau žmona ilgėjosi namų, tad šeima grįžo. Nors sūnus iš pradžių verkė, naujoje klasėje pritapo per savaitę.**
+
+{Слова к тексту: **Rasa Kalnienė** Раса Кальнене; **Paulius** Паулюс.||Words for the text: **Rasa Kalnienė** Rasa Kalnienė; **Paulius** Paulius.}
+
+## {Ответы||Answers}
+
+| {Часть||Part} | {Ответы||Answers} |
+|---|---|
+| A | 1 {проект парка||a park project} · 2 {Раса Кальнене||Rasa Kalnienė} · 3 {двадцать три||twenty-three} · 4 {слишком дорого||too expensive} · 5 {первого мая||on 1 May} · {6 верно · 7 неверно · 8 верно||6 true · 7 false · 8 true} |
+| B | {1 неверно · 2 верно · 3 неверно · 4 не сказано · 5 верно||1 false · 2 true · 3 false · 4 not said · 5 true} · 6 **relikvija** · 7 **moderatorius** · 8 **įžanga** · 9 **sirena** · 10 **bombarduoti** |
+| C | 1 b · 2 a · 3 b · 4 **netgi (net)** · 5 **anaiptol** · 6 **Kaip tik (Būtent)** · 7 **kita (antra)** · 8 **maža** · 9 **tariant** · 10 **juolab** |
+| D | 1 **grįžo** · 2 **muitininku** · 3 **mokytojai** · 4 **pusantros** · 5 **pusantro** · 6 **pabėgėlis** · 7 **trisdešimt dviem** · 8 **kilusi** · 9 **gimtoji** · 10 **„Draugas“** |
+| E | 1 **Nepaisant** · 2 **Nors** · 3 **būtų** · 4 **užtat** · 5 **Tegu (Tegul)** · 6 **praeities klaidos** · 7 **paliaubos** · 8 **sprogmenį** · 9 **esė juodraštis** · 10 **žiuri sprendimas** |

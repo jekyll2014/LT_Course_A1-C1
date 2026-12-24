@@ -1,0 +1,518 @@
+# {B1, урок 48: Когда всё идёт не так||B1 unit 48: When plans change}
+
+{После этого урока вы сможете рассказать о неудаче, пожалеть о сделанном, извиниться и успокоить другого. В уроке 95 новых слов и сослагательное прошлого: **jeigu būtume žinoję kelią, nebūtume pasiklydę**, «если бы мы знали дорогу (тогда), не заблудились бы». Ещё частицы **juk, gi, vis, nejaugi** и живая речь: **einam** вместо **einame**.||After this unit you can talk about a mishap, regret what was done, apologise and calm someone down. The unit has 95 new words and the past conditional: **jeigu būtume žinoję kelią, nebūtume pasiklydę**, "if we had known the way, we would not have got lost". Plus the particles **juk, gi, vis, nejaugi** and spoken short forms: **einam** for **einame**.}
+
+## {95 новых слов||95 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (34)
+nukélti, nùkelia, nukė́lė|перенести (срок)|to postpone, to move|
+sulū́žti, sulū́žta, sulū́žo|сломаться|to break|
+įstrìgti, įstriñga, įstrìgo|застрять|to get stuck|
+užmir̃šti, užmir̃šta, užmir̃šo|забыть|to forget|
+supáinioti, supáinioja, supáiniojo|перепутать|to mix up|
+apsirìkti, apsiriñka, apsirìko|ошибиться|to be mistaken|
+apgailestáuti, apgailestáuja, apgailestãvo|сожалеть|to regret|
+téisintis, téisinasi, téisinosi|оправдываться|to make excuses|
+káltinti, káltina, káltino|обвинять|to blame|
+paslýsti, paslýsta, paslýdo|поскользнуться|to slip|
+susidùrti, susìduria, susidū́rė|столкнуться|to collide, to run into|
+išpìlti, ìšpila, išpýlė|вылить, пролить|to spill, to pour out|
+išsikráuti, išsikráuna, išsikróvė|разрядиться|to run down (battery)|
+išsijùngti, išsijùngia, išsijùngė|выключиться|to switch off (by itself)|
+nutrū́kti, nutrū́ksta, nutrū́ko|прерваться|to break off, to be cut off|
+praràsti, prarañda, prarãdo|потерять, лишиться|to lose|
+apsigalvóti, apsigalvója, apsigalvójo|передумать|to change one's mind|
+sutrukdýti, sutrùkdo, sutrùkdė|помешать|to disturb, to prevent|
+sutaisýti, sutaĩso, sutaĩsė|починить|to repair|
+tartìs, tãriasi, tãrėsi|договариваться, советоваться|to make arrangements, to consult|
+išsprę́sti, išspréndžia, išspréndė|решить (проблему)|to solve|
+atrakìnti, atrakìna, atrakìno|отпереть|to unlock|
+išgélbėti, išgélbėja, išgélbėjo|спасти|to rescue|
+sudègti, sùdega, sùdegė|сгореть|to burn down|
+išvéngti, išvéngia, išvéngė|избежать|to avoid|
+rizikúoti, rizikúoja, rizikãvo|рисковать|to take a risk|
+suspė́ti, suspė́ja, suspė́jo|успеть|to make it in time|
+nerimáuti, nerimáuja, nerimãvo|беспокоиться|to worry|
+nuramìnti, nuramìna, nuramìno|успокоить|to calm (someone)|
+pasinaudóti, pasinaudója, pasinaudójo|воспользоваться|to make use of|
+sušlàpti, sušlam̃pa, sušlãpo|промокнуть|to get wet|
+sušálti, sušą̃la, sušãlo|замёрзнуть|to get cold, to freeze|
+nutìkti, nutiñka, nutìko|случиться|to happen|
+pasitáikyti, pasitáiko, pasitáikė|встречаться, случаться|to occur, to turn up|
+G {Что случилось||What happened} (17)
+bėdà|беда|trouble|
+spūstìs (E3)|пробка (на дороге)|traffic jam|spūsties spūstį spūstys spūsčių spūstis spūstyje
+vėlãvimas|опоздание|delay|
+atsiprãšymas|извинение|apology|
+išeitìs (E3)|выход (из положения)|way out|išeities išeitį išeitys išeičių išeitis
+abejõnė|сомнение|doubt|
+kaltė̃|вина|fault, guilt|
+nesusipratìmas|недоразумение|misunderstanding|
+pasimãtymas|свидание|date (meeting)|
+streĩkas|забастовка|strike|
+pótvynis|наводнение|flood|
+gaĩsras|пожар|fire|
+sutapìmas|совпадение|coincidence|
+pókštas|шутка, розыгрыш|joke, prank|
+pãnika|паника|panic|
+kompensãcija|компенсация|compensation|
+preteñzija|претензия|complaint, claim|
+G {Дорога и люди||Road and people} (12)
+balà|лужа|puddle|
+duobė̃|яма|pothole, pit|
+degalaĩ (E4)|топливо|fuel|
+evakuãtorius|эвакуатор|tow truck|
+įkrovìklis|зарядка|charger|
+ryšỹs|связь|connection|
+žénklas|знак|sign|
+ner̃vai|нервы|nerves|
+gaĩsrininkas, gaĩsrininkė|пожарный|firefighter|
+gélbėtojas, gélbėtoja|спасатель|rescuer|
+dū́mai (E4)|дым|smoke|
+liùdininkas, liùdininkė|свидетель|witness|
+G {Какой? Какая?||What kind?} (13)
+kal̃tas, kaltà|виноватый|guilty, at fault|
+nelaimìngas, nelaimìnga|несчастный|unhappy, unlucky|
+kvaĩlas, kvailà|глупый|silly|
+nemalonùs, nemalonì|неприятный|unpleasant|
+atidùs, atidì|внимательный|attentive|
+išsiblãškęs, išsiblãškiusi|рассеянный|absent-minded|
+bevil̃tiškas, bevil̃tiška|безнадёжный|hopeless|
+gãlimas, gãlima|возможный|possible|
+įmãnomas, įmãnoma|возможный, осуществимый|feasible|
+neįmãnomas, neįmãnoma|невозможный|impossible|
+slidùs, slidì|скользкий|slippery|
+artimiáusias, artimiáusia|ближайший|nearest|
+vieniñtelis, vieniñtelė|единственный|only|
+G {Коротко||Short words} (19)
+jùk|ведь|after all, you know|
+gì|же|(emphatic: do, but)|
+vìs|всё (время)|keep (doing), all the time|
+nejaũgi|неужели|really? surely not|
+bū́tent|именно|exactly, precisely|
+tiesióg|просто|simply|
+nebeñt|разве что|unless|
+antraĩp|иначе|otherwise|
+beñt jaũ|хотя бы|at least|
+võs ne|чуть ли не|almost|
+užtàt|зато|but then, on the other hand|
+per klaĩdą|по ошибке|by mistake|
+týčia|нарочно|on purpose|
+netýčia|нечаянно|by accident|
+atsitiktinaĩ|случайно|by chance|
+niẽko tõkio|ничего страшного|never mind|
+niẽko baisaũs|ничего страшного|nothing terrible|
+iškar̃t|сразу|at once|
+be reĩkalo|зря, напрасно|for nothing, needlessly|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {женский род на -is||feminine in -is} | **spūstis, išeitis** | **spūsties, spūstį, spūstyje; išeities, išeičių** |
+| E4 | {только множественное||plural only} | **degalai, dūmai** | **degalų, dūmų** |
+
+{**Vienintelis** склоняется как **didelis**: **vienintelio, vienintelę**. **Nervai** обычно во множественном: **man trūksta nervų**.||**Vienintelis** declines like **didelis**: **vienintelio, vienintelę**. **Nervai** is usually plural.}
+
+## {Шаг 1. Разминка: урок 47 и раньше||Step 1. Warm-up: unit 47 and earlier}
+
+__{Читаем вслух: слова урока 47||Read aloud: words of unit 47}__
+
+**Ankstų rytą einame grybauti ir uogauti. Pušynas ošia, drebulė šlama, po kojomis traška šakos ir kankorėžis. Ąžuolynas, beržynas, eglynas: tankus miškas, ir vis toliau į tankmę. „Čia raudonikis, čia voveraitė, valgomas! O čia musmirė, nuodinga!“ Ant kelmo šliaužia gyvatė, voverė graužia gilę ir vikriai bėga kamienu aukštyn, paskui žemyn. Uodas zvimbia, erkė gali įkąsti, bitė įgelti, dilgėlė taip pat. Iš tolo kukuoja gegutė, beldžia genys, skraido erelis plačiais sparnais. Lakštingala nutilo, pelėda miega, varna sėdi ant klevo. Laukymėje stirna ir elnias; kažkas juos išgąsdina, ir jie slepiasi už krūmo. „Žiūrėk, pėdsakas! Lokys?“ „Ne, šernas. Lokio pas mus beveik nėra, žvėris retas.“ Prie upės bebras vėl kirto uosį, žievė balta; ežys su ežiuku šokinėja per samanas, varlė pabėga nuo anties, gervė stovi viena koja, snapas ilgas. Antis moko ančiuką plaukti. Kaime šuo loja, kitas urzgia, kačiukas gaudo pelę, viščiukas ieško mamos. Lapiukas prie olos, ruda uodega, minkštas kailis; lokiukas tik zoologijos sode. Naktį stūgauja vilkai. Skruzdė neša spyglį į skruzdėlyną. Kuo jos maitinasi? Kur žiemoja? „Kol yra miškas, tol yra gyvybė“, – sako senelis. Viena rūšis išnyksta, kita atsiranda. Lizdas tuščias, papartis geltonas, žemuogė paskutinė, spygliuota eglė, baikštus kiškis, plėšrus paukštis… Rudenį pasodinsime naują eglę.**
+
+{Слова к тексту: **vikriai** проворно; **belsti, beldžia, beldė** стучать; **nutilti, nutyla, nutilo** замолчать; **gaudyti, gaudo, gaudė** ловить; **zoologijos sodas** зоопарк; **gyvybė** жизнь; **ankstus (ankstų)** ранний.||Words for the text: **vikriai** nimbly; **belsti, beldžia, beldė** to knock; **nutilti, nutyla, nutilo** to fall silent; **gaudyti, gaudo, gaudė** to catch; **zoologijos sodas** zoo; **gyvybė** life; **ankstus (ankstų)** early (adj.).}
+
+EX 1 3 {Соедините через **kol … tol**||Join with **kol … tol**} 1 **Lyja. Sėdime namie.** 2 **Ieškojome. Radome grybų.** 3 **Šviesu. Dirbame lauke.** 4 **Laukėme. Atėjo autobusas.**
+
+EX 2 3 {Назовите лес и детёныша||Name the wood and the young}: **beržas, ąžuolas, pušis; lapė, lokys, katė**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Перепутали дорогу||Dialogue 1. The wrong road}__
+
+- **Mes čia jau buvome. Matai tą medį?**
+- **Nejaugi vėl pasiklydome?**
+- **Jeigu būtum klausęs manęs, būtume pasukę į dešinę.**
+- **Juk tu pati sakei „į kairę“!**
+- **Aš sakiau „gal į kairę“. Bet jau tiek to.**
+- **Gerai, einam. Paklausim artimiausiam kaime.**
+
+__{Диалог 2. Разряженный телефон||Dialogue 2. A flat battery}__
+
+- **Kur tu buvai? Skambinau dešimt kartų!**
+- **Išsikrovė telefonas. Atsiprašau.**
+- **Aš gi nerimavau!**
+- **Jeigu būčiau turėjęs įkroviklį, būčiau iškart paskambinęs.**
+- **Kitą kartą bent jau pasakyk, kad vėluosi.**
+- **Pasakyčiau, bet ir aš nežinojau.**
+
+__{Диалог 3. Пролитый кофе||Dialogue 3. Spilt coffee}__
+
+- **Oi! Atsiprašau, netyčia išpyliau jūsų kavą!**
+- **Nieko tokio. Ji jau buvo šalta.**
+- **Bet ir jūsų marškiniai…**
+- **Nieko baisaus, jie seni.**
+- **Leiskite, nupirksiu naują kavą. Ir marškinius!**
+- **Užteks kavos. Bet kartu.**
+
+__{Диалог 4. Отменённый рейс||Dialogue 4. A cancelled flight}__
+
+- **Mūsų reisas atšauktas dėl streiko.**
+- **Neįmanoma! O kada kitas?**
+- **Rytoj vakare. Nebent skristume per Rygą.**
+- **O kompensacija?**
+- **Galime rašyti pretenziją. Tiesiog reikia kantrybės.**
+- **Kantrybės turiu. Neturiu dantų šepetėlio.**
+
+__{Диалог 5. Пожар или пирог?||Dialogue 5. Fire or pie?}__
+
+- **Gaisrininkai! Kas nutiko?**
+- **Dūmai! Pas kaimynę dega!**
+- **Atrakinkite duris! …Čia ne gaisras. Čia pyragas.**
+- **Pyragas?**
+- **Užmiršo krosnyje. Dabar jis sudegė.**
+- **Užtat pagaliau visi susitikome.**
+
+__{Диалог 6. Двойное свидание||Dialogue 6. A date mix-up}__
+
+- **Tai jūs Rasa?**
+- **Ne, aš Rūta. O jūs Paulius?**
+- **Ne, Povilas. Matyt, supainiojome staliukus.**
+- **Koks nesusipratimas! O mano Paulius vėluoja.**
+- **Ir mano Rasa. Gal kol kas pasėdėkime kartu?**
+- **Kodėl gi ne? Juk atsitiktinai nieko nebūna.**
+
+{Слова к тексту: **tiek to** ладно, неважно; **Rūta** Рута; **krosnis (krosnyje)** печь; **kodėl gi ne** почему бы и нет; **šepetėlis** щёточка; **degti, dega, degė** гореть; **pasėdėti, pasėdi, pasėdėjo** посидеть.||Words for the text: **tiek to** never mind that; **Rūta** Rūta; **krosnis (krosnyje)** oven; **kodėl gi ne** why not; **šepetėlis** (small) brush; **degti, dega, degė** to burn; **pasėdėti, pasėdi, pasėdėjo** to sit for a while.}
+
+__{Текст. День, когда всё сломалось||Text. The day everything broke}__
+
+**Šiandien viskas ėjo ne taip. Žadintuvas išsijungė naktį, todėl pabudau pusvalandžiu vėliau. Skubėdamas išpyliau arbatą ant vienintelių švarių marškinių. Gatvėje paslydau ir atsisėdau į balą. Autobusas įstrigo spūstyje: du automobiliai susidūrė prie duobės, abu vairuotojai kaltino vienas kitą. Išlipau ir ėjau pats. Pradėjo lyti. Sušlapau, sušalau, o telefonas išsikrovė, todėl negalėjau įspėti, kad vėluoju. Darbo pokalbis turėjo prasidėti dešimtą. Atėjau be penkiolikos vienuolika, šlapias, purvinas ir nelaimingas. „Atsiprašau, – pasakiau. – Jeigu būčiau išėjęs anksčiau, nebūčiau pavėlavęs.“ Direktorė pažiūrėjo į mane ir nusijuokė: „Jeigu būtumėte atėjęs laiku, manęs nebūtumėte radęs. Aš pati atėjau prieš penkias minutes. Toje pačioje spūstyje.“ Paskui ji paklausė, ką darau, kai viskas griūva. „Tiesiog einu toliau“, – atsakiau. Darbą gavau. Dabar, kai man kas nors nepavyksta, vis sakau sau: gal ir ši bala kur nors veda.**
+
+{Слова к тексту: **ne taip** не так; **pusvalandis (pusvalandžiu)** полчаса; **atsisėsti, atsisėda, atsisėdo** сесть; **pradėti, pradeda, pradėjo** начать; **pažiūrėti, pažiūri, pažiūrėjo** посмотреть; **nusijuokti, nusijuokia, nusijuokė** засмеяться; **griūti, griūva, griuvo** рушиться; **nepavykti, nepavyksta, nepavyko** не удаться.||Words for the text: **ne taip** wrong; **pusvalandis (pusvalandžiu)** half an hour; **atsisėsti, atsisėda, atsisėdo** to sit down; **pradėti, pradeda, pradėjo** to begin; **pažiūrėti, pažiūri, pažiūrėjo** to look; **nusijuokti, nusijuokia, nusijuokė** to laugh; **griūti, griūva, griuvo** to collapse; **nepavykti, nepavyksta, nepavyko** not to work out.}
+
+__{Читаем вслух: если бы||Read aloud: if only}__
+
+| {Сейчас или потом||Now or later} | {Уже поздно||Too late} |
+|---|---|
+| **Jeigu žinočiau, pasakyčiau.** | **Jeigu būčiau žinojęs, būčiau pasakęs.** |
+| **Jeigu turėtum laiko, ateitum.** | **Jeigu būtum turėjusi laiko, būtum atėjusi.** |
+| **Jeigu nelytų, eitume.** | **Jeigu nebūtų liję, būtume ėję.** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Susitikimą nukėlė. Nukelkime į rytojų! Nukeliame dar kartą. Kas nukėlė egzaminą?**
+- **Sulūžo kėdė. Sulūžta raktas. Kaip sulūžo? Lova gali sulūžti.**
+- **Įstrigome lifte. Raktas įstrigo. Žodis įstringa. Mašina įstrigo sniege.**
+- **Užmiršau skėtį. Neužmiršk manęs! Kas užmiršo? Užmirštu vardus.**
+- **Supainiojau dienas. Supainiojo lagaminus. Nesupainiok! Lengva supainioti.**
+- **Apsirikau. Tu apsirinki. Galiu apsirikti. Apsiriko durimis.**
+- **Apgailestauju dėl to. Apgailestaujame, vietų nėra. Ar apgailestauji? Apgailestavo visą gyvenimą.**
+- **Nesiteisink! Visada teisinasi. Teisinosi lietumi. Kam teisintis?**
+- **Nekaltink manęs. Kaltino kaimyną. Ką kaltini? Kaltina valdžią.**
+- **Paslydau ant ledo. Nepaslysk! Senelis paslydo. Lengva paslysti.**
+- **Susidūrė dvi mašinos. Susidūrėme su problema. Susiduriu su juo lifte. Galvos susidūrė.**
+- **Išpylė pieną. Neišpilk! Išpilu vandenį. Vaikas išpylė sultis.**
+- **Baterija išsikrovė. Greitai išsikrauna. Neišsikrauk! Telefonas išsikraus.**
+- **Lempa išsijungė. Kompiuteris išsijungia. Išsijungė šildymas. Kodėl išsijungė?**
+- **Ryšys nutrūko. Pokalbis nutrūksta. Draugystė nutrūko. Siūlas nutrūks.**
+- **Prarado darbą. Neprarask vilties! Prarandame laiką. Ką praradai?**
+- **Apsigalvojau. Ji apsigalvojo. Neapsigalvok! Dar gali apsigalvoti.**
+- **Ar nesutrukdžiau? Lietus sutrukdė. Triukšmas sutrukdo. Niekas nesutrukdys.**
+- **Meistras sutaisė. Sutaisyk čiaupą! Ar sutaisysite? Greitai sutaisyti nepavyko.**
+- **Tariamės dėl kainos. Tarėsi su žmona. Reikia tartis. Tarkimės!**
+- **Išsprendė problemą. Kaip išspręsti? Išspręsime. Uždavinį išsprendžia per minutę.**
+- **Atrakink duris! Atrakinau spyną. Kas atrakino? Atrakina senu raktu.**
+- **Išgelbėjo vaiką. Išgelbėk mane! Mus išgelbėjo. Gydytojai išgelbėja daug žmonių.**
+- **Namas sudegė. Sriuba sudega. Laiškai sudegė. Malkos sudegs.**
+- **Išvengėme spūsties. Sunku išvengti. Išvengia atsakymo. Kaip išvengei?**
+- **Nerizikuok! Rizikuoju. Rizikavo gyvybe. Verta rizikuoti.**
+- **Suspėjau į traukinį. Ar suspėsi? Nesuspėja valgyti. Vos suspėjome.**
+- **Mama nerimauja. Nenerimauk! Nerimavome dėl tavęs. Kam nerimauti?**
+- **Nuramink vaiką. Muzika nuramina. Nuraminau mamą. Kas ją nuramins?**
+- **Pasinaudok proga! Pasinaudojau nuolaida. Pasinaudoja kitais. Pasinaudokite liftu.**
+- **Sušlapau iki siūlo. Batai sušlapo. Nesušlapk! Lietuje sušlampa.**
+- **Sušalai? Rankos sušalo. Sušalau laukdama. Ežeras sušąla.**
+- **Kas nutiko? Nieko nenutiko. Nutinka visiems. Kažkas nutiks.**
+- **Pasitaiko! Pasitaikė gera proga. Klaidų pasitaikys. Pasitaiko ir blogiau.**
+- **Didelė bėda. Bėda po bėdos. Turiu bėdą. Ne bėda!**
+- **Ilga spūstis. Stovime spūstyje. Rytinės spūstys. Išvažiavome prieš spūstį.**
+- **Traukinio vėlavimas. Atsiprašome už vėlavimą. Vėlavimo priežastis. Vėlavimai erzina.**
+- **Priimkite atsiprašymą. Atsiprašymo laiškas. Laukiu atsiprašymo. Vėlyvas atsiprašymas.**
+- **Yra išeitis! Ieškome išeities. Geriausia išeitis. Nematau išeities.**
+- **Turiu abejonių. Be abejonės. Abejonės dingo. Maža abejonė.**
+- **Tai mano kaltė. Ne tavo kaltė! Kieno kaltė? Kaltės jausmas.**
+- **Mažas nesusipratimas. Nesusipratimo priežastis. Įvyko nesusipratimas. Juokingi nesusipratimai.**
+- **Pirmas pasimatymas. Pasimatymo vieta. Iki pasimatymo! Vėluoja į pasimatymą.**
+- **Mokytojų streikas. Streikas baigėsi. Dėl streiko nedirba. Streikų metai.**
+- **Pavasario potvynis. Potvynio vanduo. Potvyniai pajūryje. Po potvynio.**
+- **Miško gaisras. Gaisro priežastis. Užgeso gaisras. Per gaisrą.**
+- **Koks sutapimas! Keistas sutapimas. Ne sutapimas. Sutapimų nebūna.**
+- **Geras pokštas. Pokštas nepavyko. Balandžio pirmosios pokštai. Čia tik pokštas!**
+- **Be panikos! Kilo panika. Panikos nėra. Visus apėmė panika.**
+- **Gavome kompensaciją. Kompensacijos suma. Kompensacija už vėlavimą. Prašau kompensacijos.**
+- **Rašau pretenziją. Pretenzijų neturiu. Pretenzija pardavėjui. Kokios pretenzijos?**
+- **Gili bala. Įlipau į balą. Balos po lietaus. Balose žaidžia vaikai.**
+- **Kelyje duobė. Duobės visur. Įvažiavome į duobę. Duobių kelias.**
+- **Baigėsi degalai. Degalų kaina. Degalai brangsta. Be degalų.**
+- **Kviečiu evakuatorių. Evakuatorius atvyko. Evakuatoriaus kaina. Laukiame evakuatoriaus.**
+- **Turi įkroviklį? Įkroviklis sugedo. Be įkroviklio. Paskolink įkroviklį.**
+- **Blogas ryšys. Nėra ryšio. Ryšys dingo. Glaudūs ryšiai.**
+- **Kelio ženklas. Nematė ženklo. Blogas ženklas. Ženklai keliuose.**
+- **Stiprūs nervai. Nervų neužtenka. Saugok nervus! Nervai neišlaikė.**
+- **Gaisrininkai atvažiavo. Drąsus gaisrininkas. Gaisrininko darbas. Gaisrininkė gelbėja katę.**
+- **Gelbėtojas paplūdimyje. Gelbėtojai skuba. Kviesk gelbėtojus! Gelbėtojo valtis.**
+- **Juodi dūmai. Dūmų kvapas. Dūmai iš kamino. Pamatė dūmus.**
+- **Vienintelis liudininkas. Liudininkai tyli. Liudininkės žodžiai. Ieškome liudininkų.**
+- **Aš kaltas. Kas kaltas? Ji nekalta. Visi kalti.**
+- **Nelaiminga meilė. Nelaimingas atsitikimas. Nelaimingi abu. Kodėl toks nelaimingas?**
+- **Kvailas klausimas. Kvaila klaida. Nebūk kvailas. Kvaili juokai.**
+- **Nemalonus kvapas. Nemaloni staigmena. Nemalonus pokalbis. Nemalonu klausytis.**
+- **Būk atidus! Atidi vairuotoja. Atidūs skaitytojai. Per mažai atidus.**
+- **Išsiblaškęs profesorius. Išsiblaškiusi mokinė. Šiandien esu išsiblaškęs. Išsiblaškęs, bet malonus.**
+- **Beviltiška padėtis. Beviltiškas dainininkas. Beviltiški bandymai. Atrodo beviltiška.**
+- **Galimas vėlavimas. Galima klaida. Galimi sprendimai. Viskas galima.**
+- **Tai įmanoma. Ar įmanoma suspėti? Jei įmanoma, šiandien. Įmanomas sprendimas.**
+- **Neįmanomas žmogus! Tai neįmanoma. Neįmanoma pamiršti. Neįmanomos sąlygos.**
+- **Slidus kelias. Slidi gatvė. Atsargiai, slidu! Slidūs laiptai.**
+- **Artimiausia vaistinė. Artimiausias kaimynas. Artimiausiu metu. Artimiausi draugai.**
+- **Vienintelė išeitis. Vienintelis sūnus. Vienintelis kelias. Vienintelę dieną.**
+- **Juk žinai. Juk sakiau! Juk šiandien šventė. Tu juk moki.**
+- **Aš gi sakiau! Kur gi jis? Kas gi čia? Eik gi!**
+- **Vis lyja. Vis vėluoja. Vis klausia. Jis vis dirba.**
+- **Nejaugi tiesa? Nejaugi pamiršai? Nejaugi jau šešta? Nejaugi!**
+- **Būtent taip! Būtent šiandien. Kas būtent? Būtent tu.**
+- **Tiesiog paskambink. Tiesiog noriu miego. Tai tiesiog neįmanoma. Tiesiog nuostabu!**
+- **Neateisiu, nebent paprašysi. Nebent rytoj. Nebent lytų. Niekas, nebent tu.**
+- **Skubėk, antraip pavėluosi. Tylėk, antraip pažadinsi. Valgyk, antraip atvės. Padėk, antraip nesuspėsiu.**
+- **Bent jau paskambink. Bent jau nelyja. Bent jau pabandyk. Pasakyk bent jau vardą.**
+- **Vos ne vos suspėjo. Vos ne visi. Vos nepaslydau. Laukė vos ne valandą.**
+- **Brangu, užtat gera. Mažas, užtat jaukus. Lėtai, užtat saugiai. Lyja, užtat šilta.**
+- **Paėmiau per klaidą. Per klaidą išsiuntė. Per klaidą atrakino. Ne tyčia, per klaidą.**
+- **Tu tyčia! Tyčia vėluoja. Ne tyčia. Tyčia nutylėjo.**
+- **Netyčia sudaužiau. Aš netyčia. Netyčia išgirdau. Netyčia ištryniau.**
+- **Susitikome atsitiktinai. Atsitiktinai radau. Ne atsitiktinai. Atsitiktinai girdėjau.**
+- **Nieko tokio! Nieko tokio, pasitaiko. Tai nieko tokio. Nieko tokio nenutiko.**
+- **Nieko baisaus! Nieko baisaus, sutaisysime. Tikrai nieko baisaus. Nieko baisaus neįvyko.**
+- **Iškart supratau. Atsakė iškart. Iškart po darbo. Ne iškart.**
+- **Nerimavai be reikalo. Be reikalo pirkau. Be reikalo pyksti. Ne be reikalo.**
+
+{Слова к тексту: **uždavinys** задача; **malkos** дрова; **gyvybė** жизнь; **rytinis** утренний; **vėlyvas** поздний; **apimti, apima, apėmė** охватить; **užgesti, užgęsta, užgeso** погаснуть; **glaudus (glaudūs)** тесный; **išlaikyti, išlaiko, išlaikė** выдержать; **gelbėti, gelbėja, gelbėjo** спасать; **kaminas** труба; **atsitikimas** случай; **padėtis** положение; **bandymas** попытка; **paprašyti, paprašo, paprašė** попросить; **pažadinti, pažadina, pažadino** разбудить; **atvėsti, atvėsta, atvėso** остыть; **pabandyti, pabando, pabandė** попробовать; **nutylėti, nutyli, nutylėjo** умолчать; **ištrinti, ištrina, ištrynė** стереть; **išgirsti, išgirsta, išgirdo** услышать; **jausmas** чувство; **pamatyti, pamato, pamatė** увидеть; **paskolinti, paskolina, paskolino** одолжить; **pavykti, pavyksta, pavyko** удаться; **saugiai** безопасно.||Words for the text: **uždavinys** problem (in maths); **malkos** firewood; **gyvybė** life; **rytinis** morning (adj.); **vėlyvas** late (adj.); **apimti, apima, apėmė** to seize; **užgesti, užgęsta, užgeso** to go out; **glaudus (glaudūs)** close; **išlaikyti, išlaiko, išlaikė** to hold out; **gelbėti, gelbėja, gelbėjo** to rescue; **kaminas** chimney; **atsitikimas** incident; **padėtis** situation; **bandymas** attempt; **paprašyti, paprašo, paprašė** to ask for; **pažadinti, pažadina, pažadino** to wake (someone); **atvėsti, atvėsta, atvėso** to cool down; **pabandyti, pabando, pabandė** to try; **nutylėti, nutyli, nutylėjo** to keep quiet about; **ištrinti, ištrina, ištrynė** to delete; **išgirsti, išgirsta, išgirdo** to hear; **jausmas** feeling; **pamatyti, pamato, pamatė** to see; **paskolinti, paskolina, paskolino** to lend; **pavykti, pavyksta, pavyko** to work out; **saugiai** safely.}
+
+EX 3 1 {Послушайте объявление на вокзале. Запишите||Listen to the station announcement. Write down}: {какой поезд опаздывает, на сколько, почему, что могут сделать пассажиры, где получить чай||which train is late, by how much, why, what passengers can do, where there is tea}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **gaisras · potvynis · streikas · pokštas** {(что из этого весело?)||(which one is fun?)}
+2. **gaisrininkas · gelbėtojas · liudininkas · evakuatorius**
+3. **paslysti · sušlapti · sušalti · nuraminti**
+4. **bala · duobė · spūstis · kompensacija**
+5. **juk · gi · nejaugi · iškart**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Jie paklaus kelio kaime.** ({диалог 1||dialogue 1})
+2. **Kava, kurią išpylė, buvo karšta.** ({диалог 3||dialogue 3})
+3. **Reisą atšaukė dėl sniego.** ({диалог 4||dialogue 4})
+4. **Pas kaimynę kilo gaisras.** ({диалог 5||dialogue 5})
+5. **Direktorė taip pat pavėlavo.** ({текст||text})
+
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Если бы тогда…||If only, back then…}
+
+| {Кто||Who} | {Мужчина||Man} | {Женщина||Woman} |
+|---|---|---|
+| **aš** | **būčiau žinojęs** | **būčiau žinojusi** |
+| **tu** | **būtum žinojęs** | **būtum žinojusi** |
+| **jis, ji** | **būtų žinojęs** | **būtų žinojusi** |
+| **mes** | **būtume žinoję** | **būtume žinojusios** |
+| **jūs** | **būtumėte žinoję** | **būtumėte žinojusios** |
+| **jie, jos** | **būtų žinoję** | **būtų žinojusios** |
+
+{Обе части в этой форме: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** «Не» всегда у **būti**: **nebūčiau pavėlavęs**.||Both halves take this form: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** The "not" sticks to **būti**: **nebūčiau pavėlavęs**.}
+
+### {Маленькие слова||Little words}
+
+| {Слово||Word} | {Что добавляет||What it adds} | {Пример||Example} |
+|---|---|---|
+| **juk** | {вы это знаете||you know this} | **Juk šiandien sekmadienis!** |
+| **gi** | {нажим, нетерпение; не первым словом||insistence, impatience; never first} | **Aš gi sakiau!** |
+| **vis** | {снова и снова||again and again} | **Jis vis klausia.** |
+| **nejaugi** | {не могу поверить||I can't believe it} | **Nejaugi tiesa?** |
+
+### {Как говорят и как пишут||Spoken and written}
+
+| {Говорят||Spoken} | {Пишут||Written} |
+|---|---|
+| **einam, žinom, darom** | **einame, žinome, darome** |
+| **žinot, galit** | **žinote, galite** |
+| **eit, daryt, valgyt** | **eiti, daryti, valgyti** |
+
+{Понимать надо всё, а в письмах и на экзамене пишите полные формы.||You need to understand all of these, but in letters and exams write the full forms.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Jeigu būčiau žinojęs / žinau, būčiau atėjęs.**
+2. **Ona sako: „Būčiau padėjęs / padėjusi.“**
+3. **Aš gi / Gi aš sakiau!**
+4. **Skubėk, antraip / užtat pavėluosi.**
+5. **Atsiprašau, tai padariau tyčia / netyčia.**
+6. **Laiške rašome: mes „einam“ / „einame“.**
+
+EX 7 3 {Уже поздно: скажите в прошедшем||Too late: put it in the past}. **Jeigu turėčiau laiko, ateičiau. → Jeigu būčiau turėjęs laiko, būčiau atėjęs.** 1 **Jeigu žinotume, padėtume.** 2 **Jeigu nelytų, eitume.** 3 **Jeigu ji skubėtų, suspėtų.** 4 **Jeigu paskambintum, laukčiau.**
+
+EX 8 3 {Поставьте **juk, gi, vis, nejaugi**||Put in **juk, gi, vis, nejaugi**} 1 **… jau dešimta? Negaliu patikėti!** 2 **Aš … sakiau, kad lis!** 3 **Jis … vėluoja, kiekvieną dieną.** 4 **… tu pats žinai atsakymą.**
+
+{Слова к тексту: **patikėti, patiki, patikėjo** поверить.||Words for the text: **patikėti, patiki, patikėjo** to believe.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол в прошедшем||Put the verb in the past}
+
+1. **Mano telefonas …** (išsikrauti)
+2. **Du automobiliai … sankryžoje.** (susidurti)
+3. **Aš … ant ledo.** (paslysti)
+4. **Mes … lifte pusę valandos.** (įstrigti)
+5. **Ji … ir niekur nevažiavo.** (apsigalvoti)
+6. **Meistras … skalbyklę.** (sutaisyti)
+
+{Слова к тексту: **niekur** никуда.||Words for the text: **niekur** nowhere.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Stovėjome ilgoje …** (spūstis)
+2. **Nėra kitos …** (išeitis)
+3. **Baigėsi …** (degalai)
+4. **Iš virtuvės eina juodi …** (dūmai)
+5. **Priimkite mano …** (atsiprašymas)
+6. **Tai buvo … mano klaida.** (vienintelis)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **būtume / kelią / nebūtume / jeigu / pasiklydę / žinoję**
+2. **nieko / visiems / tokio / pasitaiko**
+3. **juk / rytoj / egzaminas / tavo**
+4. **pavėluosi / skubėk / antraip**
+5. **telefonas / išsikrovė / įkroviklio / o / neturiu**
+
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Если бы мы знали дорогу, мы бы не заблудились.||If we had known the way, we would not have got lost.}
+2. {Неужели ты забыл?||Did you really forget?}
+3. {Ничего страшного, бывает.||Never mind, it happens.}
+4. {Я сделал это нечаянно.||I did it by accident.}
+5. {У меня разрядился телефон.||My phone ran out of battery.}
+6. {Я же говорил!||I told you so!}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Jeigu būčiau žinau, būčiau atėjęs.
+2. Jeigu ji būtų skubėjęs, būtų suspėjusi.
+3. Jeigu aš būtų anksčiau atsikėlęs, nebūčiau pavėlavęs.
+4. Gi aš sakiau!
+5. Stovėjome spūste.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Почему ты опоздал?||Why are you late?} {Один пришёл на час позже и рассказывает, что случилось. Другой сначала сердится (**juk, gi, nejaugi**), потом успокаивает (**nieko tokio**). Вместе решите, как всё исправить.||One comes an hour late and explains what happened. The other is angry at first (**juk, gi, nejaugi**), then calms them (**nieko tokio**). Together decide how to put things right.}
+
+EX 16 5 {Если бы тогда||If only}. {Напишите двенадцать предложений об одном неудачном дне: что случилось по порядку, кто был виноват, что вы бы сделали иначе и что хорошего из этого вышло.||Write twelve sentences about one unlucky day: what happened in order, whose fault it was, what you would have done differently and what good came of it.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Три раза есть **būčiau / būtų** с причастием||**būčiau / būtų** with a participle is used three times}
+- {Причастие согласовано: мужчина **-ęs**, женщина **-usi**||The participle agrees: man **-ęs**, woman **-usi**}
+- {Есть **juk, gi** или **vis**||**juk, gi** or **vis** is used}
+- {Есть извинение и ответ на него||There is an apology and a reply to it}
+- {В письме полные формы: **einame**||Full forms in writing: **einame**}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 12.** Задания 15–20 повторяют уроки 1–47.||20 items, one point each. **16 points open checkpoint 12.** Items 15 to 20 repeat units 1 to 47.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Почему он не позвонил?||Why did he not call?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что она сделала бы?||What would she have done?} | 1 | {Слова||Words} |
+| 3 | {Что значит **netyčia**?||What does **netyčia** mean?} | 1 | {Слова||Words} |
+| 4 | {Он видел, что случилось||He saw what happened}: **liudininkas / gelbėtojas / gaisrininkas** | 1 | {Слова||Words} |
+| 5 | **Jeigu būtum paskambinęs, būčiau laukęs / laukiu.** | 2 | {Если бы||If only} |
+| 6 | **Rasa būtų padėjęs / padėjusi.** | 2 | {Если бы||If only} |
+| 7 | **Nejaugi / Antraip tu nežinojai?** | 2 | {Частицы||Particles} |
+| 8 | **Jeigu mes … žinoję, būtume atvažiavę.** (būti) | 3 | {Если бы||If only} |
+| 9 | **Jeigu (aš, {мужчина||a man}) būčiau …, nebūčiau klausęs.** (žinoti) | 3 | {Если бы||If only} |
+| 10 | {Полная форма||The full form}: **einam** → … | 3 | {Речь||Speech} |
+| 11 | **Įstrigome …** (spūstis) | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar aš … lietuje.** (sušlapti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **reikalo / nerimavai / be** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Ничего страшного!»||In Lithuanian: *Never mind!*} | 4 | {Фразы||Phrases} |
+| 15 | **Beržų miškas yra …** | 3 | {Урок 47||Unit 47} |
+| 16 | **Tol ieškojau, … radau.** | 3 | {Урок 47||Unit 47} |
+| 17 | **Per … šeima valgo dvylika patiekalų.** (Kūčios) | 3 | {Урок 46||Unit 46} |
+| 18 | **… pyragą, klausausi radijo.** (kepti, {сам||myself}) | 3 | {Урок 45||Unit 45} |
+| 19 | **Žmogus, … autobuso, skaito.** (laukti, **-antis**) | 3 | {Урок 44||Unit 44} |
+| 20 | **Kuo daugiau skaitai, tuo … žinai.** (daug) | 3 | {Урок 43||Unit 43} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- По-русски «если бы я знал» и о сейчас, и о прошлом. По-литовски это две формы: **jeigu žinočiau** (сейчас) и **jeigu būčiau žinojęs** (тогда).
+- «Не» пишется слитно с **būti**: **nebūčiau pavėlavęs**.
+- **Gi** как русское «же»: никогда не первым словом. **Juk** «ведь» может стоять первым.
+- **Vis** это «всё время», а «всё» (все вещи) это **viskas**.
+- «Ничего страшного»: **nieko tokio, nieko baisaus**.
+@en
+- **If I knew** is **jeigu žinočiau**; **if I had known** is **jeigu būčiau žinojęs**.
+- English says "would have" once and "had" once; Lithuanian uses the same **būčiau** form in both halves.
+- **Gi** never comes first; **juk** (after all, you know) may.
+- **Never mind** is **nieko tokio** or **nieko baisaus**.
+- **Einam!** for **einame!** is how people talk; do not write it in a formal letter.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Dėmesio! Traukinys iš Klaipėdos vėluoja penkiasdešimt minučių. Vėlavimo priežastis: ant bėgių nukritęs medis. Keleiviai, skubantys į oro uostą, gali nemokamai važiuoti autobusu nuo antros aikštelės. Karšta arbata dalijama salėje. Atsiprašome.** |
+| 11 | 1 **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** · 2 **Nejaugi vėl išsikrovė telefonas?** · 3 **Nieko tokio, visiems pasitaiko.** · 4 **Aš gi sakiau, kad bus spūstis!** · 5 **Jeigu būtum paskambinusi, būčiau palaukęs.** |
+| {Тест||Test} 1 | **Norėjau paskambinti, bet išsikrovė telefonas.** |
+| {Тест||Test} 2 | **Jeigu būčiau žinojusi, būčiau iškepusi pyragą.** |
+
+{Слова к тексту: **bėgiai (bėgių)** рельсы; **aikštelė** площадка, перрон.||Words for the text: **bėgiai (bėgių)** rails; **aikštelė** platform, bay.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Kol lyja, tol sėdime namie.** · 2 **Tol ieškojome, kol radome grybų.** · 3 **Kol šviesu, tol dirbame lauke.** · 4 **Tol laukėme, kol atėjo autobusas.** |
+| 2 | **beržynas, ąžuolynas, pušynas; lapiukas, lokiukas, kačiukas** |
+| 3 | {из Клайпеды · на 50 минут · дерево упало на рельсы · в аэропорт бесплатно автобусом со второй площадки · в зале||from Klaipėda · 50 minutes · a tree fell on the rails · a free bus to the airport from bay 2 · in the hall} |
+| 4 | 1 **pokštas** · 2 **evakuatorius** · 3 **nuraminti** · 4 **kompensacija** · 5 **iškart** |
+| 5 | {1 верно · 2 неверно · 3 неверно · 4 неверно · 5 верно||1 true · 2 false · 3 false · 4 false · 5 true} |
+| 6 | 1 **žinojęs** · 2 **padėjusi** · 3 **Aš gi** · 4 **antraip** · 5 **netyčia** · 6 **„einame“** |
+| 7 | 1 **Jeigu būtume žinoję, būtume padėję.** · 2 **Jeigu nebūtų liję, būtume ėję.** · 3 **Jeigu ji būtų skubėjusi, būtų suspėjusi.** · 4 **Jeigu būtum paskambinęs (paskambinusi), būčiau laukęs (laukusi).** |
+| 8 | 1 **Nejaugi** · 2 **gi (juk)** · 3 **vis** · 4 **Juk** |
+| 9 | 1 **išsikrovė** · 2 **susidūrė** · 3 **paslydau** · 4 **įstrigome** · 5 **apsigalvojo** · 6 **sutaisė** |
+| 10 | 1 **spūstyje** · 2 **išeities** · 3 **degalai** · 4 **dūmai** · 5 **atsiprašymą** · 6 **vienintelė** |
+| 12 | 1 **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** · 2 **Nieko tokio, visiems pasitaiko.** · 3 **Juk rytoj tavo egzaminas.** · 4 **Skubėk, antraip pavėluosi.** · 5 **Telefonas išsikrovė, o įkroviklio neturiu.** |
+| 13 | 1 **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** · 2 **Nejaugi pamiršai (užmiršai)?** · 3 **Nieko tokio, pasitaiko.** · 4 **Padariau tai netyčia.** · 5 **Man išsikrovė telefonas.** · 6 **Aš gi sakiau!** |
+| 14 | 1 **Jeigu būčiau žinojęs, būčiau atėjęs.** · 2 **Jeigu ji būtų skubėjusi, būtų suspėjusi.** · 3 **Jeigu aš būčiau anksčiau atsikėlęs, nebūčiau pavėlavęs.** · 4 **Aš gi sakiau!** · 5 **Stovėjome spūstyje.** |
+| {Тест||Test} | 1) {разрядился телефон||the phone battery was flat} · 2) {испекла бы пирог||baked a cake} · 3) {нечаянно||by accident} · 4) **liudininkas** · 5) **laukęs** · 6) **padėjusi** · 7) **Nejaugi** · 8) **būtume** · 9) **žinojęs** · 10) **einame** · 11) **spūstyje** · 12) **sušlapau** · 13) **Nerimavai be reikalo.** · 14) **Nieko tokio! (Nieko baisaus!)** · 15) **beržynas** · 16) **kol** · 17) **Kūčias** · 18) **Kepdamas (Kepdama)** · 19) **laukiantis** · 20) **daugiau** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

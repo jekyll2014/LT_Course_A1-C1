@@ -1,0 +1,435 @@
+# {A2, урок 28: Письма и учреждения||A2 unit 28: Messages and offices}
+
+{После этого урока вы сможете написать официальное письмо, заполнить анкету, передать чужие слова, попросить что-то сделать и сообщить в полицию о краже. В уроке 55 новых слов, **kad** с формой на «бы» (**Prašo, kad užpildyčiau anketą**), пересказ с **sakė, kad** и слова **kadangi, nors, tačiau**. После урока вас ждёт контрольная 7.||After this unit you can write a formal letter, fill in a form, pass on what someone said, ask for something to be done and report a theft. The unit has 55 new words, **kad** with the conditional (**Prašo, kad užpildyčiau anketą**), reporting with **sakė, kad**, and the words **kadangi, nors, tačiau**. Checkpoint 7 comes after this unit.}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (15)
+pranèšti, pràneša, prànešė|сообщить|to report, to inform|
+pìldyti, pìldo, pìldė|заполнять|to fill in|
+užpìldyti, užpìldo, užpìldė|заполнить|to fill in (finish)|
+pateĩkti, pateĩkia, pàteikė|подать, предъявить|to submit, to present|
+paskam̃binti, paskam̃bina, paskam̃bino|позвонить|to phone (once)|
+parašýti, pãrašo, parãšė|написать|to write (finish)|
+primiñti, prìmena, prìminė|напомнить|to remind|
+pavõgti, pàvagia, pàvogė|украсть|to steal|
+pamèsti, pàmeta, pàmetė|потерять|to lose|
+įjùngti, įjùngia, įjùngė|включить|to switch on|
+išjùngti, išjùngia, išjùngė|выключить|to switch off|
+pérduoti, pérduoda, pérdavė|передать|to pass on|
+patvìrtinti, patvìrtina, patvìrtino|подтвердить|to confirm|
+girdė́ti, gir̃di, girdė́jo|слышать|to hear|
+žadė́ti, žãda, žadė́jo|обещать|to promise|
+G {В учреждении||At the office} (15)
+į́staiga|учреждение|office, institution|
+prãšymas|заявление, просьба|application, request|
+dokumeñtas|документ|document|
+pãrašas|подпись|signature|
+datà|дата|date|
+tapatýbės kortẽlė|удостоверение личности|identity card|
+leidìmas|разрешение|permit, permission|
+pažymà|справка|certificate|
+añtspaudas|печать|stamp, seal|
+tarnáutojas, tarnáutoja|служащий|clerk, official|
+langẽlis|окошко; клетка в анкете|counter window; box on a form|
+tarnýba|служба|service, office|
+gyvéntojas, gyvéntoja|житель|resident|
+fòrma|бланк, форма|form|
+pilietýbė|гражданство|citizenship|
+G {Новости, связь, полиция||News, messages, police} (15)
+skambùtis|звонок|call, ring|
+pókalbis|разговор|conversation|
+žinià|новость, весть|news, message|žinios žinių žinias
+laĩkraštis|газета|newspaper|
+laidà|передача|programme (radio, TV)|
+stráipsnis|статья|article|
+vagìs (E3)|вор|thief|vagies vagį vagys vagių vagimi
+vagỹstė|кража|theft|
+liùdytojas, liùdytoja|свидетель|witness|
+polìcininkas, polìcininkė|полицейский|police officer|
+fáilas|файл|file|
+slaptãžodis|пароль|password|
+programà|программа|program, programme|
+núoroda|ссылка|link|
+paskyrà|аккаунт|account|
+G {Какой? Какая?||What kind?} (4)
+oficialùs, oficialì|официальный|official, formal|
+ger̃biamas, gerbiamà|уважаемый|dear, respected|
+asmenìnis, asmenìnė|личный|personal|
+áiškus, áiški|ясный, понятный|clear|
+G {Коротко||Short words} (6)
+kadángi|так как|since, because|
+nórs|хотя|although|
+tačiaũ|однако|however|
+pagarbiaĩ|с уважением|yours sincerely|
+štaĩ|вот|here is, look|
+nèt|даже|even|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {мужское слово на -is с родительным -ies||a masculine -is noun with -ies} | **vagis** | **vagies, vagį; vagys, vagių** |
+
+{Таких мужских слов мало: **vagis, dantis**. Остальные мужские на **-is** меняются как **brolis**.||There are few masculine words like this: **vagis, dantis**. Other masculine **-is** words change like **brolis**.}
+
+## {Шаг 1. Разминка: урок 27 и раньше||Step 1. Warm-up: unit 27 and earlier}
+
+__{Читаем вслух: слова урока 27||Read aloud: words of unit 27}__
+
+**Kai buvau maža, gyvenimas buvo paprastas. Gimiau ir augau Šiauliuose. Vaikystėje nešiodavau lėlę ir kitus žaislus, lankiau darželį, važinėdavau dviračiu, o vakare klausydavau pasakų. Paskui prasidėjo pradinė mokykla: pamokos, vadovėliai, taisyklės, pratimai, namų darbai. Mokinė buvau gera, bet bijodavau stovėti prie lentos. Vieną kartą gavau blogą pažymį ir verkiau, kol mama atėjo. Mokytoja mokė skaičiuoti, kartoti, lankstyti laivelį. Mano dalykai buvo kalba ir geografija, o matematika, fizika ir chemija man nepatikdavo. Gimnazijoje laikiau ir išlaikiau egzaminus, įstojau į istorijos fakultetą, gavau stipendiją. Studijas baigiau greitai, pagaliau turėjau diplomą! Anksčiau svajojau keliauti, ir iš tikrųjų tai buvo geriausia jaunystės svajonė. Prisimenu draugystę su Aušra: gražūs prisiminimai. Ji išmoko penkias kalbas!**
+
+EX 1 3 {Раньше обычно||Used to}: **aš (žaisti), tu (piešti), jis (dirbti), mes (eiti), jie (maudytis)**
+
+EX 2 3 {Kai, kol или kada?||Kai, kol or kada?} **… gimei? · … buvau mažas, turėjau šunį. · … mama gamina, padėk stalą. · … baigsiu darbą, paskambinsiu. · … prasideda filmas?**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. В учреждении||Dialogue 1. At the office}__
+
+- **Laba diena. Norėčiau pateikti prašymą.**
+- **Ar užpildėte formą?**
+- **Taip, štai ji. Tačiau vienas langelis man neaiškus.**
+- **Čia rašykite pilietybę, o čia datą.**
+- **Ar reikia antspaudo?**
+- **Ne, tik parašo ir tapatybės kortelės.**
+
+__{Диалог 2. Звонок||Dialogue 2. A phone call}__
+
+- **Laba diena, ar galėčiau kalbėti su direktore?**
+- **Deja, ji posėdyje. Ką perduoti?**
+- **Prašau, kad ji man paskambintų.**
+- **Gerai, perduosiu. Koks jūsų numeris?**
+- **Direktorė jį turi. Ačiū!**
+- **Prašom. Priminsiu jai po pokalbio.**
+
+__{Диалог 3. Кража||Dialogue 3. A theft}__
+
+- **Policija, klausau.**
+- **Noriu pranešti apie vagystę. Pavogė mano rankinę!**
+- **Kas buvo rankinėje?**
+- **Dokumentai, piniginė ir telefonas.**
+- **Ar matėte vagį?**
+- **Taip, tai jaunas vyras. Yra ir liudytoja.**
+
+__{Диалог 4. Пароль||Dialogue 4. The password}__
+
+- **Negaliu atidaryti failo. Programa prašo slaptažodžio.**
+- **Ar turi asmeninę paskyrą?**
+- **Turėjau, bet pamiršau slaptažodį.**
+- **Tada atidaryk šią nuorodą ir užpildyk formą.**
+- **Ačiū! Dabar viskas aišku.**
+- **Tik neišjunk programos!**
+
+__{Диалог 5. Что она сказала?||Dialogue 5. What did she say?}__
+
+- **Ką sakė tarnautoja?**
+- **Ji sakė, kad trūksta pažymos.**
+- **O dar?**
+- **Prašė, kad užpildyčiau anketą ir pasirašyčiau.**
+- **Kada duos leidimą?**
+- **Žadėjo, kad penktadienį, nors nepatvirtino.**
+
+__{Диалог 6. Новости||Dialogue 6. The news}__
+
+- **Ar girdėjai žinias? Mūsų gatvėje buvo vagystė!**
+- **Girdėjau per radiją. Net laikraštis rašo.**
+- **Kas parašė straipsnį?**
+- **Mano kaimynė. Ji kalbėjo su policininkais.**
+- **Ir ką pranešė policija?**
+- **Kad vagys buvo du, tačiau vieną jau rado.**
+
+__{Текст. Официальное письмо||Text. A formal letter}__
+
+**Gerbiama tarnautoja,**
+
+**esu Kauno gyventojas Tomas Balčiūnas. Rašau, nes vakar autobuse pamečiau dokumentus: tapatybės kortelę ir vairuotojo pažymėjimą. Nors ilgai ieškojau, neradau. Kadangi negaliu gyventi be dokumentų, noriu pateikti prašymą dėl naujos kortelės. Jūsų kolegė per pokalbį telefonu sakė, kad reikia užpildyti formą internete. Tačiau nuoroda neveikia, o mano paskyra uždaryta. Ar galėtumėte man parašyti, kokių dokumentų dar reikia? Taip pat norėčiau, kad patvirtintumėte vizito datą. Policijai jau pranešiau: policininkas davė pažymą su antspaudu. Prašau, kad atsakytumėte iki penktadienio, nes kitą savaitę išvykstu į užsienį. Ačiū už pagalbą.**
+
+**Pagarbiai**
+
+**Tomas Balčiūnas**
+
+{После **Gerbiama tarnautoja** ставят запятую и пишут дальше с маленькой буквы. После **Pagarbiai** запятой нет.||After **Gerbiama tarnautoja** comes a comma, and the letter goes on with a small letter. There is no comma after **Pagarbiai**.}
+
+__{Читаем вслух: сказал и попросил||Read aloud: said and asked}__
+
+| {Прямая речь||The words} | {Пересказ||The report} |
+|---|---|
+| **„Dirbu banke.“** | **Jis sakė, kad dirba banke.** |
+| **„Rytoj paskambinsiu.“** | **Ji žadėjo, kad paskambins.** |
+| **„Ateikite rytoj!“** | **Prašė, kad ateičiau rytoj.** |
+| **„Nerūkykite čia!“** | **Prašė, kad nerūkyčiau.** |
+| **„Užpildykite anketą!“** | **Prašė, kad užpildyčiau anketą.** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Pildau formą: vardas, pavardė, pilietybė, data, parašas.**
+- **Kur čia pildyti pilietybę? – Štai šiame langelyje. Pilietybė lietuvio ar kita?**
+- **Pildykite aiškiai! Viskas turi būti aišku: aiški data, aiškus parašas.**
+- **Užpildžiau du langelius, trečio langelio nesupratau.**
+- **Tarnautojas dirba įstaigoje. Įstaiga atidaryta iki penktos.**
+- **Kokios įstaigos? Kuri tarnyba? – Policija!**
+- **Skambinau į tarnybą, tačiau niekas neatsakė. Tarnyba šiandien nedirba.**
+- **Pateikiau dokumentus ir prašymą. Prašymą rašiau pats.**
+- **Pateikite tapatybės kortelę arba pasą. Tapatybės kortelės neturite?**
+- **Pažyma su antspaudu, leidimas be antspaudo. Kur jūsų antspaudas?**
+- **Leidimas statyti namą, leidimas dirbti, leidimas gyventi Lietuvoje.**
+- **Reikia pažymos iš darbo. Pažymą duos sekretorė.**
+- **Miesto gyventojai skundžiasi, rajono gyventojos rašo laiškus.**
+- **Skambutis į duris! Skambutis per pamoką! Išjunk telefoną!**
+- **Ar girdi mane? – Girdžiu, bet blogai. Skambutis blogas!**
+- **Įjungiau radiją, įjungiau televizorių, prasidėjo laida.**
+- **Kokia laida? – Apie istoriją. Laidą tęs rytoj.**
+- **Išjungiau kompiuterį, nes programa nebeveikė.**
+- **Gera žinia: gavau leidimą! Bloga žinia: pamečiau pasą.**
+- **Laikraštyje geras straipsnis. Skaičiau straipsnį du kartus.**
+- **Laikraštis pigus, nors žurnalas įdomesnis.**
+- **Vagis pavogė dviratį, vagies niekas nematė. Vagį rado po savaitės.**
+- **Dviračių vagystė! Apie vagystę praneškite policijai.**
+- **Liudytojas matė vagį, liudytojai kalbėjo su policininke.**
+- **Policininkas prašė, kad liudytojas viską pasakotų.**
+- **Siunčiu failą, failas didelis. Štai nuoroda!**
+- **Slaptažodis turi būti ilgas. Slaptažodžio niekam nesakyk, net draugui!**
+- **Nauja programa, nauja paskyra, naujas slaptažodis: nieko nesuprantu!**
+- **Ar gavai mano failą? – Negavau, nuoroda neveikia.**
+- **Asmeninis laiškas draugui, oficialus laiškas direktoriui.**
+- **Oficiali žinia: rytoj nebus pamokų! Net mokytojai laimingi.**
+- **Asmeninė paskyra, asmeniniai pinigai, asmeniniai planai.**
+- **Gerbiami keleiviai, traukinys vėluoja. Gerbiamas direktoriau! Gerbiama mokytoja!**
+- **Laiške paskui rašome „Pagarbiai“. Draugui „Pagarbiai“ nerašome.**
+- **Kadangi lyja, esame namie. Kadangi sergu, nedirbu.**
+- **Nors šalta, vaikai žaidžia kieme. Nors esu pavargęs, tęsiu.**
+- **Žadu, kad parašysiu. Žadėjai paskambinti, tačiau nepaskambinai!**
+- **Primink man, kad paskambinčiau mamai. Priminiau jau du kartus!**
+- **Perdaviau žinią, perdaviau ir raktus.**
+- **Patvirtinkite datą! – Patvirtinu: gegužės dešimta diena.**
+- **Pamečiau skėtį. Kur jį pamečiau, nežinau.**
+- **Įdomus pokalbis! Pokalbyje buvo net direktorius.**
+- **Skambutis septintą, skambutis naktį: kas skambina? Oficialus skambutis iš banko!**
+- **Pildėme anketas valandą. Pildyti reikia lietuviškai.**
+- **Įjunk lempą, įjunk radiją! Darbo tarnyba siūlo darbą.**
+- **Primenu: rytoj egzaminas! Ar priminei broliui?**
+- **Pavogti lengva, o rasti sunku. Pavogė net gėles iš sodo!**
+- **Oficialūs dokumentai, oficiali kalba, oficialus prašymas.**
+- **Pagarbiai, gyventoja Rima. Štai mano parašas ir data.**
+
+EX 3 1 {Послушайте. Заполните сообщение||Listen. Fill in the message}: {кто звонил, кому, что просит, до какого дня, номер телефона||who called, for whom, what they ask, by which day, phone number}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **parašas · data · antspaudas · vagis**
+2. **failas · nuoroda · slaptažodis · laikraštis**
+3. **tarnautojas · liudytojas · policininkas · pažyma**
+4. **straipsnis · laida · žinia · langelis**
+5. **įjungti · išjungti · pavogti · programa**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Moteriai reikia antspaudo.** ({диалог 1||dialogue 1})
+2. **Direktorė yra posėdyje.** ({диалог 2||dialogue 2})
+3. **Vagį matė liudytoja.** ({диалог 3||dialogue 3})
+4. **Tarnautoja sakė, kad trūksta parašo.** ({диалог 5||dialogue 5})
+5. **Tomas pametė dokumentus autobuse.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Чтобы: kad + форма на «бы»||So that, that: kad + conditional}
+
+| {Зачем||What for} | {Пример||Example} |
+|---|---|
+| {просьба, желание||a request or wish} | **Prašau, kad paskambintumėte. Noriu, kad ateitum.** |
+| {цель||a purpose} | **Rašau, kad patvirtinčiau vizitą.** |
+| {совет||advice} | **Gydytojas pataria, kad daugiau vaikščiočiau.** |
+
+{Если действует тот же человек, хватит инфинитива: **Noriu ateiti**. Если другой, нужен **kad**: **Noriu, kad tu ateitum**.||If the same person acts, the infinitive is enough: **Noriu ateiti**. If it is someone else, use **kad**: **Noriu, kad tu ateitum**.}
+
+### {Пересказ: sakė, kad||Reporting: sakė, kad}
+
+{Время глагола остаётся таким, каким было в речи.||The verb keeps the tense the speaker used.}
+
+| {Слова||The words} | {Пересказ||The report} |
+|---|---|
+| **„Sergu.“** | **Ji sakė, kad serga.** |
+| **„Sirgau.“** | **Ji sakė, kad sirgo.** |
+| **„Ateisiu.“** | **Ji sakė, kad ateis.** |
+
+### {Связываем мысли||Joining ideas}
+
+| {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
+|---|---|---|
+| **kadangi** | {так как||since} | **Kadangi sergu, nedirbu.** |
+| **nors** | {хотя||although} | **Nors sergu, dirbu.** |
+| **tačiau** | {однако||however} | **Sergu, tačiau dirbu.** |
+
+{Перед **kad, nes, nors, tačiau** всегда запятая.||There is always a comma before **kad, nes, nors, tačiau**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Prašau, kad jūs užpildote / užpildytumėte formą.**
+2. **Ji sakė, kad rytoj ateis / ateitų.**
+3. **Nors / Kadangi lijo, mes ėjome į parką.**
+4. **Noriu, kad tu man padėsi / padėtum.**
+5. **Kadangi / Nors neturiu paso, negaliu išvykti.**
+6. **Laukiau, tačiau / kadangi niekas neatėjo.**
+
+EX 7 3 {Перескажите||Report what was said}. {Образец||Example}: **„Dirbu.“ → Jis sakė, kad dirba.**
+
+1. **„Turiu leidimą.“**
+2. **„Vakar buvau įstaigoje.“**
+3. **„Parašysiu prašymą.“**
+4. **„Nematau failo.“**
+
+EX 8 3 {Чего он просит?||What does he ask?} {Образец||Example}: **„Ateikite!“ → Prašo, kad ateičiau.**
+
+1. **„Paskambinkite!“**
+2. **„Palaukite!“**
+3. **„Pasirašykite!“**
+4. **„Neišjunkite kompiuterio!“**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar vagis … mano dviratį.** (pavogti)
+2. **Noriu, kad jūs … vizitą.** (patvirtinti)
+3. **Rytoj aš jums … dokumentus.** (pateikti)
+4. **Mama prašo, kad aš … anksčiau.** (grįžti)
+5. **Ar tu … tą triukšmą?** (girdėti)
+6. **Vakar mes … policijai.** (pranešti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Neturiu …** (tapatybės kortelė)
+2. **Policija rado …** (vagis)
+3. **Pamiršau …** (slaptažodis)
+4. **Trūksta …** (parašas)
+5. **Kalbėjau su …** (liudytojai)
+6. **Pranešiau apie …** (vagystė)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **užpildyčiau / prašo / kad / anketą**
+2. **serga / sakė / ji / kad**
+3. **nors / dirba / serga / jis**
+4. **pranešti / vagystę / noriu / apie**
+5. **slaptažodį / tačiau / pamiršau / prisiminiau** ({начните с||start with} **pamiršau**)
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я потерял паспорт.||I have lost my passport.}
+2. {Он сказал, что позвонит.||He said that he would phone.}
+3. {Я хочу, чтобы ты пришёл.||I want you to come.}
+4. {Хотя холодно, мы гуляем.||Although it is cold, we are walking.}
+5. {Подпишите здесь, пожалуйста.||Please sign here.}
+6. {Я хочу сообщить о краже.||I want to report a theft.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Noriu, kad tu ateisi.
+2. Jis sakė, kad jis dirbtų banke.
+3. Nors sergu, nedirbu.
+4. Policija ieško vagio.
+5. Prašau, kad užpildote anketą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Передайте сообщение||Pass on the message}. {Один звонит в учреждение и просит что-то передать начальнику. Второй записывает, повторяет дату и номер, потом пересказывает третьему: «Он сказал, что… Он просит, чтобы вы…».||One person calls an office and leaves a message for the boss. The second writes it down, repeats the date and number, then tells a third person: "He said that… He asks you to…"}
+
+EX 16 5 {Официальное письмо||A formal letter}. {Напишите в учреждение восемь-десять предложений: кто вы, что случилось (потеряли документ, нужна справка), что вы уже сделали, о чём просите и до какого дня. Начните с **Gerbiamas** или **Gerbiama**, закончите **Pagarbiai**.||Write to an office, eight to ten sentences: who you are, what happened (a lost document, a certificate you need), what you have already done, what you ask for and by which day. Start with **Gerbiamas** or **Gerbiama** and end with **Pagarbiai**.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть **Prašau, kad** с формой на «бы»||**Prašau, kad** is used with the conditional}
+- {Есть **kadangi**, **nors** или **tačiau**||**kadangi**, **nors** or **tačiau** is used}
+- {Чьи-то слова пересказаны с **sakė, kad**||Someone's words are reported with **sakė, kad**}
+- {Обращение и прощание оформлены верно||The greeting and the ending are correct}
+- {Названы документ и дата||A document and a date are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 7.** Задания 15–20 повторяют уроки 1–27.||20 items, one point each. **16 points open checkpoint 7.** Items 15 to 20 repeat units 1 to 27.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что она потеряла?||What has she lost?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {О чём просит секретарь?||What does the secretary ask for?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pažyma**?||What does **pažyma** mean?} | 1 | {Слова||Words} |
+| 4 | {Он видел кражу||He saw the theft}: **liudytojas / vagis / tarnautojas** | 1 | {Слова||Words} |
+| 5 | **Noriu, kad tu man paskambinsi / paskambintum.** | 2 | **kad** |
+| 6 | **Kadangi / Nors pavargęs, jis dirba.** | 2 | **nors** |
+| 7 | **Ji sakė, kad vakar sirgo / sirgtų.** | 2 | **sakė, kad** |
+| 8 | **Prašau, kad jūs … čia.** (pasirašyti) | 3 | **kad** |
+| 9 | **Mama nori, kad aš … daugiau.** (valgyti) | 3 | **kad** |
+| 10 | **„Gyvenu Kaune.“ → Jis sakė, kad …** | 3 | **sakė, kad** |
+| 11 | **ieško** + vagis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar aš … raktus.** (pamesti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **kad / prašo / palaukčiau / jis** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «С уважением» (в конце письма)||In Lithuanian: *Yours sincerely*} | 4 | {Фразы||Phrases} |
+| 15 | **Vaikystėje aš … daug pasakų.** (skaityti, {раньше||used to}) | 3 | {Урок 27||Unit 27} |
+| 16 | **bijau** + egzaminas → … | 3 | {Урок 27||Unit 27} |
+| 17 | **Išvykstu** {на||for} + keturios dienos → … | 3 | {Урок 26||Unit 26} |
+| 18 | **dėkoju** + slaugytojos → … | 3 | {Урок 25||Unit 25} |
+| 19 | **Ar jūs … man padėti?** (galėti, {«бы»||conditional}) | 3 | {Урок 23||Unit 23} |
+| 20 | **Rytoj mes … traukiniu.** (atvykti) | 3 | {Урок 19||Unit 19} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Kad** это и «что», и «чтобы». После **sakė, kad** обычное время, после **prašau, kad** форма на «бы».
+- В пересказе время не сдвигается, как и в русском: **Sakė, kad serga**, «сказал, что болеет».
+- **Noriu ateiti**, но **Noriu, kad tu ateitum**.
+- **Tačiau** ближе к письму, **bet** к разговору.
+- **Žinios** во множественном это «новости» и «знания».
+- **Langelis** и окошко в учреждении, и клетка в анкете.
+@en
+- **I want you to come** is **Noriu, kad tu ateitum**: "I want that you would come". The pattern "want you to" does not exist.
+- **Reported speech keeps the tense:** **Sakė, kad serga**, "He said he was ill", literally "that he is ill".
+- **Kad** is both "that" and "so that": after **sakė** use a normal tense, after **prašau** and **noriu** the conditional.
+- **Pavogti** is used for the thing: **Pavogė mano rankinę**, "My bag was stolen" (literally "they stole my bag").
+- **Formal letters** open with **Gerbiamas** or **Gerbiama** and a comma, and end with **Pagarbiai** without a comma.
+- **Although… but** is not doubled: **Nors šalta, einu**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, čia Rasa Kalnienė iš savivaldybės. Norėčiau, kad ponas Petraitis man paskambintų iki trečiadienio dėl leidimo. Mano numeris aštuoni, šeši, vienas, du, keturi, penki, penki, septyni, trys.** |
+| 11 | 1 **Prašau, kad užpildytumėte šią formą.** · 2 **Ji sakė, kad trūksta parašo.** · 3 **Nors ilgai ieškojau, neradau dokumentų.** · 4 **Noriu pranešti apie vagystę.** · 5 **Kadangi pamiršau slaptažodį, negaliu dirbti.** |
+| {Тест||Test} 1 | **Laba diena, pamečiau tapatybės kortelę.** |
+| {Тест||Test} 2 | **Prašau, kad pateiktumėte pažymą su antspaudu.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **žaisdavau, piešdavai, dirbdavo, eidavome, maudydavosi** |
+| 2 | **Kada, Kai, Kol, Kai, Kada** |
+| 3 | {Раса Кальнене из самоуправления · господину Петрайтису · перезвонить насчёт разрешения · до среды · 8 612 45573||Rasa Kalnienė from the municipality · Mr Petraitis · to call back about a permit · by Wednesday · 8 612 45573} |
+| 4 | 1 **vagis** · 2 **laikraštis** · 3 **pažyma** · 4 **langelis** · 5 **programa** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 верно||1 false · 2 true · 3 true · 4 false · 5 true} |
+| 6 | 1 **užpildytumėte** · 2 **ateis** · 3 **Nors** · 4 **padėtum** · 5 **Kadangi** · 6 **tačiau** |
+| 7 | 1 **Jis sakė, kad turi leidimą.** · 2 **Jis sakė, kad vakar buvo įstaigoje.** · 3 **Jis sakė, kad parašys prašymą.** · 4 **Jis sakė, kad nemato failo.** |
+| 8 | 1 **Prašo, kad paskambinčiau.** · 2 **Prašo, kad palaukčiau.** · 3 **Prašo, kad pasirašyčiau.** · 4 **Prašo, kad neišjungčiau kompiuterio.** |
+| 9 | 1 **pavogė** · 2 **patvirtintumėte** · 3 **pateiksiu** · 4 **grįžčiau** · 5 **girdi** · 6 **pranešėme** |
+| 10 | 1 **tapatybės kortelės** · 2 **vagį** · 3 **slaptažodį** · 4 **parašo** · 5 **liudytojais** · 6 **vagystę** |
+| 12 | 1 **Prašo, kad užpildyčiau anketą.** · 2 **Ji sakė, kad serga.** · 3 **Nors serga, jis dirba.** · 4 **Noriu pranešti apie vagystę.** · 5 **Pamiršau slaptažodį, tačiau prisiminiau.** |
+| 13 | 1 **Pamečiau pasą.** · 2 **Jis sakė, kad paskambins.** · 3 **Noriu, kad tu ateitum.** · 4 **Nors šalta, mes vaikščiojame.** · 5 **Prašau pasirašyti čia.** · 6 **Noriu pranešti apie vagystę.** |
+| 14 | 1 **Noriu, kad tu ateitum.** · 2 **Jis sakė, kad dirba banke.** · 3 **Kadangi sergu, nedirbu.** · 4 **Policija ieško vagies.** · 5 **Prašau, kad užpildytumėte anketą.** |
+| {Тест||Test} | 1) {удостоверение личности||her identity card} · 2) {подать справку с печатью||to submit a certificate with a stamp} · 3) {справка||certificate} · 4) **liudytojas** · 5) **paskambintum** · 6) **Nors** · 7) **sirgo** · 8) **pasirašytumėte** · 9) **valgyčiau** · 10) **gyvena Kaune** · 11) **vagies** · 12) **pamečiau** · 13) **Jis prašo, kad palaukčiau.** · 14) **Pagarbiai** · 15) **skaitydavau** · 16) **egzamino** · 17) **keturioms dienoms** · 18) **slaugytojoms** · 19) **galėtumėte** · 20) **atvyksime** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

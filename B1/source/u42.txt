@@ -1,0 +1,505 @@
+# {B1, урок 42: Поиск работы||B1 unit 42: Finding a job}
+
+{После этого урока вы сможете прочитать объявление о работе, написать резюме и мотивационное письмо, пройти собеседование и обсудить условия. В уроке 90 новых слов и слово **kuris** «который» во всех падежах: **darbas, kuriame galėčiau tobulėti**. Ещё причастие, которое описывает состояние: **grįžo pavargęs**, «вернулся усталым».||After this unit you can read a job advert, write a CV and a cover letter, get through an interview and discuss conditions. The unit has 90 new words and **kuris** "which, who" in every case: **darbas, kuriame galėčiau tobulėti**. Plus a participle that describes a state: **grįžo pavargęs**, "he came back tired".}
+
+## {90 новых слов||90 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (20)
+tobulė́ti, tobulė́ja, tobulė́jo|совершенствоваться|to improve, to grow|
+kandidatúoti, kandidatúoja, kandidatãvo|претендовать, баллотироваться|to apply, to stand as a candidate|
+bendradarbiáuti, bendradarbiáuja, bendradarbiãvo|сотрудничать|to cooperate|
+derė́tis, dẽrasi, derė́josi|договариваться, торговаться|to negotiate, to bargain|
+atitìkti, atitiñka, atitìko|соответствовать|to match, to meet|
+prisistatýti, prisistãto, prisistãtė|представиться|to introduce oneself|
+organizúoti, organizúoja, organizãvo|организовать|to organise|
+įvértinti, įvértina, įvértino|оценить|to assess, to appreciate|
+susisíekti, susisíekia, susisíekė|связаться|to get in touch|
+sugebė́ti, sùgeba, sugebė́jo|суметь, быть способным|to be able, to manage|
+atsisakýti, atsisãko, atsisãkė|отказаться|to refuse, to give up|
+išmanýti, išmãno, išmãnė|разбираться, знать дело|to know well|
+skìrti, skìria, skýrė|назначать, посвящать|to assign, to devote|
+atlìkti, atliẽka, atlìko|выполнить|to carry out|
+pageidáuti, pageidáuja, pageidãvo|желать, запрашивать|to wish, to request|
+del̃sti, del̃sia, del̃sė|медлить|to delay|
+pabrė́žti, pabrė́žia, pabrė́žė|подчеркнуть|to stress, to underline|
+atstováuti, atstováuja, atstovãvo|представлять (кого-то)|to represent|
+jáudintis, jáudinasi, jáudinosi|волноваться|to be nervous, to worry|
+nusivìlti, nusìvilia, nusivýlė|разочароваться|to be disappointed|
+G {Люди||People} (14)
+vadõvas, vadõvė|руководитель|manager, head|
+specialìstas, specialìstė|специалист|specialist|
+konsultántas, konsultántė|консультант|consultant|
+mechãnikas, mechãnikė|механик|mechanic|
+darbiniñkas, darbiniñkė|рабочий|worker|
+valýtojas, valýtoja|уборщик|cleaner|
+praktikántas, praktikántė|практикант|trainee|
+asisteñtas, asisteñtė|ассистент|assistant|
+tárpininkas, tárpininkė|посредник|agent, mediator|
+ekonomìstas, ekonomìstė|экономист|economist|
+pártneris, pártnerė|партнёр|partner|
+sándėlininkas, sándėlininkė|кладовщик|warehouse worker|
+dizáineris, dizáinerė|дизайнер|designer|
+apsaugìnis, apsaugìnė|охранник|security guard|
+G {Работа||Work} (30)
+paraiškà|заявка|application|
+motyvãcinis láiškas|мотивационное письмо|cover letter|motyvacinio laiško motyvacinį laišką motyvaciniame laiške motyvaciniai laiškai
+kvalifikãcija|квалификация|qualification|
+rekomendãcija|рекомендация|recommendation, reference|
+specialýbė|специальность|profession, speciality|
+pãreigos (E4)|должность; обязанности|post; duties|
+etãtas|ставка|full-time post|
+stãžas|стаж|length of service|
+prãktika|практика|practice, work placement|
+stažuõtė|стажировка|internship|
+sritìs (E3)|область, сфера|field, area|srities sritį srityje sritys sričių sritis
+kompeteñcija|компетенция|competence|
+stiprýbė|сила, сильная сторона|strength|
+silpnýbė|слабость, слабая сторона|weakness|
+pasiekìmas|достижение|achievement|
+motyvãcija|мотивация|motivation|
+iniciatyvà|инициатива|initiative|
+konkureñcija|конкуренция|competition (rivalry)|
+nedárbas|безработица|unemployment|
+dárbo vietà|рабочее место|workplace, job|darbo vietos darbo vietą darbo vietoje darbo vietų
+dárbo ùžmokestis (E5)|заработная плата|wage, pay|darbo užmokesčio darbo užmokestį
+vir̃švalandžiai (E4)|сверхурочные|overtime|viršvalandžių viršvalandžius
+komandiruõtė|командировка|business trip|
+prèmija|премия|bonus, prize|
+bañdomasis laikótarpis|испытательный срок|probation period|bandomojo laikotarpio bandomąjį laikotarpį
+grãfikas|график|schedule; graph|
+viltìs (E3)|надежда|hope|vilties viltį vilčių viltimi
+nesėkmė̃|неудача|failure|
+kliū́tis (E3)|препятствие|obstacle|kliūties kliūtį kliūtys kliūčių
+sèktorius|сектор|sector|
+G {Какой? Какая?||What kind?} (16)
+kruopštùs, kruopštì|тщательный, аккуратный|careful, thorough|
+lankstùs, lankstì|гибкий|flexible|
+išsilãvinęs, išsilãvinusi|образованный|educated|
+kvalifikúotas, kvalifikúota|квалифицированный|qualified|
+motyvúotas, motyvúota|мотивированный|motivated|
+atkaklùs, atkaklì|упорный|persistent|
+pareigìngas, pareigìnga|исполнительный, добросовестный|conscientious|
+pàtikimas, patikimà|надёжный|reliable|
+ambicìngas, ambicìnga|амбициозный|ambitious|
+pagrindìnis, pagrindìnė|основной, главный|main|
+dabartìnis, dabartìnė|нынешний|present, current|
+bū́simas, būsimà|будущий|future|
+trumpalaĩkis, trumpalaĩkė|краткосрочный|short-term|
+ilgalaĩkis, ilgalaĩkė|долгосрочный|long-term|
+profesionalùs, profesionalì|профессиональный|professional|
+láukiamas, laukiamà|желанный, ожидаемый|welcome, expected|
+G {Коротко||Short words} (10)
+visù etatù|на полную ставку|full-time|
+pusè etãto|на полставки|part-time|
+nuotolìniu būdù|дистанционно|remotely|
+su pagarbà|с уважением|yours sincerely|
+gerbiamàsis, gerbiamóji|уважаемый|dear (Sir, Madam)|
+nedel̃siant|немедленно|immediately|
+šiuõ metù|в настоящее время|at present|
+artimiáusiu metù|в ближайшее время|in the near future|
+bèt kuriuõ ãtveju|в любом случае|in any case|
+į rankàs|на руки (о зарплате)|net (of pay)|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {женский род на -is||feminine in -is} | **sritis, viltis, kliūtis** | **srities, sričių; vilties, viltį; kliūties, kliūčių** |
+| E4 | {только множественное||plural only} | **pareigos, viršvalandžiai** | **eiti pareigas; dirbti viršvalandžius** |
+| E5 | {-tis с родительным -čio||-tis with the genitive -čio} | **darbo užmokestis** | **darbo užmokesčio, darbo užmokestį** |
+
+{**Pareiga** в единственном числе «долг», **pareigos** во множественном ещё и «должность».||**Pareiga** in the singular is "duty"; the plural **pareigos** is also "post, position".}
+
+## {Шаг 1. Разминка: урок 41 и раньше||Step 1. Warm-up: unit 41 and earlier}
+
+__{Читаем вслух: слова урока 41||Read aloud: words of unit 41}__
+
+**Prasidėjo nauji mokslo metai. Abiturientas Lukas gabus, bet tingus: užuot konspektavęs, žaidžia. Auklėtojas pyksta: „Brandos egzaminas jau pavasarį! Kiekvienas puslapis svarbus. Rašinys, testas, užduotis… Reikia susikaupti ir pasiruošti, o ne nusirašyti.“ Lukas pažada, bet vis atideda: „Mokslas trunka per ilgai.“ Bendraklasis siūlo mokytis dviese, paskui trise, galiausiai susirenka ketvertas, penketas moksleivių. Dvejetas dingsta, atsiranda rezultatų. Tema po temos, paaiškinimas po paaiškinimo: skaitymas, rašymas, klausymas, mąstymas. „Juokas padeda atsiminti“, – sako mokytoja, savarankiškas darbas ugdo, žaidimas lavina dėmesį. Kiekvieno nuomonė svarbi, supratimas ir tikėjimas savimi taip pat. Pirmasis testas: trejetas. Paskutinis: devynetas! Kur stoti? Pasirinkimas platus: kolegija, profesinė mokykla, privatus kursas. Pagal gebėjimus tinka praktinis darbas, teorinis nelabai. Tėvai diskutuoja, bet pritaria. Pusbrolis, bakalauras, gyvena bendrabutyje ir pasakoja: „Seminaras, sesija, semestras, konspektas… Dėstytojas dėsto, profesorius vertina, magistras gina baigiamąjį darbą, kursiokas miega. Auditorija šalta, bet bendravimas šiltas!“ „Mokymasis yra kasdienis darbas, – sako senelis, buvęs pedagogas. – Pagrindinė mokykla, kursai, konkursas… Mokymas ir ugdymas nesibaigia, o vertinimas ne visada objektyvus. Klausytis reikia kuo daugiau, gilintis, praktikuotis. Įgūdis lieka.“ Koks reiklus senelis! Egzaminas vyko birželį. Mokslinis susitarimas pasirašytas: Lukas studijuos biologiją. Darbą apgins po ketverių metų.**
+
+{Слова к тексту: **atsirasti, atsiranda, atsirado** появиться; **biologija** биология.||Words for the text: **atsirasti, atsiranda, atsirado** to appear; **biologija** biology.}
+
+EX 1 3 {Сделайте существительное||Make a noun}: **bendrauti, skaityti, vertinti, suprasti, pasirinkti, mokytis**
+
+EX 2 3 {Скажите с **užuot**||Say it with **užuot**}. 1 **Jis nedirba, o žaidžia.** 2 **Ji neklauso, o šneka.** 3 **Jie nesimoko, o miega.** 4 **Tu (Ona) nepadedi, o juokiesi.**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Звонок по объявлению||Dialogue 1. Calling about an advert}__
+
+- **Laba diena, skambinu dėl skelbimo, kurį radau internete.**
+- **Apie kurią darbo vietą kalbate?**
+- **Vadybininko asistento. Ar vieta dar laisva?**
+- **Taip. Atsiųskite gyvenimo aprašymą ir motyvacinį laišką.**
+- **Ar galima dirbti nuotoliniu būdu?**
+- **Dvi dienas per savaitę. Susisieksime artimiausiu metu.**
+
+__{Диалог 2. Собеседование||Dialogue 2. The interview}__
+
+- **Prisistatykite, prašom.**
+- **Esu Rasa, ekonomistė. Penkerius metus dirbu įmonėje, kuri parduoda baldus.**
+- **Kodėl norite išeiti iš dabartinio darbo?**
+- **Ieškau darbo, kuriame galėčiau tobulėti.**
+- **Kokia jūsų stiprybė? O silpnybė?**
+- **Esu kruopšti ir atkakli. O silpnybė… per kruopšti.**
+
+__{Диалог 3. Условия||Dialogue 3. Conditions}__
+
+- **Koks būtų darbo užmokestis?**
+- **Tūkstantis aštuoni šimtai į rankas ir premija metų gale.**
+- **O viršvalandžiai?**
+- **Apmokami. Bandomasis laikotarpis trunka tris mėnesius.**
+- **Ar galime derėtis dėl atlyginimo?**
+- **Galime. Kompetencija, kurią turite, mums svarbi.**
+
+__{Диалог 4. После собеседования||Dialogue 4. After the interview}__
+
+- **Grįžai nusiminęs. Kas buvo?**
+- **Nepriėmė. Vadovas, su kuriuo kalbėjau, net nepakėlė akių.**
+- **Nenusivilk! Tai jų nesėkmė, ne tavo.**
+- **Konkurencija didelė: trisdešimt kandidatų į vieną vietą.**
+- **Bet kuriuo atveju įgijai patirties.**
+- **Tiesa. Jau siunčiu kitą paraišką.**
+
+__{Диалог 5. Практика||Dialogue 5. The placement}__
+
+- **Praktikante, ar atlikote užduotį, kurią daviau vakar?**
+- **Atlikau. Ir dar radau klaidą, apie kurią niekas nežinojo.**
+- **Kokią klaidą?**
+- **Sąskaitoje. Įmonė galėjo prarasti du tūkstančius.**
+- **Štai iniciatyva! Ar norėtumėte likti puse etato?**
+- **Nuo pirmadienio! Tik lankstus grafikas man būtinas.**
+
+__{Диалог 6. Два предложения||Dialogue 6. Two offers}__
+
+- **Gavau du pasiūlymus ir negaliu apsispręsti.**
+- **Kuriame mokama daugiau?**
+- **Pirmame. Bet ten nuolatinės komandiruotės.**
+- **O antrame?**
+- **Žmonės, su kuriais norėčiau dirbti kiekvieną dieną.**
+- **Tada nedelsk. Pinigus uždirbsi, laiko ne.**
+
+{Слова к тексту: **parduoti, parduoda, pardavė** продать; **apmokamas** оплачиваемый; **nusiminęs, nusiminusi** расстроенный; **pakelti, pakelia, pakėlė** поднять; **prarasti, praranda, prarado** потерять; **apsispręsti, apsisprendžia, apsisprendė** решиться; **atsiųsti, atsiunčia, atsiuntė** прислать.||Words for the text: **parduoti, parduoda, pardavė** to sell; **apmokamas** paid; **nusiminęs, nusiminusi** upset; **pakelti, pakelia, pakėlė** to raise; **prarasti, praranda, prarado** to lose; **apsispręsti, apsisprendžia, apsisprendė** to make up one's mind; **atsiųsti, atsiunčia, atsiuntė** to send.}
+
+__{Текст. Мотивационное письмо||Text. A cover letter}__
+
+**Gerbiamoji vadove!**
+
+**Rašau dėl skelbimo, kurį vakar perskaičiau jūsų svetainėje. Kandidatuoju į projektų vadovo pareigas. Esu trisdešimt dvejų metų inžinierius, šiuo metu dirbu statybos įmonėje, kurios projektai vyksta visoje Lietuvoje. Įmonėje, kuriai atstovauju, atsakau už komandą, kurioje dirba dvylika žmonių. Per ketverius metus organizavau devynis projektus, iš kurių aštuonis baigėme laiku. Devintasis, dėl kurio ilgai jaudinausi, vėlavo savaitę, bet klientas darbą įvertino puikiai. Kodėl ieškau naujo darbo? Dabartiniame darbe nebeturiu kur tobulėti, o sritis, kurioje dirbate, medinė architektūra, mane domina nuo studijų laikų. Mano stiprybės: kruopštumas, atkaklumas, gebėjimas bendradarbiauti. Silpnybė: nemoku ilsėtis, bet žmona, su kuria neseniai susituokėme, žada mane išmokyti. Gerai išmanau brėžinius, kalbu angliškai ir lenkiškai. Rekomendacijas galiu atsiųsti nedelsiant. Pageidaučiau dirbti visu etatu. Būčiau dėkingas, jeigu skirtumėte laiko pokalbiui.**
+
+**Su pagarba, Jonas Kazlauskas**
+
+{Слова к тексту: **svetainė** сайт; **dominti, domina, domino** интересовать; **pažinti, pažįsta, pažino** знать (кого-то); **architektūra** архитектура; **kruopštumas** тщательность; **atkaklumas** упорство; **išmokyti, išmoko, išmokė** научить; **brėžinys (brėžinius)** чертёж; **dėkingas** благодарный; **statyba** строительство; **nebeturėti, nebeturi, nebeturėjo** больше не иметь.||Words for the text: **svetainė** website; **dominti, domina, domino** to interest; **pažinti, pažįsta, pažino** to know (someone); **architektūra** architecture; **kruopštumas** thoroughness; **atkaklumas** persistence; **išmokyti, išmoko, išmokė** to teach; **brėžinys (brėžinius)** technical drawing; **dėkingas** grateful; **statyba** construction; **nebeturėti, nebeturi, nebeturėjo** no longer to have.}
+
+__{Читаем вслух: который||Read aloud: which, who}__
+
+| {Падеж||Case} | {Он||Masculine} | {Она||Feminine} |
+|---|---|---|
+| {кто?||who?} | **vyras, kuris dirba** | **moteris, kuri dirba** |
+| {чей?||whose?} | **vyras, kurio telefonas skamba** | **moteris, kurios telefonas skamba** |
+| {кому?||to whom?} | **vyras, kuriam padedu** | **moteris, kuriai padedu** |
+| {кого?||whom?} | **vyras, kurį pažįstu** | **moteris, kurią pažįstu** |
+| {с кем?||with whom?} | **vyras, su kuriuo dirbu** | **moteris, su kuria dirbu** |
+| {где?||where?} | **namas, kuriame gyvenu** | **įmonė, kurioje dirbu** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Noriu tobulėti. Ji tobulėja kasdien. Darbe tobulėjau greitai.**
+- **Kas kandidatuoja į direktoriaus pareigas? Kandidatuoja trys. Kandidatavau dukart.**
+- **Mokyklos bendradarbiauja. Bendradarbiaukime! Bendradarbiavome su vokiečiais.**
+- **Turguje derasi visi. Derėjomės valandą. Nesiderėk dėl smulkmenų!**
+- **Atlyginimas neatitinka darbo. Kandidatas atitinka reikalavimus. Ar atitinku? Atitikote viską.**
+- **Prisistatyk! Jis prisistatė kaip gydytojas. Leiskite prisistatyti.**
+- **Kas organizuoja šventę? Organizavome konkursą. Moki organizuoti darbą?**
+- **Vadovė įvertino mano darbą. Įvertinkite savo žinias. Pagalbą įvertini, kai jos nėra.**
+- **Susisiekite su mumis. Susisiekiau su partneriais. Kaip su tavimi susisiekti?**
+- **Sugebėjau! Ar sugebėsi? Jis sugeba viską. Nesugebėjo atsakyti.**
+- **Atsisakiau pasiūlymo. Neatsisakyk pagalbos! Kodėl atsisako dirbti?**
+- **Mechanikas išmano automobilius. Išmanai kompiuterius? Neišmanau politikos.**
+- **Skiriu vaikams vakarus. Skirk man minutę! Jam skyrė premiją. Kiek laiko skiri sportui?**
+- **Atliekame tyrimą. Atlikau praktiką ligoninėje. Darbas atliktas profesionaliai.**
+- **Ko pageidaujate? Pageidauju kambario su balkonu. Klientai pageidauja nuolaidos.**
+- **Nedelskite! Delsė ir prarado vietą. Kodėl delsi? Delsti negalima.**
+- **Pabrėžiu: terminas penktadienį! Vadovas pabrėžė saugumą. Pabrėžk svarbiausius žodžius. Noriu pabrėžti vieną dalyką.**
+- **Advokatas atstovauja klientui. Atstovauju Lietuvai. Kam atstovaujate?**
+- **Nesijaudink! Jaudinuosi prieš egzaminą. Jaudinosi visa šeima. Kodėl jaudiniesi?**
+- **Nusivyliau filmu. Nenusivilsite! Ji nusivylė darbu.**
+- **Mūsų vadovas ramus. Vadovo kabinetas čia. Vadovė išvyko.**
+- **Reikia gero specialisto. Specialistas brangus. Specialistė paaiškins. Specialistų trūksta.**
+- **Konsultantas pataria, konsultantė skaičiuoja. Konsultantai brangūs. Paklausk konsultanto.**
+- **Mechanikas remontuoja, mechaniko rankos juodos. Ieškome mechaniko.**
+- **Darbininkai ilsisi. Darbininkas nešė plytas. Gamyklos darbininkė, darbininkų teisės.**
+- **Valytoja ateina vakare. Valytojo darbas svarbus. Valytojos raktai. Ieškome valytojo.**
+- **Praktikantas daug klausia. Praktikantė gavo darbą. Praktikantams mokame.**
+- **Asistentas rašo, asistentė skambina. Reikia asistento.**
+- **Tarpininkas ima procentą. Be tarpininkų pigiau. Buto tarpininkė. Tarpininko nereikia.**
+- **Ekonomistas rodo diagramą. Ekonomistai ginčijasi. Ekonomisto nuomonė.**
+- **Patikimas partneris, seni partneriai, partnerė iš Rygos. Ieškome partnerių.**
+- **Sandėlininkas ieško dėžės. Sandėlininko darbas sunkus. Sandėlininkė greita. Ieškome sandėlininko.**
+- **Dizaineris piešia, dizainerė renka spalvas. Baldų dizaineris. Dizainerio idėja.**
+- **Apsauginis stovi prie durų. Naktinis apsauginis. Paprašyk apsauginio. Apsauginė patikrino kuprinę.**
+- **Paraiška priimta. Pildau paraišką. Paraiškos terminas.**
+- **Rašau motyvacinį laišką. Motyvacinis laiškas per ilgas. Motyvaciniame laiške nemeluok. Motyvacinio laiško pradžia. Trumpas motyvacinis laiškas.**
+- **Kelti kvalifikaciją. Kvalifikacija nepakankama. Mokytojų kvalifikacija, aukšta kvalifikacija.**
+- **Gera rekomendacija, buvusio vadovo rekomendacija. Prašau rekomendacijos.**
+- **Kokia tavo specialybė? Dirbu pagal specialybę. Keičiu specialybę. Populiari specialybė.**
+- **Kokios jūsų pareigos? Eina direktoriaus pareigas. Pareigų sąrašas ilgas.**
+- **Pusė etato, du etatai. Laisvas etatas. Etato nėra.**
+- **Darbo stažas dešimt metų. Kiek stažo turi? Stažas svarbus pensijai. Stažo nepakanka.**
+- **Vasaros praktika, praktikos vieta. Praktika moko daugiau negu teorija.**
+- **Stažuotė Briuselyje. Mokama stažuotė. Grįžau iš stažuotės. Stažuotę gavo du studentai.**
+- **Kurioje srityje dirbi? Mano sritis chemija. Mokslo sritis, kitos sritys.**
+- **Trūksta kompetencijos. Tai ne mano kompetencija. Kompetencijų sąrašas.**
+- **Stiprybė ir silpnybė. Kantrybė yra jo stiprybė. Kava mano silpnybė. Žinok savo silpnybes!**
+- **Didžiausias pasiekimas. Vaiko pasiekimai. Sporto pasiekimai. Didžiuokis pasiekimais!**
+- **Motyvacija dingo. Kaip kelti motyvaciją? Motyvacijos trūkumas. Motyvacija mokytis.**
+- **Man patinka tavo iniciatyva. Kieno iniciatyva? Be iniciatyvos nieko nebus.**
+- **Konkurencija auga. Konkurencijos nebijau. Sveika konkurencija.**
+- **Nedarbas mažėja. Jaunimo nedarbas, nedarbo lygis. Nedarbas kaime didesnis.**
+- **Patogi darbo vieta. Darbo vietoje nerūkome. Naujos darbo vietos. Darbo vietų mažai.**
+- **Darbo užmokestis vėluoja. Darbo užmokesčio dydis. Mažas darbo užmokestis. Darbo užmokestį moka penktą dieną.**
+- **Dirbu viršvalandžius. Viršvalandžiai vargina. Viršvalandžių nebus!**
+- **Išvykstu į komandiruotę. Komandiruotė į Taliną. Per daug komandiruočių!**
+- **Kalėdų premija. Premijos nedavė. Premija už idėją.**
+- **Bandomasis laikotarpis baigėsi. Per bandomąjį laikotarpį mokausi. Bandomojo laikotarpio pabaiga. Trumpas bandomasis laikotarpis.**
+- **Darbo grafikas, autobusų grafikas. Pagal grafiką. Grafiko nekeičiame.**
+- **Viltis miršta paskutinė. Turiu viltį. Vilties nedaug. Prarado viltį.**
+- **Nesėkmė moko. Po nesėkmės kilk! Skaudi nesėkmė. Nesėkmių bijo visi.**
+- **Kliūtis kelyje. Kliūčių bėgimas. Amžius nėra kliūtis. Kokios kliūtys?**
+- **Privatus sektorius, viešasis sektorius. Paslaugų sektorius. Dirbu privačiame sektoriuje.**
+- **Kruopštus darbas, kruopštus studentas, kruopščiai patikrinta. Kruopšti siuvėja.**
+- **Lankstus kūnas, lankstus vadovas, lanksti kaina. Būkime lankstūs.**
+- **Išsilavinęs žmogus, išsilavinusi moteris, išsilavinusi visuomenė. Išsilavinęs, bet nemandagus.**
+- **Kvalifikuotas elektrikas, kvalifikuota slaugytoja, kvalifikuoti darbuotojai. Kvalifikuotų darbininkų trūksta.**
+- **Motyvuotas mokinys, motyvuota komanda. Motyvuoti žmonės dirba greičiau. Ar esi motyvuotas?**
+- **Atkaklus sportininkas, atkaklus priešas. Kova buvo atkakli. Būk atkaklus!**
+- **Pareigingas darbuotojas, pareiginga mokinė. Pareigingas iki smulkmenų. Pareigingi vaikai.**
+- **Patikimas draugas, patikima mašina, patikimi duomenys.**
+- **Ambicingas planas, ambicingas jaunuolis, ambicinga sesuo. Per daug ambicingas tikslas.**
+- **Pagrindinis įėjimas, pagrindinis klausimas, pagrindinės pareigos.**
+- **Dabartinis adresas, dabartinis vadovas, dabartinė padėtis.**
+- **Būsimas gydytojas, būsima mama, būsimi kolegos. Būsimas uošvis.**
+- **Trumpalaikis darbas, trumpalaikė sutartis, trumpalaikis lietus. Trumpalaikės žinios.**
+- **Ilgalaikis planas, ilgalaikė sutartis, ilgalaikė draugystė. Ilgalaikis poveikis.**
+- **Profesionalus aktorius, profesionali pagalba, profesionalus sportas.**
+- **Laukiamas svečias, laukiama šventė. Esate laukiami! Jūs visada laukiamas.**
+- **Dirbu visu etatu, žmona puse etato. Ieškau darbo visu etatu. Visu etatu dirbti negaliu, puse etato galiu. Ar priimate puse etato?**
+- **Mokausi nuotoliniu būdu. Posėdis vyks nuotoliniu būdu. Dirbti nuotoliniu būdu patogu.**
+- **Laiško pabaigoje rašome „Su pagarba“. Su pagarba, jūsų studentė. Su pagarba kalbėk apie visus.**
+- **Gerbiamasis direktoriau! Gerbiamoji mokytoja! Gerbiamasis pone Kazlauskai!**
+- **Skambinkite nedelsiant. Pinigus grąžinkite nedelsiant! Išvykti reikia nedelsiant.**
+- **Šiuo metu nedirbu. Direktorės šiuo metu nėra. Ką veiki šiuo metu?**
+- **Atsakysime artimiausiu metu. Artimiausiu metu bus šalta. Artimiausiu metu nesitikėk.**
+- **Bet kuriuo atveju paskambink. Bet kuriuo atveju ačiū. Bet kuriuo atveju eisime.**
+- **Kiek gauni į rankas? Tūkstantis į rankas. Į rankas lieka mažai.**
+- **Vaikas užmigo laimingas. Svečiai išėjo patenkinti. Ji sėdėjo susimąsčiusi. Grįžome sušalę ir alkani.**
+
+{Слова к тексту: **dukart** дважды; **smulkmena** мелочь; **politika** политика; **saugumas** безопасность; **advokatas** адвокат; **procentas** процент; **diagrama** диаграмма; **sąrašas** список; **teorija** теория; **mažėti, mažėja, mažėjo** уменьшаться; **varginti, vargina, vargino** утомлять; **kilti, kyla, kilo** подниматься; **duomenys (duomenų)** данные; **padėtis (padėties)** положение; **patenkintas** довольный; **susimąstyti, susimąsto, susimąstė** задуматься; **sušalti, sušąla, sušalo** замёрзнуть; **tikėtis, tikisi, tikėjosi** надеяться, ожидать; **didžiuotis, didžiuojasi, didžiavosi** гордиться; **Briuselis (Briuselyje)** Брюссель; **jaunimas** молодёжь; **pakakti, pakanka, pakako** хватать; **bėgimas** бег; **lygis** уровень; **rinkti, renka, rinko** выбирать; **jaunuolis** юноша; **Talinas** Таллин.||Words for the text: **dukart** twice; **smulkmena** trifle; **politika** politics; **saugumas** safety; **advokatas** lawyer; **procentas** per cent; **diagrama** chart; **sąrašas** list; **teorija** theory; **mažėti, mažėja, mažėjo** to decrease; **varginti, vargina, vargino** to tire; **kilti, kyla, kilo** to rise; **duomenys (duomenų)** data; **padėtis (padėties)** situation; **patenkintas** pleased; **susimąstyti, susimąsto, susimąstė** to be lost in thought; **sušalti, sušąla, sušalo** to get cold; **tikėtis, tikisi, tikėjosi** to expect; **didžiuotis, didžiuojasi, didžiavosi** to be proud; **Briuselis (Briuselyje)** Brussels; **jaunimas** young people; **pakakti, pakanka, pakako** to be enough; **bėgimas** running, race; **lygis** level; **rinkti, renka, rinko** to choose; **jaunuolis** young man; **Talinas** Tallinn.}
+
+EX 3 1 {Послушайте сообщение. Запишите||Listen to the message. Write down}: {какая должность, когда и где собеседование, что принести, с кем связаться||the post, when and where the interview is, what to bring, whom to contact}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **valytojas · mechanikas · sandėlininkas · paraiška**
+2. **kruopštus · atkaklus · pareigingas · trumpalaikis**
+3. **premija · darbo užmokestis · viršvalandžiai · viltis**
+4. **stiprybė · pasiekimas · kompetencija · kliūtis**
+5. **derėtis · bendradarbiauti · susisiekti · nusivilti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Skambina dėl asistento darbo.** ({диалог 1||dialogue 1})
+2. **Rasa dabar nedirba.** ({диалог 2||dialogue 2})
+3. **Bandomasis laikotarpis trunka šešis mėnesius.** ({диалог 3||dialogue 3})
+4. **Praktikantas rado klaidą.** ({диалог 5||dialogue 5})
+5. **Jonas visus projektus baigė laiku.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Kuris: род от слова, падеж от глагола||Kuris: gender from the noun, case from the verb}
+
+{Род и число **kuris** берёт у слова перед запятой, а падеж зависит от места в своей части.||**Kuris** takes its gender and number from the noun before the comma; its case depends on its own clause.}
+
+| {Две фразы||Two sentences} | {Одна фраза||One sentence} |
+|---|---|
+| **Radau skelbimą. Skelbimas buvo įdomus.** | **Skelbimas, kurį radau, buvo įdomus.** |
+| **Dirbu įmonėje. Įmonė didelė.** | **Įmonė, kurioje dirbu, didelė.** |
+| **Kalbėjau su vadovu. Vadovas griežtas.** | **Vadovas, su kuriuo kalbėjau, griežtas.** |
+| **Įmonės projektai geri. Ji Kaune.** | **Įmonė, kurios projektai geri, yra Kaune.** |
+
+{Множественное||Plural}: **žmonės, kurie dirba; kurių nepažįstu; kuriems padedu; kuriuos matau; su kuriais kalbu; miestai, kuriuose gyvenau; moterys, kurios dirba; su kuriomis kalbu**.
+
+### {В каком состоянии? Причастие||In what state? A participle}
+
+| {Он||He} | {Она||She} | {Они||They} |
+|---|---|---|
+| **Grįžo pavargęs.** | **Grįžo pavargusi.** | **Grįžo pavargę.** |
+| **Sėdi nusiminęs.** | **Sėdi nusiminusi.** | **Sėdi nusiminę.** |
+
+{Причастие согласуется с тем, кто действует. Прилагательные работают так же: **užmigo laimingas**.||The participle agrees with the person. Adjectives work the same way: **užmigo laimingas**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Darbas, kurį / kuriame radau, įdomus.**
+2. **Kolegė, su kuria / kurią dirbu, serga.**
+3. **Įmonė, kurioje / kurią dirbu, maža.**
+4. **Vyras, kurio / kurį telefonas skamba, miega.**
+5. **Ona grįžo pavargusi / pavargęs.**
+6. **Žmonės, kuriems / kuriuos padedame, dėkingi.**
+
+EX 7 3 {Соедините||Join the sentences}. **Čia namas. Jame gyvenau. → Čia namas, kuriame gyvenau.** 1 **Čia draugas. Su juo mokiausi.** 2 **Tai knyga. Ją skaitau.** 3 **Štai kaimynė. Jai padedu.** 4 **Tai miestai. Juose dirbau.**
+
+EX 8 3 {Допишите состояние||Add the state} 1 **Tėvas grįžo …** (pavargti) 2 **Mama sėdi …** (nusiminti) 3 **Vaikai parėjo …** (sušalti) 4 **Mergaitė užmigo …** (laimingas)
+
+{Слова к тексту: **nusiminti, nusimena, nusiminė** расстроиться; **parėti, pareina, parėjo** прийти домой.||Words for the text: **nusiminti, nusimena, nusiminė** to be upset; **parėti, pareina, parėjo** to come home.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Ar kandidatas … reikalavimus?** (atitikti, {сейчас||now})
+2. **Vakar mes ilgai … dėl kainos.** (derėtis)
+3. **Aš … pasiūlymo, nes atlyginimas mažas.** (atsisakyti, {вчера||yesterday})
+4. **Prašom …, kas jūs?** (prisistatyti)
+5. **Ona … savo įmonei konferencijoje.** (atstovauti, {сейчас||now})
+6. **Ne…, viskas bus gerai!** (jaudintis, tu)
+
+{Слова к тексту: **konferencija** конференция.||Words for the text: **konferencija** conference.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Dirbu … etato.** (pusė)
+2. **Žmogus, … ieškau, čia nedirba.** (kuris)
+3. **Kokioje … dirbate?** (sritis)
+4. **Kandidatuoju į direktorės …** (pareigos)
+5. **Tai mano … adresas.** (dabartinis)
+6. **Dirbti … būdu patogu.** (nuotolinis)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **darbo / galėčiau / ieškau / kuriame / tobulėti**
+2. **su / vadovas / kalbėjau / kuriuo / išvyko**
+3. **pavargęs / iš / grįžo / darbo / jis**
+4. **etatu / dirbti / pageidauju / visu**
+5. **artimiausiu / susisieksime / su / metu / jumis**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я ищу работу, где мог бы (могла бы) развиваться.||I am looking for a job where I could grow.}
+2. {Звоню по объявлению, которое нашёл (нашла) в интернете.||I am calling about the advert I found online.}
+3. {Сколько это на руки?||How much is that net?}
+4. {Он вернулся усталый.||He came back tired.}
+5. {Я хотел бы (хотела бы) работать на полставки.||I would like to work part-time.}
+6. {Мы свяжемся с вами в ближайшее время.||We will contact you soon.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Įmonė, kuri dirbu, didelė.
+2. Vyras, su kurį kalbėjau, malonus.
+3. Ona grįžo pavargęs.
+4. Darbas neatitinka reikalavimams.
+5. Atsisakiau pasiūlymą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Собеседование||A job interview}. {Один руководитель, другой кандидат. Представьтесь, расскажите об опыте, сильных и слабых сторонах, обсудите график, зарплату и испытательный срок. Решите в конце, берут ли вас.||One is the manager, the other the candidate. Introduce yourself, talk about experience, strengths and weaknesses, discuss the schedule, pay and probation. Decide at the end whether you get the job.}
+
+EX 16 5 {Мотивационное письмо||A cover letter}. {Напишите двенадцать предложений: откуда узнали о месте, что делаете сейчас, что умеете, почему хотите эту работу, чем закончите.||Write twelve sentences: where you saw the advert, what you do now, what you can do, why you want this job, how you end the letter.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**Kuris** использовано четыре раза в трёх разных падежах||**Kuris** is used four times in three different cases}
+- {Обращение и прощание официальные: **gerbiamasis, su pagarba**||The greeting and the closing are formal: **gerbiamasis, su pagarba**}
+- {Есть состояние: **grįžo pavargęs**||A state is described: **grįžo pavargęs**}
+- {**Atitikti** с винительным, **atsisakyti** с родительным||**Atitikti** takes the accusative, **atsisakyti** the genitive}
+- {Названы сильная и слабая стороны||A strength and a weakness are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 43.** Задания 15–20 повторяют уроки 1–41.||20 items, one point each. **16 points open unit 43.** Items 15 to 20 repeat units 1 to 41.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Кого ищет фирма?||Whom is the company looking for?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Сколько платят на руки?||What is the net pay?} | 1 | {Слова||Words} |
+| 3 | {Что значит **nedelsiant**?||What does **nedelsiant** mean?} | 1 | {Слова||Words} |
+| 4 | {Деньги за хорошую работу||Money for good work}: **premija / kliūtis / sritis** | 1 | {Слова||Words} |
+| 5 | **Miestas, kuriame / kurį gimiau, mažas.** | 2 | **kuris** |
+| 6 | **Draugė, kuriai / kurią rašau, gyvena Rygoje.** | 2 | **kuris** |
+| 7 | **Vaikai grįžo pavargęs / pavargę.** | 2 | {Состояние||State} |
+| 8 | **Žmogus, su … dirbu, patikimas.** (kuris) | 3 | **kuris** |
+| 9 | **Moteris, … vaikas serga, neatėjo.** (kuri) | 3 | **kuris** |
+| 10 | **Sesuo sėdi …** (nusiminti) | 3 | {Состояние||State} |
+| 11 | **daug** + kliūtis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar aš … su vadovu.** (susisiekti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **kurį / darbas / patinka / turiu / man** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «С уважением»||In Lithuanian: *Yours sincerely*} | 4 | {Фразы||Phrases} |
+| 15 | **Užuot …, jis paskambino.** (laukti) | 3 | {Урок 41||Unit 41} |
+| 16 | **Dirbame pagal …** (planas) | 3 | {Урок 41||Unit 41} |
+| 17 | **Rūkymas kenkia …** (širdis) | 3 | {Урок 40||Unit 40} |
+| 18 | **… pasibaigus, išėjome.** (filmas) | 3 | {Урок 39||Unit 39} |
+| 19 | **Čia … dokumentai.** (išduoti) | 3 | {Урок 38||Unit 38} |
+| 20 | **Praleidau ten … metus.** (treji) | 3 | {Урок 31||Unit 31} |
+
+{Слова к тексту: **rūkymas** курение.||Words for the text: **rūkymas** smoking.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Kuris** работает как «который»: род от слова, падеж от глагола. Но место другое: **vyras, kurio telefonas skamba**, «мужчина, телефон которого звонит»: по-литовски **kurio** стоит первым.
+- Перед **kuris** всегда запятая.
+- «Вернулся усталым» **grįžo pavargęs**: именительный, а не творительный падеж.
+- **Atitikti** с винительным: **atitinka reikalavimus**. По-русски дательный.
+- **Atsisakyti** с родительным: **atsisakiau pasiūlymo**.
+@en
+- **Who, which, that, whose** are all **kuris**. English can drop it (the job I found), Lithuanian cannot: **darbas, kurį radau**.
+- The preposition goes first: **the man I work with** is **vyras, su kuriuo dirbu**.
+- **Whose** is the genitive, first in its clause: **kurio telefonas skamba**.
+- **He came back tired** is **grįžo pavargęs**, in the nominative; it changes for a woman: **pavargusi**.
+- **To refuse an offer** takes the genitive: **atsisakiau pasiūlymo**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena. Skambinu dėl jūsų paraiškos į konsultanto pareigas. Kviečiame į darbo pokalbį trečiadienį vienuoliktą valandą, Gedimino prospektas penki. Atsineškite diplomą. Jeigu negalite atvykti, susisiekite su asistente Rūta.** |
+| 11 | 1 **Ieškau darbo, kuriame galėčiau tobulėti.** · 2 **Vadovas, su kuriuo kalbėjau, labai griežtas.** · 3 **Jis grįžo iš komandiruotės pavargęs.** · 4 **Pageidauju dirbti puse etato.** · 5 **Susisieksime artimiausiu metu.** |
+| {Тест||Test} 1 | **Mūsų įmonė ieško kvalifikuoto mechaniko.** |
+| {Тест||Test} 2 | **Darbo užmokestis yra du tūkstančiai eurų į rankas.** |
+
+{Слова к тексту: **prospektas** проспект; **Gediminas (Gedimino)** Гедиминас; **atsinešti, atsineša, atsinešė** принести с собой.||Words for the text: **prospektas** avenue; **Gediminas (Gedimino)** Gediminas; **atsinešti, atsineša, atsinešė** to bring.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **bendravimas, skaitymas, vertinimas, supratimas, pasirinkimas, mokymasis** |
+| 2 | 1 **Užuot dirbęs, jis žaidžia.** · 2 **Užuot klausiusi, ji šneka.** · 3 **Užuot mokęsi, jie miega.** · 4 **Užuot padėjusi, tu juokiesi.** |
+| 3 | {консультант · среда, 11 часов, проспект Гедиминаса 5 · диплом · с ассистенткой Рутой||consultant · Wednesday, 11 o'clock, 5 Gedimino Avenue · the diploma · the assistant Rūta} |
+| 4 | 1 **paraiška** · 2 **trumpalaikis** · 3 **viltis** · 4 **kliūtis** · 5 **nusivilti** |
+| 5 | {1 верно · 2 неверно · 3 неверно · 4 верно · 5 неверно||1 true · 2 false · 3 false · 4 true · 5 false} |
+| 6 | 1 **kurį** · 2 **kuria** · 3 **kurioje** · 4 **kurio** · 5 **pavargusi** · 6 **kuriems** |
+| 7 | 1 **Čia draugas, su kuriuo mokiausi.** · 2 **Tai knyga, kurią skaitau.** · 3 **Štai kaimynė, kuriai padedu.** · 4 **Tai miestai, kuriuose dirbau.** |
+| 8 | 1 **pavargęs** · 2 **nusiminusi** · 3 **sušalę** · 4 **laiminga** |
+| 9 | 1 **atitinka** · 2 **derėjomės** · 3 **atsisakiau** · 4 **prisistatyti** · 5 **atstovauja** · 6 **nesijaudink** |
+| 10 | 1 **puse** · 2 **kurio** · 3 **srityje** · 4 **pareigas** · 5 **dabartinis** · 6 **nuotoliniu** |
+| 12 | 1 **Ieškau darbo, kuriame galėčiau tobulėti.** · 2 **Vadovas, su kuriuo kalbėjau, išvyko.** · 3 **Jis grįžo iš darbo pavargęs.** · 4 **Pageidauju dirbti visu etatu.** · 5 **Artimiausiu metu susisieksime su jumis.** |
+| 13 | 1 **Ieškau darbo, kuriame galėčiau tobulėti.** · 2 **Skambinu dėl skelbimo, kurį radau internete.** · 3 **Kiek tai į rankas?** · 4 **Jis grįžo pavargęs.** · 5 **Norėčiau dirbti puse etato.** · 6 **Susisieksime su jumis artimiausiu metu.** |
+| 14 | 1 **Įmonė, kurioje dirbu, didelė.** · 2 **Vyras, su kuriuo kalbėjau, malonus.** · 3 **Ona grįžo pavargusi.** · 4 **Darbas neatitinka reikalavimų.** · 5 **Atsisakiau pasiūlymo.** |
+| {Тест||Test} | 1) {квалифицированного механика||a qualified mechanic} · 2) {две тысячи евро||two thousand euros} · 3) {немедленно||immediately} · 4) **premija** · 5) **kuriame** · 6) **kuriai** · 7) **pavargę** · 8) **kuriuo** · 9) **kurios** · 10) **nusiminusi** · 11) **kliūčių** · 12) **susisiekiau** · 13) **Darbas, kurį turiu, man patinka.** · 14) **Su pagarba** · 15) **laukęs** · 16) **planą** · 17) **širdžiai** · 18) **Filmui** · 19) **išduodami** · 20) **trejus** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

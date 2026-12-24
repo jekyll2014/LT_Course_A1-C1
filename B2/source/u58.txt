@@ -1,0 +1,470 @@
+# {B2, урок 58: Наука и техника||B2 unit 58: Science and technology}
+
+{После этого урока вы сможете рассказать об открытии, объяснить, как работает прибор, и поспорить о пользе и риске новых технологий. В уроке 110 новых слов и причастие необходимости на **-tinas**: **šis klausimas spręstinas šiandien**, «этот вопрос следует решить сегодня». Ещё вы научитесь читать цепочки родительных: **mokslininkų grupės tyrimo rezultatai**.||After this unit you can talk about a discovery, explain how a device works and argue about the benefits and risks of new technology. The unit has 110 new words and the participle of necessity in **-tinas**: **šis klausimas spręstinas šiandien**, "this question is to be settled today". You will also learn to read chains of genitives: **mokslininkų grupės tyrimo rezultatai**.}
+
+## {110 новых слов||110 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (22)
+išràsti, išrañda, išrãdo|изобрести|to invent|
+atràsti, atrañda, atrãdo|открыть (новое)|to discover|
+eksperimentúoti, eksperimentúoja, eksperimentãvo|экспериментировать|to experiment|
+analizúoti, analizúoja, analizãvo|анализировать|to analyse|
+automatizúoti, automatizúoja, automatizãvo|автоматизировать|to automate|
+programúoti, programúoja, programãvo|программировать|to program|
+ištrìnti, ìštrina, ištrýnė|стереть, удалить|to delete, to erase|
+atnaũjinti, atnaũjina, atnaũjino|обновить|to update, to renew|
+atsisių̃sti, atsìsiunčia, atsìsiuntė|скачать|to download|
+prisijùngti, prisijùngia, prisijùngė|подключиться, войти|to log in, to connect|
+atsijùngti, atsijùngia, atsijùngė|отключиться, выйти|to log out, to disconnect|
+braižýti, braĩžo, braĩžė|чертить|to draft, to draw plans|
+spėlióti, spėliója, spėliójo|гадать, предполагать|to guess, to speculate|
+konstrúoti, konstrúoja, konstrãvo|конструировать|to design, to build|
+sukonstrúoti, sukonstrúoja, sukonstrãvo|сконструировать|to have built|
+testúoti, testúoja, testãvo|тестировать|to test|
+klonúoti, klonúoja, klonãvo|клонировать|to clone|
+patentúoti, patentúoja, patentãvo|патентовать|to patent|
+suvókti, suvókia, suvókė|осознать, постичь|to grasp, to perceive|
+įsivaizdúoti, įsivaizdúoja, įsivaizdãvo|представить себе|to imagine|
+numatýti, numãto, numãtė|предусмотреть, предвидеть|to foresee, to plan for|
+nuspė́ti, nuspė́ja, nuspė́jo|предугадать|to predict|
+G {Люди||People} (8)
+išradė́jas, išradė́ja|изобретатель|inventor|
+tyrinė́tojas, tyrinė́toja|исследователь|explorer, researcher|
+fìzikas, fìzikė|физик|physicist|
+chèmikas, chèmikė|химик|chemist|
+biològas, biològė|биолог|biologist|
+matemãtikas, matemátikė|математик|mathematician|
+kūrė́jas, kūrė́ja|создатель|creator|
+konstrùktorius, konstrùktorė|конструктор|designer, engineer|
+G {Наука||Science} (34)
+technològija|технология|technology|
+tèchnika|техника|machinery, technique|
+išradìmas|изобретение|invention|
+atradìmas|открытие|discovery|
+eksperimeñtas|эксперимент|experiment|
+bañdymas|опыт, попытка|trial, attempt|
+hipotèzė|гипотеза|hypothesis|
+teòrija|теория|theory|
+metòdas|метод|method|
+anãlizė|анализ|analysis|
+fòrmulė|формула|formula|
+lygtìs (E3)|уравнение|equation|lygties lygtį lygtys lygčių
+dė́snis (E1)|закон (природы)|law (of nature)|dėsnio dėsnį dėsniai dėsnių dėsnius
+biològija|биология|biology|
+astronòmija|астрономия|astronomy|
+genètika|генетика|genetics|
+inžinèrija|инженерия|engineering|
+gènas|ген|gene|
+ląstẽlė|клетка|cell|
+atòmas|атом|atom|
+molèkulė|молекула|molecule|
+elemeñtas|элемент|element|
+geležìs (E3)|железо|iron|geležies geležį geležyje
+áuksas|золото|gold|
+skỹstis (E5)|жидкость|liquid|skysčio skystį skysčiai skysčių skysčius
+laboratòrija|лаборатория|laboratory|
+mikroskòpas|микроскоп|microscope|
+teleskòpas|телескоп|telescope|
+príetaisas|прибор|device|
+mechanìzmas|механизм|mechanism|
+mòdelis (E1)|модель|model|modelio modelį modeliai modelių modelius
+inovãcija|инновация|innovation|
+publikãcija|публикация|publication|
+akadèmija|академия|academy|
+G {Компьютер и космос||Computers and space} (20)
+ròbotas|робот|robot|
+klaviatūrà|клавиатура|keyboard|
+mygtùkas|кнопка|button|
+kãbelis (E1)|кабель|cable|kabelio kabelį kabeliai kabelių kabelius
+spausdintùvas|принтер|printer|
+programė̃lė|приложение|app|
+algorìtmas|алгоритм|algorithm|
+intelèktas|интеллект|intelligence|
+atnaũjinimas|обновление|update|
+kòsmosas|космос|space|
+erdvė̃|пространство|space, room|
+astronáutas, astronáutė|астронавт|astronaut|
+palydõvas|спутник|satellite|
+raketà|ракета|rocket|
+orbità|орбита|orbit|
+žvaigždė̃|звезда|star|
+spindulỹs (E1)|луч|ray|spindulio spindulį spinduliai spindulių spindulius
+bangà|волна|wave|
+srovė̃|ток, течение|current|
+branduolỹs (E1)|ядро|nucleus, core|branduolio branduolį branduoliai branduolių
+G {Мысль и последствия||Ideas and consequences} (10)
+prõtas|ум, разум|mind, reason|
+vaizduõtė|воображение|imagination|
+smalsùmas|любопытство|curiosity|
+atsitiktinùmas|случайность|chance, coincidence|
+spėjìmas|догадка|guess|
+teiginỹs (E1)|утверждение|statement, claim|teiginio teiginį teiginiai teiginių teiginius
+ètika|этика|ethics|
+rìzika|риск|risk|
+vakcinà|вакцина|vaccine|
+apdovanójimas|награда|award|
+G {Какой? Какая?||What kind?} (16)
+genètinis, genètinė|генетический|genetic|
+kòsminis, kòsminė|космический|space, cosmic|
+belaĩdis, belaĩdė|беспроводной|wireless|
+magnètinis, magnètinė|магнитный|magnetic|
+branduolìnis, branduolìnė|ядерный|nuclear|
+efektyvùs, efektyvì|эффективный|efficient|
+pažangùs, pažangì|передовой|advanced|
+rizikìngas, rizikìnga|рискованный|risky|
+ètiškas, ètiška|этичный|ethical|
+nenaudìngas, nenaudìnga|бесполезный|useless|
+atsitiktìnis, atsitiktìnė|случайный|accidental, random|
+sprę́stinas, sprę́stina|требующий решения|to be solved|
+pagìrtinas, pagìrtina|похвальный|praiseworthy|
+tikė́tinas, tikė́tina|вероятный|probable|
+pageidáutinas, pageidáutina|желательный|desirable|
+neabejótinas, neabejótina|несомненный|undoubted|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {женский род на -is||feminine in -is} | **lygtis, geležis** | **lygties, geležies; lygčių** |
+| E1 | {-ys, -is с родительным -io||-ys, -is with the genitive -io} | **spindulys, branduolys, teiginys, dėsnis** | **spindulio, branduolio, teiginio, dėsnio** |
+| E5 | {-tis с родительным -čio||-tis with the genitive -čio} | **skystis** | **skysčio, skysčiai** |
+
+## {Шаг 1. Разминка: урок 57 и раньше||Step 1. Warm-up: unit 57 and earlier}
+
+__{Читаем вслух: слова урока 57||Read aloud: words of unit 57}__
+
+**Kas kartą, kai atvažiuoju pas dėdę, žvejį, jis pasakoja, kas pasikeitė. Klimatas kinta, atšilimas neišvengiamas, aplinka teršiama. Pernai sausra išdžiovino tvenkinį: jis išdžiūvo per mėnesį, žuvys neteko namų, ūdra išėjo. Kitą pavasarį potvynis užliejo šiltnamį. Uraganas? Irgi buvo. „Tarsi gyvenčiau ant ugnikalnio“, – juokiasi dėdė. Karštis grėsė durpėms, grėsmė rimta: jos dega savaites, ir nuodas lieka ore. Miškininkas ir ekologas tyrinėjo dirvožemį, išmatavo taršą. „Kas užteršė?“ Kaminas, trąšos, pakuotė upėje, tona šiukšlių, kurias mėto turistai. Dėdė surinko, išmetė, sudegino? Ne! Sudeginti plastiką žalinga, juo labiau kieme. Popierius – į konteinerį, žievelės – į kompostą; jis kompostuoja, rūšiuoja, perdirba. Rūšiavimas, perdirbimas, daugkartinis maišelis – tvaru ir ekologiška. Anksčiau jis kūreno anglimis ir malkomis, kuras brango; dabar namą apšiltino, sąskaitą sumažino, o vėjo jėgainė sukasi. Pamažu ir kaimynai prisidėjo. Vos tik seniūnas nusprendė iškirsti liepas, aktyvistė surinko parašus: protestas, peticija, kampanija. „Kirtimas pakenks vabzdžiams!“ Seniūną privertė persigalvoti. Kai tik sušilo, sodinome daigus, sėkla prie sėklos; drugelis nutūpė man ant rankos. Augmenija grįžta, gyvūnija irgi: barsukas po tvora, lūšis miške, stumbras pievoje, ruonis pajūryje. Kur tik pažiūrėsi, įvairovė! Medžiotojas dabar nešioja fotoaparatą, brakonierius sėdi. Tuo tarpu pasaulis eikvoja: vandenynuose plaukioja butelių žemynas, banginis dūsta, ledynas nyksta, dykuma plečiasi, radiacija negęsta, atmosfera šyla. Naikiname, ką sunaikinti lengva, o atkurti sunku. Teršalas neturi sienų, padarinys – irgi. Visuotinis pokytis paveikė ir mūsų ežerą. Reikia riboti, apriboti, saugoti. „Aplinkosauga – ne mada, – sako gamtininkas dėdė. – Planeta viena. Sąvartynas auga greičiau negu miškas. Užterštas vanduo grįš į tavo puodelį. Nykstantis paukštis neparašys skundo. Kaupti šlamštą kiekvienas moka. Protestuoti irgi. Atliekos lieka.“**
+
+{Слова к тексту: **išdžiovinti, išdžiovina, išdžiovino** высушить; **irgi** тоже; **degti, dega** гореть; **žievelė (žievelės)** кожура; **kūrenti, kūreno** топить; **suktis, sukasi** вертеться; **kirtimas** вырубка; **persigalvoti, persigalvoja** передумать; **nutūpti, nutupia, nutūpė** сесть (о птице); **fotoaparatas (fotoaparatą)** фотоаппарат; **dusti, dūsta** задыхаться; **plėstis, plečiasi** расширяться; **gesti, gęsta (negęsta)** гаснуть; **šilti, šyla** теплеть; **mada** мода; **šlamštas (šlamštą)** хлам; **pažiūrėti, pažiūri** посмотреть; **teršiamas (teršiama)** загрязняемый.||Words for the text: **išdžiovinti, išdžiovina, išdžiovino** to dry out; **irgi** also; **degti, dega** to burn; **žievelė (žievelės)** peel; **kūrenti, kūreno** to heat with; **suktis, sukasi** to turn; **kirtimas** felling; **persigalvoti, persigalvoja** to change one's mind; **nutūpti, nutupia, nutūpė** to land; **fotoaparatas (fotoaparatą)** camera; **dusti, dūsta** to suffocate; **plėstis, plečiasi** to expand; **gesti, gęsta (negęsta)** to go out; **šilti, šyla** to get warmer; **mada** fashion; **šlamštas (šlamštą)** junk; **pažiūrėti, pažiūri** to look; **teršiamas (teršiama)** being polluted.}
+
+EX 1 3 {Соедините||Join} 1 **Grįšiu. Paskambinsiu. (kai tik)** 2 **Čia buvo pelkė. Dabar čia laukas. (ten, kur)** 3 **Daugiau rūšiuojame. Mažiau šiukšlių. (kuo…, tuo…)** 4 **Buvo karšta. Upė išdžiūvo. (taip…, kad)**
+
+EX 2 3 {Что вы делаете для природы? Назовите три вещи и объясните зачем||What do you do for nature? Name three things and explain what for}.
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Техподдержка||Dialogue 1. Tech support}__
+
+- **Mano kompiuteris neveikia. Nei ekranas, nei klaviatūra.**
+- **Ar bandėte išjungti ir vėl įjungti?**
+- **Nerandu mygtuko. Tamsu.**
+- **Kodėl tamsu?**
+- **Nėra elektros. Visame name.**
+- **Tada, bijau, atnaujinimas nepadės.**
+
+__{Диалог 2. Изобретатель||Dialogue 2. An inventor}__
+
+- **Išradau robotą, kuris plauna grindis!**
+- **Toks jau yra.**
+- **Mano dar ir kalba. Sako: „Pakelk kojas.“**
+- **Tokia yra mano uošvė.**
+- **Bet robotą galima išjungti!**
+- **Štai tai jau neabejotinas atradimas. Patentuok.**
+
+__{Диалог 3. На конференции||Dialogue 3. At a conference}__
+
+- **Jūsų hipotezė įdomi, bet įrodymų maža.**
+- **Eksperimentą pakartojome keturis kartus.**
+- **Ir rezultatai vienodi?**
+- **Tikėtina, kad taip. Vieną kartą sugedo prietaisas, kitą kartą laborantas.**
+- **Metodas taisytinas.**
+- **Laborantas jau sutaisytas.**
+
+__{Диалог 4. Искусственный интеллект||Dialogue 4. Artificial intelligence}__
+
+- **Algoritmas parinko man vyrą. Atitinka devyniasdešimt procentų!**
+- **O likę dešimt?**
+- **Jis gyvena Naujojoje Zelandijoje.**
+- **Technika nenumato visko.**
+- **Bet įsivaizduok: abu mėgstame tylą!**
+- **Per tokį atstumą tyla garantuota.**
+
+__{Диалог 5. Космос||Dialogue 5. Space}__
+
+- **Mama, kiek laiko skristi iki žvaigždės?**
+- **Iki artimiausios? Raketa skristų tūkstančius metų.**
+- **O ką astronautas valgys?**
+- **Vakarienę, kurią tu dabar palikai lėkštėje.**
+- **Ar ji nesuges?**
+- **Kosmose šalta. Valgyk.**
+
+__{Диалог 6. Пароль||Dialogue 6. The password}__
+
+- **Negaliu prisijungti prie programėlės.**
+- **Slaptažodį įvedei?**
+- **Įvedžiau. Rašo: „Slaptažodis per silpnas.“**
+- **O koks jis?**
+- **„Kava“.**
+- **Tada sustiprink. Parašyk „espreso“.**
+
+{Слова к тексту: **tamsu** темно; **laborantas** лаборант; **taisytinas** требующий исправления; **sutaisytas** починенный; **parinkti, parenka, parinko** подобрать; **likęs (likę)** оставшийся; **Naujoji Zelandija (Naujojoje Zelandijoje)** Новая Зеландия; **tyla (tylą)** тишина; **garantuotas (garantuota)** гарантированный; **espreso** эспрессо; **pakartoti, pakartoja, pakartojo** повторить; **vienodas (vienodi)** одинаковый.||Words for the text: **tamsu** dark; **laborantas** lab assistant; **taisytinas** to be corrected; **sutaisytas** repaired; **parinkti, parenka, parinko** to pick; **likęs (likę)** remaining; **Naujoji Zelandija (Naujojoje Zelandijoje)** New Zealand; **tyla (tylą)** silence; **garantuotas (garantuota)** guaranteed; **espreso** espresso; **pakartoti, pakartoja, pakartojo** to repeat; **vienodas (vienodi)** the same.}
+
+__{Текст. Открытие по ошибке||Text. A discovery by mistake}__
+
+**Biologė Laima penkerius metus ieškojo medžiagos, kuri sustabdytų vienos bakterijos augimą. Laboratorijos biudžetas mažėjo, hipotezės griuvo viena po kitos. Paskutinį rugpjūčio penktadienį ji skubėjo į traukinį ir pamiršo uždaryti langą. Pirmadienį viename indelyje skystis buvo pakeitęs spalvą. „Išmestina“, – pasakė kolega. Laima jau nešė indelį prie šiukšlių dėžės, bet smalsumas nugalėjo, ir ji pakišo jį po mikroskopu.**
+
+**Bakterijų ląstelės buvo nejudančios. Ką gi įnešė vėjas? Žiedadulkes. Nuo senos liepos, augančios prie pat lango, kurią universiteto valdyba kaip tik ketino nupjauti. Prasidėjo ilgas tyrimas: bandymas po bandymo, analizė po analizės. Po dvejų metų mokslininkų grupės tyrimo rezultatai buvo paskelbti tarptautiniame žurnale. Paraleliai chemikai rado medžiagos formulę, o vaistų gamintojai atsiuntė pasiūlymą.**
+
+**Per apdovanojimo ceremoniją Laimos paklausė, kas svarbiau: protas ar atsitiktinumas. „Atsitiktinumas ateina pas visus, – atsakė ji. – Tik ne visi tuo metu žiūri.“ Paskui pridūrė, kad neabejotinas šio atradimo autorius yra liepa, todėl premija skirtina jai. Medis neiškirstas iki šiol. Prie jo stovi suoliukas ir lentelė: „Langą palikti atvirą.“**
+
+{Слова к тексту: **sustabdyti, sustabdo** остановить; **bakterija (bakterijos)** бактерия; **indelis (indelyje)** чашечка; **išmestinas (išmestina)** подлежащий выбросу; **pakišti, pakiša, pakišo** подсунуть; **nejudantis (nejudančios)** неподвижный; **gi** же; **žiedadulkės (žiedadulkes)** пыльца; **augantis (augančios)** растущий; **prie pat** у самого; **ketinti, ketina, ketino** намереваться; **nupjauti, nupjauna, nupjovė** спилить; **paraleliai** параллельно; **atsiųsti, atsiunčia, atsiuntė** прислать; **ceremonija (ceremoniją)** церемония; **skirtinas (skirtina)** должен быть присуждён; **pasakyti, pasako, pasakė** сказать; **kaip tik** как раз; **Laima** Лайма; **įnešti, įneša, įnešė** внести.||Words for the text: **sustabdyti, sustabdo** to stop; **bakterija (bakterijos)** bacterium; **indelis (indelyje)** dish; **išmestinas (išmestina)** to be thrown away; **pakišti, pakiša, pakišo** to slip under; **nejudantis (nejudančios)** motionless; **gi** then; **žiedadulkės (žiedadulkes)** pollen; **augantis (augančios)** growing; **prie pat** right by; **ketinti, ketina, ketino** to intend; **nupjauti, nupjauna, nupjovė** to cut down; **paraleliai** in parallel; **atsiųsti, atsiunčia, atsiuntė** to send; **ceremonija (ceremoniją)** ceremony; **skirtinas (skirtina)** to be awarded; **pasakyti, pasako, pasakė** to say; **kaip tik** just then; **Laima** Laima; **įnešti, įneša, įnešė** to carry in.}
+
+__{Читаем вслух: причастие необходимости||Read aloud: the participle of necessity}__
+
+| {Глагол||Verb} | {Причастие||Participle} | {Пример||Example} |
+|---|---|---|
+| **spręsti** | **spręstinas** | **Klausimas spręstinas tuoj pat.** |
+| **taisyti** | **taisytinas** | **Tekstas dar taisytinas.** |
+| **pagirti** | **pagirtinas** | **Jo darbas pagirtinas.** |
+| **tikėti** | **tikėtina, kad** | **Tikėtina, kad lis.** |
+| **pageidauti** | **pageidautina** | **Pageidautina atvykti anksčiau.** |
+
+{Слова к тексту: **taisytinas** требующий исправления; **tekstas** текст; **tuoj pat** сейчас же.||Words for the text: **taisytinas** to be corrected; **tekstas** text; **tuoj pat** right away.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Kas išrado telefoną? Išranda naują vaistą. Išraskite ką nors! Atrado salą. Mokslas atranda vis daugiau. Ką atrasime? Eksperimentuoja su maistu. Eksperimentavo su pelėmis. Neeksperimentuok su manimi! Analizuoja duomenis. Analizavo eilėraštį. Analizuokime klaidas.**
+- **Automatizavo gamyklą. Automatizuoja procesus. Ne viską galima automatizuoti. Programuoja žaidimus. Programavo naktimis. Mokausi programuoti. Ištrynė laišką. Neištrink nuotraukų! Ištrina piešinį. Atnaujink programą! Atnaujino svetainę. Atnaujina sutartį. Atsisiųsk programėlę! Atsisiuntė filmą. Atsisiunčia per minutę.**
+- **Prisijunkite prie tinklo. Prisijungė prie grupės. Automatiškai prisijungia. Atsijunk nuo interneto! Atsijungė ir ilsisi. Kompiuteris atsijungia pats. Įjunk šviesą! Įjungė radiją. Kas įjungia sireną? Išjunk viryklę! Išjungė telefoną. Vakare viską išjungia.**
+- **Konstruoja tiltus. Konstravo lėktuvą garaže. Konstruoti sunku. Sukonstravo robotą. Sukonstruos per metus. Kas sukonstruoja tokį prietaisą? Testuoja vakciną. Testavo naują modelį. Testuosime rytoj. Klonavo ožką. Žmogaus neklonuoja. Klonuoti draudžiama. Patentavo vaistą. Patentuoja išradimus. Kodėl nepatentavai?**
+- **Suvokė savo klaidą. Sunku suvokti. Vaikai suvokia daug. Įsivaizduok! Neįsivaizduoju, kaip tai veikia. Įsivaizdavo kitaip. Planas numato tris etapus. Numatė blogą orą. Kas galėjo numatyti? Nuspėk, ką nupirkau! Nuspėjo rezultatą. Ateities nenuspėja niekas.**
+- **Garsus išradėjas. Išradėjų klubas. Išradėja iš Kauno. Jūros tyrinėtojas. Tyrinėtojų ekspedicija. Drąsi tyrinėtoja. Jaunas fizikas. Fizikų konferencija. Fizikė gavo premiją. Chemikas maišo skysčius. Chemikų klaida. Chemikė laboratorijoje. Biologas miške. Biologų stovykla. Biologė tyrinėja vabzdžius.**
+- **Geras matematikas. Matematikų varžybos. Matematikė sprendžia. Programos kūrėjas. Mados kūrėja. Kūrėjų teisės. Lėktuvų konstruktorius. Konstruktorių biuras. Konstruktorė braižo. Braižė planą. Braižyti tiksliai.**
+- **Nauja technologija. Informacinės technologijos. Technologijų parodoje. Žemės ūkio technika. Technika sugedo. Piešimo technika. Geniali technikos naujovė. Svarbus išradimas. Išradimo istorija. Išradimų paroda. Didelis atradimas. Atradimo džiaugsmas. Geografiniai atradimai. Pavojingas eksperimentas. Eksperimento sąlygos. Eksperimentai su šviesa.**
+- **Pirmas bandymas. Bandymai su gyvūnais. Po trijų bandymų. Drąsi hipotezė. Hipotezę patvirtino. Hipotezės autorius. Sena teorija. Teorija ir praktika. Teorijos klaida. Naujas metodas. Mokymo metodai. Šiuo metodu. Kraujo analizė. Teksto analizė. Analizės rezultatai. Vandens formulė. Sėkmės formulė. Formulės nežinau.**
+- **Išspręsk lygtį! Lygtis sudėtinga. Dvi lygtys. Gamtos dėsnis. Fizikos dėsniai. Pagal šį dėsnį. Biologijos pamoka. Biologijos mokytoja. Mėgstu biologiją. Astronomijos klubas. Domisi astronomija. Astronomija ne astrologija. Genetikos centras. Genetika ir etika. Genetikos mokslas. Statybos inžinerija. Studijuoja inžineriją. Genų inžinerija.**
+- **Ligos genas. Mamos genai. Genų analizė. Kraujo ląstelė. Ląstelės branduolys. Ląstelių milijonai. Atomo branduolys. Mažas kaip atomas. Atomų pasaulis. Vandens molekulė. Molekulės juda. Didelė molekulė. Cheminis elementas. Elementų lentelė. Svarbus elementas. Geležis rūdija. Geležies durys. Kala geležį. Tikras auksas. Aukso žiedas. Auksas brangsta.**
+- **Skaidrus skystis. Skysčio temperatūra. Gerk skysčių! Chemijos laboratorija. Laboratorijos durys. Laboratorijoje tylu. Žiūri pro mikroskopą. Mikroskopo stiklas. Senas mikroskopas. Kosminis teleskopas. Teleskopas ant stogo. Teleskopo veidrodis. Tikslus prietaisas. Prietaisai brangūs. Prietaiso ekranas. Laikrodžio mechanizmas. Mechanizmas užstrigo. Mechanizmo detalės.**
+- **Naujas modelis. Laivo modelis. Modelio kaina. Inovacijų centras. Inovacija versle. Inovacijos kainuoja. Mokslinė publikacija. Publikacijų sąrašas. Publikacijos autoriai. Mokslų akademija. Muzikos akademija. Akademijos narys.**
+- **Robotas siurbia.  Robotų varžybos. Roboto balsas. Lietuviška klaviatūra. Klaviatūros raidės. Purvina klaviatūra. Raudonas mygtukas. Paspausk mygtuką! Mygtukai neveikia. Ilgas kabelis. Kabelio galas. Kabeliai po stalu. Spausdintuvas vėl užstrigo. Spausdintuvo dažai. Biuro spausdintuvas. Orų programėlė. Programėlės kūrėjas. Nemokama programėlė.**
+- **Paieškos algoritmas. Algoritmo klaida. Algoritmai sprendžia. Dirbtinis intelektas. Aukštas intelektas. Intelekto testas. Naujas atnaujinimas. Atnaujinimo laukia. Po atnaujinimo neveikia. Tylus kosmosas. Kosmoso tyrimai. Skrydis į kosmosą. Žalioji erdvė. Trūksta erdvės. Erdvė ir laikas.**
+- **Pirmasis astronautas. Astronautai grįžo. Astronautė moja. Žemės palydovas. Palydovo nuotraukos. Palydovų tūkstančiai. Raketa pakilo. Raketos variklis. Raketų bazė. Žemės orbita. Skrenda orbitoje. Orbitos aukštis. Krinta žvaigždė. Kino žvaigždė. Žvaigždžių pilnas dangus.**
+- **Saulės spindulys. Šilti spinduliai. Rentgeno spinduliai. Didelė banga. Radijo bangos. Karščio banga. Elektros srovė. Upės srovė. Stipri srovė. Žemės branduolys. Riešuto branduolys. Šaltas protas. Sveikas protas. Netekti proto. Laki vaizduotė. Vaikų vaizduotė. Trūksta vaizduotės.**
+- **Smalsumas nugalėjo. Vaikiškas smalsumas. Iš smalsumo. Tai atsitiktinumas! Laimingas atsitiktinumas. Atsitiktinumų nebūna. Tik spėjimas. Tavo spėjimas teisingas. Spėjimų daug. Spėlioja, kas laimės. Spėliojo visą vakarą. Nespėliok, tikrink! Klaidingas teiginys. Teiginio įrodymas. Tikrina teiginius. Etikos klausimas. Darbo etika. Gydytojų etika. Didelė rizika. Rizikos grupė. Be rizikos. Vakcina nuo gripo. Vakcinos dozė. Vakcinų trūksta. Gavo apdovanojimą. Apdovanojimų vakaras. Valstybinis apdovanojimas.**
+- **Genetinė liga. Genetinis tyrimas. Genetinis kodas. Kosminis laivas. Kosminė kaina. Kosminiai spinduliai. Belaidis internetas. Belaidė pelė. Belaidės kameros. Magnetinis laukas. Magnetinė audra. Magnetinė juosta. Branduolinė jėgainė. Branduolinis ginklas. Branduolinė fizika.**
+- **Efektyvus būdas. Efektyvi pagalba. Efektyviai dirba. Pažangi šalis. Pažangus metodas. Pažangios technologijos. Rizikingas žingsnis. Rizikinga operacija. Rizikingi sprendimai. Ar tai etiška? Etiškas verslas. Etiški klausimai. Nenaudingas daiktas. Nenaudinga informacija. Nenaudingi patarimai. Atsitiktinis susitikimas. Atsitiktinė klaida. Atsitiktiniai skaičiai.**
+- **Klausimas spręstinas. Uždavinys spręstinas kitaip. Spręstinos problemos. Pagirtinas darbas. Pagirtina drąsa. Pagirtinos pastangos. Tikėtinas rezultatas. Tikėtina, kad snigs. Mažai tikėtina. Pageidautina patirtis. Pageidautinas atsakymas. Vaikai pageidautini. Neabejotinas talentas. Neabejotina sėkmė. Neabejotini faktai.**
+
+{Слова к тексту: **kalti, kala** ковать; **procesas (procesus)** процесс; **piešinys (piešinį)** рисунок; **svetainė (svetainę)** сайт; **automatiškai** автоматически; **šviesa (šviesą)** свет; **sirena (sireną)** сирена; **ateitis (ateities)** будущее; **ekspedicija** экспедиция; **mada (mados)** мода; **biuras** бюро; **informacinis (informacinės)** информационный; **piešimas (piešimo)** рисование; **genialus (geniali)** гениальный; **geografinis (geografiniai)** географический; **tekstas (teksto)** текст; **astrologija** астрология; **cheminis** химический; **rūdyti, rūdija** ржаветь; **tylu** тихо; **užstrigti, užstringa, užstrigo** застрять; **sąrašas** список; **galas** конец; **dirbtinis** искусственный; **bazė** база; **aukštis** высота; **dangus** небо; **rentgenas (rentgeno)** рентген; **lakus (laki)** богатый (о воображении); **vaikiškas** детский; **klaidingas** ошибочный; **uždavinys** задача; **pastanga (pastangos)** усилие; **talentas** талант; **moti, moja** махать.||Words for the text: **kalti, kala** to forge; **procesas (procesus)** process; **piešinys (piešinį)** drawing; **svetainė (svetainę)** website; **automatiškai** automatically; **šviesa (šviesą)** light; **sirena (sireną)** siren; **ateitis (ateities)** future; **ekspedicija** expedition; **mada (mados)** fashion; **biuras** office; **informacinis (informacinės)** information; **piešimas (piešimo)** drawing; **genialus (geniali)** brilliant; **geografinis (geografiniai)** geographical; **tekstas (teksto)** text; **astrologija** astrology; **cheminis** chemical; **rūdyti, rūdija** to rust; **tylu** quiet; **užstrigti, užstringa, užstrigo** to jam; **sąrašas** list; **galas** end; **dirbtinis** artificial; **bazė** base; **aukštis** height; **dangus** sky; **rentgenas (rentgeno)** X-ray; **lakus (laki)** vivid; **vaikiškas** childlike; **klaidingas** false; **uždavinys** problem; **pastanga (pastangos)** effort; **talentas** talent; **moti, moja** to wave.}
+
+EX 3 1 {Послушайте объявление института. Запишите||Listen to the institute's announcement. Write down}: {что открыли, кто, сколько лет работали, где опубликовано, какой вопрос ещё предстоит решить||what was discovered, by whom, how many years it took, where it was published, which question is still to be settled}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **atomas · molekulė · ląstelė · klaviatūra**
+2. **raketa · orbita · palydovas · vakcina**
+3. **fizikas · chemikas · biologas · robotas**
+4. **įjungti · prisijungti · atsisiųsti · suvokti**
+5. **pagirtinas · pageidautinas · efektyvus · rizikingas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Kompiuteris neveikia, nes nėra elektros.** ({диалог 1||dialogue 1})
+2. **Eksperimentas buvo atliktas vieną kartą.** ({диалог 3||dialogue 3})
+3. **Slaptažodis buvo per silpnas.** ({диалог 6||dialogue 6})
+4. **Laima specialiai paliko langą atvirą.** ({текст||text})
+5. **Liepa tebestovi prie laboratorijos.** ({текст||text})
+
+{Слова к тексту: **specialiai** нарочно; **tebestovėti, tebestovi** всё ещё стоять; **Laima** Лайма.||Words for the text: **specialiai** on purpose; **tebestovėti, tebestovi** to be still standing; **Laima** Laima.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Причастие необходимости на **-tinas**||The participle of necessity in **-tinas**}
+
+{От инфинитива: **spręs-ti → spręstinas**. Значит «то, что следует (или стоит) сделать». Согласуется с существительным.||From the infinitive: **spręs-ti → spręstinas**. It means "to be done" or "worth doing" and agrees with its noun.}
+
+| {Род, число||Gender, number} | {Форма||Form} | {Пример||Example} |
+|---|---|---|
+| {м., ед.||m. sg.} | **spręstinas** | **Klausimas spręstinas šiandien.** |
+| {ж., ед.||f. sg.} | **spręstina** | **Problema spręstina greitai.** |
+| {м., мн.||m. pl.} | **spręstini** | **Uždaviniai spręstini kitaip.** |
+| {ж., мн.||f. pl.} | **spręstinos** | **Problemos spręstinos kartu.** |
+| {безличное||impersonal} | **pageidautina, tikėtina, būtina** | **Pageidautina žinoti anglų kalbą.** |
+
+{Сравните||Compare}: **spręstinas klausimas** {(нужно решить)||(must be solved)}, **sprendžiamas klausimas** {(решается сейчас)||(is being solved)}, **išspręstas klausimas** {(решён)||(solved)}.
+
+### {Цепочка родительных: читаем с конца||Chains of genitives: read from the end}
+
+| {По-литовски||Lithuanian} | {По шагам||Step by step} |
+|---|---|
+| **tyrimo rezultatai** | {результаты исследования||the results of the study} |
+| **grupės tyrimo rezultatai** | {результаты исследования группы||the results of the group's study} |
+| **mokslininkų grupės tyrimo rezultatai** | {результаты исследования группы учёных||the results of the study by a group of scientists} |
+
+{Главное слово последнее, оно и меняется по падежам: **apie mokslininkų grupės tyrimo rezultatus**.||The main word comes last, and only it changes case: **apie mokslininkų grupės tyrimo rezultatus**.}
+
+{Слова к тексту: **uždavinys (uždaviniai)** задача; **sprendžiamas** решаемый; **išspręstas** решённый.||Words for the text: **uždavinys (uždaviniai)** problem; **sprendžiamas** being solved; **išspręstas** solved.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Ši problema spręstina / spręsta nedelsiant.**
+2. **Jo drąsa pagirtina / pagirtinas.**
+3. **Tikėtina / Tikėtinas, kad rytoj snigs.**
+4. **Skaičiau apie mokslininkų grupės tyrimo rezultatus / rezultatų.**
+5. **Universiteto laboratorijos / laboratorija durys užrakintos.**
+6. **Klausimas jau išspręstas / spręstinas, galime eiti namo.**
+
+{Слова к тексту: **nedelsiant** безотлагательно; **užrakintas (užrakintos)** запертый; **išspręstas** решённый; **spręstas (spręsta)** решавшийся.||Words for the text: **nedelsiant** without delay; **užrakintas (užrakintos)** locked; **išspręstas** solved; **spręstas (spręsta)** dealt with.}
+
+EX 7 3 {Скажите одним словом на **-tinas**||Say it with one word in **-tinas**}. **Šį klausimą reikia spręsti. → Šis klausimas spręstinas.** 1 **Šį tekstą reikia taisyti. → Šis tekstas …** 2 **Ją verta pagirti. → Ji …** 3 **Šias taisykles reikia keisti. → Šios taisyklės …** 4 **Šiuos duomenis reikia tikrinti. → Šie duomenys …**
+
+EX 8 3 {Соберите цепочку||Build the chain}. **rezultatai + tyrimas → tyrimo rezultatai** 1 **durys + laboratorija** 2 **autorius + programėlė** 3 **orbita + palydovas + Žemė** 4 **nariai + taryba + akademija**
+
+{Слова к тексту: **tekstas (tekstą)** текст; **taryba** совет.||Words for the text: **tekstas (tekstą)** text; **taryba** council.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Kas … radiją?** (išrasti, {прошлое||past})
+2. **Prašome … telefonus!** (išjungti)
+3. **Aš negaliu … gyvenimo be interneto.** (įsivaizduoti)
+4. **Netyčia … visas nuotraukas.** (ištrinti, aš, {прошлое||past})
+5. **Kas mėnesį programa … pati.** (atsinaujinti, {сейчас||now})
+6. **Mokslininkai dabar … duomenis.** (analizuoti)
+
+{Слова к тексту: **atsinaujinti, atsinaujina** обновляться.||Words for the text: **atsinaujinti, atsinaujina** to update itself.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Išsprendė sudėtingą …** (lygtis)
+2. **Vartai iš …** (geležis)
+3. **Gerkite daug …** (skystis, {много||plural})
+4. **Saulės … šildo.** (spindulys, {много||plural})
+5. **Žiūri pro …** (mikroskopas)
+6. **Skrenda į …** (kosmosas)
+
+{Слова к тексту: **šildyti, šildo** греть.||Words for the text: **šildyti, šildo** to warm.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **klausimas / šiandien / spręstinas / šis**
+2. **paskelbti / grupės / mokslininkų / rezultatai / tyrimo**
+3. **atvykti / anksčiau / pageidautina**
+4. **įjungti / ar / vėl / bandėte / ir / išjungti**
+5. **atrado / vaistą / atsitiktinai / mokslininkė / naują**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Этот вопрос следует решить сегодня.||This question is to be settled today.}
+2. {Не могу войти.||I can't log in.}
+3. {Вы пробовали выключить и снова включить?||Have you tried switching it off and on again?}
+4. {Вероятно, пойдёт снег.||It is likely to snow.}
+5. {Результаты исследования опубликованы.||The results of the study have been published.}
+6. {Представь себе!||Imagine!}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Ši problema spręstinas.
+2. Tikėtinas, kad lis.
+3. Rezultatai tyrimo paskelbti.
+4. Vartai iš geležio.
+5. Aš išradau raktus po stalu.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Комиссия по грантам||The grants committee}. {Втроём. У вас деньги на один проект: робот для ухода за стариками, вакцина, полёт спутника. Каждый защищает свой: польза, риск, этика, цена. Решите, что **skirtina, spręstina, atidėtina**.||In threes. You have money for one project: a robot to care for the elderly, a vaccine, a satellite launch. Each defends one: benefit, risk, ethics, cost. Decide what is **skirtina, spręstina, atidėtina**.}
+
+EX 16 5 {Изобретение, без которого я не могу||An invention I cannot do without}. {Напишите 140–170 слов: кто и когда его создал, как оно работает, что изменило, какие есть риски, что ещё предстоит решить. Три причастия на **-tinas** и две цепочки родительных.||Write 140 to 170 words: who made it and when, how it works, what it changed, what the risks are, what is still to be solved. Use three participles in **-tinas** and two chains of genitives.}
+
+{Слова к тексту: **skirtinas (skirtina)** должен быть выделен; **atidėtinas (atidėtina)** подлежащий отсрочке.||Words for the text: **skirtinas (skirtina)** to be granted; **atidėtinas (atidėtina)** to be postponed.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**-tinas** согласован с существительным||**-tinas** agrees with its noun}
+- {Безличное: **tikėtina, pageidautina**||The impersonal: **tikėtina, pageidautina**}
+- {В цепочке главное слово последнее||The main word comes last in the chain}
+- {**Išrasti** «изобрести», **atrasti** «открыть»||**Išrasti** invent, **atrasti** discover}
+- {Названы и польза, и риск||Both the benefit and the risk are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 59.** Задания 15–20 повторяют уроки 1–57.||20 items, one point each. **16 points open unit 59.** Items 15 to 20 repeat units 1 to 57.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что сделали химики?||What did the chemists do?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что нужно выключить?||What has to be switched off?} | 1 | {Слова||Words} |
+| 3 | {Что значит **atsitiktinumas**?||What does **atsitiktinumas** mean?} | 1 | {Слова||Words} |
+| 4 | {Через что смотрят на звёзды?||What do you look at stars through?} **teleskopas / mikroskopas / spausdintuvas** | 1 | {Слова||Words} |
+| 5 | **Problema spręstina / spręstinas greitai.** | 2 | {Причастие -tinas||The -tinas participle} |
+| 6 | **Tikėtina / Tikėtinas, kad vėluosime.** | 2 | {Причастие -tinas||The -tinas participle} |
+| 7 | **Jų darbas …** (pagirti, **-tinas**) | 3 | {Причастие -tinas||The -tinas participle} |
+| 8 | **Šios klaidos …** (taisyti, **-tinas**) | 3 | {Причастие -tinas||The -tinas participle} |
+| 9 | **… durys** (laboratorija) | 3 | {Родительный||The genitive} |
+| 10 | **mokslininkų … rezultatai** (tyrimas) | 3 | {Родительный||The genitive} |
+| 11 | **iš** + geležis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Negaliu …** (prisijungti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **telefonus / prašome / išjungti** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Представь себе!»||In Lithuanian: *Imagine!*} | 4 | {Фразы||Phrases} |
+| 15 | **Kai tik …, parašysiu.** (grįžti, aš) | 3 | {Урок 57||Unit 57} |
+| 16 | **Kuo daugiau, … geriau.** | 3 | {Урок 57||Unit 57} |
+| 17 | **Dėl … neatvyko.** (liga) | 3 | {Урок 56||Unit 56} |
+| 18 | **Prisivalgėme …** (braškės) | 3 | {Урок 55||Unit 55} |
+| 19 | **Čia būta …** (žmonės) | 3 | {Урок 54||Unit 54} |
+| 20 | **Jis paklausė, … turiu laiko.** ({ли||whether}) | 3 | {Урок 53||Unit 53} |
+
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Spręstinas** как «подлежащий решению»: одно слово вместо «который нужно решить».
+- **Tikėtina, kad** «вероятно, что»; **abejotina, ar** «сомнительно, что».
+- «Результаты исследования группы учёных» по-литовски в обратном порядке: **mokslininkų grupės tyrimo rezultatai**.
+- **Išrasti** изобрести, **atrasti** открыть, **rasti** найти.
+- **Srovė** и «ток», и «течение»; **banga** «волна» во всех смыслах.
+@en
+- **Spręstinas** packs *which has to be solved* into one word.
+- **Tikėtina, kad** is *it is likely that*; **abejotina, ar** is *it is doubtful whether*.
+- Genitive chains run in English *noun-stack* order: *scientist group study results*.
+- **Išrasti** invent, **atrasti** discover, **rasti** find.
+- **Erdvė** is space as room or dimension; **kosmosas** is outer space.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Vilniaus universiteto biologų grupė atrado bakteriją, kuri ardo plastiką. Tyrimas truko aštuonis metus. Jo rezultatai paskelbti tarptautiniame mokslo žurnale. Pasak grupės vadovės, dar spręstinas klausimas, kaip šią bakteriją saugiai naudoti jūroje.** |
+| 11 | 1 **Šis klausimas spręstinas šiandien.** · 2 **Paskelbti mokslininkų grupės tyrimo rezultatai.** · 3 **Ar bandėte išjungti ir vėl įjungti?** · 4 **Tikėtina, kad rytoj snigs.** · 5 **Mokslininkė atsitiktinai atrado naują vaistą.** |
+| {Тест||Test} 1 | **Chemikai išrado skystį, kuris nedega.** |
+| {Тест||Test} 2 | **Prieš atnaujinimą išjunkite spausdintuvą.** |
+
+{Слова к тексту: **bakterija (bakteriją)** бактерия; **ardyti, ardo** разлагать; **degti, dega (nedega)** гореть.||Words for the text: **bakterija (bakteriją)** bacterium; **ardyti, ardo** to break down; **degti, dega (nedega)** to burn.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Kai tik grįšiu, paskambinsiu.** · 2 **Ten, kur buvo pelkė, dabar laukas.** · 3 **Kuo daugiau rūšiuojame, tuo mažiau šiukšlių.** · 4 **Buvo taip karšta, kad upė išdžiūvo.** |
+| 2 | {возможный ответ||a possible answer}: **Rūšiuoju atliekas, kad būtų mažiau šiukšlių. Važiuoju dviračiu, kad neterščiau oro. Taupau vandenį, nes jo mažėja.** |
+| 3 | {бактерию, разлагающую пластик · биологи Вильнюсского университета · восемь лет · в международном журнале · как безопасно применять в море||a bacterium that breaks down plastic · Vilnius University biologists · eight years · in an international journal · how to use it safely in the sea} |
+| 4 | 1 **klaviatūra** · 2 **vakcina** · 3 **robotas** · 4 **suvokti** · 5 **rizikingas** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 true · 2 false · 3 true · 4 false · 5 true} |
+| 6 | 1 **spręstina** · 2 **pagirtina** · 3 **Tikėtina** · 4 **rezultatus** · 5 **laboratorijos** · 6 **išspręstas** |
+| 7 | 1 **taisytinas** · 2 **pagirtina** · 3 **keistinos** · 4 **tikrintini** |
+| 8 | 1 **laboratorijos durys** · 2 **programėlės autorius** · 3 **Žemės palydovo orbita** · 4 **akademijos tarybos nariai** |
+| 9 | 1 **išrado** · 2 **išjungti** · 3 **įsivaizduoti** · 4 **ištryniau** · 5 **atsinaujina** · 6 **analizuoja** |
+| 10 | 1 **lygtį** · 2 **geležies** · 3 **skysčių** · 4 **spinduliai** · 5 **mikroskopą** · 6 **kosmosą** |
+| 12 | 1 **Šis klausimas spręstinas šiandien.** · 2 **Paskelbti mokslininkų grupės tyrimo rezultatai.** · 3 **Pageidautina atvykti anksčiau.** · 4 **Ar bandėte išjungti ir vėl įjungti?** · 5 **Mokslininkė atsitiktinai atrado naują vaistą.** |
+| 13 | 1 **Šis klausimas spręstinas šiandien.** · 2 **Negaliu prisijungti.** · 3 **Ar bandėte išjungti ir vėl įjungti?** · 4 **Tikėtina, kad snigs.** · 5 **Tyrimo rezultatai paskelbti.** · 6 **Įsivaizduok!** |
+| 14 | 1 **Ši problema spręstina.** · 2 **Tikėtina, kad lis.** · 3 **Tyrimo rezultatai paskelbti.** · 4 **Vartai iš geležies.** · 5 **Aš radau raktus po stalu.** |
+| {Тест||Test} | 1) {изобрели негорючую жидкость||invented a liquid that does not burn} · 2) {принтер||the printer} · 3) {случайность||chance} · 4) **teleskopas** · 5) **spręstina** · 6) **Tikėtina** · 7) **pagirtinas** · 8) **taisytinos** · 9) **laboratorijos** · 10) **tyrimo** · 11) **iš geležies** · 12) **prisijungti** · 13) **Prašome išjungti telefonus.** · 14) **Įsivaizduok!** · 15) **grįšiu** · 16) **tuo** · 17) **ligos** · 18) **braškių** · 19) **žmonių** · 20) **ar** |
+
+{Слова к тексту: **taisytinas (taisytinos)** требующий исправления; **keistinas (keistinos)** требующий замены; **tikrintinas (tikrintini)** требующий проверки.||Words for the text: **taisytinas (taisytinos)** to be corrected; **keistinas (keistinos)** to be changed; **tikrintinas (tikrintini)** to be checked.}
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

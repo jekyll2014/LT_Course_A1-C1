@@ -1,0 +1,359 @@
+# {A1, урок 3: Где я живу и работаю||A1 unit 3: Where I live and work}
+
+{После этого урока вы сможете сказать, где вы живёте, кем и где работаете или учитесь, и спросить об этом другого. В уроке 40 новых слов, одна группа глаголов и один падеж.||After this unit you can say where you live, what your job is and where you work or study, and ask others the same. The unit has 40 new words, one verb group and one case.}
+
+## {40 новых слов||40 new words}
+
+{Знак ударения нужен только для учёбы.||The stress mark is only a learning aid.}
+
+WORDS
+G {Глаголы||Verbs} (5)
+gyvénti, gyvẽna|жить|to live|gyvenu gyveni gyvename gyvenate negyvenu negyveni negyvena negyvename negyvenate
+dìrbti, dìrba|работать|to work|dirbu dirbi dirbame dirbate nedirbu nedirbi nedirba nedirbame nedirbate
+studijúoti, studijúoja|учиться в вузе|to study (at university)|studijuoju studijuoji studijuojame studijuojate nestudijuoju nestudijuoja nestudijuoji
+láukti, láukia|ждать|to wait|laukiu lauki laukiame laukiate nelaukiu nelaukia nelaukiame
+pietáuti, pietáuja|обедать|to have lunch|pietauju pietauji pietaujame pietaujate nepietauju nepietauja nepietaujame
+G {Профессии||Jobs} (10)
+mókytojas, mókytoja|учитель, учительница|teacher|
+gýdytojas, gýdytoja|врач|doctor|
+pardavė́jas, pardavė́ja|продавец, продавщица|shop assistant|
+virė́jas, virė́ja|повар|cook|
+vairúotojas, vairúotoja|водитель|driver|
+padavė́jas, padavė́ja|официант, официантка|waiter, waitress|
+kirpė́jas, kirpė́ja|парикмахер|hairdresser|
+programúotojas, programúotoja|программист|programmer|
+inžiniẽrius, inžiniẽrė|инженер|engineer|
+kolegà, kolègė|коллега (мужчина), коллега (женщина)|colleague (man), colleague (woman)|
+G {Места||Places} (17)
+miẽstas|город|town, city|mieste
+káimas|деревня|village|kaime
+ceñtras|центр|centre|centre
+mokyklà|школа|school|mokykloje
+universitètas|университет|university|universitete
+bibliotekà|библиотека|library|bibliotekoje
+ligóninė|больница|hospital|ligoninėje
+parduotùvė|магазин|shop|parduotuvėje
+tur̃gus|рынок|market|turguje
+restorãnas|ресторан|restaurant|restorane
+kavìnė|кафе|café|kavinėje
+viẽšbutis|гостиница|hotel|viešbutyje
+bánkas|банк|bank|banke
+pãštas|почта|post office|pašte
+biùras|офис|office|biure
+kirpyklà|парикмахерская|hairdresser's|kirpykloje
+párkas|парк|park|parke
+G {Города||Cities} (3)
+Vìlnius|Вильнюс|Vilnius|vilniuje
+Kaũnas|Каунас|Kaunas|kaune
+Klaĩpėda|Клайпеда|Klaipėda|klaipėdoje
+G {Когда и где||When and where} (5)
+dabar̃|сейчас|now|
+dažnaĩ|часто|often|
+teñ|там|there|
+kartù|вместе|together|
+namiẽ|дома|at home|
+ENDWORDS
+
+{Слово-исключение (E6): **kolega** оканчивается на -a, но это слово мужского рода. О женщине говорят **kolegė**.||Special word (E6): **kolega** ends in -a but is masculine. For a woman, say **kolegė**.}
+
+## {Шаг 1. Разминка: уроки 1 и 2||Step 1. Warm-up: units 1 and 2}
+
+EX 1 2 {Выберите форму||Choose the form}
+
+1. **Aš esu / esi** iš Lietuvos.
+2. **Jie yra / esate** iš Kanados.
+3. **Labas, Tomas / Tomai!**
+4. **Ji nėra / nesu** studentė.
+5. **Mes esame / yra** iš Vokietijos.
+
+EX 2 3 {О женщине||Say it about a woman}: **draugas, studentas, lenkas, anglas, latvis**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Где ты живёшь?||Dialogue 1. Where do you live?}__
+
+- **Labas, Egle! Kur tu dabar gyveni?**
+- **Gyvenu Kaune. O tu?**
+- **Aš gyvenu Vilniuje, centre. Kur tu dirbi?**
+- **Dirbu ligoninėje. Esu gydytoja.**
+- **O aš esu inžinierius. Dirbu biure.**
+
+__{Диалог 2. Томас и Она||Dialogue 2. Tomas and Ona}__
+
+- **Ar Tomas dirba?**
+- **Ne, jis nedirba. Jis studijuoja universitete.**
+- **O Ona?**
+- **Ona dirba mokykloje. Ji yra mokytoja.**
+- **Ar ji gyvena mieste?**
+- **Ne, ji gyvena kaime.**
+
+__{Диалог 3. По телефону||Dialogue 3. On the phone}__
+
+- **Labas, Jonai! Kur tu esi?**
+- **Labas! Esu banke. O tu?**
+- **Laukiu restorane. Emma taip pat čia.**
+- **Ar Rytis yra ten?**
+- **Ne, Rytis dabar namie.**
+- **Gerai. Iki!**
+
+__{Диалог 4. Коллеги||Dialogue 4. Colleagues}__
+
+- **Kas jis?**
+- **Jis yra kolega. Jis yra virėjas.**
+- **O ji?**
+- **Ji taip pat kolegė. Ji yra padavėja.**
+- **Ar jūs dirbate kartu?**
+- **Taip, dirbame kartu, viešbutyje. Dažnai kartu pietaujame.**
+
+__{Читаем вслух: кто и где||Read aloud: who and where}__
+
+{Прочитайте, закройте вторую половину строки и скажите её по памяти.||Read, cover the second half of the line and say it from memory.}
+
+- **Gydytojas dirba ligoninėje, Kaune. Gydytoja taip pat ten dirba.**
+- **Pardavėja dirba parduotuvėje, centre. Pardavėjas dirba turguje.**
+- **Virėjas ir padavėjas dirba restorane. Virėja ir padavėja taip pat dirba restorane, Vilniuje.**
+- **Vairuotojas laukia parke, o vairuotoja laukia pašte.**
+- **Kirpėjas dabar nedirba. Kirpėja dirba kirpykloje, Klaipėdoje.**
+- **Programuotojas ir inžinierius dirba biure, Kaune. Programuotoja ir inžinierė dirba universitete.**
+- **Kolegė dirba pašte, o ne parduotuvėje.**
+
+__{Текст. Вечер в ресторане||Text. An evening at a restaurant}__
+
+**Vakaras restorane, Vilniuje. Čia ponas Jonas ir ponia Marta. Jonas yra lietuvis, iš Lietuvos, o Marta yra latvė, iš Latvijos. Jis yra inžinierius, ji yra programuotoja. Jie dirba universitete. Emma yra kanadietė. Ji kalba angliškai, vokiškai ir lietuviškai. Emma dirba parduotuvėje, ji yra pardavėja. Kolega Lukas yra iš Lenkijos. Jis kalba lenkiškai ir rusiškai.**
+
+- **Laba diena! Kuo jūs vardu?**
+- **Oksana. Esu ukrainietė, iš Ukrainos. Dirbu pašte, o draugas Paulius dirba bibliotekoje.**
+- **Malonu! O kur Tomas ir Eglė?**
+- **Tomas dabar gyvena Vokietijoje, o Eglė gyvena Anglijoje. Ten ji studijuoja universitete ir dirba bibliotekoje.**
+
+EX 3 1 {Послушайте и отметьте слово||Listen and tick the word you hear}
+
+| | A | B | C |
+|---|---|---|---|
+| 1 | **virėjas** | **vairuotojas** | **pardavėjas** |
+| 2 | **kirpėja** | **kirpykla** | **padavėja** |
+| 3 | **bankas** | **parkas** | **paštas** |
+| 4 | **kaimas** | **Kaunas** | **kavinė** |
+| 5 | **mokykla** | **mokytojas** | **mokytoja** |
+| 6 | **turgus** | **centras** | **biuras** |
+| 7 | **dabar** | **dažnai** | **kartu** |
+
+EX 4 1 {Кто где работает? Соедините||Who works where? Match}
+
+| {Кто||Who} | {Где||Where} |
+|---|---|
+| 1) **gydytojas** | a) **mokykloje** |
+| 2) **pardavėja** | b) **restorane** |
+| 3) **mokytoja** | c) **kirpykloje** |
+| 4) **virėjas** | d) **ligoninėje** |
+| 5) **kirpėja** | e) **biure** |
+| 6) **programuotojas** | f) **parduotuvėje** |
+
+EX 5 1 {Прочитайте. Верно или неверно?||Read. True or false?}
+
+**Emma yra iš Kanados, bet dabar gyvena Klaipėdoje. Ji yra programuotoja. Emma dirba biure, centre. Ji dažnai pietauja kavinėje. Ten dirba draugas Lukas. Jis yra padavėjas. Jie dažnai yra kartu parke.**
+
+1. **Emma dabar gyvena Kaune.**
+2. **Ji dirba biure.**
+3. **Ji dažnai pietauja namie.**
+4. **Lukas dirba kavinėje.**
+5. **Lukas yra vairuotojas.**
+
+{**Итог шага:** 90% (16 из 18).||**Step result:** 90% (16 of 18).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Глаголы на -a||Verbs in -a}
+
+{У литовского глагола три главные формы. Сейчас нужна вторая, форма «он»: **dirba**. Если она оканчивается на **-a**, другие лица образуются так:||A Lithuanian verb has three main forms. Now you need the second one, the "he" form: **dirba**. If it ends in **-a**, the other persons are:}
+
+| | **dirbti** | **gyventi** | **laukti** | **studijuoti** |
+|---|---|---|---|---|
+| **aš** -u | **dirbu** | **gyvenu** | **laukiu** | **studijuoju** |
+| **tu** -i | **dirbi** | **gyveni** | **lauki** | **studijuoji** |
+| **jis, ji, jie, jos** -a | **dirba** | **gyvena** | **laukia** | **studijuoja** |
+| **mes** -ame | **dirbame** | **gyvename** | **laukiame** | **studijuojame** |
+| **jūs** -ate | **dirbate** | **gyvenate** | **laukiate** | **studijuojate** |
+
+{Так же: **pietauti (pietauja)** и уже знакомый **kalbėti (kalba)**. Отрицание пишут слитно: **nedirbu**, **negyvena**.||**Pietauti (pietauja)** and **kalbėti (kalba)**, which you know, follow the same pattern. The negative is one word: **nedirbu**, **negyvena**.}
+
+### {Где? Местный падеж||Where? The locative case}
+
+{На вопрос **kur?** отвечает одно слово с новым окончанием, без предлога.||The question **kur?** is answered by one word with a new ending. There is no word for "in" or "at".}
+
+| {Окончание||Ending} | {Где?||Where?} | {Примеры||Examples} |
+|---|---|---|
+| -as | -e | **bankas → banke, miestas → mieste** |
+| -is | -yje | **viešbutis → viešbutyje** |
+| -us | -uje | **turgus → turguje** |
+| -ius | -iuje | **Vilnius → Vilniuje** |
+| -a | -oje | **mokykla → mokykloje** |
+| -ė | -ėje | **kavinė → kavinėje** |
+
+{Слова **namie**, **ten**, **čia** уже значат «где» и не меняются.||**Namie**, **ten** and **čia** already mean a place and never change.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Aš dirbu / dirba** pašte.
+2. **Mes gyvename / gyvenate** Kaune.
+3. **Ar tu laukia / lauki** parke?
+4. **Jūs studijuojame / studijuojate** kartu?
+5. **Jos pietauja / pietauju** restorane.
+
+EX 7 2 {Выберите окончание||Choose the ending}
+
+1. **Dirbu bankas / banke.**
+2. **Gyvenu Klaipėdoje / Klaipėda.**
+3. **Čia yra turguje / turgus.**
+4. **Laukiu viešbutyje / viešbutis.**
+5. **Miestas / Mieste yra parkas.**
+
+EX 8 3 {Где? Измените слово||Where? Change the word}: **biuras, kirpykla, ligoninė, centras, biblioteka, paštas, Vilnius, kaimas, turgus, parduotuvė**
+
+{**Итог шага:** 80% (16 из 20).||**Step result:** 80% (16 of 20).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Fill in the verb}
+
+1. **Aš … kaime.** (gyventi)
+2. **Tomas ir Eglė … kartu.** (dirbti)
+3. **Ar jūs … universitete?** (studijuoti)
+4. **Mes … bibliotekoje.** (laukti)
+5. **Tu dažnai … kavinėje?** (pietauti)
+6. **Jis … angliškai.** (kalbėti)
+
+EX 10 3 {Ответьте «нет»||Answer no}. {Образец||Example}: **Ar tu dirbi? – Ne, nedirbu.**
+
+1. **Ar tu studijuoji?**
+2. **Ar jis gyvena mieste?**
+3. **Ar jūs laukiate kartu?** ({ответ||answer}: **mes**)
+4. **Ar Ona pietauja namie?**
+
+EX 11 3 {Кто это и где он работает?||Who is it and where do they work?} {Образец||Example}: Jonas, bankas → **Jonas dirba banke.**
+
+1. Marta, mokykla
+2. Rytis, turgus
+3. Oksana, kirpykla
+4. Lukas, viešbutis
+5. Eglė, biblioteka
+6. Emma, paštas
+
+EX 12 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 13 4 {Составьте фразу||Put the words in order}
+
+1. **gyveni / kur / dabar / tu**
+2. **ligoninėje / gydytojas / dirba**
+3. **ar / kaime / jūs / gyvenate**
+4. **pietaujame / dažnai / kartu / mes**
+5. **dirba / bet / jis / nestudijuoja**
+
+EX 14 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я живу в Вильнюсе и работаю в банке.||I live in Vilnius and work in a bank.}
+2. {Он водитель, а она инженер.||He is a driver and she is an engineer.}
+3. {Мы не работаем вместе.||We do not work together.}
+4. {Где вы обедаете?||Where do you have lunch? (politely)}
+5. {Марта сейчас дома.||Marta is at home now.}
+6. {Они часто ждут в парке.||They often wait in the park.}
+
+EX 15 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Aš gyvenu Kaunas.
+2. Jis dirbu biure.
+3. Ona yra mokytojas.
+4. Mes ne dirbame kartu.
+5. Dirbu kavinoje.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 16 5 {Опрос||Class survey}. {Спросите трёх человек и запишите ответы: **Kur tu gyveni? Kur dirbi? Kur pietauji?** Потом расскажите: **Tomas gyvena…**||Ask three people and note the answers: **Kur tu gyveni? Kur dirbi? Kur pietauji?** Then report: **Tomas gyvena…**}
+
+EX 17 5 {Напишите о себе или о друге||Write about yourself or a friend}. {Шесть предложений: имя, откуда, где живёт, кто по профессии, где работает или учится, где обедает.||Six sentences: name, where from, where they live, their job, where they work or study, where they have lunch.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть все шесть частей рассказа||All six parts of the story are there}
+- {Глаголы стоят в нужном лице хотя бы в четырёх случаях из пяти||Verbs are in the right person at least four times out of five}
+- {Место стоит в местном падеже хотя бы в трёх случаях из четырёх||The place is in the locative at least three times out of four}
+- {Профессия названа в правильном роде||The job is in the right gender}
+- {Есть слово **dabar**, **dažnai** или **kartu**||**Dabar**, **dažnai** or **kartu** is used}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 4.** Задания 15–20 повторяют уроки 1 и 2.||20 items, one point each. **16 points open unit 4.** Items 15 to 20 repeat units 1 and 2.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте. Где работает Йонас?||Listen. Where does Jonas work?} | 1 | {Слова||Words} |
+| 2 | {Послушайте. Кто Эгле по профессии?||Listen. What is Eglė's job?} | 1 | {Слова||Words} |
+| 3 | {Что значит **dažnai**?||What does **dažnai** mean?} | 1 | {Слова||Words} |
+| 4 | {**Kolega** мужского или женского рода?||Is **kolega** masculine or feminine?} | 1 | {Слово-исключение||Special word} |
+| 5 | **Mes dirba / dirbame** kartu. | 2 | {Глаголы на -a||Verbs in -a} |
+| 6 | **Tu gyveni / gyvena** mieste. | 2 | {Глаголы на -a||Verbs in -a} |
+| 7 | **Laukiu parke / parkas.** | 2 | {Где?||Where?} |
+| 8 | **Jūs … universitete.** (studijuoti) | 3 | {Глаголы на -a||Verbs in -a} |
+| 9 | **Aš … viešbutyje.** (dirbti, {нет||no}) | 3 | {Глаголы на -a||Verbs in -a} |
+| 10 | {Где?||Where?} **ligoninė** → … | 3 | {Где?||Where?} |
+| 11 | {Где?||Where?} **Vilnius** → … | 3 | {Где?||Where?} |
+| 12 | {Где?||Where?} **mokykla** → … | 3 | {Где?||Where?} |
+| 13 | {Составьте||Put in order}: **pietauja / kur / Eglė** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Я живу в Каунасе».||In Lithuanian: *I live in Kaunas.*} | 4 | {Фразы||Phrases} |
+| 15 | **Jis nėra / nesi** latvis. | 2 | {Урок 2||Unit 2} |
+| 16 | {Позовите||Call}: Rytis | 3 | {Урок 2||Unit 2} |
+| 17 | {По-литовски: «Откуда ты?»||In Lithuanian: *Where are you from?*} | 4 | {Урок 2||Unit 2} |
+| 18 | **vokietis** → {о женщине||for a woman} … | 3 | {Урок 2||Unit 2} |
+| 19 | {Напишите 4 словом||Write 4 as a word} | 3 | {Урок 1||Unit 1} |
+| 20 | {Что значит **labanakt**?||What does **labanakt** mean?} | 1 | {Урок 1||Unit 1} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Предлога «в» нет.** «В банке» это одно слово: **banke**. Не говорите «в» и не ищите ему замену.
+- **О профессии** пока говорите так: **esu mokytojas**. Другой вариант появится позже.
+- **Он, она и они** работают с одной формой: **jis dirba**, **jie dirba**. По-русски формы разные, по-литовски одна.
+- **Studijuoti** значит учиться в вузе. О школьнике так не говорят.
+- **Отрицание слитно:** **nedirbu**, а по-русски «не работаю» пишут раздельно.
+- **Kavinė** это кафе, а **kava** это кофе.
+@en
+- **No word for "in" or "at".** The ending does the job: **bankas** is "bank", **banke** is "in the bank".
+- **One present tense.** **Dirbu** means both "I work" and "I am working".
+- **He, she and they share one form:** **jis dirba**, **jie dirba**.
+- **No "do" in questions or negatives:** **Ar tu dirbi?**, **Nedirbu.**
+- **Jobs have two forms:** **mokytojas** for a man, **mokytoja** for a woman. No word for "a" is needed.
+- **Studijuoti** is for university only.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | 1 **vairuotojas** · 2 **kirpykla** · 3 **parkas** · 4 **kaimas** · 5 **mokytoja** · 6 **turgus** · 7 **dažnai** |
+| 12 | 1 **Kur tu dirbi?** · 2 **Ji gyvena Klaipėdoje.** · 3 **Mes laukiame kavinėje.** · 4 **Inžinierius dirba biure.** · 5 **Aš dabar esu namie.** |
+| {Тест||Test} 1 | **Jonas dirba bibliotekoje.** |
+| {Тест||Test} 2 | **Eglė yra kirpėja. Ji dirba kirpykloje.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **esu** · 2 **yra** · 3 **Tomai** · 4 **nėra** · 5 **esame** |
+| 2 | **draugė, studentė, lenkė, anglė, latvė** |
+| 3 | 1B · 2B · 3B · 4A · 5C · 6A · 7B |
+| 4 | 1d · 2f · 3a · 4b · 5c · 6e |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 false · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **dirbu** · 2 **gyvename** · 3 **lauki** · 4 **studijuojate** · 5 **pietauja** |
+| 7 | 1 **banke** · 2 **Klaipėdoje** · 3 **turgus** · 4 **viešbutyje** · 5 **Mieste** |
+| 8 | **biure, kirpykloje, ligoninėje, centre, bibliotekoje, pašte, Vilniuje, kaime, turguje, parduotuvėje** |
+| 9 | 1 **gyvenu** · 2 **dirba** · 3 **studijuojate** · 4 **laukiame** · 5 **pietauji** · 6 **kalba** |
+| 10 | 1 **Ne, nestudijuoju.** · 2 **Ne, negyvena.** · 3 **Ne, nelaukiame.** · 4 **Ne, nepietauja.** |
+| 11 | 1 **Marta dirba mokykloje.** · 2 **Rytis dirba turguje.** · 3 **Oksana dirba kirpykloje.** · 4 **Lukas dirba viešbutyje.** · 5 **Eglė dirba bibliotekoje.** · 6 **Emma dirba pašte.** |
+| 13 | 1 **Kur tu dabar gyveni?** · 2 **Gydytojas dirba ligoninėje.** · 3 **Ar jūs gyvenate kaime?** · 4 **Mes dažnai pietaujame kartu.** · 5 **Jis dirba, bet nestudijuoja.** ({или||or} **Jis nestudijuoja, bet dirba.**) |
+| 14 | 1 **Gyvenu Vilniuje ir dirbu banke.** · 2 **Jis yra vairuotojas, o ji yra inžinierė.** · 3 **Mes nedirbame kartu.** · 4 **Kur jūs pietaujate?** · 5 **Marta dabar namie.** · 6 **Jie dažnai laukia parke.** |
+| 15 | 1 **Aš gyvenu Kaune.** · 2 **Jis dirba biure.** · 3 **Ona yra mokytoja.** · 4 **Mes nedirbame kartu.** · 5 **Dirbu kavinėje.** |
+| {Тест||Test} | 1) {в библиотеке||in a library} · 2) {парикмахер||hairdresser} · 3) {часто||often} · 4) {мужского||masculine} · 5) **dirbame** · 6) **gyveni** · 7) **parke** · 8) **studijuojate** · 9) **nedirbu** · 10) **ligoninėje** · 11) **Vilniuje** · 12) **mokykloje** · 13) **Kur pietauja Eglė?** {или||or} **Kur Eglė pietauja?** · 14) **Gyvenu Kaune.** · 15) **nėra** · 16) **Ryti!** · 17) **Iš kur tu esi?** · 18) **vokietė** · 19) **keturi** · 20) {спокойной ночи||good night} |

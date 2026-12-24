@@ -1,0 +1,408 @@
+# {A2, урок 23: Ремонт и услуги||A2 unit 23: Repairs and services}
+
+{После этого урока вы сможете записаться к парикмахеру или в мастерскую, объяснить, что сломалось, вежливо попросить, дать совет и пожаловаться. В уроке 55 новых слов, сослагательное наклонение во всех лицах (**galėčiau, galėtum, galėtų**), «я мог бы, ты мог бы», и **po** с творительным: **po stalu**, «под столом».||After this unit you can make an appointment at the hairdresser's or the workshop, explain what is broken, ask politely, give advice and complain. The unit has 55 new words, the conditional in all persons (**galėčiau, galėtum, galėtų**), "I could, you could, he could", and **po** with the instrumental: **po stalu**, "under the table".}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (14)
+taisýti, taĩso, taĩsė|чинить|to repair, to fix|
+pataisýti, pataĩso, pataĩsė|починить|to repair (finish)|
+sugèsti, sugeñda, sugẽdo|сломаться, испортиться|to break down, to go wrong|
+veĩkti, veĩkia, veĩkė|работать (о вещах)|to work, to function|
+lū́žti, lū́žta, lū́žo|ломаться, треснуть|to break, to snap|
+kir̃pti, ker̃pa, kir̃po|стричь, резать ножницами|to cut (hair, paper)|
+dažýti, dãžo, dãžė|красить|to paint, to dye|
+siū́lyti, siū́lo, siū́lė|предлагать|to offer, to suggest|
+ródyti, ródo, ródė|показывать|to show|
+užsirašýti, užsirãšo, užsirãšė|записаться|to make an appointment, to sign up|
+kreĩptis, kreĩpiasi, kreĩpėsi|обращаться|to turn to, to contact|
+skų́stis, skùndžiasi, skùndėsi|жаловаться|to complain|
+paláukti, paláukia, paláukė|подождать|to wait a little|
+atsiim̃ti, atsìima, atsìėmė|забрать (своё)|to collect, to pick up|
+G {Кто и где||People and places} (8)
+méistras, méistrė|мастер|repairman, craftsman|
+elèktrikas, elèktrikė|электрик|electrician|
+santèchnikas|сантехник|plumber|
+siuvė́jas, siuvėjà|портной|tailor, dressmaker|
+klieñtas, klieñtė|клиент|customer, client|
+dirbtùvės (E4)|мастерская|workshop, repair shop|dirbtuvių dirbtuves dirbtuvėse
+ser̃visas|сервис, автосервис|service centre, garage|
+valyklà|химчистка|dry cleaner's|
+G {Инструменты и детали||Tools and parts} (14)
+į́rankis|инструмент|tool|
+plaktùkas|молоток|hammer|
+atsuktùvas|отвёртка|screwdriver|
+vinìs (E3)|гвоздь|nail|vinies vinį vinys vinių vinimi
+var̃žtas|винт, болт|screw, bolt|
+klijaĩ (E4)|клей|glue|klijų klijus klijais
+žìrklės (E4)|ножницы|scissors|žirklių žirkles žirklėmis
+siū́las|нитка|thread|
+laĩdas|провод|wire, cable|
+batèrija|батарейка|battery|
+lempùtė|лампочка|light bulb|
+ekrãnas|экран|screen|
+padangà|шина|tyre|
+stabdỹs|тормоз|brake|
+G {Обслуживание||Service} (7)
+gedìmas|поломка|fault, breakdown|
+skuñdas|жалоба|complaint|
+garántija|гарантия|guarantee|
+šukúosena|причёска|hairstyle|
+vizìtas|визит, приём|appointment, visit|
+klaidà|ошибка|mistake|
+priežastìs (E3)|причина|reason, cause|priežasties priežastį priežastys priežasčių
+G {Какой? Какая?||What kind?} (7)
+sugẽdęs, sugẽdusi|сломанный|broken, out of order|sugedę
+patýręs, patýrusi|опытный|experienced|patyrę
+trum̃pas, trumpà|короткий|short|
+ìlgas, ilgà|длинный|long|
+atsargùs, atsargì|осторожный|careful|
+kantrùs, kantrì|терпеливый|patient|
+pàprastas, paprastà|простой|simple|
+G {Коротко||Short words} (5)
+dejà|к сожалению|unfortunately|
+tuõj|сейчас, вот-вот|in a moment|
+visái|совсем|quite, at all|
+gẽriau|лучше|better|
+staigà|вдруг|suddenly|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {-is с родительным -ies||-is with the genitive -ies} | **vinis, priežastis** | **vinies, vinį; priežasties, priežastį** |
+| E4 | {только множественное||plural only} | **dirbtuvės, klijai, žirklės** | **einu į dirbtuves, reikia klijų, naujos žirklės** |
+
+{**Dirbti** говорят о людях, **veikti** о вещах: **meistras dirba, telefonas veikia**.||**Dirbti** is for people, **veikti** is for things: **meistras dirba, telefonas veikia**.}
+
+## {Шаг 1. Разминка: урок 22 и раньше||Step 1. Warm-up: unit 22 and earlier}
+
+__{Читаем вслух: слова урока 22||Read aloud: words of unit 22}__
+
+**Emma persikėlė! Ji domėjosi skelbimais internete, ilgai taupė ir išsinuomojo butą. Šeimininkė išnuomojo jai erdvų kambarį be didelio triukšmo. Dėl kainos jos susitarė, sutartį pasirašė, užstatas jau pas šeimininkę. Nuoma pigi, bet elektra, dujos ir šildymas atskiri: mokestis kas mėnesį. Nuomininkė Emma viską tikrina: čiaupas geras, kriauklė sena, rozetė viena, spyna nauja. Šeimininkė remontuoja laiptinę ir keičia langus, bet remontas trumpas. Rūsyje bendras sandėliukas. Komoda sena, čiužinys naujas, židinys gražus. Kambario plotas dvidešimt kvadratinių metrų. Beje, aplink daugiabutį yra medinė tvora ir terasa. Kvartalas saugus, tik ankštas, o vaikų darželis ir žaidimų aikštelė triukšmingi. Kol kas tai tinkamas butas: ne modernus, miesto pakraštyje, bet susisiekimas geras.**
+
+EX 1 3 {Мне это нужно||I need it}. **Man reikia…**: **naujas čiužinys, gera spyna, didelis kambarys, šviesi virtuvė, seni baldai**
+
+EX 2 3 {Без чего?||Without what?} **Butas be…**: **atskira vonia, didelis balkonas, modernūs baldai, brangus šildymas, ši sena komoda**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Кран||Dialogue 1. The tap}__
+
+- **Laba diena, ar čia santechnikas? Sugedo čiaupas.**
+- **Kokia priežastis? Ar seniai sugedo?**
+- **Vakar vakare. Vanduo po kriaukle, ant grindų!**
+- **Galėčiau atvažiuoti rytoj ryte.**
+- **Ar negalėtumėte šiandien? Labai prašyčiau!**
+- **Gerai, palaukite. Tuoj atvažiuosiu.**
+
+__{Диалог 2. У парикмахера||Dialogue 2. At the hairdresser's}__
+
+- **Laba diena. Norėčiau užsirašyti pas kirpėją.**
+- **Kada jums būtų patogu?**
+- **Geriau vakare, po šeštos.**
+- **Ketvirtadienį pusę septynių. Kirpsite ar dažysite?**
+- **Kirpsiu. Noriu trumpos šukuosenos.**
+- **Puiku. Patyrusi meistrė siūlys šukuosenas.**
+
+__{Диалог 3. В мастерской||Dialogue 3. At the repair shop}__
+
+- **Telefonas visai neveikia. Ekranas juodas.**
+- **Rodykite. Baterija sena, ją reikėtų keisti.**
+- **Ar galėtumėte pataisyti iki penktadienio?**
+- **Deja, ne. Atsiimti galėtumėte pirmadienį.**
+- **O garantija?**
+- **Garantija baterijai šeši mėnesiai.**
+
+__{Диалог 4. Велосипед||Dialogue 4. The bike}__
+
+- **Mano dviratis sugedęs. Ką tu darytum?**
+- **Aš kreipčiausi į dviračių dirbtuves. Koks gedimas?**
+- **Stabdys neveikia, o padanga labai sena.**
+- **Stabdį galėtume pataisyti namie. Kur įrankiai?**
+- **Po stalu. Atsuktuvas ir varžtai dėžutėje.**
+- **Būk atsargus! Be stabdžių nevažiuok.**
+
+__{Диалог 5. Жалоба||Dialogue 5. A complaint}__
+
+- **Norėčiau skųstis. Valykloje sugedo mano paltas!**
+- **Atsiprašome. Ar galėtumėte parodyti?**
+- **Rodau. Čia balta vieta, o čia nėra siūlų.**
+- **Mūsų klaida! Siuvėja pataisys nemokamai.**
+- **Kiek reikėtų laukti?**
+- **Būtume laimingi, jeigu palauktumėte iki trečiadienio.**
+
+__{Диалог 6. Нет света||Dialogue 6. No light}__
+
+- **Staiga tamsu! Ar lemputė sugedo?**
+- **Ne, sugedo laidas. Reikia elektriko.**
+- **Gal tu pataisysi?**
+- **Ne, geriau kreiptis į meistrą. Elektra pavojinga!**
+- **Elektrikas sako, kad atvažiuos po valandos.**
+- **Būkime kantrūs. Žvakės po lentyna.**
+
+__{Текст. Дядя Йонас чинит||Text. Uncle Jonas repairs things}__
+
+**Dėdė Jonas labai mėgsta taisyti, bet jis ne meistras. Vakar jo namuose sugedo kėdė: lūžo koja. „Kreipkis į dirbtuves“, – siūlė žmona. „Ne, pataisysiu! – atsakė dėdė. – Man reikėtų tik plaktuko, vinių ir klijų.“ Visi įrankiai buvo po laiptais. Dėdė ilgai ieškojo vinies, paskui varžto, paskui atsuktuvo. Po valandos kėdė jau stovėjo. „Rodyk! – sakė žmona. – Ar ji saugi?“ Dėdė sėdosi, ir staiga kėdė vėl lūžo. Dėdė sėdi po stalu ir juokiasi. „Aš tavo vietoje skambinčiau meistrui“, – sako žmona. Šiandien atėjo patyręs meistras. Jis buvo kantrus ir atsargus, jo įrankiai geri. Dvidešimt minučių, ir kėdė kaip nauja! Priežastis paprasta: dėdės klijai buvo seni. „Būčiau geras meistras, jeigu klijai būtų geri“, – sako dėdė. O garantija? Žmona siūlytų dėdei geriau dažyti tvorą.**
+
+__{Читаем вслух: я бы, ты бы||Read aloud: I would, you would}__
+
+| | **norėti** | **galėti** | **būti** |
+|---|---|---|---|
+| **aš** | **norėčiau** | **galėčiau** | **būčiau** |
+| **tu** | **norėtum** | **galėtum** | **būtum** |
+| **jis, ji, jie, jos** | **norėtų** | **galėtų** | **būtų** |
+| **mes** | **norėtume** | **galėtume** | **būtume** |
+| **jūs** | **norėtumėte** | **galėtumėte** | **būtumėte** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Ar galėtum man padėti? – Žinoma, tuoj ateisiu. Palauk minutę!**
+- **Aš tavo vietoje kreipčiausi į servisą. Servisas netoli, servise dirba patyrę meistrai.**
+- **Automobilis sugedo. Servise sako: stabdžiai seni, padangos blogos.**
+- **Ar keistumėte padangas? Kiek kainuotų nauja padanga?**
+- **Santechnikas taiso čiaupą, elektrikas keičia laidą, siuvėjas keičia siūlą.**
+- **Siuvėja kerpa ilgas kelnes. Jai reikia žirklių ir siūlų. Siuvėja labai kantri!**
+- **Žirklės po knyga, siūlas po kėde, vinis po kilimu. Atsargiai!**
+- **Plaktukas didelis, atsuktuvas mažas, varžtas trumpas, vinis ilga.**
+- **Reikia vinies ir plaktuko. Kur plaktukas? – Po lova. Visi įrankiai po lova.**
+- **Lūžo raktas. Lūžo šukos. Staiga viskas lūžta!**
+- **Lemputė sugedusi, reikia naujos lemputės. Lempučių yra spintoje.**
+- **Laikrodis neveikia: baterija sena. Pirkčiau bateriją, bet parduotuvė uždaryta.**
+- **Skalbyklė sugedusi. Gedimas rimtas, priežasties nežinome.**
+- **Skundžiuosi, nes skalbyklė visai nauja! Garantija dar veikia.**
+- **Rašau skundą: „Norėčiau skųstis dėl jūsų klaidos.“ Klientas piktas!**
+- **Klientė skundžiasi, meistras kantrus. Būkite kantrūs ir jūs!**
+- **Kirpti ar dažyti plaukus? Kirpėja siūlo trumpą šukuoseną.**
+- **Mano plaukai ilgi, tavo trumpi. Mano šukuosena nauja. Ar tau patinka?**
+- **Ar užsirašei vizitui? – Vizitas rytoj. Užsirašiau vakar.**
+- **Paltas valykloje. Atsiimsiu paltą penktadienį. Valykla dirba iki septynių.**
+- **Dirbtuvėse taiso batus. Batus atsiėmiau, meistrė gera.**
+- **Klijų nėra, klijai brangūs. Be klijų nepataisysi!**
+- **Deja, ekranas lūžo. Keisti ekraną brangu.**
+- **Siūlau kreiptis į elektriką: laidas po kilimu pavojingas! Elektrikas atsargus, jis patyręs.**
+- **Rodyk, koks gedimas! – Stabdys geras, bet padanga sena. Gedimas paprastas.**
+- **Rodžiau skundą kolegai. Skundas ilgas, o klaida maža. Meistras sako: „Deja, garantijos nėra.“**
+- **Paprastas darbas, paprasti įrankiai! O staiga lūžo atsuktuvas.**
+- **Staiga sugedo ekranas, paskui baterija, paskui lemputė. Tuoj rašysiu skundą!**
+- **Sugedusi viryklė, sugedęs šaldytuvas, sugedęs lygintuvas: kiek gedimų!**
+- **Atsargiai: plaktukas ir atsuktuvas ant grindų! Vaikai, būkite atsargūs!**
+- **Santechnikas siūlė naują čiaupą. Santechnikui dėkoju: jis kantrus ir patyręs.**
+- **Valyklos klientas laukia. Klientui siūlome kavos. Tuoj ateis siuvėjas!**
+- **Stabdžio garantija ilga, vizitas servise nemokamas. Deja, klaidos brangios.**
+- **Deja, vizito šiandien nebus: gydytojas serga. Geriau ateikite rytoj.**
+- **Kodėl nedirbi? – Priežastis paprasta: kompiuteris neveikia.**
+- **Pataisyk klaidą! – Kokia klaida? – Čia du kartus „labas“.**
+- **Rodau dirbtuves: čia įrankiai, čia varžtai ir vinys, čia laidai.**
+- **Tėvas dažo tvorą, mama dažo lentyną, o vaikas siūlo dažyti katę!**
+- **Klijai, siūlas, žirklės: siuvėja viską turi. Tuoj pataisys!**
+- **Aš visai pavargęs. Gal geriau palauktume iki rytojaus?**
+
+EX 3 1 {Послушайте разговор. Запишите||Listen to the call. Write down}: {что сломалось, почему, когда мастер придёт, сколько стоит||what is broken, why, when the repairman will come, what it costs}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **plaktukas · atsuktuvas · žirklės · skundas**
+2. **meistras · klientas · elektrikas · santechnikas**
+3. **valykla · servisas · dirbtuvės · padanga**
+4. **vinis · varžtas · klijai · vizitas**
+5. **taisyti · pataisyti · dažyti · skųstis**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Santechnikas atvažiuos rytoj.** ({диалог 1||dialogue 1})
+2. **Klientė nori trumpos šukuosenos.** ({диалог 2||dialogue 2})
+3. **Klientė gali atsiimti telefoną penktadienį.** ({диалог 3||dialogue 3})
+4. **Įrankiai yra po stalu.** ({диалог 4||dialogue 4})
+5. **Kėdę pataisė dėdė Jonas.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {«Бы»: сослагательное наклонение||The conditional: would, could}
+
+| | {Окончание||Ending} | **taisyti** | **kreiptis** |
+|---|---|---|---|
+| **aš** | **-čiau** | **taisyčiau** | **kreipčiausi** |
+| **tu** | **-tum** | **taisytum** | **kreiptumeisi** |
+| **jis, ji, jie, jos** | **-tų** | **taisytų** | **kreiptųsi** |
+| **mes** | **-tume** | **taisytume** | **kreiptumės** |
+| **jūs** | **-tumėte** | **taisytumėte** | **kreiptumėtės** |
+
+{Основа та же, что в инфинитиве: **pirk-ti → pirkčiau, pirktum, pirktų**.||The stem is that of the infinitive: **pirk-ti → pirkčiau, pirktum, pirktų**.}
+
+### {Когда так говорят||When it is used}
+
+| {Зачем||What for} | {Пример||Example} |
+|---|---|
+| {вежливая просьба||a polite request} | **Ar galėtumėte pataisyti dviratį iki penktadienio?** |
+| {желание||a wish} | **Norėčiau užsirašyti pas kirpėją.** |
+| {совет||advice} | **Aš tavo vietoje kreipčiausi į meistrą.** |
+| {условие||a condition} | **Pataisyčiau, jeigu turėčiau įrankių.** |
+
+### {Po: «после» и «под»||Po: "after" and "under"}
+
+| {Значение||Meaning} | {Падеж||Case} | {Пример||Example} |
+|---|---|---|
+| {после||after} | {родительный||genitive} | **po darbo, po valandos** |
+| {под (где?)||under (where?)} | {творительный||instrumental} | **po stalu, po lova, po kėde** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Ar galėtumėte / galėčiau man padėti?** ({к мастеру||to the repairman})
+2. **Aš norėtum / norėčiau atsiimti paltą.**
+3. **Katė miega po lova / lovos.**
+4. **Po darbu / darbo einu pas kirpėją.**
+5. **Mes pirktume / pirktų namą, jeigu turėtume pinigų.**
+6. **Telefonas nedirba / neveikia.**
+
+EX 7 3 {Скажите вежливее||Say it more politely}. {Образец||Example}: **Padėk! → Ar galėtum padėti?** **Palauk! Pataisyk! Parodykite! Ateikite! Paragauk!**
+
+EX 8 3 {Под чем?||Under what?} **Raktas yra po…**: **stalas, kėdė, pagalvė, knyga, medis**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол в форме с «бы»||Put the verb into the conditional}
+
+1. **Aš … brangų telefoną.** (nepirkti)
+2. **Ką tu … mano vietoje?** (daryti)
+3. **Jis … kasdien, bet neturi laiko.** (skambinti)
+4. **Mes mielai … arbatos.** (gerti)
+5. **Ar jūs … iki rytojaus?** (palaukti)
+6. **Būtų gerai, jeigu meistras … šiandien.** (ateiti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Šuo guli po …** (stalas)
+2. **Kreipiausi į …** (dirbtuvės)
+3. **Reikia dviejų …** (varžtai)
+4. **Skundžiuosi dėl …** (triukšmas)
+5. **Nėra …** (klijai)
+6. **Atvažiuosiu po …** (pietūs)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **galėtumėte / ar / telefoną / pataisyti**
+2. **užsirašyti / pas / norėčiau / kirpėją**
+3. **stalu / įrankiai / po / yra**
+4. **vietoje / tavo / aš / palaukčiau**
+5. **neveikia / visai / skalbyklė**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я хотел бы записаться на приём.||I would like to make an appointment.}
+2. {Не могли бы вы подождать?||Could you wait a little?}
+3. {Мой телефон не работает.||My phone does not work.}
+4. {На твоём месте я купил бы новую лампочку.||In your place I would buy a new light bulb.}
+5. {Кошка под кроватью.||The cat is under the bed.}
+6. {К сожалению, мастер болен.||Unfortunately, the repairman is ill.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Aš norėtų užsirašyti pas kirpėją.
+2. Raktas yra po stalo.
+3. Mano kompiuteris nedirba.
+4. Ar galėtumėte padėsite man?
+5. Jeigu turėčiau laiko, ateisiu.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {В мастерской||At the repair shop}. {Клиент приносит сломанную вещь, мастер спрашивает о поломке. Вежливо попросите починить, спросите о цене, сроке и гарантии. Потом поменяйтесь: теперь клиент жалуется, мастер извиняется.||The customer brings something broken, the repairman asks what is wrong. Ask politely for a repair, ask about the price, the time and the guarantee. Then change roles: now the customer complains and the repairman apologises.}
+
+EX 16 5 {Жалоба||A complaint}. {Напишите письмо в мастерскую, восемь-десять предложений: что вы купили или отдали в ремонт, что не работает, какая причина, чего бы вы хотели и до какого дня.||Write to the workshop, eight to ten sentences: what you bought or left for repair, what does not work, what the reason is, what you would like and by which day.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть три верные формы с «бы»||There are three correct conditional forms}
+- {Есть вежливая просьба с **ar galėtumėte**||There is a polite request with **ar galėtumėte**}
+- {Сказано, что сломалось и почему||It says what is broken and why}
+- {**Veikti** и **dirbti** не перепутаны||**Veikti** and **dirbti** are not mixed up}
+- {Назван день или час||A day or an hour is given}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 24.** Задания 15–20 повторяют уроки 1–22.||20 items, one point each. **16 points open unit 24.** Items 15 to 20 repeat units 1 to 22.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что сломалось?||What is broken?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Когда клиент заберёт вещь?||When will the customer collect the item?} | 1 | {Слова||Words} |
+| 3 | {Что значит **padanga**?||What does **padanga** mean?} | 1 | {Слова||Words} |
+| 4 | {Он чинит кран||He repairs taps}: **siuvėjas / santechnikas / elektrikas** | 1 | {Слова||Words} |
+| 5 | **Tu galėtum / galėtų ateiti rytoj.** | 2 | {«Бы»||Conditional} |
+| 6 | **Batai yra po spinta / spintos.** | 2 | **po** |
+| 7 | **Laikrodis veikia / dirba puikiai.** | 2 | {Слова||Words} |
+| 8 | **Aš mielai … kavos.** (gerti) | 3 | {«Бы»||Conditional} |
+| 9 | **Ar jūs … rytoj?** (galėti) | 3 | {«Бы»||Conditional} |
+| 10 | **Vaikai … ledų.** (norėti, {«бы»||conditional}) | 3 | {«Бы»||Conditional} |
+| 11 | **be** + žirklės → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar meistras … stabdį.** (pataisyti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **norėčiau / paltą / atsiimti** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Подождите, пожалуйста»||In Lithuanian: *Please wait a moment*} | 4 | {Фразы||Phrases} |
+| 15 | **ieškau** + ramus butas → … | 3 | {Урок 22||Unit 22} |
+| 16 | **be** + nauja spyna → … | 3 | {Урок 22||Unit 22} |
+| 17 | **Rytoj mes … anksti.** (keltis) | 3 | {Урок 21||Unit 21} |
+| 18 | **Vakar Ona … visus blynus.** (iškepti) | 3 | {Урок 20||Unit 20} |
+| 19 | **Jie gyvena senuose …** (namai) | 3 | {Урок 18||Unit 18} |
+| 20 | **Eik …!** ({назад||back}) → … | 3 | {Урок 12||Unit 12} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **«Бы»** в литовском спрятано в окончание: **norėčiau** «хотел бы», **galėtum** «мог бы». Отдельного слова нет.
+- После **jeigu** обе части стоят в этой форме: **Ateičiau, jeigu turėčiau laiko**.
+- **Po** имеет два значения: **po darbo** «после работы», **po stalu** «под столом».
+- **Veikti** о телефоне и машине, **dirbti** о человеке. По-русски оба «работать».
+- **Kirpti** и «стричь», и «резать ножницами».
+- **Dirbtuvės** (мастерская) всегда во множественном: **dirbtuvėse**, «в мастерской».
+@en
+- **Would and could are endings:** **norėčiau** (I would like), **galėtum** (you could). There is no separate word.
+- **After jeigu use it in both halves:** **Ateičiau, jeigu turėčiau laiko**, "I would come if I had time".
+- **Po** has two meanings: with the genitive "after" (**po darbo**), with the instrumental "under" (**po stalu**).
+- **Machines veikia, people dirba.** English uses "work" for both.
+- **In your place** is **tavo vietoje**: a natural way to give advice.
+- **Žirklės** and **dirbtuvės** are plural only, like *scissors*.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, sugedo mūsų šildymas. – Priežastis – senas laidas. Galėčiau ateiti rytoj dešimtą. – Kiek kainuotų? – Keturiasdešimt eurų.** |
+| 11 | 1 **Ar galėtumėte pataisyti telefoną?** · 2 **Norėčiau užsirašyti pas kirpėją.** · 3 **Įrankiai yra po stalu.** · 4 **Skalbyklė visai neveikia.** · 5 **Aš tavo vietoje palaukčiau.** |
+| {Тест||Test} 1 | **Laba diena, mano telefono ekranas lūžo.** |
+| {Тест||Test} 2 | **Paltą galėsite atsiimti antradienį po pietų.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **naujo čiužinio, geros spynos, didelio kambario, šviesios virtuvės, senų baldų** |
+| 2 | **atskiros vonios, didelio balkono, modernių baldų, brangaus šildymo, šios senos komodos** |
+| 3 | {отопление · старый провод · завтра в десять · 40 евро||the heating · an old wire · tomorrow at ten · 40 euros} |
+| 4 | 1 **skundas** · 2 **klientas** · 3 **padanga** · 4 **vizitas** · 5 **skųstis** |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 false · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **galėtumėte** · 2 **norėčiau** · 3 **lova** · 4 **darbo** · 5 **pirktume** · 6 **neveikia** |
+| 7 | **Ar galėtum palaukti? Ar galėtum pataisyti? Ar galėtumėte parodyti? Ar galėtumėte ateiti? Ar galėtum paragauti?** |
+| 8 | **po stalu, po kėde, po pagalve, po knyga, po medžiu** |
+| 9 | 1 **nepirkčiau** · 2 **darytum** · 3 **skambintų** · 4 **gertume** · 5 **palauktumėte** · 6 **ateitų** |
+| 10 | 1 **stalu** · 2 **dirbtuves** · 3 **varžtų** · 4 **triukšmo** · 5 **klijų** · 6 **pietų** |
+| 12 | 1 **Ar galėtumėte pataisyti telefoną?** · 2 **Norėčiau užsirašyti pas kirpėją.** · 3 **Įrankiai yra po stalu.** · 4 **Aš tavo vietoje palaukčiau.** · 5 **Skalbyklė visai neveikia.** |
+| 13 | 1 **Norėčiau užsirašyti.** · 2 **Ar galėtumėte palaukti?** · 3 **Mano telefonas neveikia.** · 4 **Aš tavo vietoje pirkčiau naują lemputę.** · 5 **Katė yra po lova.** · 6 **Deja, meistras serga.** |
+| 14 | 1 **Aš norėčiau užsirašyti pas kirpėją.** · 2 **Raktas yra po stalu.** · 3 **Mano kompiuteris neveikia.** · 4 **Ar galėtumėte padėti man?** · 5 **Jeigu turėčiau laiko, ateičiau.** |
+| {Тест||Test} | 1) {экран телефона||the phone screen} · 2) {во вторник после обеда||on Tuesday afternoon} · 3) {шина||tyre} · 4) **santechnikas** · 5) **galėtum** · 6) **spinta** · 7) **veikia** · 8) **gerčiau** · 9) **galėtumėte** · 10) **norėtų** · 11) **žirklių** · 12) **pataisė** · 13) **Norėčiau atsiimti paltą.** · 14) **Palaukite, prašau.** · 15) **ramaus buto** · 16) **naujos spynos** · 17) **kelsimės** · 18) **iškepė** · 19) **namuose** · 20) **atgal** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

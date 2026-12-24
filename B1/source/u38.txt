@@ -1,0 +1,476 @@
+# {B1, урок 38: Государственные услуги||B1 unit 38: Public services}
+
+{После этого урока вы сможете читать объявления в учреждениях, подать документы, задать вопрос чиновнику и поговорить о выборах и правах. В уроке 80 новых слов и причастие **-mas, -ma**: **prašymai priimami internetu**, «заявления принимаются по интернету». На нём держится весь язык объявлений: **rūkyti draudžiama, dokumentai išduodami**.||After this unit you can read notices in public offices, hand in documents, question an official and talk about elections and rights. The unit has 80 new words and the participle in **-mas, -ma**: **prašymai priimami internetu**, "applications are accepted online". The whole language of notices rests on it: **rūkyti draudžiama, dokumentai išduodami**.}
+
+## {80 новых слов||80 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (19)
+priim̃ti, prìima, prìėmė|принять|to accept, to receive|
+registrúotis, registrúojasi, registrãvosi|регистрироваться|to register|
+pratę̃sti, pràtęsia, pràtęsė|продлить|to extend|
+sumokė́ti, sumóka, sumokė́jo|заплатить|to pay (finish)|
+deklarúoti, deklarúoja, deklarãvo|декларировать|to declare|
+balsúoti, balsúoja, balsãvo|голосовать|to vote|
+išriñkti, ìšrenka, išriñko|избрать|to elect|
+teĩkti, teĩkia, teĩkė|предоставлять, подавать|to provide, to submit|
+reikaláuti, reikaláuja, reikalãvo|требовать|to demand, to require|
+suteĩkti, suteĩkia, sùteikė|дать, предоставить|to grant|
+nuródyti, nuródo, nuródė|указать|to indicate, to state|
+aptarnáuti, aptarnáuja, aptarnãvo|обслуживать|to serve|
+sprę́sti, spréndžia, spréndė|решать|to solve, to decide|
+išdúoti, išdúoda, ìšdavė|выдать|to issue|
+atmèsti, àtmeta, àtmetė|отклонить|to reject|
+nagrinė́ti, nagrinė́ja, nagrinė́jo|рассматривать|to examine, to consider|
+skélbti, skélbia, skélbė|объявлять|to announce|
+galióti, galiója, galiójo|действовать, быть в силе|to be valid|
+draũsti, draũdžia, draũdė|запрещать; страховать|to forbid; to insure|
+G {Государство||The state} (17)
+ministèrija|министерство|ministry|
+seĩmas|сейм, парламент|parliament (Seimas)|
+vyriausýbė|правительство|government|
+prezideñtas, prezideñtė|президент|president|
+minìstras, minìstrė|министр|minister|
+mèras, mèrė|мэр|mayor|
+rinkìmai (E4)|выборы|elections|
+bal̃sas|голос|voice, vote|
+rinkė́jas, rinkė́ja|избиратель|voter|
+kandidãtas, kandidãtė|кандидат|candidate|
+pártija|партия|party (political)|
+įstãtymas|закон|law|
+piliẽtis, piliẽtė|гражданин|citizen|
+atstõvas, atstõvė|представитель|representative|
+valdiniñkas, valdiniñkė|чиновник|official|
+seniūnijà|староство, районная управа|local ward office|
+migrãcijos tarnýba|миграционная служба|migration office|
+G {Документы и деньги||Documents and money} (23)
+mókesčių inspèkcija|налоговая инспекция|tax office|
+deklarãcija|декларация|declaration, tax return|
+pãjamos (E4)|доходы|income|
+pašalpà|пособие|benefit, allowance|
+lengvatà|льгота|concession, discount|
+baudà|штраф|fine|
+notãras, notãrė|нотариус|notary|
+kvìtas|квитанция|receipt|
+kòpija|копия|copy|
+vertìmas|перевод|translation|
+gyvẽnamoji vietà|место жительства|place of residence|gyvenamosios vietos gyvenamąją vietą gyvenamojoje vietoje
+leidìmas gyvénti|вид на жительство|residence permit|
+ter̃minas|срок; термин|deadline; term|
+priimamàsis|приёмная|reception office|priimamojo priimamajame priimamąjį
+informãcija|информация|information|
+konsultãcija|консультация|consultation|
+dárbo laĩkas|часы работы|opening hours|
+sántuoka|брак|marriage|
+liùdijimas|свидетельство|certificate|
+elektròninis pãrašas|электронная подпись|electronic signature|elektroninio elektroninį elektroniniu elektroninės elektroninė
+reikalãvimas|требование|requirement|
+priẽdas|приложение|attachment, supplement|
+kabinètas|кабинет|office, room|
+G {Какой? Какая?||What kind?} (11)
+teisė́tas, teisė́ta|законный|legal|
+privãlomas, privãloma|обязательный|compulsory|
+papìldomas, papìldoma|дополнительный|additional|
+tikslùs, tikslì|точный|exact, precise|
+skubùs, skubì|срочный|urgent|
+laĩkinas, laikinà|временный|temporary|
+viẽšas, viẽša|публичный|public|
+mókamas, mokamà|платный|paid, not free|
+slãptas, slaptà|тайный|secret|
+pilnamẽtis, pilnamẽtė|совершеннолетний|of age, adult|
+išsamùs, išsamì|подробный|detailed, thorough|
+G {Коротко||Short words} (10)
+ãsmeniškai|лично|in person|
+raštù|письменно|in writing|
+žodžiù|устно; одним словом|orally; in a word|
+internetù|по интернету|online|
+viẽtoje|на месте|on the spot|
+ne vėliaũ kaĩp|не позднее чем|no later than|
+kàs mė́nesį|каждый месяц|every month|
+sàvo nóru|по своей воле|of one's own free will|
+nuródytu laikù|в указанное время|at the stated time|
+dárbo dienomìs|по рабочим дням|on working days|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {только множественное||plural only} | **rinkimai, pajamos** | **per rinkimus, iš pajamų** |
+
+{**Priimamasis** и **gyvenamoji vieta** это уже знакомая определённая форма, застывшая в названии.||**Priimamasis** and **gyvenamoji vieta** use the definite form you already know, fixed in a name.}
+
+## {Шаг 1. Разминка: урок 37 и раньше||Step 1. Warm-up: unit 37 and earlier}
+
+__{Читаем вслух: слова урока 37||Read aloud: words of unit 37}__
+
+**Mūsų šeimos žygis prasidėjo ties šiauriniu miestelio pakraščiu. Pirmąją dieną žygiavome palei įlanką link švyturio: jį matyti iš toli. Pakrantė smėlėta, marios skaidrios, aplinkui nė karto nesutikome kito lankytojo. Pernakvojome kempinge, paežerėje. Antrąją dieną irkluoti turėjo tėvas: valtis sena, baidarė naujesnė, bet dugnas kiauras! Kopėme į piliakalnį. Krantas status, takas vingiuoja, o viršus vaizdingas: laukai driekiasi iki pamiškės. Grožėjomės! Trečiąją dieną pasukome skersai pievos ir užsukome į apleistą dvarą. Paslaptingi griuvėsiai, sena koplyčia, kryžius, malūnas prie liepto… Legenda pasakoja, kad čia gyveno žinomas kunigaikštis, vėliau karalius, o jų dvarą sugriovė milžinas, kurį siuntė ragana. Vieną dalį atstatė amatininkai. Mus traukia tokios vietovės! Žavėjomės ir nacionaliniu parku: natūralus draustinis, apžvalgos bokštas, stovyklavietė pakelėje. Vakarinis vėjas, rytinis rūkas, kalvotas kraštas, pietinis pajūris, gintaras… Įspūdingas maršrutas! Paskutinę naktį pailsėjome sodyboje: kaimo turizmas, pirtis. Šeimininkė pavaišino mus medumi, leido išbandyti lankus. Apėjome viską. Tik pirmyn! Nukeliausime ir toliau. Koks įspūdis!**
+
+{Слова к тексту: **lankas** лук (оружие).||Words for the text: **lankas** bow.}
+
+EX 1 3 {Определённая форма||The definite form}: **… dieną lijo** (pirma)**. · Tai dvidešimt … amžius** (pirmas)**. · Aplankėme … pilį** (sena)**. · Gyvenu … rajone** (naujas)
+
+EX 2 3 {Предлог и падеж||Preposition and case}: **palei – ežeras, ties – tiltas, link – miestas, skersai – gatvė, aplink – namas**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Вид на жительство||Dialogue 1. A residence permit}__
+
+- **Laba diena. Noriu pratęsti leidimą gyventi.**
+- **Prašymai priimami tik internetu. Ar registravotės?**
+- **Taip, šiandien dešimtą. Kokie dokumentai reikalaujami?**
+- **Pasas, darbo sutartis, gyvenamosios vietos deklaracija.**
+- **O kada bus sprendimas?**
+- **Prašymas nagrinėjamas mėnesį. Skubus, bet mokamas, dvi savaites.**
+
+__{Диалог 2. В старостве||Dialogue 2. At the ward office}__
+
+- **Norėčiau deklaruoti gyvenamąją vietą.**
+- **Ar turite nuomos sutartį arba savininko sutikimą?**
+- **Turiu sutikimo kopiją.**
+- **Gerai. Nurodykite tikslų adresą ir pasirašykite.**
+- **Ar pažyma išduodama vietoje?**
+- **Taip, nemokamai. Palaukite prie ketvirto kabineto.**
+
+__{Диалог 3. Налоги||Dialogue 3. Taxes}__
+
+- **Iki kada teikiamos pajamų deklaracijos?**
+- **Ne vėliau kaip iki gegužės pirmos.**
+- **O jeigu pavėluosiu?**
+- **Gali būti skiriama bauda.**
+- **Ar šeimoms su vaikais taikomos lengvatos?**
+- **Taip. Išsami informacija skelbiama inspekcijos puslapyje.**
+
+__{Диалог 4. Выборы||Dialogue 4. Elections}__
+
+- **Ar jau balsavai?**
+- **Dar ne. Rinkimai sekmadienį.**
+- **Ar užsieniečiai gali balsuoti?**
+- **Savivaldybių rinkimuose gali, Seimo rinkimuose ne.**
+- **Už ką balsuosi?**
+- **Balsavimas slaptas! Bet mero kandidatė man patinka.**
+
+__{Диалог 5. Свадьба по закону||Dialogue 5. Getting married officially}__
+
+- **Norime registruoti santuoką liepos mėnesį.**
+- **Prašymas teikiamas ne vėliau kaip prieš mėnesį.**
+- **Mano gimimo liudijimas rusiškas. Ar tinka?**
+- **Reikia vertimo, patvirtinto notaro.**
+- **Ar turime ateiti abu?**
+- **Būtinai. Prašymas pasirašomas asmeniškai arba elektroniniu parašu.**
+
+__{Диалог 6. Жалоба||Dialogue 6. A complaint}__
+
+- **Mano prašymas atmestas! Kodėl?**
+- **Trūksta priedo. Reikalavimai nurodyti raštu.**
+- **Man žodžiu buvo pasakyta kitaip!**
+- **Suprantu. Galite pateikti naują prašymą arba skųsti sprendimą.**
+- **Kam skundžiama?**
+- **Ministerijai. Terminas yra dvidešimt dienų.**
+
+{Слова к тексту: **taikyti, taiko, taikė** применять; **skirti, skiria, skyrė** назначать; **sutikimas** согласие; **kitaip** иначе; **skųsti, skundžia, skundė** обжаловать; **balsavimas** голосование; **puslapis** страница.||Words for the text: **taikyti, taiko, taikė** to apply; **skirti, skiria, skyrė** to assign, to impose; **sutikimas** consent; **kitaip** differently; **skųsti, skundžia, skundė** to appeal against; **balsavimas** voting; **puslapis** page.}
+
+__{Текст. Один день в очереди||Text. One day in the queue}__
+
+**Ant durų kabo skelbimas: „Lankytojai aptarnaujami darbo dienomis nuo aštuntos iki penktos. Pietų pertrauka nedaroma. Kalbėti telefonu draudžiama.“ Priimamajame dvylika žmonių. Pirmasis yra studentas iš Indijos: jam reikia laikino leidimo gyventi. Antroji, pilietė Janina, atėjo dėl pašalpos ir žino visus įstatymus mintinai. „Jauni žmonės turi savo teises, – sako ji studentui, – bet jų reikia reikalauti! Pagalba teikiama visiems, kuriems ji priklauso.“ Studentas šypsosi ir rodo lapą: „Čia parašyta: papildomi dokumentai pateikiami vertimu. Kas tai?“ Janina paima lapą, skaito balsu, ir staiga padeda visa eilė. Pensininkas paaiškina terminą, jauna mama nurodo notaro adresą, kažkas paskolina rašiklį. Kai studentas įeina į kabinetą, valdininkė nustemba: viskas užpildyta be klaidų. „Kas jums padėjo?“ – „Vyriausybė“, – rimtai atsako jis ir rodo į duris. Už durų Janina jau sprendžia kito žmogaus problemą. Per kitus rinkimus visa eilė norėjo ją išrinkti mere.**
+
+{Слова к тексту: **Indija** Индия; **šypsotis, šypsosi, šypsojosi** улыбаться; **paimti, paima, paėmė** взять; **pensininkas** пенсионер; **kažkas** кто-то; **nustebti, nustemba, nustebo** удивиться; **paskolinti, paskolina, paskolino** одолжить; **kaboti, kabo, kabojo** висеть.||Words for the text: **Indija** India; **šypsotis, šypsosi, šypsojosi** to smile; **paimti, paima, paėmė** to take; **pensininkas** pensioner; **kažkas** someone; **nustebti, nustemba, nustebo** to be surprised; **paskolinti, paskolina, paskolino** to lend; **kaboti, kabo, kabojo** to hang.}
+
+__{Читаем вслух: язык объявлений||Read aloud: the language of notices}__
+
+| {Объявление||Notice} | {Смысл||Meaning} |
+|---|---|
+| **Rūkyti draudžiama!** | {курить запрещено||no smoking} |
+| **Dokumentai priimami iki 16 val.** | {документы принимаются до 16 ч.||documents are accepted until 4 p.m.} |
+| **Pažymos išduodamos antrame kabinete.** | {справки выдаются во втором кабинете||certificates are issued in room two} |
+| **Informacija teikiama telefonu.** | {информация предоставляется по телефону||information is given by phone} |
+| **Parduodamas butas.** | {продаётся квартира||flat for sale} |
+| **Ieškomas vairuotojas.** | {требуется водитель||driver wanted} |
+
+{Слова к тексту: **parduoti, parduoda, pardavė** продать.||Words for the text: **parduoti, parduoda, pardavė** to sell.}
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Prašymai priimami raštu. Žodžiu prašymai nepriimami.**
+- **Kas priima dokumentus? – Dokumentus priima valdininkė penktame kabinete.**
+- **Valdininkas priėmė mus nurodytu laiku. Atvykite nurodytu laiku!**
+- **Registruokitės internetu. Registravausi vakar, registruosiuosi ir rytoj.**
+- **Leidimas pratęsiamas kasmet. Pratęsiau leidimą, sutartis nepratęsta.**
+- **Sumokėjau baudą. Bauda sumokėta, štai kvitas. Kvitą saugokite!**
+- **Kur sumokėti mokestį? – Mokama banke arba internetu.**
+- **Baudos dydis dvidešimt eurų. Baudą moka tas, kuris stato mašiną ant žolės.**
+- **Pajamos deklaruojamos kasmet. Deklaravau pajamas, mano pajamos mažos.**
+- **Deklaracija užpildyta, bet deklaracijos priedo trūksta.**
+- **Mokesčių inspekcija siunčia laišką. Mokesčių inspekcija dirba iki penktos.**
+- **Balsuoja pilnamečiai piliečiai. Balsavau pirmą kartą. Balsuokite ir jūs!**
+- **Kiekvienas balsas svarbus. Kandidatas gavo tūkstantį balsų.**
+- **Rinkėjai renkasi atsakingai. Rinkėjo pareiga skaityti programas.**
+- **Rinkimai vyksta kas ketveri metai. Per rinkimus daug triukšmo.**
+- **Prezidentas išrinktas penkeriems metams. Prezidentė kalbėjo per televiziją.**
+- **Ką išrinkome? Išrinks naują Seimą. Meras jau išrinktas.**
+- **Seimas priima įstatymus. Seimo nariai diskutuoja.**
+- **Vyriausybė teikia projektą, Seimas jį svarsto. Vyriausybę sudaro ministrai.**
+- **Ministras atsako į klausimus, ministrė pasirašo. Naujas ministras jaunas.**
+- **Ministerija skelbia konkursą. Švietimo ministerija, sveikatos ministerija.**
+- **Miesto meras atidarė mokyklą, merė pasveikino mokinius.**
+- **Partija turi programą. Partijų daug, partijos ginčijasi.**
+- **Kandidatai pažada daug. Kandidatas arba kandidatė, svarbu programa.**
+- **Įstatymas galioja visiems. Tai draudžia įstatymas!**
+- **Pilietis turi teises ir pareigas. Lietuvos pilietė, Europos piliečiai.**
+- **Įmonės atstovas pasirašo sutartį. Vaikui atstovauja tėvai: jie teisėti atstovai.**
+- **Seniūnija arti namų. Seniūnijoje išduodamos pažymos.**
+- **Migracijos tarnyba persikėlė. Migracijos tarnyboje kalbama angliškai.**
+- **Pašalpa mokama kas mėnesį. Pašalpos dydis priklauso nuo pajamų. Vaiko pašalpa.**
+- **Studentams suteikiama lengvata. Lengvatos taikomos ir pensininkams. Ar turite lengvatą?**
+- **Leidimas suteiktas dvejiems metams. Pilietybę suteikia prezidentas.**
+- **Notaras patvirtino parašą. Pas notarą eikite abu. Notarė dirba iki trečios.**
+- **Kopija patvirtinta. Padarykite dvi kopijas! Pateikite paso kopiją.**
+- **Vertimas brangus. Vertimą patvirtina vertėjas. Reikia vertimo į lietuvių kalbą.**
+- **Gyvenamoji vieta nurodoma prašyme. Pasikeitė mano gyvenamoji vieta.**
+- **Leidimas gyventi galioja penkerius metus. Leidimas gyventi baigiasi.**
+- **Pasas nebegalioja! Kortelė galioja iki birželio. Bilietas galiojo vakar.**
+- **Terminas baigiasi rytoj. Pratęskite terminą! Koks terminas?**
+- **Priimamasis pirmame aukšte. Priimamajame yra kėdžių. Kur priimamasis?**
+- **Informacija nemokama, konsultacija mokama. Informacijos ieškokite čia.**
+- **Teisininko konsultacija trunka valandą. Konsultacijos vyksta trečiadieniais.**
+- **Darbo laikas nurodytas ant durų. Pasikeitė mūsų darbo laikas.**
+- **Santuoka registruota Kaune. Santuokos liudijimas dėžutėje. Laiminga santuoka!**
+- **Gimimo liudijimas pamestas. Prašau išduoti naują liudijimą. Kas išdavė pasą?**
+- **Elektroninis parašas nemokamas. Pasirašykite elektroniniu parašu.**
+- **Reikalavimai aiškūs. Koks jūsų reikalavimas? Reikalavimų sąrašas ilgas.**
+- **Darbdavys reikalauja diplomo. Reikalaujame atsakymo! Ko jie reikalavo?**
+- **Priedą rasite laiško gale. Du priedai pridėti.**
+- **Kabinetas uždarytas. Į kabinetą po vieną! Kabineto numeris septyni.**
+- **Teisėtas sprendimas, teisėta santuoka. Ar tai teisėta?**
+- **Privalomas egzaminas, privaloma medicinos apžiūra, privalomas skiepas.**
+- **Papildomas mokestis, papildoma informacija, papildomi klausimai.**
+- **Tikslus adresas, tiksli data, tikslus laikas. Kalbėkite tiksliai!**
+- **Rinkėjas pasirašo sąraše, rinkėjai laukia paeiliui.**
+- **Atstovas atsako žurnalistams, partijos atstovė šypsosi.**
+- **Skubus reikalas, skubi pagalba, skubus prašymas.**
+- **Laikinas darbas, laikina gyvenamoji vieta, laikinas dokumentas.**
+- **Viešas renginys, viešas transportas, vieša biblioteka.**
+- **Mokamas įėjimas, mokama stovėjimo aikštelė.**
+- **Slaptas planas, slapta meilė, slaptas balsavimas.**
+- **Pilnametis atsako pats. Sūnus jau pilnametis, sesuo dar ne. Tik pilnamečiams!**
+- **Išsamus atsakymas, išsami konsultacija, išsami ataskaita.**
+- **Atvykite asmeniškai. Asmeniškai jo nesu matęs. Pasas atsiimamas asmeniškai.**
+- **Atsakome raštu per dvi savaites. Skundas teikiamas raštu.**
+- **Žodžiu, viskas gerai! Susitarėme žodžiu.**
+- **Bilietai parduodami internetu ir vietoje. Mokėkite vietoje.**
+- **Atsiskaitykite ne vėliau kaip iki penktadienio.**
+- **Kas mėnesį moku už butą. Kas mėnesį tas pats!**
+- **Išėjau iš darbo savo noru. Niekas nemoka mokesčių savo noru! Padedu savo noru.**
+- **Darbo dienomis dirbame, savaitgaliais ne. Darbo dienomis bilietas pigesnis.**
+- **Paslaugos teikiamos nemokamai. Kas teikia pagalbą? Pagalbą teikia savanoriai.**
+- **Nurodykite vardą. Adresas nurodytas neteisingai. Priežastis nenurodyta.**
+- **Čia aptarnauja greitai. Aptarnavo mandagiai. Klientai aptarnaujami paeiliui.**
+- **Kaip spręsti problemą? Problema sprendžiama. Spręskime drauge!**
+- **Skundas atmestas. Kodėl atmetė? Neatmeskite mano prašymo!**
+- **Byla nagrinėjama. Kas nagrinėja skundus? Išnagrinėsime, kai nagrinės komisija.**
+- **Rezultatai skelbiami rytoj. Skelbiame pertrauką! Kas skelbė naujieną?**
+- **Fotografuoti draudžiama. Kas draudžia? Mama draudė, tėvas leido.**
+
+{Слова к тексту: **narys (nario, narį)** член; **diskutuoti, diskutuoja, diskutavo** дискутировать; **svarstyti, svarsto, svarstė** обсуждать; **sudaryti, sudaro, sudarė** составлять; **konkursas** конкурс; **švietimas** просвещение; **pažadėti, pažada, pažadėjo** пообещать; **atstovauti, atstovauja, atstovavo** представлять; **trukti, trunka, truko** длиться; **sąrašas** список; **pridėti, prideda, pridėjo** приложить; **žurnalistas** журналист; **reikalas** дело; **transportas** транспорт; **savanoris** волонтёр; **neteisingai** неверно; **byla** дело (в суде, в учреждении); **komisija** комиссия; **televizija** телевидение; **medicina** медицина; **atsiskaityti, atsiskaito, atsiskaitė** расплатиться; **vykti, vyksta, vyko** проходить.||Words for the text: **narys (nario, narį)** member; **diskutuoti, diskutuoja, diskutavo** to debate; **svarstyti, svarsto, svarstė** to consider; **sudaryti, sudaro, sudarė** to make up; **konkursas** competition; **švietimas** education; **pažadėti, pažada, pažadėjo** to promise; **atstovauti, atstovauja, atstovavo** to represent; **trukti, trunka, truko** to last; **sąrašas** list; **pridėti, prideda, pridėjo** to attach; **žurnalistas** journalist; **reikalas** matter; **transportas** transport; **savanoris** volunteer; **neteisingai** incorrectly; **byla** case, file; **komisija** commission; **televizija** television; **medicina** medicine; **atsiskaityti, atsiskaito, atsiskaitė** to settle, to pay; **vykti, vyksta, vyko** to take place.}
+
+EX 3 1 {Послушайте автоответчик. Запишите||Listen to the answering machine. Write down}: {учреждение, часы работы, перерыв, как подать заявление, сколько рассматривают||the office, opening hours, break, how to apply, how long it takes}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **meras · ministras · prezidentas · notaras**
+2. **deklaracija · liudijimas · kvitas · partija**
+3. **pašalpa · lengvata · pajamos · bauda**
+4. **balsuoti · išrinkti · rinkimai · vertimas**
+5. **raštu · žodžiu · internetu · kabinetas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Prašymą pratęsti leidimą galima pateikti internetu.** ({диалог 1||dialogue 1})
+2. **Pažyma seniūnijoje kainuoja dešimt eurų.** ({диалог 2||dialogue 2})
+3. **Užsieniečiai negali balsuoti Seimo rinkimuose.** ({диалог 4||dialogue 4})
+4. **Liudijimo vertimą turi patvirtinti notaras.** ({диалог 5||dialogue 5})
+5. **Studentui padėjo vyriausybė.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Принимается, выдаётся: причастие -mas||Is accepted, is issued: the participle -mas}
+
+{Берём третье лицо настоящего времени и добавляем **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Кто делает, неважно или и так ясно.||Take the third person of the present and add **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Who does it is unimportant or clear.}
+
+| {Кто-то делает||Somebody does it} | {Объявление||Notice} |
+|---|---|
+| **Priima prašymus.** | **Prašymai priimami.** |
+| **Išduoda pažymą.** | **Pažyma išduodama.** |
+| **Teikia konsultacijas.** | **Konsultacijos teikiamos.** |
+| **Draudžia rūkyti.** | **Rūkyti draudžiama.** |
+
+{Если предмета нет, а есть только действие, форма на **-ma**: **draudžiama, kalbama, mokama**.||When there is no thing, only an action, use the form in **-ma**: **draudžiama, kalbama, mokama**.}
+
+### {-mas или -tas?||-mas or -tas?}
+
+| {-mas: идёт, повторяется||-mas: going on, repeated} | {-tas: уже результат||-tas: already done} |
+|---|---|
+| **Durys uždaromos šeštą.** | **Durys jau uždarytos.** |
+| **Prašymas nagrinėjamas.** | **Prašymas išnagrinėtas.** |
+| **Bilietai parduodami čia.** | **Visi bilietai parduoti.** |
+
+{Слова к тексту: **išnagrinėti, išnagrinėja, išnagrinėjo** рассмотреть.||Words for the text: **išnagrinėti, išnagrinėja, išnagrinėjo** to examine fully.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Dokumentai priimamas / priimami antrame kabinete.**
+2. **Čia rūkyti draudžiama / draudžiamas.**
+3. **Prašymas jau atmetamas / atmestas.**
+4. **Pašalpa mokama / mokami kas mėnesį.**
+5. **Rezultatai bus skelbiami / skelbta rytoj.**
+6. **Lankytojai aptarnaujami / aptarnaujamos paeiliui.**
+
+EX 7 3 {Сделайте объявление||Make a notice}. **Priima dokumentus. → Dokumentai priimami.** 1 **Išduoda pasus.** 2 **Teikia informaciją.** 3 **Draudžia fotografuoti.** 4 **Parduoda namą.** 5 **Nagrinėja skundus.**
+
+EX 8 3 {**-mas** или **-tas**?||**-mas** or **-tas**?} 1 **Bilietai … kasoje.** (parduoti, {всегда||always}) 2 **Leidimas jau …** (išduoti) 3 **Konsultacijos … trečiadieniais.** (teikti) 4 **Bauda vakar …** (sumokėti)
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar aš … už naują merę.** (balsuoti)
+2. **Ar jau … internetu?** (registruotis, jūs, {вчера||yesterday})
+3. **Mano pasas nebe…** (galioti)
+4. **Jie … atsakymo raštu.** (reikalauti, {сейчас||now})
+5. **Prašau, kad … leidimą.** (pratęsti, jūs)
+6. **Per rinkimus … naują Seimą.** (išrinkti, mes, {завтра||tomorrow})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Per … gatvėse daug plakatų.** (rinkimai)
+2. **Kreipkitės į … tarnybą.** (migracija)
+3. **Pateikite … kopiją.** (liudijimas)
+4. **Pasirašykite … parašu.** (elektroninis)
+5. **Tarp … yra ir studentų.** (kandidatai)
+6. **Laukiu … atsakymo.** (išsamus)
+
+{Слова к тексту: **plakatas** плакат; **migracija** миграция.||Words for the text: **plakatas** poster; **migracija** migration.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **internetu / prašymai / priimami**
+2. **draudžiama / čia / telefonu / kalbėti**
+3. **gyventi / leidimą / noriu / pratęsti**
+4. **vėliau / kaip / ne / iki / pateikite / penktadienio**
+5. **išduodama / kabinete / pažyma / trečiame**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я хочу продлить вид на жительство.||I want to extend my residence permit.}
+2. {Какие документы требуются?||What documents are required?}
+3. {Здесь курить запрещено.||Smoking is forbidden here.}
+4. {Когда заканчивается срок?||When is the deadline?}
+5. {Мой паспорт больше не действует.||My passport is no longer valid.}
+6. {Мне ответили письменно.||They answered me in writing.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Pažymos išduodama čia.
+2. Rūkyti draudžiamas.
+3. Reikalauju atsakymą.
+4. Balsavau naują merą.
+5. Dokumentai priimamas darbo dienomis.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {У чиновника||At the office}. {Один чиновник, другой посетитель. Нужно продлить документ, но одной бумаги не хватает. Выясните требования, срок, цену и что можно сделать по интернету. Потом поменяйтесь ролями.||One is an official, the other a visitor. A document must be extended, but one paper is missing. Find out the requirements, the deadline, the price and what can be done online. Then change roles.}
+
+EX 16 5 {Объявление и заявление||A notice and an application}. {Напишите объявление учреждения из пяти фраз с **-mas, -ma** и короткое заявление: кто вы, чего просите, почему, что прилагаете.||Write an office notice of five phrases with **-mas, -ma**, and a short application: who you are, what you ask for, why, what you attach.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Пять раз верно использовано **-mas, -ma, -mi, -mos**||**-mas, -ma, -mi, -mos** is used correctly five times}
+- {**-mas** и **-tas** не перепутаны||**-mas** and **-tas** are not mixed up}
+- {**Reikalauti** стоит с родительным||**Reikalauti** takes the genitive}
+- {Назван срок: **ne vėliau kaip**||A deadline is given with **ne vėliau kaip**}
+- {В заявлении есть приложение и подпись||The application has an attachment and a signature}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 39.** Задания 15–20 повторяют уроки 1–37.||20 items, one point each. **16 points open unit 39.** Items 15 to 20 repeat units 1 to 37.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Где выдают справки?||Where are certificates issued?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {До какого дня можно подать декларацию?||By what date must the return be submitted?} | 1 | {Слова||Words} |
+| 3 | {Что значит **privalomas**?||What does **privalomas** mean?} | 1 | {Слова||Words} |
+| 4 | {Его избирают жители города||The people of a city elect this person}: **meras / notaras / valdininkas** | 1 | {Слова||Words} |
+| 5 | **Prašymai priimami / priimamos raštu.** | 2 | **-mas** |
+| 6 | **Čia fotografuoti draudžiami / draudžiama.** | 2 | **-ma** |
+| 7 | **Jūsų prašymas jau nagrinėjamas / išnagrinėtas, štai atsakymas.** | 2 | **-mas, -tas** |
+| 8 | **Pažymos … antrame kabinete.** (išduoti) | 3 | **-mas** |
+| 9 | **Informacija … telefonu.** (teikti) | 3 | **-mas** |
+| 10 | **Reikalaujame …** (atsakymas) | 3 | {Падеж||Case} |
+| 11 | **per** + rinkimai → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar aš … baudą.** (sumokėti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **leidimą / pratęsti / gyventi / noriu** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Паспорт больше не действует»||In Lithuanian: *The passport is no longer valid*} | 4 | {Фразы||Phrases} |
+| 15 | **… dieną aplankėme muziejų.** (pirma) | 3 | {Урок 37||Unit 37} |
+| 16 | **Eikite palei …** (upė) | 3 | {Урок 37||Unit 37} |
+| 17 | **Sienos jau …** (nudažyti) | 3 | {Урок 36||Unit 36} |
+| 18 | **Vaikai … dainavo.** (eiti) | 3 | {Урок 35||Unit 35} |
+| 19 | **Esu … šią knygą.** (skaityti, {она||she}) | 3 | {Урок 33||Unit 33} |
+| 20 | **Gyvenu čia jau … metus.** (treji) | 3 | {Урок 31||Unit 31} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Prašymai priimami** «заявления принимаются»: русские глаголы на «-ся» в объявлениях здесь передаёт причастие на **-mas**.
+- **Mokama** это и «платно», и «платят»: смысл виден из фразы.
+- **Reikalauti** с родительным: **reikalauja diplomo**.
+- **Balsuoti už** с винительным: «голосовать за».
+- **Uždaromas** «закрывается» и **uždarytas** «закрыт» различайте, как в русском.
+@en
+- **Applications are accepted** is **prašymai priimami**. In notices **yra** is left out.
+- **-mas** is for what goes on or repeats (**durys uždaromos šeštą**), **-tas** for the finished result (**durys uždarytos**).
+- **No smoking** is **rūkyti draudžiama**, with **-ma** because there is no noun.
+- **To demand** takes the genitive: **reikalauja diplomo**.
+- **To vote for** is **balsuoti už** with the accusative.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Čia migracijos tarnyba. Dirbame darbo dienomis nuo aštuonių iki penkių, pietų pertrauka nuo dvylikos iki pirmos. Prašymai priimami tik internetu. Prašymas nagrinėjamas ne ilgiau kaip tris mėnesius.** |
+| 11 | 1 **Prašymai priimami internetu.** · 2 **Čia rūkyti draudžiama.** · 3 **Pažymos išduodamos darbo dienomis.** · 4 **Deklaraciją pateikite ne vėliau kaip gegužės antrą.** · 5 **Per rinkimus balsavau pirmą kartą.** |
+| {Тест||Test} 1 | **Pažymos išduodamos trečiame aukšte, septintame kabinete.** |
+| {Тест||Test} 2 | **Deklaracijos priimamos ne vėliau kaip iki gegužės antros dienos.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **Pirmąją, pirmasis, senąją, naujajame** |
+| 2 | **palei ežerą, ties tiltu, link miesto, skersai gatvės, aplink namą** |
+| 3 | {миграционная служба · по рабочим дням с 8 до 17 · с 12 до 13 · только по интернету · не дольше трёх месяцев||the migration office · working days 8 to 5 · 12 to 1 · online only · no longer than three months} |
+| 4 | 1 **notaras** · 2 **partija** · 3 **bauda** · 4 **vertimas** · 5 **kabinetas** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 верно · 5 неверно||1 true · 2 false · 3 true · 4 true · 5 false} |
+| 6 | 1 **priimami** · 2 **draudžiama** · 3 **atmestas** · 4 **mokama** · 5 **skelbiami** · 6 **aptarnaujami** |
+| 7 | 1 **Pasai išduodami.** · 2 **Informacija teikiama.** · 3 **Fotografuoti draudžiama.** · 4 **Parduodamas namas.** · 5 **Skundai nagrinėjami.** |
+| 8 | 1 **parduodami** · 2 **išduotas** · 3 **teikiamos** · 4 **sumokėta** |
+| 9 | 1 **balsavau** · 2 **registravotės** · 3 **nebegalioja** · 4 **reikalauja** · 5 **pratęstumėte** · 6 **išrinksime** |
+| 10 | 1 **rinkimus** · 2 **migracijos** · 3 **liudijimo** · 4 **elektroniniu** · 5 **kandidatų** · 6 **išsamaus** |
+| 12 | 1 **Prašymai priimami internetu.** · 2 **Čia kalbėti telefonu draudžiama.** · 3 **Noriu pratęsti leidimą gyventi.** · 4 **Pateikite ne vėliau kaip iki penktadienio.** · 5 **Pažyma išduodama trečiame kabinete.** |
+| 13 | 1 **Noriu pratęsti leidimą gyventi.** · 2 **Kokie dokumentai reikalaujami?** · 3 **Čia rūkyti draudžiama.** · 4 **Kada baigiasi terminas?** · 5 **Mano pasas nebegalioja.** · 6 **Man atsakė raštu.** |
+| 14 | 1 **Pažymos išduodamos čia.** · 2 **Rūkyti draudžiama.** · 3 **Reikalauju atsakymo.** · 4 **Balsavau už naują merą.** · 5 **Dokumentai priimami darbo dienomis.** |
+| {Тест||Test} | 1) {на третьем этаже, кабинет 7||on the third floor, room 7} · 2) {до 2 мая||by 2 May} · 3) {обязательный||compulsory} · 4) **meras** · 5) **priimami** · 6) **draudžiama** · 7) **išnagrinėtas** · 8) **išduodamos** · 9) **teikiama** · 10) **atsakymo** · 11) **rinkimus** · 12) **sumokėjau** · 13) **Noriu pratęsti leidimą gyventi.** · 14) **Pasas nebegalioja.** · 15) **Pirmąją** · 16) **upę** · 17) **nudažytos** · 18) **eidami** · 19) **skaičiusi** · 20) **trejus** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

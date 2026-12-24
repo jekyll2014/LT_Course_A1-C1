@@ -1,0 +1,421 @@
+# {A2, урок 21: Мой обычный день||A2 unit 21: My daily routine}
+
+{После этого урока вы сможете рассказать, как проходит ваш день с утра до ночи, назвать точное время и договориться о домашних делах. В уроке 55 новых слов, возвратные глаголы во всех знакомых временах (**keliuosi, kėliausi, kelsiuosi**), половина и четверть часа и слова **nuo … iki**, «с … до».||After this unit you can describe your day from morning to night, tell the exact time and share out the housework. The unit has 55 new words, reflexive verbs in every tense you know (**keliuosi, kėliausi, kelsiuosi**), half and quarter hours, and **nuo … iki**, "from … to".}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы: утро||Verbs: morning} (12)
+atsikélti, atsìkelia, atsikė́lė|встать|to get up|
+pabùsti, pabuñda, pabùdo|проснуться|to wake up|
+praũstis, praũsiasi, praũsėsi|умываться|to wash (oneself)|
+nusipraũsti, nusipraũsia, nusìprausė|умыться|to have a wash (finish)|
+reñgtis, reñgiasi, reñgėsi|одеваться|to be getting dressed|
+apsireñgti, apsireñgia, apsìrengė|одеться|to get dressed (finish)|
+apsiaũti, apsiaũna, apsìavė|обуться|to put on one's shoes|
+šukúotis, šukúojasi, šukãvosi|причёсываться|to comb one's hair|
+skùstis, skùtasi, skùtosi|бриться|to shave|
+dažýtis, dãžosi, dãžėsi|краситься|to put on make-up|
+skubė́ti, skùba, skubė́jo|спешить|to hurry|
+spė́ti, spė́ja, spė́jo|успевать|to have enough time, to make it|
+G {Глаголы: день и вечер||Verbs: day and evening} (13)
+ruõštis, ruõšiasi, ruõšėsi|готовиться, собираться|to get ready|
+rū́pintis, rū́pinasi, rū́pinosi|заботиться|to take care (of)|
+kalbė́tis, kal̃basi, kalbė́josi|разговаривать|to talk (with each other)|
+juõktis, juõkiasi, juõkėsi|смеяться|to laugh|
+sė́stis, sė́dasi, sė́dosi|садиться|to sit down|
+pasiváikščioti, pasiváikščioja, pasiváikščiojo|прогуляться|to go for a walk|
+ilsė́tis, ìlsisi, ilsė́josi|отдыхать|to rest|
+máudytis, máudosi, máudėsi|купаться, мыться|to bathe, to have a shower|
+nusireñgti, nusireñgia, nusìrengė|раздеться|to get undressed|
+gul̃tis, gùlasi, gùlėsi|ложиться|to go to bed, to lie down|
+atsigul̃ti, atsìgula, atsìgulė|лечь|to lie down (finish)|
+užmìgti, užmiẽga, užmìgo|заснуть|to fall asleep|
+skambė́ti, skam̃ba, skambė́jo|звенеть, звонить|to ring|
+G {Глаголы: уборка||Verbs: housework} (5)
+siur̃bti, siur̃bia, siur̃bė|пылесосить|to vacuum|
+lýginti, lýgina, lýgino|гладить (бельё)|to iron|
+valýti, vãlo, vãlė|чистить|to clean|
+šlúostyti, šlúosto, šluõstė|вытирать|to wipe, to dry|
+išnèšti, ìšneša, ìšnešė|вынести|to take out|
+G {Дом и вещи||Home and things} (14)
+namų̃ ruošà|домашние дела|housework|
+tvarkà|порядок|order, tidiness|
+dùlkės (E4)|пыль|dust|dulkių dulkes dulkėse
+šiùkšlės (E4)|мусор|rubbish|šiukšlių šiukšles
+šlúota|метла, веник|broom|
+kìbiras|ведро|bucket|
+kempìnė|губка|sponge|
+skalbiniaĩ (E4)|бельё для стирки|laundry|skalbinių skalbinius
+dùšas|душ|shower|
+žadintùvas|будильник|alarm clock|
+šùkos (E4)|расчёска|comb|šukų šukas šukomis
+skustùvas|бритва|razor|
+pižamà|пижама|pyjamas|
+šlepẽtė|тапка|slipper|
+G {Время||Time} (11)
+laĩkas|время|time|
+minùtė|минута|minute|
+ketvir̃tis|четверть|quarter|
+vidùrdienis|полдень|midday|
+vidùrnaktis|полночь|midnight|
+į́protis|привычка|habit|
+lýgiai|ровно|exactly, sharp|
+maždaũg|примерно|about, roughly|
+vė̃l|опять|again|
+iš kar̃to|сразу|straight away|
+iš pradžių̃|сначала, поначалу|at first|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {только множественное||plural only} | **dulkės, šiukšlės, šukos, skalbiniai** | **daug dulkių, išnešk šiukšles, mano šukos, švarūs skalbiniai** |
+
+{Слово **pusė** вы знаете как «половина» (**pusė kilogramo**). Теперь это и время: **pusė septynių** значит «половина седьмого».||You know **pusė** as "half" (**pusė kilogramo**). Now it also tells the time: **pusė septynių** is 6.30, half way to seven.}
+
+## {Шаг 1. Разминка: урок 20 и раньше||Step 1. Warm-up: unit 20 and earlier}
+
+__{Читаем вслух: слова урока 20||Read aloud: words of unit 20}__
+
+**Vakar gaminome vakarienę. Tomas virė sriubą puode ir išvirė skaniai. Marta kepė blynus keptuvėje ir iškepė dvidešimt. Pirmiausia į dubenį ji įdėjo miltų, pylė pieno, dėjo cukraus, maišė tešlą šaukšteliu ir gerai sumaišė. Aš pjausčiau dešrą, kumpį ir burokėlį ant pjaustymo lentos. Česnaką supjausčiau, bet aliejaus ir krapų nebuvo, todėl nupirkau. Orkaitėje kepė pyragas su avietėmis ir riešutais: koks skonis! Paragavau, uoga sultinga ir gardi. Pipirai ir kiti prieskoniai buvo spintoje. Ant stalo staltiesė, taurės, virdulys su arbata. Užkandžiai ir vaišės riebūs, visi sotūs: viską suvalgėme ir išgėrėme. Indai? Indaplovė sena, todėl puodą aš išploviau. Darbą padariau! Vakarienę pagaminome puikiai.**
+
+EX 1 3 {Уже сделано. Вставьте пару глагола||Already done. Put in the paired verb}: **valgau → jau … ; geriu → jau … ; perku → jau … ; darau → jau … ; plaunu → jau …**
+
+EX 2 3 {С чем? Поставьте во множественное||With what? Use the plural}: **su** (riešutas), **su** (uoga), **su** (svečias), **su** (braškė), **su** (draugė)
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Утро||Dialogue 1. Morning}__
+
+- **Pabusk, Jonai! Žadintuvas jau skambėjo!**
+- **Kiek dabar laiko?**
+- **Pusė aštuonių. Skubėk!**
+- **Atsikeliu… Ar spėsiu nusiprausti?**
+- **Spėsi. Nusiprausk, apsirenk ir ateik pusryčiauti.**
+- **Gerai. Kur mano šlepetės?**
+
+__{Диалог 2. В ванной||Dialogue 2. In the bathroom}__
+
+- **Tėve, ar ilgai skusiesi?**
+- **Ne, jau baigiu. Skustuvas naujas, geras.**
+- **Man reikia šukų. Noriu šukuotis!**
+- **Šukos ant lentynos. O kas maudosi duše?**
+- **Tomas. O mama dažosi miegamajame.**
+- **Tada aš iš karto einu į dušą.**
+
+__{Диалог 3. Домашние дела||Dialogue 3. Housework}__
+
+- **Šiandien šeštadienis, namų ruoša!**
+- **Ką man daryti?**
+- **Tu siurbk kilimą ir šluostyk dulkes.**
+- **O tu?**
+- **Aš valysiu vonią ir lyginsiu skalbinius. Kur kempinė ir kibiras?**
+- **Virtuvėje, šalia šluotos. Tomas išneš šiukšles.**
+
+__{Диалог 4. Во сколько встретимся?||Dialogue 4. What time shall we meet?}__
+
+- **Kada tu dirbi rytoj?**
+- **Nuo devintos iki penktos. O tu?**
+- **Aš baigiu ketvirtį po keturių.**
+- **Susitinkame pusę šešių prie teatro?**
+- **Lygiai pusę šešių. Nevėluok!**
+- **Gerai, ateisiu lygiai pusę šešių.**
+
+__{Диалог 5. Не могу заснуть||Dialogue 5. I cannot fall asleep}__
+
+- **Atrodai pavargęs. Kada atsigulei?**
+- **Maždaug vidurnaktį. Bet užmigau tik antrą valandą.**
+- **Kodėl?**
+- **Iš pradžių ilgai žiūrėjau filmą, paskui kalbėjausi su draugu.**
+- **Blogas įprotis! Gulkis anksti!**
+- **Šiandien gulsiuosi dešimtą.**
+
+__{Диалог 6. Бабушка и внук||Dialogue 6. Grandmother and grandson}__
+
+- **Senele, ką darai vidurdienį? Koks tavo įprotis?**
+- **Pietauju, paskui ilsiuosi. Po pietų pasivaikščioju parke.**
+- **O kas rūpinasi katėmis?**
+- **Aš rūpinuosi. Sėskis, kalbėkimės!**
+- **Tu vėl juokiesi!**
+- **Juokiuosi, nes tu apsiavei mano šlepetes!**
+
+__{Текст. День Лукаса||Text. Lukas's day}__
+
+**Lukas dirba banke. Jo žadintuvas skamba pusę septynių, bet Lukas atsikelia ne iš karto. Iš pradžių jis guli ir klauso radijo. Be ketvirčio septynios jis nusiprausia, skutasi, šukuojasi ir rengiasi. Pusryčiauja jis greitai: penkias minutes. Paskui apsiauna batus ir skuba į autobusą. Kartais spėja, kartais ne. Lukas dirba nuo aštuonių iki penkių, o pietauja vidurdienį. Po darbo jis pasivaikščioja prie upės, kalbasi su draugais ir juokiasi. Namie jo laukia šuo ir namų ruoša. Pirmadienį Lukas siurbia, trečiadienį lygina marškinius, penktadienį šluosto dulkes ir išneša šiukšles. Vakare jis maudosi, nusirengia, sėdasi į lovą su pižama ir skaito. Gulasi jis maždaug vienuoliktą. Vidurnaktį Lukas jau miega. Jis užmiega greitai, nes jo įprotis geras: vakare jis nežiūri į telefoną.**
+
+__{Читаем вслух: я, ты, он||Read aloud: I, you, he}__
+
+| {Сейчас||Now} | {Вчера||Yesterday} | {Завтра||Tomorrow} |
+|---|---|---|
+| **aš prausiuosi** | **aš prausiausi** | **aš prausiuosi** |
+| **aš rengiuosi** | **aš rengiausi** | **aš rengsiuosi** |
+| **tu ruošiesi** | **tu ruošeisi** | **tu ruošiesi** |
+| **jis skutasi** | **jis skutosi** | **jis skusis** |
+| **ji dažosi** | **ji dažėsi** | **ji dažysis** |
+| **mes ilsimės** | **mes ilsėjomės** | **mes ilsėsimės** |
+| **jūs juokiatės** | **jūs juokėtės** | **jūs juoksitės** |
+| **jie maudosi** | **jie maudėsi** | **jie maudysis** |
+
+__{Читаем вслух: который час?||Read aloud: what time is it?}__
+
+- **6.30: pusė septynių. 7.30: pusė aštuonių. 12.30: pusė pirmos.**
+- **8.15: ketvirtis po aštuonių. 8.45: be ketvirčio devynios.**
+- **9.10: dešimt minučių po devynių. 9.50: be dešimties dešimt.**
+- **12.00: vidurdienis. 00.00: vidurnaktis.**
+- **Kada? Pusę septynių. Lygiai aštuntą. Maždaug pusę dešimties.**
+- **Kiek laiko dirbi? Nuo aštuonių iki penkių, nuo pirmadienio iki penktadienio.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Pabudau šeštą, vėl užmigau ir pabudau tik aštuntą. Neatsikėliau laiku!**
+- **Nusiprausiau, apsirengiau, apsiaviau batus. Laiko mažai, skubu!**
+- **Vaikai nusirengė, apsirengė pižamas ir atsigulė. Pižama nauja, šlepetės šiltos.**
+- **Rengiuosi šiltai: šalta. Mama šukuojasi, bet šukos senos.**
+- **Tėvas valo batus, sūnus šluosto lentyną, duktė siurbia. Tvarka!**
+- **Kur šluota? Ant grindų dulkės. Šluota šalia kibiro, kibiras prie durų.**
+- **Kempinė sena, reikia naujos. Kibire vanduo, plauname grindis.**
+- **Skalbiniai švarūs. Lyginu sukneles, o lygintuvas karštas.**
+- **Išnešiau šiukšles, valiau vonią, dabar ilsiuosi. Tvarka namie man patinka.**
+- **Dušas ryte, dušas vakare: geras įprotis. Maudausi dešimt minučių.**
+- **Skustuvas senas, todėl skustis nemalonu. Nupirkau skustuvą vakar.**
+- **Sėskitės, prašom! Sėdamės prie stalo ir kalbamės.**
+- **Gydytojas rūpinasi ligoniais, o aš rūpinuosi šunimi.**
+- **Vidurdienį karšta, vidurnaktį tylu. Lygiai vidurdienį pietausime.**
+- **Pasivaikščiokime! Vakar pasivaikščiojome valandą, šiandien nespėsime.**
+- **Iš pradžių juokėmės, paskui iš karto užmigome.**
+- **Nusirenk paltą, apsiauk šlepetes. Žadintuvas ant spintos.**
+- **Namų ruoša nuobodi, bet tvarka graži. Vėl siurbiu ir vėl lyginu!**
+- **Minutė, dar viena minutė… Ketvirtis valandos! Mama dar dažosi.**
+- **Nusirengiau ir atsiguliau, bet neužmigau. Žadintuvas skambės šeštą.**
+- **Ko tu juokiesi? Skubėk ruoštis, pabusk! Žadintuvas skambėjo ketvirtį po šešių.**
+- **Kalbamės ir juokiamės iki vidurnakčio: blogas įprotis!**
+- **Kempinė vonioje, kempinė virtuvėje. Valau stalą kempine, o kėdes šluostau rankšluosčiu.**
+- **Skalbiniai balkone. Skalbinių daug: maždaug dešimt marškinių.**
+- **Šluota kieme, šlepetės prie lovos, o tvarka tik svetainėje.**
+- **Vaikai apsirengė, apsiavė ir nusirengė: šiandien lyja, pasivaikščioti negalime.**
+- **Dušas laisvas? Lygiai minutę! Žadintuvas dar neskambėjo.**
+- **Šukuojuosi, dažausi ir skubu. Sėduosi į autobusą maždaug aštuntą.**
+- **Ruošiuosi kelionei: lagaminas, pižama, šukos, skustuvas.**
+
+EX 3 1 {Послушайте. Во сколько Она это делает?||Listen. What time does Ona do these things?} {Встаёт, завтракает, начинает работу, ложится||Gets up, has breakfast, starts work, goes to bed}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **šukos · skustuvas · kempinė · vidurdienis**
+2. **praustis · maudytis · šukuotis · juoktis**
+3. **šluota · kibiras · pižama · dulkių siurblys**
+4. **ketvirtis · minutė · valanda · tvarka**
+5. **siurbti · lyginti · valyti · užmigti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Jonas neturi laiko nusiprausti.** ({диалог 1||dialogue 1})
+2. **Mama dažosi miegamajame.** ({диалог 2||dialogue 2})
+3. **Šiukšles išneš Tomas.** ({диалог 3||dialogue 3})
+4. **Senelė po pietų dirba.** ({диалог 6||dialogue 6})
+5. **Lukas dirba nuo aštuonių iki penkių.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Возвратные глаголы: времена||Reflexive verbs: the tenses}
+
+| | {Сейчас||Now} | {Прошлое||Past} | {Будущее||Future} |
+|---|---|---|---|
+| **aš** | **keliuosi** | **kėliausi** | **kelsiuosi** |
+| **tu** | **keliesi** | **kėleisi** | **kelsiesi** |
+| **jis, ji, jie, jos** | **keliasi** | **kėlėsi** | **kelsis** |
+| **mes** | **keliamės** | **kėlėmės** | **kelsimės** |
+| **jūs** | **keliatės** | **kėlėtės** | **kelsitės** |
+
+{Просьба: **kelkis! kelkitės! kelkimės!** Инфинитив: **keltis**.||Imperative: **kelkis! kelkitės! kelkimės!** Infinitive: **keltis**.}
+
+### {Где стоит -si-||Where -si- goes}
+
+| {Глагол||Verb} | {Место||Place} | {Пример||Example} |
+|---|---|---|
+| {без приставки||no prefix} | {в конце||at the end} | **keliuosi, prausiuosi** |
+| {с приставкой||with a prefix} | {после приставки||after the prefix} | **atsikeliu, nusiprausiu, apsirengiu** |
+| {с отрицанием **ne**||with **ne**} | {после **ne**||after **ne**} | **nesikeliu, nesiprausiu** |
+| {приставка и **ne**||prefix and **ne**} | {после приставки||after the prefix} | **neatsikeliu, nenusiprausiau** |
+
+{С **-si-** внутри окончания обычные: **atsikeliu, atsikeli, atsikelia, atsikeliame, atsikeliate**.||When **-si-** is inside the word, the endings are the ordinary ones: **atsikeliu, atsikeli, atsikelia, atsikeliame, atsikeliate**.}
+
+### {Который час? Половина и четверть||What time is it? Half and quarter}
+
+| {Время||Time} | {Который час?||What time is it?} | {Когда?||When?} |
+|---|---|---|
+| 6.30 | **pusė septynių** | **pusę septynių** |
+| 9.30 | **pusė dešimties** | **pusę dešimties** |
+| 11.30 | **pusė dvylikos** | **pusę dvylikos** |
+| 7.15 | **ketvirtis po septynių** | **ketvirtį po septynių** |
+| 7.45 | **be ketvirčio aštuonios** | **be ketvirčio aštuonios** |
+
+### {С … до: nuo … iki||From … to: nuo … iki}
+
+{Оба слова требуют родительного: **nuo ryto iki vakaro, nuo pirmadienio iki penktadienio, nuo devintos iki penktos** (или **nuo devynių iki penkių**).||Both words take the genitive: **nuo ryto iki vakaro, nuo pirmadienio iki penktadienio, nuo devintos iki penktos** (or **nuo devynių iki penkių**).}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Kasdien aš keliuosi / kelsiuosi septintą.**
+2. **Vakar mes ilsimės / ilsėjomės prie ežero.**
+3. **Rytoj ji nesikelia / nesikels anksti.**
+4. **Dirbu nuo pirmadienis / pirmadienio iki penktadienio.**
+5. **Dabar pusė trijų / trys.**
+6. **Vaikai jau atsigulė / gulėsi ir miega.**
+
+EX 7 3 {Скажите о вчерашнем дне||Say it about yesterday}: **keliuosi, prausiuosi, skubu, ilsiuosi, atsigulu**
+
+EX 8 3 {Который час?||What time is it?}
+
+1. **5.30**
+2. **10.30**
+3. **3.15**
+4. **8.45**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Kiekvieną rytą tėvas …** (skustis)
+2. **Vakar aš … šeštą valandą.** (atsikelti)
+3. **Rytoj mes … prie jūros.** (ilsėtis)
+4. **…, prašau! Čia laisva vieta.** (sėstis, jūs)
+5. **Ko jūs …?** (juoktis, {сейчас||now})
+6. **Vaikai jau …** (nusiprausti, {вчера||yesterday})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **nuo … iki pietų** (rytas)
+2. **pusė …** (keturios)
+3. **Senelė rūpinasi …** (anūkas)
+4. **Išnešk …!** (šiukšlės)
+5. **Man reikia …** (kempinė)
+6. **ketvirtis po …** (dvi)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **iki / dirbu / penkių / devynių / nuo**
+2. **atsikėliau / septynių / pusę**
+3. **vaikai / anksti / gulasi**
+4. **lentyną / šluosto / kas**
+5. **maudytis / nespėjau / neturėjau / ir / laiko**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я встаю в половине восьмого.||I get up at half past seven.}
+2. {Вчера мы отдыхали.||Yesterday we rested.}
+3. {Он работает с восьми до пяти.||He works from eight to five.}
+4. {Вынеси, пожалуйста, мусор.||Take out the rubbish, please.}
+5. {Дети уже умылись.||The children have already washed.}
+6. {Я спешу, у меня мало времени.||I am in a hurry, I have little time.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Aš atsikeliuosi septintą.
+2. Vakar jis skutasi ilgai.
+3. Dirbu nuo pirmadienį iki penktadienį.
+4. Dabar pusė aštuoni.
+5. Mes ne prausiamės vakare.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Кто что делает дома?||Who does what at home?} {В субботу вы с соседом по квартире делите домашние дела. Скажите, что нужно сделать, кто это сделает и во сколько, и договоритесь об отдыхе.||On Saturday you and your flatmate share out the housework. Say what needs doing, who will do it and at what time, and agree when you will rest.}
+
+EX 16 5 {Мой вчерашний день||My day yesterday}. {Восемь-десять предложений: во сколько вы проснулись и встали, что делали утром, с какого и до какого часа работали или учились, что делали дома и когда легли.||Eight to ten sentences: when you woke up and got up, what you did in the morning, from when to when you worked or studied, what you did at home and when you went to bed.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть четыре возвратных глагола в верной форме||Four reflexive verbs are in the right form}
+- {Два раза названо время с **pusė** или **ketvirtis**||The time is given twice with **pusė** or **ketvirtis**}
+- {Есть **nuo … iki** с верной формой||**nuo … iki** is used with the right form}
+- {Названы два домашних дела||Two household jobs are named}
+- {Порядок событий ясен: **iš pradžių, paskui, vėl**||The order of events is clear: **iš pradžių, paskui, vėl**}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 22.** Задания 15–20 повторяют уроки 1–20.||20 items, one point each. **16 points open unit 22.** Items 15 to 20 repeat units 1 to 20.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Во сколько он встал?||What time did he get up?} | 1 | {Время||Time} |
+| 2 | {Послушайте||Listen}. {С какого и до какого часа она работает?||From when to when does she work?} | 1 | {Время||Time} |
+| 3 | {Что значит **žadintuvas**?||What does **žadintuvas** mean?} | 1 | {Слова||Words} |
+| 4 | {Этим причёсываются||You comb your hair with this}: **šluota / šukos / kempinė** | 1 | {Слова||Words} |
+| 5 | **Rytoj aš kėliausi / kelsiuosi penktą.** | 2 | {Возвратные||Reflexives} |
+| 6 | **Jis neatsikelia / nesiatkelia laiku.** | 2 | {Возвратные||Reflexives} |
+| 7 | **nuo ryto iki vakaras / vakaro** | 2 | **nuo … iki** |
+| 8 | **Vakar mes …** (juoktis) | 3 | {Возвратные||Reflexives} |
+| 9 | **Vaikai, …!** (praustis, jūs) | 3 | {Возвратные||Reflexives} |
+| 10 | 4.30: **pusė …** | 3 | {Время||Time} |
+| 11 | 6.45: **be … septynios** | 3 | {Время||Time} |
+| 12 | **daug** + dulkės → … | 3 | {Слова-исключения||Special words} |
+| 13 | {Составьте||Put in order}: **atsigulė / ir / nusirengė / užmigo** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Садитесь, пожалуйста»||In Lithuanian: *Please sit down*} | 4 | {Фразы||Phrases} |
+| 15 | **blynai su** + uogos → … | 3 | {Урок 20||Unit 20} |
+| 16 | **Kas … tortą?** (suvalgyti, {вчера||yesterday}) | 3 | {Урок 20||Unit 20} |
+| 17 | **einu** + takas → … | 3 | {Урок 19||Unit 19} |
+| 18 | **Butas yra … aukšte.** (penktas) | 3 | {Урок 18||Unit 18} |
+| 19 | **Padedu** + kaimynė → … | 3 | {Урок 17||Unit 17} |
+| 20 | **Man skauda** + dantis → … | 3 | {Урок 14||Unit 14} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **-si** в литовском стоит в конце, только если нет приставки: **prausiuosi**, но **nusiprausiu**.
+- Отрицание забирает **-si-** к себе: **nesiprausiu**.
+- **Ilsėtis** по-русски «отдыхать», без «-ся». И наоборот: **pabusti, užmigti, atsikelti** значит «проснуться, заснуть, встать».
+- **Rūpintis** требует творительного: **rūpinuosi šunimi**, «забочусь о собаке».
+- **Pusė septynių** это «половина седьмого»: логика та же, что в русском.
+- **Dulkės** и **šiukšlės** всегда во множественном, хотя «пыль» и «мусор» в единственном.
+@en
+- **Many verbs that are not reflexive in English are in Lithuanian:** **ilsiuosi** (I rest), **prausiuosi** (I wash), **juokiuosi** (I laugh).
+- **-si moves.** It ends the word when there is no prefix (**keliuosi**), and follows the prefix or **ne** when there is one (**atsikeliu, nesikeliu**).
+- **Half past six is pusė septynių**, "half of seven". Think of the next hour, not the last one.
+- **Rūpintis** takes the instrumental: **rūpinuosi šunimi**, "I look after the dog".
+- **Sėdėti** is to be sitting, **sėstis** is to sit down; **gulėti** is to be lying, **gultis** is to lie down.
+- **Dulkės** and **šiukšlės** are plural, although dust and rubbish are singular in English.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Aš esu Ona. Atsikeliu pusę septynių, pusryčiauju ketvirtį po septynių. Dirbti pradedu lygiai aštuntą. Vakare gulasi vaikai, o aš guluosi vienuoliktą.** |
+| 11 | 1 **Atsikėliau pusę septynių.** · 2 **Vaikai jau nusiprausė.** · 3 **Dirbu nuo devynių iki penkių.** · 4 **Išnešk šiukšles, prašau.** · 5 **Vakar mes ilsėjomės.** |
+| {Тест||Test} 1 | **Šiandien Tomas atsikėlė vėlai, pusę dešimties.** |
+| {Тест||Test} 2 | **Emma dirba nuo dešimtos iki šeštos.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **suvalgiau, išgėriau, nupirkau, padariau, išploviau** |
+| 2 | **su riešutais, su uogomis, su svečiais, su braškėmis, su draugėmis** |
+| 3 | {6.30 · 7.15 · 8.00 · 23.00||6.30 · 7.15 · 8.00 · 11 p.m.} |
+| 4 | 1 **vidurdienis** · 2 **juoktis** · 3 **pižama** · 4 **tvarka** · 5 **užmigti** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 верно||1 false · 2 true · 3 true · 4 false · 5 true} |
+| 6 | 1 **keliuosi** · 2 **ilsėjomės** · 3 **nesikels** · 4 **pirmadienio** · 5 **trijų** · 6 **atsigulė** |
+| 7 | **kėliausi, prausiausi, skubėjau, ilsėjausi, atsiguliau** |
+| 8 | 1 **pusė šešių** · 2 **pusė vienuolikos** · 3 **ketvirtis po trijų** · 4 **be ketvirčio devynios** |
+| 9 | 1 **skutasi** · 2 **atsikėliau** · 3 **ilsėsimės** · 4 **Sėskitės** · 5 **juokiatės** · 6 **nusiprausė** |
+| 10 | 1 **ryto** · 2 **keturių** · 3 **anūku** · 4 **šiukšles** · 5 **kempinės** · 6 **dviejų** |
+| 12 | 1 **Dirbu nuo devynių iki penkių.** · 2 **Atsikėliau pusę septynių.** · 3 **Vaikai anksti gulasi.** · 4 **Kas šluosto lentyną?** · 5 **Neturėjau laiko ir nespėjau maudytis.** |
+| 13 | 1 **Keliuosi (atsikeliu) pusę aštuonių.** · 2 **Vakar mes ilsėjomės.** · 3 **Jis dirba nuo aštuonių iki penkių.** · 4 **Išnešk šiukšles, prašau.** · 5 **Vaikai jau nusiprausė.** · 6 **Skubu, turiu mažai laiko.** |
+| 14 | 1 **Aš atsikeliu septintą.** · 2 **Vakar jis skutosi ilgai.** · 3 **Dirbu nuo pirmadienio iki penktadienio.** · 4 **Dabar pusė aštuonių.** · 5 **Mes nesiprausiame vakare.** |
+| {Тест||Test} | 1) {в 9.30||at 9.30} · 2) {с 10 до 18||from 10 to 6} · 3) {будильник||alarm clock} · 4) **šukos** · 5) **kelsiuosi** · 6) **neatsikelia** · 7) **vakaro** · 8) **juokėmės** · 9) **prauskitės** · 10) **penkių** · 11) **ketvirčio** · 12) **dulkių** · 13) **Nusirengė, atsigulė ir užmigo.** · 14) **Sėskitės, prašom.** · 15) **uogomis** · 16) **suvalgė** · 17) **taku** · 18) **penktame** · 19) **kaimynei** · 20) **dantį** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

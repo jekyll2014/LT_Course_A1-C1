@@ -1,0 +1,409 @@
+# {A2, урок 22: Снимаем квартиру||A2 unit 22: Renting a home}
+
+{После этого урока вы сможете прочитать объявление о квартире, сказать, какое жильё вы ищете, спросить об оплате и договоре и описать район. В уроке 55 новых слов и родительный падеж прилагательных: **ieškome šviesaus buto be senų baldų**, «ищем светлую квартиру без старой мебели».||After this unit you can read a flat advert, say what kind of home you are looking for, ask about payment and the contract, and describe the neighbourhood. The unit has 55 new words and the genitive of adjectives: **ieškome šviesaus buto be senų baldų**, "we are looking for a bright flat without old furniture".}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (10)
+išnúomoti, išnúomoja, išnúomojo|сдать (жильё)|to let, to rent out (finish)|
+išsinúomoti, išsinúomoja, išsinúomojo|снять (жильё)|to rent, to take on rent (finish)|
+pérsikelti, pérsikelia, pérsikėlė|переехать|to move (house)|
+keĩsti, keĩčia, keĩtė|менять|to change|
+tìkrinti, tìkrina, tìkrino|проверять|to check|
+remontúoti, remontúoja, remontãvo|ремонтировать|to renovate, to repair|
+susitar̃ti, susìtaria, susìtarė|договориться|to agree, to arrange|
+pasirašýti, pasirãšo, pasirãšė|подписать|to sign|
+taupýti, taũpo, taũpė|экономить, копить|to save|
+domė́tis, dõmisi, domė́josi|интересоваться|to be interested (in)|
+G {Договор и оплата||Contract and bills} (12)
+núoma|аренда|rent, renting|
+núomininkas, núomininkė|квартирант|tenant|
+šeiminiñkas, šeiminiñkė|хозяин|landlord, host|
+skelbìmas|объявление|advert, notice|
+sutartìs (E3)|договор|contract|sutarties sutartį sutartys sutarčių sutartimi
+ùžstatas|залог|deposit|
+mókestis|плата, налог|fee, charge, tax|
+elektrà|электричество|electricity|
+dùjos (E4)|газ|gas|dujų dujas dujomis
+šìldymas|отопление|heating|
+internètas|интернет|internet|
+remòntas|ремонт|renovation, repairs|
+G {Дом||The building and the flat} (15)
+daugiabùtis|многоквартирный дом|block of flats|
+láiptinė|подъезд, лестничная клетка|stairwell|
+rūsỹs|подвал|cellar, basement|
+sandėliùkas|кладовка|storage room|
+terasà|терраса|terrace|
+čiužinỹs|матрас|mattress|
+komodà|комод|chest of drawers|
+čiáupas|кран|tap|
+kriáuklė|раковина|sink, washbasin|
+rozètė|розетка|socket|
+spynà|замок (дверной)|lock|
+židinỹs|камин|fireplace|
+tvorà|забор|fence|
+plótas|площадь|area, floor space|
+kvadrãtinis mètras|квадратный метр|square metre|
+G {Район||The neighbourhood} (6)
+kvartãlas|квартал|neighbourhood, block|
+vaikų̃ daržẽlis|детский сад|nursery school|
+žaidìmų aikštẽlė|детская площадка|playground|
+triùkšmas|шум|noise|
+susisiekìmas|транспортное сообщение|transport links|
+pakraštỹs|окраина|outskirts, edge|
+G {Какой? Какая?||What kind?} (9)
+erdvùs, erdvì|просторный|spacious|
+añkštas, ankštà|тесный|cramped|
+modernùs, modernì|современный|modern|
+ãtskiras, atskirà|отдельный|separate|
+beñdras, bendrà|общий|shared, common|
+triukšmìngas, triukšmìnga|шумный|noisy|
+saugùs, saugì|безопасный|safe|
+tiñkamas, tinkamà|подходящий|suitable|
+medìnis, medìnė|деревянный|wooden|medinio medinės mediniai medinių medinį medinę
+G {Коротко||Short words} (3)
+dėl|насчёт, из-за (+ род.)|about, because of (+ gen.)|
+bejè|кстати|by the way|
+kõl kàs|пока что|for now|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {-is с родительным -ies||-is with the genitive -ies} | **sutartis** | **sutarties, sutartį, sutartys** |
+| E4 | {только множественное||plural only} | **dujos** | **be dujų, už dujas** |
+
+{Не путайте: **persikelti** (переехать) и **keltis** (вставать), **šeimininkas** (хозяин) и **šeima** (семья).||Do not mix up **persikelti** (to move house) and **keltis** (to get up), or **šeimininkas** (landlord) and **šeima** (family).}
+
+## {Шаг 1. Разминка: урок 21 и раньше||Step 1. Warm-up: unit 21 and earlier}
+
+__{Читаем вслух: слова урока 21||Read aloud: words of unit 21}__
+
+**Šeštadienis. Žadintuvas neskamba, bet Ona pabunda pusę aštuonių: geras įprotis. Ji iš karto atsikelia, eina į dušą, maudosi, šukuojasi. Kur šukos? Šalia skustuvo! Jos vyras Paulius prausiasi, skutasi, rengiasi, o Ona dažosi. Vaikai dar su pižamomis, bet jau nusiprausė ir juokiasi. Be ketvirčio devynios visi sėdasi pusryčiauti ir kalbasi. Paskui namų ruoša: Paulius siurbia, vaikai šluosto dulkes, Ona valo vonią. Šluota, kibiras, kempinė… Maždaug vidurdienį jau tvarka. Dar reikia lyginti skalbinius ir išnešti šiukšles, bet laiko nėra: lygiai pirmą visi apsirengia, apsiauna batus ir skuba į parką. Iš pradžių jie pasivaikščioja, paskui ilsisi. Vakare vaikai nusirengia, ruošiasi miegoti. Kieno šlepetės čia? Vėl Jono! Minutė, ir vaikai atsigula, užmiega. Ona rūpinasi gėlėmis. Vidurnaktį gulasi ir ji. Viską spėjo!**
+
+EX 1 3 {Скажите о вчерашнем дне||Say it about yesterday}: **ji prausiasi, jis skutasi, mes ilsimės, aš atsikeliu, jie gulasi**
+
+EX 2 3 {Который час?||What time is it?} **8.30 · 12.30 · 5.15 · 10.45 · 1.30**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. По объявлению||Dialogue 1. About the advert}__
+
+- **Laba diena. Skambinu dėl skelbimo. Ar butas dar laisvas?**
+- **Taip, kol kas laisvas. Kas ieško buto?**
+- **Aš ir žmona. Koks buto plotas?**
+- **Penkiasdešimt kvadratinių metrų. Du atskiri kambariai ir erdvi virtuvė.**
+- **Kiek kainuoja nuoma?**
+- **Keturis šimtus eurų per mėnesį. Mokestis už elektrą ir dujas atskiras.**
+
+__{Диалог 2. Смотрим квартиру||Dialogue 2. Viewing the flat}__
+
+- **Prašom, čia svetainė. Vaizdas į parką.**
+- **Šviesu! O čiaupas virtuvėje geras?**
+- **Geras. Kriauklę ir čiaupą keitėme vasarą, po remonto.**
+- **Ar yra sandėliukas?**
+- **Yra rūsys. Laiptinė švari, spyna nauja.**
+- **Puiku. Ar galiu tikrinti internetą ir rozetes?**
+
+__{Диалог 3. Какая квартира нужна?||Dialogue 3. What kind of flat do you need?}__
+
+- **Kokio buto jūs ieškote?**
+- **Ieškome šviesaus ir erdvaus buto be senų baldų.**
+- **Kokio rajono norite?**
+- **Norime ramaus kvartalo, netoli gero vaikų darželio.**
+- **Turiu vieną tinkamą butą daugiabutyje, prie žaidimų aikštelės.**
+- **Ar ten nėra didelio triukšmo?**
+
+__{Диалог 4. Договор||Dialogue 4. The contract}__
+
+- **Ar pasirašysime sutartį šiandien?**
+- **Galime. Sutartis iki kitos vasaros, užstatas – vieno mėnesio nuoma.**
+- **Ar šildymas brangus?**
+- **Žiemą brangus. Bet dujų mokestis mažas.**
+- **Gerai, susitarėme!**
+- **Puiku. Prašom raktą. Dabar jūs mano nuomininkas!**
+
+__{Диалог 5. Деревянный дом||Dialogue 5. A wooden house}__
+
+- **Ar jūs persikėlėte į miesto pakraštį?**
+- **Taip, išsinuomojome medinį namą su terasa ir židiniu.**
+- **O susisiekimas?**
+- **Autobusas važiuoja kas pusę valandos. Kvartalas saugus.**
+- **Ar aplink namą yra tvora?**
+- **Yra, medinė. Beje, atvažiuokite į svečius!**
+
+__{Диалог 6. Соседи шумят||Dialogue 6. Noisy neighbours}__
+
+- **Kaip tavo naujas butas?**
+- **Ankštas ir triukšmingas. Kaimynai remontuoja vonią.**
+- **Kas šeimininkas?**
+- **Šeimininkė gyvena Kaune. Ji išnuomojo du butus.**
+- **Keisk butą!**
+- **Kol kas taupau. Domiuosi skelbimais internete.**
+
+__{Текст. Emma ищет квартиру||Text. Emma looks for a flat}__
+
+**Emma ieško buto. Jai reikia šviesaus kambario, geros virtuvės ir ramaus kvartalo. Ji nenori didelio ir modernaus buto, bet nori mažo balkono. Kasdien ji skaito skelbimus internete. Pirmas butas buvo miesto pakraštyje: pigus, bet susisiekimas blogas. Antras buvo centre, daugiabutyje: gražus ir modernus, bet nuoma labai brangi, o plotas tik dvidešimt kvadratinių metrų. Ankšta! Trečias butas buvo triukšmingas, nes šalia didelė sankryža. Ketvirtas butas yra seno medinio namo antrame aukšte. Šeimininkė atidaro kambarį: sena komoda, naujas čiužinys, židinys. Rūsyje yra vietos dviračiui. „Virtuvė bendra, – sako šeimininkė, – bet vonia atskira.“ Už tvoros sodas, tylu. Emma tikrina čiaupą, kriauklę, rozetes, spyną. Viskas gerai! Jos susitaria dėl kainos, pasirašo sutartį, ir Emma moka užstatą. Šeštadienį ji persikelia. Beje, namas saugus, o kaimynai malonūs.**
+
+__{Читаем вслух: какой? какого?||Read aloud: what kind? of what kind?}__
+
+| {Это есть||There is} | {Этого нет, это нужно||There is none, we need one} |
+|---|---|
+| **šviesus butas** | **reikia šviesaus buto** |
+| **ramus kvartalas** | **ieškau ramaus kvartalo** |
+| **geras čiužinys** | **nėra gero čiužinio** |
+| **medinis namas** | **šalia medinio namo** |
+| **sena spyna** | **be senos spynos** |
+| **erdvi terasa** | **noriu erdvios terasos** |
+| **didelė virtuvė** | **reikia didelės virtuvės** |
+| **nauji baldai** | **daug naujų baldų** |
+| **saugūs rajonai** | **ieškome saugių rajonų** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Laiptinė tamsi, laiptinės sienos pilkos. Laiptinėje nėra lempos.**
+- **Komoda sena, bet graži. Komodoje drabužiai, ant komodos veidrodis.**
+- **Čiužinys naujas. Be gero čiužinio neužmigsiu!**
+- **Sandėliukas mažas, sandėliuke dviračiai. Reikia didelio sandėliuko!**
+- **Terasa erdvi, terasoje stalas ir kėdės. Tvora aplink terasą.**
+- **Kur rozetė? – Rozetė prie lango, bet reikia dar vienos rozetės ir naujos spynos.**
+- **Kriauklė sena, čiaupas senas, vonia taip pat. Reikia remonto!**
+- **Remontas brangus. Remontuosime tik virtuvę ir bendrą koridorių.**
+- **Židinys šiltas: prie židinio jauku. Šildymas geras, elektra pigi.**
+- **Dujos ar elektra? – Virtuvėje dujos. Dujas tikrina kiekvieną rudenį.**
+- **Užstatas didelis, bet sutartis gera. Be sutarties nemokėk užstato!**
+- **Nuomininkas moka nuomą ir mokestį už internetą.**
+- **Nuomininkė domisi šildymu, o šeimininkas domisi sutartimi.**
+- **Susisiekimas puikus: stotelė šalia daugiabučio. Vaikų darželis arti.**
+- **Žaidimų aikštelė triukšminga: triukšmas nuo ryto iki vakaro. Kokia triukšminga aikštelė!**
+- **Miesto pakraštys ramus ir saugus, pakraštyje daug medinių namų.**
+- **Modernus daugiabutis, moderni laiptinė, ankštas liftas.**
+- **Susitarkime! Aš taupysiu, tu taupysi, ir vasarą persikelsime.**
+- **Jie persikėlė į naują kvartalą, nes senas kvartalas buvo triukšmingas.**
+- **Pasirašykite čia. – Jau pasirašiau. Ar jūs jau pasirašėte?**
+- **Brolis išsinuomojo garažą, o dėdė išnuomojo rūsį.**
+- **Išnuomoju atskirą kambarį. Kambario plotas dvylika kvadratinių metrų.**
+- **Kas mėnesį keičiame užuolaidas? Ne, keičiame kas metus.**
+- **Domėjausi butais, bet tinkamo buto nėra. Ar yra tinkama virtuvė? Ne!**
+- **Kol kas gyvename ankštai, bet pigiai. Beje, taupome, nes norime namo.**
+- **Skelbimas: „Išsinuomosiu butą. Tinkamas ir kvartalas miesto pakraštyje.“**
+- **Tikrinau rūsį ir sandėliuką: tvarka. Tikrink ir spyną!**
+- **Dėl remonto laiptinėje triukšmas ir dulkės. Dėl triukšmo negaliu miegoti!**
+- **Remontuojame rūsį. Šią vasarą remontavome terasą. Remontas brangus!**
+- **Skambinu dėl nuomos. Kokia nuoma? Ar mokestis už dujas didelis?**
+- **Susisiekimas blogas, todėl keičiame kvartalą. Prie stoties susisiekimas geras.**
+- **Kaimynai susitaria dėl bendros tvoros. Mes susitarėme dėl mokesčio.**
+- **Taupau elektrą, taupau dujas, nes mokestis didelis. Domiuosi, kaip taupyti!**
+- **Mūsų daugiabutis modernus, bet be židinio. Šis daugiabutis triukšmingas, o triukšmas man nepatinka.**
+- **Reikia keisti rozetę ir čiužinį. Beje, tinkamas čiužinys brangus. Remontuokime seną lovą!.**
+- **Beje, šeimininkas išnuomos ir garažą. Bendras kiemas, bendra terasa.**
+
+EX 3 1 {Послушайте объявление. Запишите||Listen to the advert. Write down}: {сколько комнат, какая площадь, какой этаж, сколько стоит, что рядом||how many rooms, floor space, which floor, the price, what is nearby}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **čiaupas · kriauklė · vonia · sutartis**
+2. **elektra · dujos · šildymas · tvora**
+3. **komoda · čiužinys · fotelis · kvartalas**
+4. **erdvus · šviesus · patogus · ankštas**
+5. **nuomininkas · šeimininkas · kaimynas · užstatas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Mokestis už elektrą yra atskiras.** ({диалог 1||dialogue 1})
+2. **Kriauklė virtuvėje sena.** ({диалог 2||dialogue 2})
+3. **Sutartis yra iki kitos vasaros.** ({диалог 4||dialogue 4})
+4. **Aplink medinį namą nėra tvoros.** ({диалог 5||dialogue 5})
+5. **Emma išsinuomojo butą centre.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Родительный прилагательных||The genitive of adjectives}
+
+| | {Какой?||Nominative} | {Какого?||Genitive} |
+|---|---|---|
+| {мужской -as||masculine -as} | **geras butas** | **gero buto** |
+| {мужской -us||masculine -us} | **šviesus butas** | **šviesaus buto** |
+| {мужской -is||masculine -is} | **medinis, didelis namas** | **medinio, didelio namo** |
+| {женский -a||feminine -a} | **gera virtuvė** | **geros virtuvės** |
+| {женский -i||feminine -i} | **šviesi virtuvė** | **šviesios virtuvės** |
+| {женский -ė||feminine -ė} | **medinė, didelė tvora** | **medinės, didelės tvoros** |
+| {много: -as||plural of -as} | **geri baldai, geros gatvės** | **gerų baldų, gerų gatvių** |
+| {много: -us||plural of -us} | **šviesūs kambariai** | **šviesių kambarių** |
+
+{Так же: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.||In the same way: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.}
+
+### {Когда нужен родительный||When you need the genitive}
+
+| {После чего||After} | {Пример||Example} |
+|---|---|
+| **ieškoti, norėti, reikėti** | **Ieškau pigaus buto. Noriu naujos sofos. Man reikia gero remonto.** |
+| {**be, iš, prie, netoli, šalia, nuo, iki, po**||**be, iš, prie, netoli, šalia, nuo, iki, po**} | **be senų baldų, šalia didelio parko** |
+| {**nėra** и глагол с **ne**||**nėra** and a verb with **ne**} | **Nėra atskiros vonios. Neturiu naujo rakto.** |
+| **daug, mažai** | **daug gražių namų** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Ieškome erdvus / erdvaus buto.**
+2. **Man reikia naujos / nauja spynos.**
+3. **Butas be seni / senų baldų.**
+4. **Turiu geras / gerą butą.**
+5. **Gyvename netoli didelio / didelis parko.**
+6. **Čia nėra atskira / atskiros virtuvės.**
+
+EX 7 3 {Мы ищем||We are looking for}. **Ieškome…**: **ramus rajonas, pigus butas, gera mokykla, erdvi virtuvė, nauji baldai**
+
+EX 8 3 {Скажите, что этого нет||Say there is none}. {Образец||Example}: **Yra senas rūsys. → Nėra seno rūsio.**
+
+1. **Yra didelis balkonas.**
+2. **Yra saugi aikštelė.**
+3. **Yra medinė tvora.**
+4. **Yra modernūs baldai.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar mes … sutartį.** (pasirašyti)
+2. **Kitą mėnesį aš … į naują butą.** (persikelti)
+3. **Ar jūs … skelbimu?** (domėtis)
+4. **Tomas dabar … čiaupą.** (tikrinti)
+5. **…, prašau, šią seną spyną!** (keisti, jūs)
+6. **Jie jau … dėl kainos.** (susitarti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **be … triukšmo** (didelis)
+2. **šalia … gatvės** (triukšminga)
+3. **iš … namo** (medinis)
+4. **daug … žmonių** (malonus)
+5. **netoli … darželio** (šis)
+6. **Reikia … nuomininko.** (geras)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **šviesaus / ieškome / buto**
+2. **baldų / butas / be / senų**
+3. **sutartį / pasirašėme / vakar**
+4. **reikia / naujos / man / spynos**
+5. **kvadratinių / plotas / buto / šešiasdešimt / metrų**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я ищу дешёвую квартиру.||I am looking for a cheap flat.}
+2. {Нам нужен тихий район.||We need a quiet neighbourhood.}
+3. {Отопление дорогое?||Is the heating expensive?}
+4. {Мы переехали в новый дом.||We have moved to a new house.}
+5. {Квартира без мебели.||The flat is without furniture.}
+6. {Когда подпишем договор?||When shall we sign the contract?}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Ieškau pigų butą.
+2. Butas be nauji baldai.
+3. Gyvenu šalia didelis parkas.
+4. Man reikia didelę spintą.
+5. Domiuosi skelbimą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Звонок хозяину||Calling the landlord}. {Один сдаёт квартиру, другой ищет жильё. Спросите о площади, цене, отоплении, районе и транспорте, скажите, что вам нужно, и договоритесь о встрече.||One of you is letting a flat, the other is looking for a home. Ask about the floor space, price, heating, area and transport, say what you need, and arrange to meet.}
+
+EX 16 5 {Моё объявление||My advert}. {Напишите объявление «Ищу квартиру», восемь-десять предложений: кто вы, какая квартира нужна и какая не нужна, в каком районе, сколько можете платить, когда хотите переехать.||Write a "flat wanted" advert, eight to ten sentences: who you are, what kind of flat you need and do not need, in which area, how much you can pay, when you want to move.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть **ieškau**, **reikia** или **noriu** с родительным||**ieškau**, **reikia** or **noriu** is used with the genitive}
+- {Четыре прилагательных стоят в верном родительном||Four adjectives are in the right genitive form}
+- {Есть **be** или **šalia** с двумя словами в родительном||**be** or **šalia** is used with two words in the genitive}
+- {Названы цена и площадь||The price and the floor space are given}
+- {Есть вопрос или просьба о встрече||There is a question or a request to meet}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 23.** Задания 15–20 повторяют уроки 1–21.||20 items, one point each. **16 points open unit 23.** Items 15 to 20 repeat units 1 to 21.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Какую квартиру ищет Лукас?||What kind of flat is Lukas looking for?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что платит квартирант?||What does the tenant pay for?} | 1 | {Слова||Words} |
+| 3 | {Что значит **laiptinė**?||What does **laiptinė** mean?} | 1 | {Слова||Words} |
+| 4 | {Из него течёт вода||Water comes out of it}: **čiaupas / rozetė / spyna** | 1 | {Слова||Words} |
+| 5 | **Noriu jauki / jaukios svetainės.** | 2 | {Родительный||Genitive} |
+| 6 | **Čia nėra seno / senas židinio.** | 2 | {Родительный||Genitive} |
+| 7 | **Turiu erdvų / erdvaus kambarį.** | 2 | {Винительный||Accusative} |
+| 8 | **ieškau** + patogus fotelis → … | 3 | {Родительный||Genitive} |
+| 9 | **be** + didelis triukšmas → … | 3 | {Родительный||Genitive} |
+| 10 | **daug** + gražus namas → … | 3 | {Родительный||Genitive} |
+| 11 | **be** + sutartis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar šeimininkė … butą.** (išnuomoti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **reikia / erdvaus / mums / buto** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Кран старый»||In Lithuanian: *The tap is old*} | 4 | {Фразы||Phrases} |
+| 15 | 7.30: **pusė …** | 3 | {Урок 21||Unit 21} |
+| 16 | **Vakar aš … anksti.** (atsikelti) | 3 | {Урок 21||Unit 21} |
+| 17 | **sriuba su** + grybai → … | 3 | {Урок 20||Unit 20} |
+| 18 | **Vakar jie … iš viešbučio.** (išvažiuoti) | 3 | {Урок 19||Unit 19} |
+| 19 | **skolinu knygą** + draugas → … | 3 | {Урок 17||Unit 17} |
+| 20 | **Rytoj mes … į kiną.** (eiti) | 3 | {Урок 16||Unit 16} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Прилагательное и существительное** стоят в одном падеже, как в русском: **šviesaus buto**, «светлой квартиры».
+- **Ieškoti** всегда с родительным: **ieškau buto**, хотя по-русски «ищу квартиру».
+- **Man reikia** тоже с родительным: **man reikia naujos sofos**, «мне нужен новый диван».
+- **Išnuomoti** сдать, **išsinuomoti** снять: частица **-si-** значит «для себя».
+- **Šeimininkas** хозяин квартиры или дома, а не глава семьи.
+- **Dujos** только во множественном: **dujos brangios**.
+@en
+- **Look for, want and need** all take the genitive: **ieškau buto, noriu buto, man reikia buto**.
+- **The adjective copies the case of its noun:** **šviesus butas** but **ieškau šviesaus buto**.
+- **Išnuomoti** is what the landlord does, **išsinuomoti** is what the tenant does: **-si-** means "for oneself".
+- **Bendras** is shared (a shared kitchen), **atskiras** is separate, for you alone.
+- **Dujos** (gas) is plural: **dujos brangios**.
+- **Kol kas** is "for now", **beje** is "by the way".
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Išnuomoju dviejų kambarių butą. Plotas penkiasdešimt kvadratinių metrų, trečias aukštas. Kaina trys šimtai eurų per mėnesį. Šalia yra vaikų darželis ir parkas.** |
+| 11 | 1 **Ieškome šviesaus buto.** · 2 **Šildymas žiemą brangus.** · 3 **Man reikia naujos spynos.** · 4 **Vakar pasirašėme sutartį.** · 5 **Namas be tvoros.** |
+| {Тест||Test} 1 | **Lukas ieško pigaus buto be baldų.** |
+| {Тест||Test} 2 | **Nuomininkas moka už elektrą ir internetą.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **ji prausėsi, jis skutosi, mes ilsėjomės, aš atsikėliau, jie gulėsi** |
+| 2 | **pusė devynių, pusė pirmos, ketvirtis po penkių, be ketvirčio vienuolika, pusė dviejų** |
+| 3 | {две комнаты · 50 м² · третий этаж · 300 евро в месяц · детский сад и парк||two rooms · 50 m² · third floor · 300 euros a month · a nursery school and a park} |
+| 4 | 1 **sutartis** · 2 **tvora** · 3 **kvartalas** · 4 **ankštas** · 5 **užstatas** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 неверно||1 true · 2 false · 3 true · 4 false · 5 false} |
+| 6 | 1 **erdvaus** · 2 **naujos** · 3 **senų** · 4 **gerą** · 5 **didelio** · 6 **atskiros** |
+| 7 | **ramaus rajono, pigaus buto, geros mokyklos, erdvios virtuvės, naujų baldų** |
+| 8 | 1 **Nėra didelio balkono.** · 2 **Nėra saugios aikštelės.** · 3 **Nėra medinės tvoros.** · 4 **Nėra modernių baldų.** |
+| 9 | 1 **pasirašėme** · 2 **persikelsiu** · 3 **domitės** · 4 **tikrina** · 5 **Keiskite** · 6 **susitarė** |
+| 10 | 1 **didelio** · 2 **triukšmingos** · 3 **medinio** · 4 **malonių** · 5 **šio** · 6 **gero** |
+| 12 | 1 **Ieškome šviesaus buto.** · 2 **Butas be senų baldų.** · 3 **Vakar pasirašėme sutartį.** · 4 **Man reikia naujos spynos.** · 5 **Buto plotas šešiasdešimt kvadratinių metrų.** |
+| 13 | 1 **Ieškau pigaus buto.** · 2 **Mums reikia ramaus rajono.** · 3 **Ar šildymas brangus?** · 4 **Persikėlėme į naują namą.** · 5 **Butas be baldų.** · 6 **Kada pasirašysime sutartį?** |
+| 14 | 1 **Ieškau pigaus buto.** · 2 **Butas be naujų baldų.** · 3 **Gyvenu šalia didelio parko.** · 4 **Man reikia didelės spintos.** · 5 **Domiuosi skelbimu.** |
+| {Тест||Test} | 1) {дешёвую, без мебели||cheap, without furniture} · 2) {электричество и интернет||electricity and internet} · 3) {подъезд||stairwell} · 4) **čiaupas** · 5) **jaukios** · 6) **seno** · 7) **erdvų** · 8) **patogaus fotelio** · 9) **didelio triukšmo** · 10) **gražių namų** · 11) **sutarties** · 12) **išnuomojo** · 13) **Mums reikia erdvaus buto.** · 14) **Čiaupas senas.** · 15) **aštuonių** · 16) **atsikėliau** · 17) **grybais** · 18) **išvažiavo** · 19) **draugui** · 20) **eisime** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

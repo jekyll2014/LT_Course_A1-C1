@@ -1,0 +1,161 @@
+# {A1, контрольная 2: уроки 5–8||A1 checkpoint 2: units 5 to 8}
+
+{Контрольная показывает, готовы ли вы к уроку 9. Новых слов и правил здесь нет. Время: 50 минут, без словаря и таблиц.||This checkpoint shows whether you are ready for unit 9. It has no new words or rules. Time: 50 minutes, without a dictionary or tables.}
+
+## {Как считать баллы||How it is marked}
+
+{Всего 60 баллов в семи частях. Урок 9 открыт, если выполнены оба условия:||There are 60 points in seven parts. Unit 9 is open when both conditions are met:}
+
+1. {всего не меньше 45 баллов (75%)||at least 45 points in total (75%)}
+2. {в каждой части не меньше 60%||at least 60% in every part}
+
+| {Часть||Part} | {Тема||Topic} | {Баллы||Points} | {Минимум||Minimum} | {Если меньше, повторите||If below, repeat} |
+|---|---|---|---|---|
+| A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 5–8||dialogues of units 5 to 8} |
+| B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 5–8||word lists of units 5 to 8} |
+| C | {Глаголы на -a, -i и -o||Verbs in -a, -i and -o} | 10 | 6 | {шаг 3 уроков 5, 6 и 8||step 3 of units 5, 6 and 8} |
+| D | {Падежи||Cases} | 10 | 6 | {шаг 3 уроков 5, 6 и 8||step 3 of units 5, 6 and 8} |
+| E | {Множественное число, прилагательные, слова-исключения||Plural, adjectives, special words} | 10 | 6 | {шаг 3 урока 7 и таблицы слов-исключений||step 3 of unit 7 and the tables of special words} |
+| F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 6 и 8||step 5 of units 6 and 8} |
+| G | {Разговор||Speaking} | 6 | 4 | {шаг 5 уроков 5 и 7||step 5 of units 5 and 7} |
+
+## {Часть A. Слушаем (8)||Part A. Listening (8)}
+
+{Каждый текст звучит два раза.||Each text is played twice.}
+
+__{Текст 1. Заполните план недели||Text 1. Fill in the plan for the week}__ (5)
+
+| {День||Day} | {Когда?||When?} | {Что? Куда?||What? Where to?} |
+|---|---|---|
+| **pirmadienis** | 1. … | **į darbą** |
+| **trečiadienis** | 2. … | **į paskaitą** |
+| 3. … | **vakare** | **į kiną** |
+| **šeštadienis** | **rytą** | 4. **pas** … |
+| **sekmadienis** | **pirmą valandą** | 5. **gamina** … |
+
+__{Текст 2. Верно или неверно?||Text 2. True or false?}__ (3)
+
+6. **Kambarys yra didelis.**
+7. **Kėdės yra raudonos.**
+8. **Oksana turi katę.**
+
+## {Часть B. Читаем (10)||Part B. Reading (10)}
+
+**Mano kaimynai yra Jonas ir Ona. Jie jauni ir labai draugiški. Jonas yra virėjas, dirba restorane, o Ona dirba mokykloje. Jie turi sūnų ir dukterį. Sūnus dar mažas, bet duktė jau studijuoja Kaune, jai dvidešimt metų. Savaitgalį ji grįžta namo. Šeštadienį Jonas gamina pietus: žuvį, bulves ir daržoves. Ona žuvies nevalgo, jai patinka vištiena. Sekmadienį jie dažnai važiuoja pas senelę į kaimą. Senelė jau sena, bet labai linksma.**
+
+__{Верно, неверно или не сказано?||True, false or not said?}__ (5)
+
+1. **Jonas dirba restorane.**
+2. **Duktė yra virėja.**
+3. **Šeštadienį pietus gamina Ona.**
+4. **Ona valgo žuvį.**
+5. **Senelė turi šunį.**
+
+__{Найдите лишнее слово||Find the odd one out}__ (5)
+
+6. **dėdė · teta · spinta · senelis**
+7. **antradienis · penktadienis · paveikslas · sekmadienis**
+8. **mėlynas · žalias · raudonas · linksmas**
+9. **pusryčiai · obuolys · pietūs · vakarienė**
+10. **visada · kartais · kasdien · šakutė**
+
+## {Часть C. Глаголы (10)||Part C. Verbs (10)}
+
+{Поставьте глагол в нужную форму.||Put the verb into the right form.}
+
+1. **Mes … sūnų.** (turėti)
+2. **Aš … namie.** (sėdėti)
+3. **Jūs … filmą?** (žiūrėti)
+4. **Tu … pas brolį?** (važiuoti)
+5. **Aš … arbatą.** (gerti)
+6. **Jie … namo vėlai.** (grįžti)
+7. **Mes … daržoves.** (valgyti)
+8. **Ką tu …?** (skaityti)
+9. **Aš … maistą turguje.** (pirkti)
+10. **Vaikas … anksti.** (keltis)
+
+## {Часть D. Падежи (10)||Part D. Cases (10)}
+
+{Поставьте слово в скобках в нужную форму.||Put the word in brackets into the right form.}
+
+1. **Myliu …** (mama)
+2. **Neturime …** (automobilis)
+3. **… dirbu.** (penktadienis)
+4. **Einu į …** (parduotuvė)
+5. **Rytoj važiuoju pas …** (tėvas)
+6. **Perku …** (obuoliai)
+7. **Nevalgau …** (sūris)
+8. **Jai patinka …** (bananai)
+9. **Valgome …** (bulvės)
+10. **Grįžtu iš …** (darbas)
+
+## {Часть E. Множественное число, прилагательные, слова-исключения (10)||Part E. Plural, adjectives, special words (10)}
+
+{1–4: много||1 to 4: many}
+
+1. **langas** → …
+2. **gėlė** → …
+3. **žmogus** → …
+4. **moteris** → …
+
+{5–7: измените прилагательное||5 to 7: change the adjective}
+
+5. **(naujas) lempa**
+6. **(gražus) gėlės**
+7. **(didelis) kambariai**
+
+{8–10: слова-исключения||8 to 10: special words}
+
+8. **turiu** + šuo → …
+9. **neturiu** + sesuo → …
+10. **negeriu** + vanduo → …
+
+## {Часть F. Пишем (6)||Part F. Writing (6)}
+
+{Напишите другу письмо, восемь предложений: кто есть в вашей семье, какой у вас обычный день, что вы едите, какая у вас комната, один вопрос о выходных.||Write to a friend, eight sentences: who is in your family, what your ordinary day is like, what you eat, what your room is like, and one question about the weekend.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {есть все пять частей||all five parts are there}
+- {глаголы стоят в нужном лице||verbs are in the right person}
+- {после **turiu**, **valgau** или **perku** стоит винительный падеж||the accusative follows **turiu**, **valgau** or **perku**}
+- {день или час назван правильно||a day or an hour is given correctly}
+- {прилагательные согласованы||adjectives agree}
+- {литовские буквы на месте, не больше трёх ошибок||Lithuanian letters are in place, with at most three mistakes}
+
+## {Часть G. Говорим (6)||Part G. Speaking (6)}
+
+{Разговор с партнёром или преподавателем, три минуты. Покажите семейную фотографию или рисунок, расскажите о двух людях и ответьте на вопросы. Потом договоритесь о дне и часе, чтобы вместе поужинать, и решите, что вы готовите.||A talk with a partner or a teacher, three minutes. Show a family photo or a drawing, speak about two people and answer questions. Then agree on a day and an hour to have dinner together, and decide what you are cooking.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {названы два человека и чьи они: **mano**, **jo**, **jos**||two people are named with **mano**, **jo** or **jos**}
+- {назван возраст одного человека||one person's age is given}
+- {люди описаны двумя прилагательными||the people are described with two adjectives}
+- {согласованы день и час||a day and an hour are agreed}
+- {есть **man patinka** или **nevalgau** с правильной формой||**man patinka** or **nevalgau** is used with the right form}
+- {вас понимают без перевода||you are understood without translation}
+
+## {Мой результат||My result}
+
+| {Часть||Part} | A | B | C | D | E | F | G | {Всего||Total} |
+|---|---|---|---|---|---|---|---|---|
+| {Баллы||Points} | … /8 | … /10 | … /10 | … /10 | … /10 | … /6 | … /6 | … /60 |
+| {Минимум||Minimum} | 5 | 6 | 6 | 6 | 6 | 4 | 4 | 45 |
+
+{Если одна часть ниже минимума, повторите указанный шаг и через два-три дня пройдите только эту часть. Если всего меньше 45, повторите шаги 4 и 6 самого слабого урока и напишите контрольную ещё раз.||If one part is below its minimum, repeat the step shown and take only that part again after two or three days. If the total is below 45, repeat steps 4 and 6 of your weakest unit and take the checkpoint again.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+- {Текст 1||Text 1}: **Labas! Aš esu Tomas. Mano savaitė: pirmadienį einu į darbą aštuntą valandą. Trečiadienį einu į paskaitą, paskaita yra šeštą valandą. Ketvirtadienį vakare einu į kiną. Šeštadienį rytą važiuoju pas tetą. O sekmadienį namie gaminu pietus, pietūs yra pirmą valandą.**
+- {Текст 2||Text 2}: **Čia Oksanos kambarys. Kambarys mažas, bet gražus. Lova balta, stalas ir kėdės raudonos. Prie lango guli katė. Oksana myli katę, bet šuns neturi.**
+
+## {Ответы||Answers}
+
+| {Часть||Part} | {Ответы||Answers} |
+|---|---|
+| A | 1 **aštuntą valandą** · 2 **šeštą valandą** · 3 **ketvirtadienis** · 4 **tetą** · 5 **pietus** · {6 неверно · 7 верно · 8 верно||6 false · 7 true · 8 true} |
+| B | {1 верно · 2 неверно · 3 неверно · 4 неверно · 5 не сказано||1 true · 2 false · 3 false · 4 false · 5 not said} · 6 **spinta** · 7 **paveikslas** · 8 **linksmas** · 9 **obuolys** · 10 **šakutė** |
+| C | 1 **turime** · 2 **sėdžiu** · 3 **žiūrite** · 4 **važiuoji** · 5 **geriu** · 6 **grįžta** · 7 **valgome** · 8 **skaitai** · 9 **perku** · 10 **keliasi** |
+| D | 1 **mamą** · 2 **automobilio** · 3 **Penktadienį** · 4 **parduotuvę** · 5 **tėvą** · 6 **obuolius** · 7 **sūrio** · 8 **bananai** · 9 **bulves** · 10 **darbo** |
+| E | 1 **langai** · 2 **gėlės** · 3 **žmonės** · 4 **moterys** · 5 **nauja lempa** · 6 **gražios gėlės** · 7 **dideli kambariai** · 8 **šunį** · 9 **sesers** · 10 **vandens** |

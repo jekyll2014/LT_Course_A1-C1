@@ -1,0 +1,458 @@
+# {B2, урок 52: Город и движение||B2 unit 52: City and traffic}
+
+{После этого урока вы сможете описать дорогу и аварию, обсудить план города, объехать пробку и объясниться с полицией. В уроке 100 новых слов и полная система приставок направления: **apvažiavome spūstį ir įsukome į kiemą**, «объехали пробку и свернули во двор».||After this unit you can describe a route and an accident, discuss a city plan, drive round a jam and deal with the police. The unit has 100 new words and the full set of direction prefixes: **apvažiavome spūstį ir įsukome į kiemą**, "we drove round the jam and turned into the yard".}
+
+## {100 новых слов||100 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (40)
+apvažiúoti, apvažiúoja, apvažiãvo|объехать|to drive round|
+pravažiúoti, pravažiúoja, pravažiãvo|проехать (мимо)|to drive past|
+suvažiúoti, suvažiúoja, suvažiãvo|съехаться|to come together (by vehicle)|
+užvažiúoti, užvažiúoja, užvažiãvo|заехать, наехать|to drive up, to drop in, to drive onto|
+praeĩti, praeĩna, praė̃jo|пройти (мимо)|to walk past, to pass|
+užeĩti, užeĩna, užė̃jo|зайти|to drop in|
+įsùkti, į̃suka, įsùko|свернуть (внутрь)|to turn into|
+išsùkti, ìšsuka, išsùko|вывернуть, выехать из|to turn out of|
+apsisùkti, apsìsuka, apsisùko|развернуться|to turn round|
+įlìpti, į̃lipa, įlìpo|сесть (в транспорт)|to get on, to get in|
+užlìpti, ùžlipa, užlìpo|подняться, залезть|to climb up|
+nulìpti, nùlipa, nulìpo|слезть, спуститься|to climb down|
+išbė́gti, išbė́ga, išbė́go|выбежать|to run out|
+pérbėgti, pérbėga, pérbėgo|перебежать|to run across|
+pabė́gti, pabė́ga, pabė́go|убежать|to run away|
+vèžti, vẽža, vẽžė|везти|to carry (by vehicle)|
+atvèžti, àtveža, àtvežė|привезти|to bring (by vehicle)|
+išvèžti, ìšveža, ìšvežė|вывезти, увезти|to take away (by vehicle)|
+nuvèžti, nùveža, nùvežė|отвезти|to take to (by vehicle)|
+pérvežti, pérveža, pérvežė|перевезти|to take across|
+atskrìsti, àtskrenda, atskrìdo|прилететь|to fly in|
+išskrìsti, ìšskrenda, išskrìdo|улететь, вылететь|to fly out|
+nuskrìsti, nùskrenda, nuskrìdo|долететь, слететь|to fly to, to fly off|
+apleñkti, apleñkia, àplenkė|обогнать|to overtake|
+prasileñkti, prasileñkia, prasìlenkė|разминуться|to pass each other, to miss each other|
+nubaũsti, nubaũdžia, nùbaudė|наказать, оштрафовать|to punish, to fine|
+prisisègti, prisìsega, prisìsegė|пристегнуться|to fasten one's belt|
+projektúoti, projektúoja, projektãvo|проектировать|to design, to plan|
+sužeĩsti, sužeĩdžia, sùžeidė|ранить|to injure|
+nukentė́ti, nukeñčia, nukentė́jo|пострадать|to suffer, to be hurt|
+partreñkti, partreñkia, partreñkė|сбить (машиной)|to knock down|
+apvir̃sti, apvir̃sta, apvir̃to|перевернуться|to overturn|
+slýsti, slýsta, slýdo|скользить|to slide|
+gélbėti, gélbėja, gélbėjo|спасать|to rescue|
+pértvarkyti, pértvarko, pértvarkė|переустроить|to rearrange, to redesign|
+judė́ti, jùda, judė́jo|двигаться|to move|
+uždraũsti, uždraũdžia, ùždraudė|запретить|to ban|
+stùmti, stùmia, stū́mė|толкать|to push|
+ištráukti, ištráukia, ištráukė|вытащить|to pull out|
+ištuštė́ti, ištuštė́ja, ištuštė́jo|опустеть|to become empty|
+G {Улицы и дороги||Streets and roads} (22)
+júosta|полоса; лента|lane; ribbon, sash|
+kélkraštis (E5)|обочина|roadside|kelkraščio kelkraštį kelkraštyje kelkraščiai
+krỹžkelė|перекрёсток дорог|crossroads|
+sker̃sgatvis (E5)|переулок|side street|skersgatvio skersgatvį skersgatvyje skersgatviai
+alė́ja|аллея|avenue|
+prospèktas|проспект|main avenue|
+tùnelis|туннель|tunnel|
+apliñkkelis|объездная дорога|bypass|
+ùžmiestis (E5)|загород|countryside, out of town|užmiesčio užmiestį užmiestyje
+príemiestis (E5)|пригород|suburb|priemiesčio priemiestį priemiestyje priemiesčiai priemiesčių
+statýbos (E4)|стройка|building works|
+skvèras|сквер|small park|
+suoliùkas|скамейка|bench|
+apšvietìmas|освещение|lighting|
+dangà|покрытие|surface|
+asfáltas|асфальт|asphalt|
+trinkẽlė|брусчатка, плитка|paving stone|
+aikštẽlė|площадка|small square, playground, lot|
+sraũtas|поток|flow|
+taršà|загрязнение|pollution|
+pértvarka|переустройство|redesign, reform|
+judė́jimas|движение|movement|
+G {Люди и транспорт||People and vehicles} (14)
+vairãvimas|вождение|driving|
+dvìratininkas, dvìratininkė|велосипедист|cyclist|
+pėsčiàsis, pėsčióji|пешеход|pedestrian|pėsčiojo pėsčiąjį pėstieji pėsčiųjų pėsčiuosius pėstiesiems pėsčiajam
+architèktas, architèktė|архитектор|architect|
+kaltiniñkas, kaltiniñkė|виновник|culprit, party at fault|
+paspirtùkas|самокат|scooter|
+elektromobìlis|электромобиль|electric car|
+tramvãjus|трамвай|tram|
+susidūrìmas|столкновение|collision|
+saugùmas|безопасность|safety|
+pavõjus|опасность|danger|
+šal̃mas|шлем|helmet|
+patikrà|проверка|check|
+stãbdis (E5)|тормоз|brake|stabdžio stabdį stabdžiai stabdžių stabdžius
+G {Какой? Какая?||What kind?} (8)
+blaivùs, blaivì|трезвый|sober|
+gìrtas, girtà|пьяный|drunk|
+duobė́tas, duobė́ta|в ямах|full of potholes|
+požemìnis, požemìnė|подземный|underground|
+daugiaaũkštis, daugiaaũkštė|многоэтажный|high-rise|
+draũdžiamas, draũdžiama|запрещённый|prohibited|
+léidžiamas, léidžiama|разрешённый|permitted|
+vienpùsis, vienpùsė|односторонний|one-way, one-sided|
+G {Выражения||Expressions} (16)
+eĩsmo dalỹvis|участник движения|road user|eismo dalyviai eismo dalyvių eismo dalyviams
+eĩsmo į́vykis|ДТП|traffic accident|eismo įvykio eismo įvykį eismo įvykiai eismo įvykių
+saugõs dir̃žas|ремень безопасности|seat belt|saugos diržo saugos diržą saugos diržus saugos diržai
+vairãvimo pažymė́jimas|водительские права|driving licence|vairavimo pažymėjimo vairavimo pažymėjimą
+pìko mẽtas|час пик|rush hour|piko metu piko meto
+viešàsis transpòrtas|общественный транспорт|public transport|viešojo transporto viešuoju transportu viešąjį transportą
+pėsčių̃jų pérėja|пешеходный переход|pedestrian crossing|pėsčiųjų perėjos pėsčiųjų perėją pėsčiųjų perėjoje
+dvìračių tãkas|велодорожка|cycle path|dviračių tako dviračių taku dviračių taką dviračių takai dviračių takų
+žiedìnė sánkryža|кольцо, круговой перекрёсток|roundabout|žiedinėje sankryžoje žiedinę sankryžą žiedinės sankryžos
+miegamàsis rajònas|спальный район|residential suburb|miegamajame rajone miegamojo rajono miegamieji rajonai
+kẽlių polìcija|дорожная полиция|traffic police|kelių policijos kelių policiją
+greĩčio ribójimas|ограничение скорости|speed limit|greičio ribojimo greičio ribojimą
+už kam̃po|за углом|round the corner|
+kairė̃n|налево|to the left|
+dešinė̃n|направо|to the right|
+saũgiai|безопасно|safely|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E5 | {-tis с родительным -čio||-tis with the genitive -čio} | **kelkraštis, užmiestis, priemiestis** | **kelkraščio, užmiesčio, priemiesčiai** |
+| E5 | {-dis с родительным -džio||-dis with the genitive -džio} | **stabdis** | **stabdžio, stabdžiai** |
+| E4 | {только множественное||plural only} | **statybos** | **statybų, statybose** |
+| {определённое||definite form} | {прилагательное как существительное||an adjective used as a noun} | **pėsčiasis, pėsčioji** | **pėsčiojo, pėstieji, pėsčiųjų** |
+
+## {Шаг 1. Разминка: урок 51 и раньше||Step 1. Warm-up: unit 51 and earlier}
+
+__{Читаем вслух: слова урока 51||Read aloud: words of unit 51}__
+
+**Lina ir Marius įsimylėjo per pirmą susitikimą: ji nusišypsojo, jis sutrikęs. Įsimylėjęs žmogus aklas: Marius bučiavo rankas, rašė laiškus, nedrįso nuslėpti nė vienos minties. Paskui atėjo kasdienybė, o su ja nuobodulys ir rūpestis dėl pinigų. „Tu manęs neišklausai, tu mane pertrauki!“ – priekaištavo Lina. „Neprieštarauk, aš tik garsiai galvoju!“ – atsakydavo Marius piktai. Jie kivirčijosi dėl niekų, ir kiekvienas priekaištas buvo skaudus. Kartą prie draugų jis pasišaipė iš jos svajonės. Lina įsižeidė, nuliūdo, verkė iš pykčio; ašara krito į kavą. „Tyčiotis iš svetimų jausmų yra išdavystė“, – pasakė ji. Marius išsigando: iš baimės, kad ją praras, ėmė rėkti, paskui šaukti, galiausiai nutilo. Jam buvo gėda. Sąžinė neleido užmigti. Neviltis, ilgesys, liūdesys, nusivylimas pačiu savimi… Užsispyręs, bet ne abejingas, jis nurimo ir nuėjo pas seną kaimynę išsikalbėti. „Įskaudinai, vaikeli, – švelniai tarė ji. – Pyktis praeina, abejingumas ne. Nekeršyk, nesišaipyk, neapgauk ir nenervink. Atvirai prisipažink.“ Supratinga moteris jį paguodė ir netgi apkabino. Marius parašė: „Nuoširdžiai atsiprašau. Pasiilgau tavo šypsenos. Didžiuojuosi tavimi ir stebiuosi tavo kantrybe.“ Lina nustebo: toks emocingas prisipažinimas! Ji nemokėjo neapkęsti, jos neapykanta tirpo per vieną dieną. „Supykau, nes tu man rūpi“, – šypsojosi ji. Kompromisas buvo rastas: penktadieniais jie kalbasi, kantriai, be įžeidimų, vienas kitam į akis. Paskutinis kivirčas buvo žiemą. Aistra virto šiluma, simpatija virto pagarba. „Man niekada nenusibosi“, – sako jis. „Nesusižavėk per daug savimi“, – juokiasi ji iš džiaugsmo. Švelnumas, dėkingumas, palaikymas, paguoda ligos dieną: štai kas lieka. Pasididžiavimas tyli, užsispyrimas mažėja. Ar jie susibara? Žinoma. Nekantrus vienas, įkyrus kitas. Bet nei kerštas, nei apgaulė, nei šaltas gailestis čia negyvena. Dėkinga sau už nuostabą, Lina jau neliūdi, negąsdina, nenusimena; o svetimą liūdesį moka užjausti. Kaimynei mirus, abu išreiškė užuojautą jos dukterims. Pagarbus tylėjimas kartais sako daugiau negu emocija. Susitvardyti, neįžeisti, nenuliūdinti: visą gyvenimą mokomės to vieno jausmo.**
+
+{Слова к тексту: **aklas** слепой; **nė** ни; **kasdienybė** будни; **niekai (niekų)** пустяки; **galvoti, galvoja, galvojo** думать; **pasišaipyti, pasišaipo, pasišaipė** посмеяться (над); **nuliūsti, nuliūsta, nuliūdo** огорчиться; **imti, ėmė rėkti** начал кричать; **nutilti, nutyla, nutilo** замолчать; **vaikelis (vaikeli)** дитя; **tarti, taria, tarė** сказать; **virsti, virsta, virto** превратиться; **išreikšti, išreiškia, išreiškė** выразить; **sau** себе; **sutrikti, sutrinka, sutriko** растеряться; **savimi** собой; **netgi** даже; **tylėjimas** молчание.||Words for the text: **aklas** blind; **nė** not a (single); **kasdienybė** everyday life; **niekai (niekų)** trifles; **galvoti, galvoja, galvojo** to think; **pasišaipyti, pasišaipo, pasišaipė** to mock; **nuliūsti, nuliūsta, nuliūdo** to become sad; **imti, ėmė rėkti** began to yell; **nutilti, nutyla, nutilo** to fall silent; **vaikelis (vaikeli)** child (affectionate); **tarti, taria, tarė** to say; **virsti, virsta, virto** to turn into; **išreikšti, išreiškia, išreiškė** to express; **sau** to oneself; **sutrikti, sutrinka, sutriko** to get confused; **savimi** oneself; **netgi** even; **tylėjimas** silence.}
+
+EX 1 3 {Поставьте слово в нужный падеж||Put the word in the right case} 1 **Pasiilgau …** (mama) 2 **Didžiuojuosi …** (tu) 3 **Supykau ant …** (jis) 4 **Neprieštarauk …** (tėvas)
+
+EX 2 3 {Что вы скажете?||What would you say?} 1 {друг смеётся над вашей курткой||a friend laughs at your jacket} 2 {подруга потеряла работу||a friend has lost her job} 3 {вы разбили чужую чашку||you broke someone else's cup}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Объезд||Dialogue 1. A detour}__
+
+- **Priekyje spūstis. Kaip ją apvažiuoti?**
+- **Už šimto metrų įsuk į skersgatvį dešinėn.**
+- **Ten vienpusis eismas!**
+- **Tada pravažiuok kryžkelę ir apsisuk prie skvero.**
+- **Gerai. O dabar?**
+- **Dabar sustok. Mes jau atvažiavome. Tai buvo mano kiemas.**
+
+__{Диалог 2. Проверка||Dialogue 2. A police check}__
+
+- **Laba diena, kelių policija. Vairavimo pažymėjimą, prašau.**
+- **Štai. Ar aš viršijau greitį?**
+- **Ne. Važiavote trisdešimt aukštoje pavaroje.**
+- **Vežu šešis tortus. Jie labai nervingi.**
+- **Suprantu. Bet saugos diržas neprisegtas.**
+- **Oi. Tortai prisegti, o aš pamiršau.**
+
+__{Диалог 3. Авария||Dialogue 3. An accident}__
+
+- **Kas nutiko? Ar yra sužeistų?**
+- **Ne, laimei, niekas nenukentėjo. Sulūžo tik paspirtukas.**
+- **Kaip įvyko susidūrimas?**
+- **Vaikinas išvažiavo iš už kampo, o aš pravažiavau ženklą.**
+- **Vadinasi, kaltininkų du?**
+- **Du. Ir abu be šalmų. Aš, tiesa, automobilyje.**
+
+
+__{Диалог 4. Обсуждение проекта||Dialogue 4. Discussing the plan}__
+
+- **Architektai siūlo prospekte palikti dvi juostas.**
+- **O kur dėsime automobilių srautą?**
+- **Į aplinkkelį. Vietoj automobilių bus dviračių takas ir medžiai.**
+- **Gražu. Bet kaip aš nuvešiu vaikus į būrelį?**
+- **Naujuoju tramvajumi, septynios minutės.**
+- **Kai jis bus pastatytas, vaikai jau patys vairuos.**
+
+__{Диалог 5. Разминулись||Dialogue 5. Missing each other}__
+
+- **Kur tu? Aš stotyje!**
+- **O aš prie tavo namų. Atvažiavau pasiimti!**
+- **Mes ką tik prasilenkėme!**
+- **Stovėk vietoje, aš grįžtu.**
+- **Per vėlai. Aš jau įlipau į autobusą.**
+- **Tada išlipk! Ne, nelipk! Lik ten, kur esi!**
+
+__{Диалог 6. Спальный район||Dialogue 6. A residential suburb}__
+
+- **Kaip gyvenimas miegamajame rajone?**
+- **Ramu. Vakare suvažiuoja automobiliai, ir nėra kur statyti.**
+- **O dieną?**
+- **Dieną rajonas ištuštėja. Lieka balandžiai ir pensininkai.**
+- **Ar bent suoliukų yra?**
+- **Vienas. Užtat už jį kasdien vyksta derybos.**
+
+{Слова к тексту: **priekyje** впереди; **pavara (pavaroje)** передача; **balandis (balandžiai)** голубь; **pensininkas** пенсионер; **prisegti, prisega, prisegė** пристегнуть; **Vilma** Вилма.||Words for the text: **priekyje** ahead; **pavara (pavaroje)** gear; **balandis (balandžiai)** pigeon; **pensininkas** pensioner; **prisegti, prisega, prisegė** to fasten; **Vilma** Vilma.}
+
+__{Текст. Улица, которая сузилась||Text. The street that got narrower}__
+
+**Architektė Vilma projektuoja gatves dvidešimt metų. Kai jai pavedė pertvarkyti Parko gatvę, ji pirmiausia tris dienas prasėdėjo ant suoliuko su bloknotu. Rytą pro ją pravažiuodavo du tūkstančiai automobilių. Dauguma jų niekur nesustodavo: įvažiuodavo iš vieno galo, išvažiuodavo pro kitą. Vaikai perbėgdavo gatvę kaip upę, laukdami, kol srautas suretės. Senoji ponia iš trečio namo į vaistinę kitoje pusėje važiuodavo taksi.**
+
+**Vilma pasiūlė siaurinti: iš keturių juostų palikti dvi, vietoj asfalto pakloti trinkeles, nutiesti dviračių taką, įrengti tris pėsčiųjų perėjas ir gerą apšvietimą. Vairuotojai suvažiavo prie savivaldybės ir pypsėjo. „Miestas sustos!“ – rašė laikraščiai. Meras jau norėjo nulipti nuo savo pažado kaip nuo karšto arklio.**
+
+**Miestas nesustojo. Po metų eismo įvykių sumažėjo per pusę, tarša trečdaliu, o piko metu kelionė pailgėjo lygiai viena minute. Tuščiame kampe, kur stovėdavo automobiliai, atsirado aikštelė. Vaikai ten žaidžia, dviratininkai užvažiuoja kavos, tėvai užeina „tik penkioms minutėms“ ir lieka iki vakaro. Senoji ponia į vaistinę dabar nueina pati. „Kas saugu vaikui ir senam žmogui, tas saugu visiems, – sako Vilma. – Miestas prasideda ten, kur galima lėtai pereiti gatvę.“**
+
+{Слова к тексту: **pavesti, paveda, pavedė** поручить; **prasėdėti, prasėdi, prasėdėjo** просидеть; **bloknotas** блокнот; **galas (galo)** конец; **suretėti, suretėja, suretėjo** поредеть; **siaurinti, siaurina, siaurino** сужать; **pakloti, pakloja, paklojo** уложить; **nutiesti, nutiesia, nutiesė** проложить; **pypsėti, pypsi, pypsėjo** сигналить; **pažadas (pažado)** обещание; **pailgėti, pailgėja, pailgėjo** удлиниться; **Vilma** Вилма.||Words for the text: **pavesti, paveda, pavedė** to assign; **prasėdėti, prasėdi, prasėdėjo** to sit (a whole time); **bloknotas** notepad; **galas (galo)** end; **suretėti, suretėja, suretėjo** to thin out; **siaurinti, siaurina, siaurino** to narrow; **pakloti, pakloja, paklojo** to lay; **nutiesti, nutiesia, nutiesė** to lay, to build; **pypsėti, pypsi, pypsėjo** to honk; **pažadas (pažado)** promise; **pailgėti, pailgėja, pailgėjo** to get longer; **Vilma** Vilma.}
+
+__{Читаем вслух: приставки в пути||Read aloud: prefixes on the road}__
+
+| {Приставка||Prefix} | {Куда||Direction} | {Едем||By vehicle} | {Идём, летим, везём||On foot, flying, carrying} |
+|---|---|---|---|
+| **į-** | {внутрь||into} | **įvažiuoti į garažą** | **įlipti, įsukti, įeiti** |
+| **iš-** | {изнутри, прочь||out of, away} | **išvažiuoti iš kiemo** | **išlipti, išskristi, išvežti** |
+| **at-** | {сюда||to here} | **atvažiuoti pas mus** | **ateiti, atskristi, atvežti** |
+| **nu-** | {туда; вниз||to there; down} | **nuvažiuoti į stotį** | **nueiti, nuvežti; nulipti** |
+| **pri-** | {вплотную||up to} | **privažiuoti prie namo** | **prieiti, pribėgti** |
+| **per-** | {через||across} | **pervažiuoti tiltą** | **pereiti, perbėgti, pervežti** |
+| **ap-** | {вокруг||round} | **apvažiuoti spūstį** | **apeiti, apsisukti, aplenkti** |
+| **pra-** | {мимо||past} | **pravažiuoti sankryžą** | **praeiti, praskristi** |
+| **su-** | {в одно место||together} | **suvažiuoti į miestą** | **sueiti, subėgti** |
+| **už-** | {мимоходом; наверх||dropping in; up} | **užvažiuoti pas draugą** | **užeiti; užlipti ant kalno** |
+| **par-** | {домой||home} | **parvažiuoti** | **pareiti, parskristi, parvežti** |
+
+{Слова к тексту: **pribėgti, pribėga, pribėgo** подбежать; **praskristi, praskrenda, praskrido** пролететь; **subėgti, subėga, subėgo** сбежаться; **sueiti, sueina, suėjo** сойтись; **parskristi, parskrenda, parskrido** прилететь домой; **parvežti, parveža, parvežė** привезти домой.||Words for the text: **pribėgti, pribėga, pribėgo** to run up to; **praskristi, praskrenda, praskrido** to fly past; **subėgti, subėga, subėgo** to run together; **sueiti, sueina, suėjo** to come together; **parskristi, parskrenda, parskrido** to fly home; **parvežti, parveža, parvežė** to bring home.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Apvažiavome ežerą. Apvažiuokite duobę! Kaip apvažiuoti spūstį? Pravažiavau posūkį. Neišlipk, pravažiuosi! Pravažiuoja pro šalį. Svečiai suvažiuoja. Suvažiavo iš viso krašto. Kada suvažiuosime?**
+- **Užvažiuok manęs! Užvažiavo ant akmens. Užvažiuosime degalų. Praeik pro mane. Praėjo pro parduotuvę. Praeina ir nepasisveikina. Užeik kavos! Užėjome pas kaimynus. Ar užeisi?**
+- **Įsuk į kiemą. Įsukome į alėją. Netyčia įsuko kairėn. Išsukome iš kelio. Išsuk dešinėn! Išsuka lemputę. Apsisuk ir važiuok atgal. Apsisuko vietoje. Čia neapsisuksi.**
+- **Įlipk greičiau! Įlipo į tramvajų. Pro kurias duris įlipti? Užlipome ant kalno. Neužlipk ant žolės! Užlipa į bokštą. Nulipk nuo stogo! Nulipo laiptais. Nulipti sunkiau negu užlipti.**
+- **Išbėgo į gatvę. Vaikas išbėga iš kiemo. Neišbėk! Perbėgo kelią katė. Neperbėk gatvės! Perbėga per raudoną. Pabėgo iš įvykio vietos. Pabėgo traukinys! Nepabėgsi nuo savęs.**
+- **Veža krovinį. Kur mane veži? Vežė vaikus. Atvežk pieno! Atvežė baldus. Kada atveš? Išvežė šiukšles. Išveža į ligoninę. Išvežkite senus baldus. Nuvežk mane į stotį. Nuvežė pas gydytoją. Nuvešiu tave. Pervežė daiktus. Keltas perveža automobilius. Kas pervežtų pianiną?**
+- **Gandrai atskrido. Atskrenda rytoj. Atskrisk į svečius! Išskrido į Briuselį. Išskrendame naktį. Paukštis išskris. Nuskrido kepurė. Nuskrisime į mėnulį. Kaip greitai nuskrendate?**
+- **Aplenkė sunkvežimį. Neaplenk! Čia aplenkti draudžiama. Prasilenkėme gatvėje. Vos prasilenkia du autobusai. Prasilenkti neįmanoma. Nubaudė šimto eurų bauda. Nubaus visus. Nubausti kaltininką.**
+- **Prisisekite saugos diržus! Prisisegė ir nuvažiavo. Neprisisegti pavojinga. Prisisegęs saugos diržą. Projektuoja tiltus. Projektavo skverą. Kas projektavo? Sužeidė du žmones. Sužeistas dviratininkas. Gali sužeisti. Nukentėjo keleivė. Nukenčia nekalti. Nukentėjo ir pastatas.**
+- **Partrenkė stirną. Vos nepartrenkė pėsčiojo. Automobilis partrenkė šunį. Valtis apvirto. Sunkvežimis apvirto. Apvirsta posūkyje. Ratai slysta. Slydo ledu. Atsargiai, slysi! Gelbėkite! Gelbėjo skęstantį. Medikai gelbėja gyvybes.**
+- **Pertvarkė stotį. Pertvarkykime kiemą! Pertvarko visą rajoną. Eismas nejuda. Judėk! Juda lėtai. Uždraudė rūkyti. Uždrauskime triukšmą! Uždraudžia aplenkti. Stumk duris! Stūmė automobilį. Stumia vežimėlį. Ištraukė iš balos. Ištrauk dantį! Kas mus ištrauks? Miestas ištuštėjo. Vakare gatvės ištuštėja. Šaldytuvas ištuštėjo.**
+- **Trečia juosta. Juostos siauros. Autobusų juosta. Sustojo kelkraštyje. Kelkraščiai apaugę žole. Kelkraščio nėra. Stovime kryžkelėje. Kryžkelės ženklas. Gyvenimo kryžkelė. Siauras skersgatvis. Skersgatvio gale. Skersgatvyje tamsu.**
+- **Liepų alėja. Alėjos medžiai. Laisvės alėja Kaune. Gedimino prospektas. Prospekto pradžia. Prospekte ilsimės. Ilgas tunelis. Tunelio gale šviesa. Tunelyje nėra ryšio. Naujas aplinkkelis. Aplinkkeliu greičiau. Aplinkkelio statyba.**
+- **Gyvename užmiestyje. Užmiesčio namas. Važiuojame į užmiestį. Vilniaus priemiestis. Priemiesčio traukinys. Priemiesčiai auga. Statybos vyksta. Statybų triukšmas. Dėl statybų uždaryta. Žalias skveras. Skvere fontanas. Skvero medžiai.**
+- **Medinis suoliukas. Ant suoliuko. Suoliukai parke. Gatvių apšvietimas. Apšvietimo nėra. Blogas apšvietimas. Kelio danga. Slidi danga. Nauja danga. Šlapias asfaltas. Asfaltas karštas. Be asfalto. Senos trinkelės. Trinkelių gatvė. Trinkelės slysta.**
+- **Vaikų aikštelė. Aikštelėje triukšminga. Sporto aikštelė. Automobilių srautas. Turistų srautas. Srautui sumažėjus. Oro tarša. Taršos mokestis. Tarša mažėja. Miesto pertvarka. Gatvės pertvarka. Pertvarkos planas. Judėjimas sveika. Žemės judėjimas. Judėjimo laisvė.**
+- **Vairavimas naktį. Vairavimo mokykla. Pavargino vairavimas. Atsargus dviratininkas. Dviratininkų klubas. Dviratininkė be šalmo. Pėsčiasis perėjoje. Praleiskite pėsčiuosius! Pėstieji skuba. Garsus architektas. Architektų konkursas. Miesto architektė. Avarijos kaltininkas. Ieško kaltininko. Kaltininkė prisipažino.**
+- **Greitas paspirtukas. Paspirtukai ant šaligatvio. Paspirtuku į darbą. Elektromobilis tylus. Elektromobilių daugėja. Įkrauna elektromobilį. Senas tramvajus. Tramvajaus stotelė. Tramvajumi patogu. Stiprus susidūrimas. Susidūrimo priežastis. Po susidūrimo.**
+- **Kelių saugumas. Saugumo taisyklės. Dėl saugumo. Didelis pavojus. Pavojaus signalas. Pavojus gresia. Dviratininko šalmas. Be šalmo. Užsidėk šalmą. Dokumentų patikra. Techninė patikra. Patikros metu. Sugedo stabdis. Stabdžiai neveikia. Stabdžių garsas.**
+- **Blaivus vairuotojas. Ar jūs blaivus? Blaivi galva. Girtas vairavo. Girta kompanija. Girti prie vairo. Duobėtas kelias. Duobėta gatvė. Duobėti keliai. Požeminis garažas. Požeminė perėja. Požeminis pasaulis. Daugiaaukštis namas. Daugiaaukščiai aplink. Daugiaaukštė aikštelė.**
+- **Draudžiamas ženklas. Draudžiama vieta. Čia draudžiama. Leidžiamas greitis. Leidžiama sustoti. Neleidžiama. Vienpusis eismas. Vienpusė gatvė. Vienpusė meilė.**
+- **Kiekvienas eismo dalyvis atsakingas. Visi eismo dalyviai. Saugok kitus eismo dalyvius. Įvyko eismo įvykis. Eismo įvykio vieta. Eismo įvykių daugiau žiemą. Pametė vairavimo pažymėjimą. Vairavimo pažymėjimas galioja.**
+- **Piko metas. Piko metu nevažiuok. Važiuoju viešuoju transportu. Viešasis transportas nemokamas. Viešojo transporto bilietas. Eik per pėsčiųjų perėją. Pėsčiųjų perėja čia. Važiuok dviračių taku. Dviračių takas baigiasi. Žiedinė sankryža. Žiedinėje sankryžoje sukite dešinėn. Miegamasis rajonas. Miegamieji rajonai. Kelių policija stabdo. Greičio ribojimas penkiasdešimt. Greičio ribojimo ženklas. Nauji greičio ribojimai.**
+- **Parduotuvė už kampo. Gyvena už kampo. Pasisuk kairėn. Pažiūrėk kairėn. Antra gatvė dešinėn. Važiuok saugiai! Saugiai grįžome. Pereik saugiai.**
+
+{Слова к тексту: **nepasisveikinti, nepasisveikina** не поздороваться; **įvykis (įvykio)** происшествие; **Briuselis** Брюссель; **mėnulis** луна; **skęsti (skęstantį)** тонуть; **medikas** медик; **gyvybė** жизнь; **vežimėlis** тележка, коляска; **apaugęs** заросший; **galas (gale)** конец; **šviesa** свет; **daugėti, daugėja, daugėjo** становиться больше; **signalas** сигнал; **grėsti, gresia, grėsė** грозить; **užsidėti, užsideda, užsidėjo** надеть; **kompanija** компания; **techninis (techninė)** технический; **pažiūrėti, pažiūri, pažiūrėjo** посмотреть; **pasisukti, pasisuka, pasisuko** повернуться; **pavarginti, pavargina, pavargino** утомить; **sveika** полезно; **ribojimas** ограничение.||Words for the text: **nepasisveikinti, nepasisveikina** not to say hello; **įvykis (įvykio)** incident; **Briuselis** Brussels; **mėnulis** moon; **skęsti (skęstantį)** to drown; **medikas** medic; **gyvybė** life; **vežimėlis** cart, pram; **apaugęs** overgrown; **galas (gale)** end; **šviesa** light; **daugėti, daugėja, daugėjo** to grow in number; **signalas** signal; **grėsti, gresia, grėsė** to threaten; **užsidėti, užsideda, užsidėjo** to put on; **kompanija** group of friends; **techninis (techninė)** technical; **pažiūrėti, pažiūri, pažiūrėjo** to look; **pasisukti, pasisuka, pasisuko** to turn; **pavarginti, pavargina, pavargino** to tire; **sveika** healthy; **ribojimas** limit.}
+
+EX 3 1 {Послушайте дорожные новости. Запишите||Listen to the traffic news. Write down}: {где авария, есть ли пострадавшие, как объехать, что происходит на проспекте, каким транспортом советуют ехать||where the accident is, whether anyone was hurt, how to drive round it, what is happening on the avenue, which transport is advised}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **alėja · prospektas · skersgatvis · šalmas**
+2. **dviratininkas · pėsčiasis · kaltininkas · srautas**
+3. **įlipti · užlipti · nulipti · uždrausti**
+4. **asfaltas · trinkelė · danga · patikra**
+5. **požeminis · duobėtas · blaivus · daugiaaukštis**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Vairuotojas gavo baudą už greitį.** ({диалог 2||dialogue 2})
+2. **Per susidūrimą niekas nenukentėjo.** ({диалог 3||dialogue 3})
+3. **Prospekte bus daugiau vietos automobiliams.** ({диалог 4||dialogue 4})
+4. **Vilma siūlė gatvę siaurinti.** ({текст||text})
+5. **Piko metu kelionė labai pailgėjo.** ({текст||text})
+
+{Слова к тексту: **siaurinti, siaurina** сужать; **pailgėti, pailgėja, pailgėjo** удлиниться; **Vilma** Вилма.||Words for the text: **siaurinti, siaurina** to narrow; **pailgėti, pailgėja, pailgėjo** to get longer; **Vilma** Vilma.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Приставка говорит, куда||The prefix tells you where}
+
+| {Пара||Pair} | {Разница||Difference} | {Пример||Example} |
+|---|---|---|
+| **atvažiuoti / nuvažiuoti** | {сюда / туда||here / there} | **Atvažiuok pas mane! Nuvažiuosiu į Kauną.** |
+| **įlipti / išlipti** | {внутрь / наружу||in / out} | **Įlipau centre, išlipau prie stoties.** |
+| **užlipti / nulipti** | {вверх / вниз||up / down} | **Užlipome ant kalno ir nulipome.** |
+| **pravažiuoti / apvažiuoti** | {мимо / вокруг||past / round} | **Pravažiavome bažnyčią, apvažiavome aikštę.** |
+| **pereiti / prieiti** | {через / вплотную||across / up to} | **Pereik gatvę ir prieik prie durų.** |
+| **parvažiuoti / užvažiuoti** | {домой / мимоходом||home / dropping in} | **Užvažiavau duonos ir parvažiavau.** |
+
+### {Приставка и падеж||Prefix and case}
+
+| {Приставка||Prefix} | {Что после глагола||What follows} | {Пример||Example} |
+|---|---|---|
+| **per-, ap-, pra-** | {винительный без предлога||accusative, no preposition} | **pervažiuoti tiltą, apeiti balą, praeiti parduotuvę** |
+| **į-, iš-, pri-** | {тот же предлог: į, iš, prie||the matching preposition: į, iš, prie} | **įsukti į kiemą, išsukti iš kelio, privažiuoti prie namo** |
+| **už-** | {за чем: родительный||to fetch something: genitive} | **užeiti duonos, užvažiuoti vaikų** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Kelias užtvertas, reikia jį apvažiuoti / pervažiuoti.**
+2. **Užlipk / Nulipk nuo medžio, nukrisi!**
+3. **Kitoje stotelėje aš įlipu / išlipu, sudie!**
+4. **Vakar pas mus atskrido / išskrido teta iš Kanados.**
+5. **Pereik gatvę / gatve, vaistinė kitoje pusėje.**
+6. **Grįždama užeik / praeik pieno.**
+
+{Слова к тексту: **užtvertas** перекрытый; **sudie** прощай; **pusė (pusėje)** сторона.||Words for the text: **užtvertas** blocked; **sudie** goodbye; **pusė (pusėje)** side.}
+
+EX 7 3 {Вставьте приставку||Put in the prefix}: **į-, iš-, ap-, pra-, per-, at-, nu-, par-** 1 **…važiavome duobę ir sustojome.** 2 **Autobusas …važiavo pro stotelę ir nesustojo.** 3 **Vaikas …bėgo iš kiemo į gatvę.** 4 **Vėlai naktį jie …važiavo namo.** 5 **…suk į kiemą ir sustok.** 6 **…vežk man knygą, kai važiuosi pas mane.**
+
+EX 8 3 {Опишите дорогу||Describe the way}: {из дома выехал, проехал церковь, объехал пробку, переехал мост, заехал за хлебом, приехал к другу||left the house, passed the church, drove round a jam, crossed a bridge, stopped for bread, arrived at a friend's}. **Išvažiavau iš namų, …**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar automobilis vos … dviratininko.** (partrenkti, **ne-**)
+2. **Greitoji … sužeistą vyrą į ligoninę.** (išvežti, {прошлое||past})
+3. **Vakare centras …** (ištuštėti, {сейчас||now})
+4. **Prieš važiuodami visada …** (prisisegti, jūs, {приказ||imperative})
+5. **Jie … gatvėje ir nepastebėjo vienas kito.** (prasilenkti, {прошлое||past})
+6. **Miestas … statyti automobilius prospekte.** (uždrausti, {прошлое||past})
+
+{Слова к тексту: **sužeistas (sužeistą)** раненый.||Words for the text: **sužeistas (sužeistą)** injured.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Praleiskite …!** (pėsčiasis, {много||plural})
+2. **Automobilis stovi …** (kelkraštis)
+3. **Gyvename Vilniaus …** (priemiestis)
+4. **Neveikia …** (stabdis, {много||plural})
+5. **Važiuoju viešuoju …** (transportas)
+6. **Dėl … gatvė uždaryta.** (statybos)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **apvažiavome / kiemą / ir / spūstį / į / įsukome**
+2. **pabėgo / kaltininkas / iš / vietos / įvykio**
+3. **dešinėn / kryžkelę / pravažiuokite / sukite / ir**
+4. **nenukentėjo / susidūrimą / per / niekas / laimei**
+5. **neperbėk / degant / gatvės / šviesai / raudonai**
+
+{Слова к тексту: **įvykis (įvykio)** происшествие; **degti (degant)** гореть; **šviesa (šviesai)** свет.||Words for the text: **įvykis (įvykio)** incident; **degti (degant)** to burn; **šviesa (šviesai)** light.}
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Мы объехали пробку и свернули во двор.||We drove round the jam and turned into the yard.}
+2. {К счастью, никто не пострадал.||Fortunately, no one was hurt.}
+3. {Пристегнитесь, пожалуйста!||Please fasten your seat belts!}
+4. {Зайди за хлебом по дороге домой.||Drop in for bread on your way home.}
+5. {На следующем перекрёстке поверните налево.||Turn left at the next crossroads.}
+6. {В час пик лучше ехать общественным транспортом.||At rush hour it is better to take public transport.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Perėjau per gatve.
+2. Teta išskrido pas mus prieš valandą, ji jau čia.
+3. Nulipk ant kalno, iš ten gražu.
+4. Praleiskite pėsčius!
+5. Užeisiu duoną.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Собрание жителей||A residents' meeting}. {Город хочет сузить вашу улицу. Один за, другой против: пробки, дети, парковка, шум, деревья. Найдите компромисс и нарисуйте схему.||The city wants to narrow your street. One is in favour, the other against: jams, children, parking, noise, trees. Find a compromise and sketch a plan.}
+
+EX 16 5 {Как это случилось||How it happened}. {Напишите заявление в 120–150 слов: авария, которую вы видели. Откуда ехали машины, кто куда свернул, кто кого обогнал, есть ли пострадавшие, кто, по-вашему, виноват. Не меньше восьми глаголов с приставками.||Write a statement of 120 to 150 words about an accident you saw: where the cars came from, who turned where, who overtook whom, whether anyone was hurt, who you think was at fault. Use at least eight prefixed verbs.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Каждая приставка показывает верное направление||Every prefix shows the right direction}
+- {После **per-, ap-, pra-** винительный||The accusative follows **per-, ap-, pra-**}
+- {**Kairėn, dešinėn, už kampo** на месте||**Kairėn, dešinėn, už kampo** are used}
+- {Порядок событий ясен||The order of events is clear}
+- {Восемь новых слов урока||Eight new words from the unit}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 13.** Задания 15–20 повторяют уроки 1–51.||20 items, one point each. **16 points open checkpoint 13.** Items 15 to 20 repeat units 1 to 51.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Куда повернуть после моста?||Where do you turn after the bridge?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Кто пострадал?||Who was hurt?} | 1 | {Слова||Words} |
+| 3 | {Что значит **tarša**?||What does **tarša** mean?} | 1 | {Слова||Words} |
+| 4 | {Маленькая улица между большими||A small street between big ones}: **skersgatvis / aplinkkelis / prospektas** | 1 | {Слова||Words} |
+| 5 | **Įsuk / Išsuk į kiemą ir sustok.** | 2 | {Приставки||Prefixes} |
+| 6 | **Duobę geriau apvažiuoti / suvažiuoti.** | 2 | {Приставки||Prefixes} |
+| 7 | **Teta iš Londono atskrenda / išskrenda pas mus.** | 2 | {Приставки||Prefixes} |
+| 8 | **Pereikite …** (gatvė) | 3 | {Приставки||Prefixes} |
+| 9 | **Grįždamas užeik …** (duona) | 3 | {Приставки||Prefixes} |
+| 10 | **Autobusas …važiavo pro stotelę.** ({мимо||past}) | 3 | {Приставки||Prefixes} |
+| 11 | **Automobilis stovi …** (kelkraštis) | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar mes … gatvėje.** (prasilenkti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **diržus / prisisekite / saugos** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «К счастью, никто не пострадал».||In Lithuanian: *Fortunately, no one was hurt.*} | 4 | {Фразы||Phrases} |
+| 15 | **Labai ilgiuosi …** (tu) | 3 | {Урок 51||Unit 51} |
+| 16 | **Džiaugiuosi tavo …** (laiškas) | 3 | {Урок 51||Unit 51} |
+| 17 | **Čia bus … mokykla.** (pastatyti) | 3 | {Урок 50||Unit 50} |
+| 18 | **Ar kada nors … skridęs lėktuvu?** (tu, būti) | 3 | {Урок 49||Unit 49} |
+| 19 | **Tol lauksiu, … ateisi.** | 3 | {Урок 47||Unit 47} |
+| 20 | **… lijo, visi atėjo.** ({хотя||although}) | 3 | {Урок 46||Unit 46} |
+
+{Слова к тексту: **Londonas (Londono)** Лондон.||Words for the text: **Londonas (Londono)** London.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- Приставки почти совпадают с русскими: **į-** «в-», **iš-** «вы-», **per-** «пере-», **ap-** «об-», **pra-** «про-», **su-** «съ-», **už-** «за-».
+- Своя приставка для «домой»: **par-**: **parvažiavau, pareisiu, parvežk**.
+- «Перейти через улицу»: **pereiti gatvę**, без предлога.
+- «Зайти за хлебом»: **užeiti duonos**, родительный без предлога.
+- **Pėsčiasis** склоняется как определённое прилагательное: **pėsčiojo, pėstieji, pėsčiuosius**.
+@en
+- Lithuanian puts *in, out, across, round, past* into a prefix: **įsukti, išsukti, pereiti, apvažiuoti, pravažiuoti**.
+- **At-** is towards the speaker, **nu-** away to a goal, **par-** home.
+- **To cross the street** is **pereiti gatvę**, with no preposition.
+- **To drop in for bread** is **užeiti duonos**, with the genitive.
+- **Pėsčiasis** (pedestrian) declines like a definite adjective: **pėstieji, pėsčiuosius**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Eismo naujienos. Prie Žaliojo tilto susidūrė du automobiliai, sužeistų nėra. Važiuojantiems į centrą siūlome apvažiuoti per Upės gatvę. Laisvės prospekte dėl statybų uždaryta viena juosta. Piko metu patariame rinktis viešąjį transportą. Važiuokite saugiai!** |
+| 11 | 1 **Apvažiavome spūstį ir įsukome į kiemą.** · 2 **Pravažiuokite kryžkelę ir sukite dešinėn.** · 3 **Laimei, per susidūrimą niekas nenukentėjo.** · 4 **Prieš važiuodami prisisekite saugos diržus.** · 5 **Grįždama užeik į kepyklą duonos.** |
+| {Тест||Test} 1 | **Pervažiuokite tiltą ir sukite kairėn.** |
+| {Тест||Test} 2 | **Vairuotojai sveiki, nukentėjo tik dviratininkas.** |
+
+{Слова к тексту: **sužeistas (sužeistų)** раненый; **Žaliasis tiltas (Žaliojo tilto)** Зелёный мост.||Words for the text: **sužeistas (sužeistų)** injured; **Žaliasis tiltas (Žaliojo tilto)** the Green Bridge.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **mamos** · 2 **tavimi** · 3 **jo** · 4 **tėvui** |
+| 2 | {возможные ответы||possible answers}: 1 **Nesišaipyk iš manęs!** · 2 **Užjaučiu tave. Ar galiu padėti?** · 3 **Atsiprašau, netyčia sudaužiau!** |
+| 3 | {у Зелёного моста · раненых нет · через улицу Upės · закрыта полоса из-за стройки · общественным||by the Green Bridge · no one injured · via Upės Street · a lane is closed for building works · public transport} |
+| 4 | 1 **šalmas** · 2 **srautas** · 3 **uždrausti** · 4 **patikra** · 5 **blaivus** |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 false · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **apvažiuoti** · 2 **Nulipk** · 3 **išlipu** · 4 **atskrido** · 5 **gatvę** · 6 **užeik** |
+| 7 | 1 **Ap** · 2 **pra** · 3 **iš** · 4 **par** · 5 **Į** · 6 **At** |
+| 8 | {возможный ответ||a possible answer}: **Išvažiavau iš namų, pravažiavau bažnyčią, apvažiavau spūstį, pervažiavau tiltą, užvažiavau duonos ir atvažiavau pas draugą.** |
+| 9 | 1 **nepartrenkė** · 2 **išvežė** · 3 **ištuštėja** · 4 **prisisekite** · 5 **prasilenkė** · 6 **uždraudė** |
+| 10 | 1 **pėsčiuosius** · 2 **kelkraštyje** · 3 **priemiestyje** · 4 **stabdžiai** · 5 **transportu** · 6 **statybų** |
+| 12 | 1 **Apvažiavome spūstį ir įsukome į kiemą.** · 2 **Kaltininkas pabėgo iš įvykio vietos.** · 3 **Pravažiuokite kryžkelę ir sukite dešinėn.** · 4 **Laimei, per susidūrimą niekas nenukentėjo.** · 5 **Neperbėk gatvės degant raudonai šviesai.** |
+| 13 | 1 **Apvažiavome spūstį ir įsukome į kiemą.** · 2 **Laimei, niekas nenukentėjo.** · 3 **Prisisekite, prašau!** · 4 **Grįždamas užeik duonos.** · 5 **Kitoje sankryžoje sukite kairėn.** · 6 **Piko metu geriau važiuoti viešuoju transportu.** |
+| 14 | 1 **Perėjau gatvę. (Perėjau per gatvę.)** · 2 **Teta atskrido pas mus prieš valandą, ji jau čia.** · 3 **Užlipk ant kalno, iš ten gražu.** · 4 **Praleiskite pėsčiuosius!** · 5 **Užeisiu duonos.** |
+| {Тест||Test} | 1) {налево||left} · 2) {только велосипедист||only the cyclist} · 3) {загрязнение||pollution} · 4) **skersgatvis** · 5) **Įsuk** · 6) **apvažiuoti** · 7) **atskrenda** · 8) **gatvę** · 9) **duonos** · 10) **pra** · 11) **kelkraštyje** · 12) **prasilenkėme** · 13) **Prisisekite saugos diržus.** · 14) **Laimei, niekas nenukentėjo.** · 15) **tavęs** · 16) **laišku (laiškais)** · 17) **pastatyta** · 18) **esi** · 19) **kol** · 20) **Nors** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

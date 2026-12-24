@@ -1,0 +1,469 @@
+# {B2, урок 54: Закон и преступление||B2 unit 54: Law and crime}
+
+{После этого урока вы сможете прочитать криминальную хронику, дать показания и отделить то, что доказано, от того, что говорят. В уроке 105 новых слов и пересказ с причастием: **kaltinamasis tvirtina nieko nematęs**, «обвиняемый утверждает, что ничего не видел». Ещё одна новая форма, пассив без деятеля: **čia būta žmonių**, «здесь были люди (судя по следам)».||After this unit you can read a crime report, give a statement and separate what is proven from what is claimed. The unit has 105 new words and reporting with a participle: **kaltinamasis tvirtina nieko nematęs**, "the accused claims to have seen nothing". There is one more new form, the neuter passive: **čia būta žmonių**, "people have been here (by the look of it)".}
+
+## {105 новых слов||105 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (38)
+tìrti, tìria, týrė|расследовать, исследовать|to investigate|
+ištìrti, ištìria, ištýrė|расследовать (до конца)|to investigate fully|
+įtar̃ti, į̃taria, į̃tarė|подозревать|to suspect|
+apkáltinti, apkaltinà, apkáltino|обвинить|to accuse|
+nuteĩsti, nuteĩsia, nùteisė|осудить|to convict, to sentence|
+baũsti, baũdžia, baũdė|наказывать|to punish|
+suim̃ti, sùima, sùėmė|арестовать|to arrest|
+sulaikýti, sulaĩko, sulaĩkė|задержать|to detain|
+paléisti, paléidžia, paléido|отпустить|to release|
+ištéisinti, ištéisina, ištéisino|оправдать|to acquit|
+apskų́sti, apskuñdžia, apskuñdė|обжаловать|to appeal against|
+pažeĩsti, pažeĩdžia, pažeĩdė|нарушить|to break, to violate|
+apiplė́šti, apiplė́šia, apiplė́šė|ограбить|to rob|
+võgti, vãgia, võgė|воровать|to steal|
+apvõgti, àpvagia, àpvogė|обокрасть|to burgle, to steal from|
+įsiláužti, įsiláužia, įsiláužė|взломать, проникнуть|to break in|
+sukčiáuti, sukčiáuja, sukčiãvo|мошенничать|to cheat, to commit fraud|
+papir̃kti, pàperka, papir̃ko|подкупить|to bribe|
+nužudýti, nužùdo, nužùdė|убить|to murder|
+mùšti, mùša, mùšė|бить|to beat, to hit|
+sumùšti, sùmuša, sùmušė|избить|to beat up|
+grasìnti, grasìna, grasìno|угрожать|to threaten|
+įródyti, įródo, įródė|доказать|to prove|
+šáudyti, šáudo, šáudė|стрелять|to shoot|
+slapstýtis, slãpstosi, slãpstėsi|скрываться|to be in hiding|
+gáudyti, gáudo, gáudė|ловить|to chase, to catch|
+pagáuti, pagáuna, pagãvo|поймать|to catch|
+pérsekioti, pérsekioja, pérsekiojo|преследовать|to pursue|
+budė́ti, bùdi, budė́jo|дежурить|to be on duty|
+patruliúoti, patruliúoja, patruliãvo|патрулировать|to patrol|
+surašýti, surãšo, surãšė|составить (документ)|to draw up|
+prisíekti, prisíekia, prisíekė|поклясться|to swear, to take an oath|
+atlýginti, atlýgina, atlýgino|возместить|to compensate|
+pagróbti, pagróbia, pagróbė|похитить|to kidnap, to seize|
+gintìs, gìnasi, gýnėsi|защищаться|to defend oneself|
+neĩgti, neĩgia, neĩgė|отрицать|to deny|
+išláužti, išláužia, išláužė|выломать|to break open|
+įvýkdyti, įvýkdo, įvýkdė|совершить; выполнить|to commit; to carry out|
+G {Люди||People} (16)
+teisė́jas, teisė́ja|судья|judge, referee|
+advokãtas, advokãtė|адвокат|lawyer, barrister|
+prokuròras, prokuròrė|прокурор|prosecutor|
+tyrė́jas, tyrė́ja|следователь|investigator|
+pareigū̃nas, pareigū̃nė|должностное лицо, сотрудник|officer, official|
+nusikal̃tėlis, nusikal̃tėlė|преступник|criminal|
+káltinamasis, káltinamoji|обвиняемый|the accused|kaltinamojo kaltinamajam kaltinamąjį kaltinamieji kaltinamųjų kaltinamuosius kaltinamosios kaltinamąją
+įtariamàsis, įtariamóji|подозреваемый|suspect|įtariamojo įtariamajam įtariamąjį įtariamieji įtariamųjų įtariamuosius įtariamosios įtariamąją
+kalinỹs, kalinė̃ (E1)|заключённый|prisoner|kalinio kalinį kaliniai kalinių kalinius kaliniui
+sùkčius, sùkčiuvienė|мошенник|swindler|sukčiaus sukčiumi sukčių sukčiai sukčiams
+plėšìkas, plėšìkė|грабитель|robber|
+žudìkas, žudìkė|убийца|murderer|
+sárgas, sárgė|сторож|watchman, guard|
+apsauginiñkas, apsauginiñkė|охранник|security guard|
+beñdrininkas, beñdrininkė|сообщник|accomplice|
+nepilnamẽtis, nepilnamẽtė (E5)|несовершеннолетний|minor|nepilnamečio nepilnametį nepilnamečiai nepilnamečių nepilnamečiams
+G {Преступление и суд||Crime and court} (37)
+teĩsmas|суд|court|
+bylà|дело|case, file|
+nusikaltìmas|преступление|crime|
+pažeidìmas|нарушение|offence, violation|
+įtarìmas|подозрение|suspicion|
+káltinimas|обвинение|accusation, charge|
+núosprendis (E5)|приговор|verdict, sentence|nuosprendžio nuosprendį nuosprendžiai nuosprendžiu
+bausmė̃|наказание|punishment|
+kalė́jimas|тюрьма|prison|
+ãreštas|арест|arrest|
+apeliãcija|апелляция|appeal|
+ieškinỹs (E1)|иск|lawsuit, claim|ieškinio ieškinį ieškiniai ieškinių ieškiniu
+konstitùcija|конституция|constitution|
+kòdeksas|кодекс|code (of law)|
+teisingùmas|справедливость, правосудие|justice|
+gynýba|защита|defence|
+apiplėšìmas|ограбление|robbery|
+įsilaužìmas|взлом|break-in|
+sukčiãvimas|мошенничество|fraud|
+kỹšis|взятка|bribe|
+korùpcija|коррупция|corruption|
+kontrabánda|контрабанда|smuggling|
+narkòtikai|наркотики|drugs|
+smur̃tas|насилие|violence|
+grasìnimas|угроза|threat|
+šantãžas|шантаж|blackmail|
+paródymai|показания|testimony|
+įródymas|доказательство|proof, piece of evidence|
+ãtspaudas|отпечаток|print|
+giñklas|оружие|weapon|
+šū̃vis|выстрел|shot|
+añtrankiai (E4)|наручники|handcuffs|
+kratà|обыск|search|
+protokòlas|протокол|report, minutes|
+príesaika|присяга|oath|
+ãlibi (E10)|алиби|alibi|
+motỹvas|мотив|motive|
+G {Какой? Какая?||What kind?} (7)
+neteisė́tas, neteisė́ta|незаконный|illegal|
+nekal̃tas, nekaltà|невиновный|innocent|
+teisìngas, teisìnga|справедливый; правильный|just; correct|
+įtar̃tinas, įtar̃tina|подозрительный|suspicious|
+týčinis, týčinė|умышленный|deliberate|
+nesąžinìngas, nesąžinìnga|нечестный|dishonest|
+garbìngas, garbìnga|почтенный, достойный|honourable|
+G {Выражения||Expressions} (7)
+esą̃|мол, якобы|supposedly, he says|
+nevà|будто бы|as if, allegedly|
+tariamaĩ|якобы|allegedly|
+lygtinaĩ|условно|on probation, conditionally|
+baudžiamóji bylà|уголовное дело|criminal case|baudžiamosios bylos baudžiamąją bylą
+ikì gyvõs galvõs|пожизненно|for life|
+im̃tis príemonių|принять меры|to take measures|imasi priemonių ėmėsi priemonių imsis priemonių
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E1 | {-ys с родительным -io||-ys with the genitive -io} | **kalinys, ieškinys** | **kalinio, ieškinio** |
+| E5 | {-tis, -dis с -čio, -džio||-tis, -dis with -čio, -džio} | **nepilnametis, nuosprendis** | **nepilnamečio, nuosprendžio** |
+| E10 | {не меняется||never changes} | **alibi** | **be alibi, turi alibi** |
+| E4 | {только множественное||plural only} | **antrankiai** | **antrankių, su antrankiais** |
+| {определённое||definite form} | {причастие как существительное||a participle used as a noun} | **kaltinamasis, įtariamasis** | **kaltinamojo, kaltinamąjį, kaltinamieji** |
+
+## {Шаг 1. Разминка: урок 53 и раньше||Step 1. Warm-up: unit 53 and earlier}
+
+__{Читаем вслух: слова урока 53||Read aloud: words of unit 53}__
+
+**Vakarykštis numeris paplito greitai. Internetinis laikraštis išplatino sensaciją: premjeras atsistatydina! Šaltinis anoniminis, citata iškraipyta, o vaizdas netikras, suklastotas. Politikas viešai pareiškė, kad tai šmeižtas, ir pridūrė: „Mane šmeižia trečia savaitė.“ Opozicija neoficialiai teigė ką kita, bet oficialiai nutylėjo. Reporterė pasiteiravo, ar bus paneigimas; ministerija paneigė gandus tik kitą dieną. Tądien komentatorius ir apžvalgininkas ginčijosi eteryje. „Aš abejoju patikimumu“, – tvirtino vienas. „Mąstykite!“ – perspėjo kitas. Fotografas prisipažino nufilmavęs ne premjerą, o jo brolį. Skandalas! Žiūrovų reakcija nustebino: niekas nereagavo. Anot mokslininkės, žmonės pavargo nuo sensacingų antraščių. Remiantis statistika, seniau tiražas buvo didesnis, bet ir propagandos, ir cenzūros būta daugiau. Žurnalistika be faktų yra tik triukšmas. Redaktorius paprašė, kad išsamiai patikrintume kiekvieną detalę: asmuo, pavadinimas, tikslumas, kontekstas. Aktualus reportažas sulaukė šimto laiškų. Stebėtojas trumpai paminėjo incidentą; juokingas nutikimas virto katastrofa. Kas sukėlė paniką? Klaidina ne kamera, ne mikrofonas, klaidina žmogus. Šališkas pranešimas suklaidino pusę šalies, nešališka apžvalga beveik nepasirodė. „Patikslink!“ – įsakė redaktorius. „Užduok klausimą, klausinėk, įrašyk!“ Sužinojau tiksliai: pareiškimas buvo išgalvotas. Kas išsigalvojo? Neįtikėtina, bet tai buvo klastotė. Šiandieninis skaitytojas nori patikėti. Žinios prasidės septintą; artėjantis savaitgalis ramus. Skiltis „Juokai“ vėl populiariausia rubrika. Tiesioginė transliacija iš zoologijos sodo atskleidė tiesą: pingvinas grįžo. Nepatikimas liudininkas liudijo prieš jį. Kokia išvada? Melas plinta greičiau, bet prasmė lieka. Mama tik užsiminė, kad vakarienė atšalo, ir patikino, kad tai ne gandas.**
+
+{Слова к тексту: **pavargti, pavargsta, pavargo** устать; **virsti, virsta, virto** превратиться; **išgalvoti, išgalvoja (išgalvotas)** выдумать; **zoologijos sodas (sodo)** зоопарк; **pingvinas** пингвин; **atšalti, atšąla, atšalo** остыть; **juokai** шутки; **būta** было (по следам); **iškraipytas (iškraipyta)** искажённый.||Words for the text: **pavargti, pavargsta, pavargo** to get tired; **virsti, virsta, virto** to turn into; **išgalvoti, išgalvoja (išgalvotas)** to make up; **zoologijos sodas (sodo)** zoo; **pingvinas** penguin; **atšalti, atšąla, atšalo** to go cold; **juokai** jokes; **būta** there had been; **iškraipytas (iškraipyta)** distorted.}
+
+EX 1 3 {Передайте слова||Report the words} 1 **„Aš nekaltas.“ → Vyras sakė, kad …** 2 **„Kur buvote vakar?“ → Policininkas paklausė manęs, …** 3 **„Ar matėte jį?“ → Jis paklausė mūsų, …** 4 **„Palaukite!“ → Ji paprašė, kad mes …**
+
+EX 2 3 {Скажите, верите ли вы и почему||Say whether you believe it and why} 1 **Ryklys Neryje.** 2 **Rytoj snigs.** 3 **Kava gydo viską.**
+
+{Слова к тексту: **ryklys** акула; **Neris (Neryje)** Нерис (река).||Words for the text: **ryklys** shark; **Neris (Neryje)** the Neris (river).}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Допрос||Dialogue 1. An interrogation}__
+
+- **Kur buvote antradienį devintą vakaro?**
+- **Namuose. Žiūrėjau detektyvą.**
+- **Kas tai gali patvirtinti?**
+- **Katė. Ji mano alibi.**
+- **Kaimynas sako matęs jus prie sandėlio.**
+- **Kaimynas sakosi matęs ir ateivius.**
+
+__{Диалог 2. Нас обокрали||Dialogue 2. We've been burgled}__
+
+- **Policija? Mus apvogė!**
+- **Ramiai. Kas dingo?**
+- **Televizorius, papuošalai ir… visas šaldytuvas.**
+- **Ar durys išlaužtos?**
+- **Ne. Įsilaužta pro virtuvės langą. Palikta labai purvinų pėdsakų.**
+- **Nieko nelieskite. Atvyksime surašyti protokolo. Ar vagys paliko ko nors valgyti?**
+
+__{Диалог 3. В суде||Dialogue 3. In court}__
+
+- **Kaltinamasis, ar prisipažįstate?**
+- **Ne, teisėja. Prisiekiu, esu nekaltas.**
+- **Rasti jūsų pirštų atspaudai.**
+- **Žinoma! Aš tame banke dirbu.**
+- **O pinigai jūsų rūsyje?**
+- **Gerbiama teisėja, ar galiu pasikalbėti su advokatu?**
+
+__{Диалог 4. Мошенник по телефону||Dialogue 4. A phone scam}__
+
+- **Laba diena, čia bankas. Jūsų sąskaita esą pavojuje.**
+- **Oi! Ką daryti?**
+- **Pasakykite slaptažodį, ir mes imsimės priemonių.**
+- **Tuoj. Tik mano sūnus irgi nori pasikalbėti. Jis tyrėjas.**
+- **… Atsiprašau, suklydau numeriu.**
+- **Keista. Trečias „bankas“ šią savaitę suklysta.**
+
+__{Диалог 5. Адвокат и клиент||Dialogue 5. A lawyer and her client}__
+
+- **Prokuroras prašo dvejų metų.**
+- **Kalėjimo? Už vieną dviratį?**
+- **Už keturiasdešimt. Bet kadangi atlyginote žalą, tikiuosi, nuteis lygtinai.**
+- **O jeigu ne?**
+- **Apskųsime. Tik prašau: į teismą neatvažiuokite dviračiu.**
+- **Kodėl? Šį pirkau!**
+
+__{Диалог 6. Подозрительный сосед||Dialogue 6. A suspicious neighbour}__
+
+- **Kaimynas įtartinas. Naktį kasa sode.**
+- **Gal bulves?**
+- **Vasarį? Ir vis dairosi. Tikrai kažką nužudė.**
+- **Tai paskambink policijai.**
+- **Skambinau. Budintis pareigūnas klausė, ar tai aš skambinau ir praeitą savaitę.**
+- **O buvo kaip praeitą savaitę?**
+
+{Слова к тексту: **ateivis (ateivius)** инопланетянин; **liesti, liečia, lietė** трогать; **irgi** тоже; **dairytis, dairosi, dairėsi** озираться; **kasti, kasa, kasė** копать; **praeitas (praeitą)** прошлый; **papuošalas (papuošalai)** украшение; **sakosi** говорит про себя, что; **pasikalbėti, pasikalba, pasikalbėjo** поговорить; **pasakyti, pasako, pasakė** сказать.||Words for the text: **ateivis (ateivius)** alien; **liesti, liečia, lietė** to touch; **irgi** also; **dairytis, dairosi, dairėsi** to look around; **kasti, kasa, kasė** to dig; **praeitas (praeitą)** last; **papuošalas (papuošalai)** jewel; **sakosi** claims to; **pasikalbėti, pasikalba, pasikalbėjo** to have a talk; **pasakyti, pasako, pasakė** to tell.}
+
+__{Текст. Кража картины||Text. The stolen painting}__
+
+**Pirmadienį Pajūrio muziejaus sargas Benas rado tuščią rėmą. Iš salės buvo pagrobtas garsus paveikslas „Audra“. Langas sveikas, durys užrakintos, signalizacija tylėjo. „Čia būta saviškio“, – iš karto pasakė tyrėja Ugnė. Buvo pradėta baudžiamoji byla, apklausti visi darbuotojai, atlikta krata trijuose butuose. Nieko nerasta.**
+
+**Netrukus atsirado įtariamasis. Restauratorius Vytas tą naktį esą miegojęs, bet kaimynė tvirtino mačiusi šviesą jo dirbtuvėje. Jis neigė kaltę, gynėsi, paskui nutilo. Laikraščiai jau rašė apie kontrabandą ir milijonus. Direktorius reikalavo griežčiausios bausmės. Tik Ugnei kažkas buvo įtartina: žmogus, neva pavogęs milijoną, tebevalgė pietums duoną su sūriu ir taisė batus.**
+
+**Po savaitės ji paprašė parodyti muziejaus dokumentus. Paaiškėjo, kad „Audra“ jau dešimt metų buvo klastotė: tikrąjį paveikslą kadaise tyliai pardavė pats direktorius. Vytas tai pastebėjo valydamas dažus. Jis bijojo, kad niekas nepatikės, todėl išnešė klastotę kaip įrodymą. Teismas direktorių nuteisė, Vytą išteisino, bet liepė atlyginti už rėmą. „Teisingas nuosprendis, – sakė Vytas. – Rėmas tikrai buvo tikras.“**
+
+{Слова к тексту: **rėmas (rėmą)** рама; **užrakintas (užrakintos)** запертый; **signalizacija** сигнализация; **savas (saviškio)** свой человек; **restauratorius** реставратор; **šviesa (šviesą)** свет; **nutilti, nutyla, nutilo** замолчать; **tebevalgyti** всё ещё есть; **paaiškėti, paaiškėja, paaiškėjo** выясниться; **parduoti, parduoda, pardavė** продать; **liepti, liepia, liepė** велеть; **Benas** Бенас; **Ugnė** Угне; **Vytas** Витас; **tikrasis (tikrąjį)** настоящий; **pavogęs** укравший.||Words for the text: **rėmas (rėmą)** frame; **užrakintas (užrakintos)** locked; **signalizacija** alarm; **savas (saviškio)** insider; **restauratorius** restorer; **šviesa (šviesą)** light; **nutilti, nutyla, nutilo** to fall silent; **tebevalgyti** to be still eating; **paaiškėti, paaiškėja, paaiškėjo** to turn out; **parduoti, parduoda, pardavė** to sell; **liepti, liepia, liepė** to order; **Benas** Benas; **Ugnė** Ugnė; **Vytas** Vytas; **tikrasis (tikrąjį)** the genuine; **pavogęs** who had stolen.}
+
+__{Читаем вслух: говорят, что…||Read aloud: they say that…}__
+
+| {С союзом||With a linker} | {С причастием||With a participle} |
+|---|---|
+| **Jis sako, kad nieko nežino.** | **Jis sakosi nieko nežinąs.** |
+| **Ona tvirtina, kad nieko nematė.** | **Ona tvirtina nieko nemačiusi.** |
+| **Jie sako, kad buvo namuose.** | **Jie sakosi buvę namuose.** |
+| **Kalbama, kad direktorius pabėgo.** | **Direktorius esą pabėgęs.** |
+| **Matyti, kad čia buvo žmonių.** | **Čia būta žmonių.** |
+
+{Слова к тексту: **nežinąs** что не знает; **sakosi, sakytis** говорить о себе.||Words for the text: **nežinąs** (says) that he does not know; **sakosi, sakytis** to claim.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Policija tiria bylą. Tyrė pusę metų. Kas tirs? Ištyrė visus pėdsakus. Kas ištirs priežastis? Viską ištiria laboratorijoje. Įtariu kaimyną. Ką įtariate? Įtarė ne tą. Apkaltino vagyste. Manęs neapkaltinsi! Kas ką apkaltina?**
+- **Teismas nuteisė plėšiką. Nuteis lygtinai. Nuteistas iki gyvos galvos. Už tai baudžia. Nebausk vaiko! Baudė griežtai. Suėmė bendrininką. Kas suima? Suimtas oro uoste. Sulaikė du vyrus. Sulaiko prie sienos. Sulaikykite jį!**
+- **Paleido po valandos. Paleiskite mane! Kada paleidžia? Teismas išteisino. Išteisinta moteris verkė. Nieko neišteisina. Apskundė nuosprendį. Apskųsime baudą. Jis viską apskundžia. Pažeidė taisykles. Pažeidžia įstatymą. Nepažeisk mano teisių!**
+- **Apiplėšė banką. Mane apiplėšė! Kas apiplėšia bažnyčią? Vagia laiką. Vogė obuolius. Nevok! Vogti negarbinga. Apvogė turistus. Mus apvogė traukinyje. Metro apvagia dažnai. Įsilaužė naktį. Įsilaužia į kompiuterius. Kas įsilaužė? Sukčiauja internete. Sukčiavo dešimt metų. Nesukčiauk!**
+- **Papirko sargą. Teisėjo nepapirksi. Paperka valdininkus. Nužudė iš pavydo. Kas ką nužudo filme? Nužudytas karalius. Nemušk šuns! Lietus muša langą. Mušė varpas. Sumušė rekordą. Sumušė girtą. Jis sumuš visus. Grasino peiliu. Negrasink man! Kas jums grasina?**
+- **Įrodyk! Įrodė savo tiesą. Kas įrodys? Šaudo į taikinį. Šaudė į orą. Nešaudykite! Slapstosi miške. Slapstėsi pas tetą. Nuo ko slapstaisi? Gaudo drugelius. Gaudė vagį. Pagauk kamuolį! Pagavo žuvį. Pagausi slogą. Persekioja mintis. Persekiojo automobilį. Persekioti draudžiama.**
+- **Naktį budi du. Budėjo prie ligonio. Kas šiandien budi? Patruliuoja mieste. Patruliavo su šunimi. Patruliuos ir naktį. Surašė protokolą. Surašykite skundą. Surašo daiktus. Prisiekiu! Prisiekė sakyti tiesą. Prisiek! Atlyginkite žalą. Atlygino nuostolius. Kas atlygins?**
+- **Pagrobė vaiką. Pagrobtas verslininkas. Vėjas pagrobė skrybėlę. Ginasi pats. Gynėsi ilgai. Ginkitės! Neigia kaltę. Neigė viską. Neneik! Išlaužė duris. Išlaužta spyna. Išlauš ir seifą. Įvykdė nusikaltimą. Įvykdyk pažadą! Planas įvykdytas.**
+- **Griežtas teisėjas. Teisėja tyli. Teisėjas parodė kortelę. Geras advokatas. Mano advokatė. Advokatų kontora. Prokuroras kaltina. Prokurorė klausinėja. Prokuroro kalba. Jauna tyrėja. Tyrėjas ieško. Tyrėjų grupė. Policijos pareigūnas. Pareigūnė budi. Pareigūnų pareiga.**
+- **Pavojingas nusikaltėlis. Nusikaltėlių pasaulis. Nusikaltėlė pabėgo. Kaltinamasis tyli. Kaltinamoji verkia. Kaltinamojo žodis. Ieško įtariamojo. Įtariamasis sulaikytas. Du įtariamieji. Kalinys pabėgo. Kaliniai dirba. Kalinio laiškas.**
+- **Interneto sukčiai. Sukčius prisipažino. Pasitikėjo sukčiumi. Bankų plėšikas. Plėšikai su kaukėmis. Plėšiko pėdsakai. Žudikas laisvėje. Kas žudikas? Žudiko motyvas. Naktinis sargas. Sargas miega. Sargo šuo. Klubo apsaugininkas. Apsaugininkai prie durų. Apsaugininkė šypsosi. Jo bendrininkas. Bendrininkai pabėgo. Bendrininkų nebuvo.**
+- **Dar nepilnametis. Nepilnamečiams neparduodame. Nepilnametė viena. Teismas prasideda. Teismo salė. Teisme tylu. Sudėtinga byla. Bylos dokumentai. Pralaimėjo bylą. Iškelta baudžiamoji byla. Baudžiamosios bylos medžiaga. Senas nusikaltimas. Nusikaltimo vieta. Nusikaltimų mažėja.**
+- **Kelių eismo pažeidimas. Pažeidimų nerasta. Taisyklių pažeidimas. Rimtas įtarimas. Įtarimai pasitvirtino. Be įtarimo. Sunkus kaltinimas. Kaltinimo liudininkas. Kaltinimai atmesti. Teismo nuosprendis. Nuosprendžio laukia. Nuosprendis neteisingas. Griežta bausmė. Bausmės vengia. Bausmė lygtinai.**
+- **Kalėjimas senas. Kalėjimo vartai. Sėdi kalėjime. Areštas parai. Turto areštas. Po arešto. Pateikė apeliaciją. Apeliacijos teismas. Apeliacija atmesta. Pateikė ieškinį. Ieškinio suma. Ieškinys pagrįstas. Šalies konstitucija. Konstitucijos diena. Pagal konstituciją. Civilinis kodeksas. Kodekso straipsnis. Pagal kodeksą.**
+- **Kur teisingumas? Teisingumo ministras. Ieško teisingumo. Gynybos žodis. Gynyba tyli. Savo gynybai. Banko apiplėšimas. Apiplėšimo liudininkė. Įtariamas apiplėšimu. Naktinis įsilaužimas. Įsilaužimo pėdsakai. Įsilaužimų daugėja. Telefoninis sukčiavimas. Sukčiavimo schema. Nuteistas už sukčiavimą.**
+- **Davė kyšį. Kyšis vokelyje. Kyšių neimu. Kova su korupcija. Korupcijos skandalas. Korupcija mažėja. Cigarečių kontrabanda. Kontrabandos kelias. Veža kontrabandą. Pardavinėja narkotikus. Narkotikai griauna gyvenimą. Priklausomas nuo narkotikų. Smurtas namuose. Smurto auka. Ne smurtui!**
+- **Rimtas grasinimas. Grasinimų nebijau. Laiškas su grasinimais. Tai šantažas! Šantažo auka. Nepasiduok šantažui. Liudytojo parodymai. Davė parodymus. Keičia parodymus. Tvirtas įrodymas. Įrodymų per mažai. Be įrodymų. Piršto atspaudas. Rasta atspaudų. Bato atspaudas.**
+- **Šaltas ginklas. Ginklas užtaisytas. Ginklų paroda. Nuaidėjo šūvis. Trys šūviai. Po šūvio. Uždėjo antrankius. Su antrankiais. Antrankiai per dideli. Atlieka kratą. Krata namuose. Kratos metu. Policijos protokolas. Pasirašė protokolą. Protokolo kopija. Davė priesaiką. Priesaikos tekstas. Gydytojo priesaika. Tvirtas alibi. Neturi alibi. Patikrino alibi. Nusikaltimo motyvas. Motyvas aiškus. Motyvo nėra.**
+- **Neteisėtas darbas. Neteisėta statyba. Neteisėti veiksmai. Žmogus nekaltas. Nekalta auka. Nekalti nukentėjo. Teisingas sprendimas. Teisinga kaina. Teisingi atsakymai. Įtartinas daiktas. Įtartina tyla. Įtartinai pigu. Tyčinis gaisras. Tyčinė klaida. Tyčiniai veiksmai. Nesąžiningas žaidimas. Nesąžininga konkurencija. Nesąžiningi pardavėjai. Garbingas žmogus. Garbinga profesija. Garbingi svečiai.**
+- **Jis esą sergąs. Ji esą nieko nežinojusi. Esą lijo. Neva pamiršo. Neva dirba. Neva atsitiktinai. Tariamai nupirko. Tariamai nekaltas. Tariamai padėjo. Nuteistas lygtinai. Lygtinai dvejiems metams. Kalės iki gyvos galvos. Iki gyvos galvos už žmogžudystę. Reikia imtis priemonių. Miestas ėmėsi priemonių. Kas imsis priemonių?**
+
+{Слова к тексту: **griauti, griauna, griovė** разрушать; **laboratorija** лаборатория; **metro** метро; **rekordas (rekordą)** рекорд; **taikinys (taikinį)** мишень; **skrybėlė (skrybėlę)** шляпа; **pažadas (pažadą)** обещание; **kontora** контора; **pareiga** долг; **pasitvirtinti, pasitvirtina, pasitvirtino** подтвердиться; **para (parai)** сутки; **pagrįstas** обоснованный; **civilinis** гражданский; **telefoninis** телефонный; **schema** схема; **vokelis (vokelyje)** конверт; **cigaretė (cigarečių)** сигарета; **pasiduoti, pasiduoda** поддаться; **užtaisytas** заряженный; **nuaidėti, nuaidi, nuaidėjo** прогреметь; **uždėti, uždeda, uždėjo** надеть; **tekstas** текст; **veiksmas (veiksmai)** действие; **tyla** тишина; **kalėti, kali, kalėjo** сидеть в тюрьме; **žmogžudystė (žmogžudystę)** убийство; **sergąs** что болен; **nuteistas** осуждённый; **daugėti, daugėja, daugėjo** становиться больше; **pardavinėti, pardavinėja, pardavinėjo** торговать; **iškelti, iškelia, iškėlė (bylą)** возбудить (дело); **drugelis (drugelius)** бабочка; **negarbinga** недостойно; **parduoti, parduoda, pardavė** продать; **priklausomas** зависимый.||Words for the text: **griauti, griauna, griovė** to ruin; **laboratorija** laboratory; **metro** metro; **rekordas (rekordą)** record; **taikinys (taikinį)** target; **skrybėlė (skrybėlę)** hat; **pažadas (pažadą)** promise; **kontora** office; **pareiga** duty; **pasitvirtinti, pasitvirtina, pasitvirtino** to be confirmed; **para (parai)** 24 hours; **pagrįstas** well-founded; **civilinis** civil; **telefoninis** phone; **schema** scheme; **vokelis (vokelyje)** envelope; **cigaretė (cigarečių)** cigarette; **pasiduoti, pasiduoda** to give in; **užtaisytas** loaded; **nuaidėti, nuaidi, nuaidėjo** to ring out; **uždėti, uždeda, uždėjo** to put on; **tekstas** text; **veiksmas (veiksmai)** action; **tyla** silence; **kalėti, kali, kalėjo** to be in prison; **žmogžudystė (žmogžudystę)** murder; **sergąs** that he is ill; **nuteistas** convicted; **daugėti, daugėja, daugėjo** to grow in number; **pardavinėti, pardavinėja, pardavinėjo** to deal in; **iškelti, iškelia, iškėlė (bylą)** to open (a case); **drugelis (drugelius)** butterfly; **negarbinga** (it is) dishonourable; **parduoti, parduoda, pardavė** to sell; **priklausomas** addicted.}
+
+EX 3 1 {Послушайте сводку полиции. Запишите||Listen to the police report. Write down}: {что и когда ограбили, сколько подозреваемых, что утверждает один из них, какие есть доказательства, чего просит полиция||what was robbed and when, how many suspects, what one of them claims, what evidence there is, what the police ask for}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **teisėjas · advokatas · prokuroras · plėšikas**
+2. **vogti · apiplėšti · įsilaužti · budėti**
+3. **nuosprendis · bausmė · kalėjimas · šūvis**
+4. **įrodymas · atspaudas · parodymai · kyšis**
+5. **nekaltas · įtartinas · neteisėtas · nesąžiningas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Įtariamasis turi tvirtą alibi.** ({диалог 1||dialogue 1})
+2. **Vagys įėjo pro duris.** ({диалог 2||dialogue 2})
+3. **Kaltinamasis dirba tame pačiame banke.** ({диалог 3||dialogue 3})
+4. **Vytas pavogė tikrą paveikslą.** ({текст||text})
+5. **Direktorius buvo nuteistas.** ({текст||text})
+
+{Слова к тексту: **Vytas** Витас.||Words for the text: **Vytas** Vytas.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Пересказ с причастием||Reporting with a participle}
+
+{Если тот, кто говорит, и тот, о ком речь, это одно лицо, вместо **kad** можно поставить причастие в именительном падеже. Оно согласуется с подлежащим.||When the speaker talks about himself or herself, a nominative participle can replace **kad**. It agrees with the subject.}
+
+| {Кто||Who} | {Сейчас||Present} | {Раньше||Past} |
+|---|---|---|
+| **jis** | **sakosi žinąs** | **sakosi matęs** |
+| **ji** | **sakosi žinanti** | **sakosi mačiusi** |
+| **jie** | **sakosi žiną** | **sakosi matę** |
+| **jos** | **sakosi žinančios** | **sakosi mačiusios** |
+
+{Глаголы: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. В настоящем времени мужской род короткий: **žinąs, dirbąs, esąs**.||Verbs: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. In the present the masculine is short: **žinąs, dirbąs, esąs**.}
+
+### {Сам не видел||I was not a witness}
+
+| {Средство||Means} | {Пример||Example} | {Что слышит собеседник||What the listener hears} |
+|---|---|---|
+| **esą, neva, tariamai** | **Jis esą sirgęs.** | {так говорят, я не ручаюсь||so they say, I do not vouch for it} |
+| {причастие вместо глагола||a participle instead of a verb} | **Direktorius pabėgęs.** | {по слухам||by hearsay} |
+| **pasak, anot** | **Anot tyrėjos, jis kaltas.** | {источник назван||the source is named} |
+
+### {Пассив без деятеля: **-ta, -ma**||The neuter passive: **-ta, -ma**}
+
+| {Форма||Form} | {Пример||Example} | {Смысл||Meaning} |
+|---|---|---|
+| **-ta** + {родительный||genitive} | **Čia būta žmonių. Palikta pėdsakų.** | {судя по следам||judging by the traces} |
+| **-ta** | **Įsilaužta naktį. Nieko nerasta.** | {сделано, кем, неизвестно||done, by whom is unknown} |
+| **-ma** | **Kalbama, ieškoma, manoma** | {говорят, ищут, считают||it is said, sought, believed} |
+
+{Слова к тексту: **žinąs, žinanti** что знает; **žiną, žinančios** что знают; **dirbąs** что работает; **esąs** что (он) есть; **sakosi, sakytis** говорить о себе; **manoma** считают.||Words for the text: **žinąs, žinanti** that he/she knows; **žiną, žinančios** that they know; **dirbąs** that he works; **esąs** that he is; **sakosi, sakytis** to claim; **manoma** it is believed.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Ona tvirtina nieko nemačiusi / nematęs.**
+2. **Jie sakosi buvę / buvo namuose.**
+3. **Čia būta / buvo įtartinų žmonių: pilna pėdsakų.** ({судя по следам||judging by the traces})
+4. **Policija dar ieško, bet kol kas nieko nerasta / neradęs.**
+5. **Tomas sakosi žinąs / žinanti tiesą.**
+6. **Kaltinamąjį / Kaltinamasis nuteisė lygtinai.**
+
+{Слова к тексту: **žinąs, žinanti** что знает; **sakosi, sakytis** говорить о себе.||Words for the text: **žinąs, žinanti** that he/she knows; **sakosi, sakytis** to claim.}
+
+EX 7 3 {Уберите **kad**||Remove **kad**}. **Jis tvirtina, kad nieko nematė. → Jis tvirtina nieko nematęs.** 1 **Ji sako, kad buvo namuose. → Ji sakosi …** 2 **Vyras teigia, kad pinigus rado. → Vyras teigia …** 3 **Jie tvirtina, kad nieko nepavogė. → Jie tvirtina …** 4 **Liudytoja sako, kad girdėjo šūvį. → Liudytoja sakosi …**
+
+EX 8 3 {Скажите безлично, на **-ta**||Make it impersonal with **-ta**} 1 **Kažkas įsilaužė pro langą. → …** 2 **Čia buvo vaikų. → Čia …** 3 **Nieko nerado. → …** 4 **Kažkas čia rūkė. → Čia …**
+
+{Слова к тексту: **sakosi, sakytis** говорить о себе.||Words for the text: **sakosi, sakytis** to claim.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar kaimynus …** (apvogti)
+2. **Policija … du įtariamuosius.** (sulaikyti, {прошлое||past})
+3. **Teismas … direktorių.** (nuteisti, {прошлое||past})
+4. **Kas šiąnakt …?** (budėti, {сейчас||now})
+5. **Kaltinamasis viską …** (neigti, {сейчас||now})
+6. **Nusikaltėlis jau metus … užsienyje.** (slapstytis, {сейчас||now})
+
+{Слова к тексту: **šiąnakt** этой ночью.||Words for the text: **šiąnakt** tonight.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Advokatas gina …** (kaltinamasis)
+2. **Rasta pirštų …** (atspaudas, {много||plural})
+3. **Laukiame teismo …** (nuosprendis)
+4. **Šis filmas ne …** (nepilnametis, {много||plural})
+5. **Jis nuteistas už …** (sukčiavimas)
+6. **Sėdi …** (kalėjimas)
+
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **tvirtina / nieko / kaltinamasis / nematęs**
+2. **langą / įsilaužta / virtuvės / pro**
+3. **du / sulaikė / įtariamuosius / policija**
+4. **žmonių / čia / matyt / būta**
+5. **apskundė / teismo / advokatas / nuosprendį**
+
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Обвиняемый утверждает, что ничего не видел.||The accused claims to have seen nothing.}
+2. {Нас обокрали!||We've been burgled!}
+3. {Взломали через окно.||They broke in through the window.}
+4. {У него нет алиби.||He has no alibi.}
+5. {Он якобы болел.||He was supposedly ill.}
+6. {Нужно принять меры.||Measures must be taken.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Ona sakosi nieko nematęs.
+2. Kaltinamąsis tyli.
+3. Čia būta žmonės.
+4. Jis neturi alibio.
+5. Jie tvirtina buvo namuose.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Два свидетеля||Two witnesses}. {Втроём. Двое «видели» одну и ту же кражу, но рассказывают по-разному. Следователь задаёт вопросы и подводит итог: что доказано, а что только утверждают.||In threes. Two people "saw" the same theft but tell it differently. The investigator asks questions and sums up what is proven and what is only claimed.}
+
+EX 16 5 {Криминальная хроника||A crime report}. {Напишите заметку в 130–160 слов: что случилось, что найдено, что утверждает подозреваемый, что говорят соседи, чем закончилось. Не меньше трёх причастий вместо **kad** и двух форм на **-ta**.||Write a report of 130 to 160 words: what happened, what was found, what the suspect claims, what the neighbours say, how it ended. Use at least three participles instead of **kad** and two forms in **-ta**.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Причастие согласовано: **ji mačiusi, jie matę**||The participle agrees: **ji mačiusi, jie matę**}
+- {После **būta, palikta** родительный||The genitive follows **būta, palikta**}
+- {**Esą, neva** только там, где вы не ручаетесь||**Esą, neva** only where you do not vouch for it}
+- {**Kaltinamojo, įtariamąjį** в верном падеже||**Kaltinamojo, įtariamąjį** in the right case}
+- {Факты и утверждения разделены||Facts and claims are kept apart}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 55.** Задания 15–20 повторяют уроки 1–53.||20 items, one point each. **16 points open unit 55.** Items 15 to 20 repeat units 1 to 53.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что украли?||What was stolen?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Какой приговор?||What was the sentence?} | 1 | {Слова||Words} |
+| 3 | {Что значит **įrodymas**?||What does **įrodymas** mean?} | 1 | {Слова||Words} |
+| 4 | {Кто защищает в суде?||Who defends you in court?} **advokatas / prokuroras / sargas** | 1 | {Слова||Words} |
+| 5 | **Ji tvirtina nieko nemačiusi / nematęs.** | 2 | {Причастия||Participles} |
+| 6 | **Jie sakosi buvę / buvo namuose.** | 2 | {Причастия||Participles} |
+| 7 | **Čia būta žmonių / žmonės.** | 2 | {Причастия||Participles} |
+| 8 | **Jis sakosi viską …** (žinoti, {сейчас||now}) | 3 | {Причастия||Participles} |
+| 9 | **Vyras teigia pinigus …** (rasti) | 3 | {Причастия||Participles} |
+| 10 | **… pro langą.** (įsilaužti, **-ta**) | 3 | {Причастия||Participles} |
+| 11 | **be** + alibi → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Policija … du vyrus.** (sulaikyti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **reikia / priemonių / imtis** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Нас обокрали!»||In Lithuanian: *We've been burgled!*} | 4 | {Фразы||Phrases} |
+| 15 | **Jis paklausė, ar / kad turiu laiko.** | 2 | {Урок 53||Unit 53} |
+| 16 | **Anot …, niekas nenukentėjo.** (policija) | 3 | {Урок 53||Unit 53} |
+| 17 | **Pereikite …** (gatvė) | 3 | {Урок 52||Unit 52} |
+| 18 | **Pasiilgau …** (draugai) | 3 | {Урок 51||Unit 51} |
+| 19 | **Tiltas buvo … pernai.** (pastatyti) | 3 | {Урок 50||Unit 50} |
+| 20 | **Kai atėjau, jie jau … išėję.** (būti) | 3 | {Урок 49||Unit 49} |
+
+{Слова к тексту: **sakosi, sakytis** говорить о себе.||Words for the text: **sakosi, sakytis** to claim.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Sakosi matęs** близко к «говорит, что видел (сам)»: возвратное **sakosi** значит «говорит о себе».
+- **Esą** это «мол»: **jis esą sirgęs**, «он, мол, болел».
+- **Čia būta žmonių** похоже на северное «здесь было хожено»: по следам видно, кто-то был.
+- **Bylą iškelti** «возбудить дело», **bylą laimėti** «выиграть дело».
+- **Teisingas** это и «справедливый», и «правильный».
+@en
+- **Tvirtina nematęs** works like *claims not to have seen*: one subject, no **kad**.
+- The participle shows gender and number: **matęs, mačiusi, matę, mačiusios**.
+- **Esą** and **neva** do the job of *allegedly* and *supposedly*.
+- **Čia būta žmonių** has no English twin: *there have been people here, I can tell*.
+- **Byla** is a court case; **reikalas** is a matter or affair.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Policija praneša. Penktadienį apie vidurnaktį apiplėšta juvelyrikos parduotuvė. Sulaikyti du įtariamieji, trečias slapstosi. Vienas iš jų tvirtina tą naktį miegojęs, tačiau rasta jo pirštų atspaudų. Prašome liudytojų paskambinti nemokamu numeriu.** |
+| 11 | 1 **Kaltinamasis tvirtina nieko nematęs.** · 2 **Įsilaužta pro virtuvės langą.** · 3 **Ji sakosi buvusi namuose.** · 4 **Čia, matyt, būta žmonių.** · 5 **Advokatas apskundė teismo nuosprendį.** |
+| {Тест||Test} 1 | **Naktį iš muziejaus pavogtas senas laikrodis.** |
+| {Тест||Test} 2 | **Teismas jį nuteisė dvejiems metams lygtinai.** |
+
+{Слова к тексту: **juvelyrika (juvelyrikos)** ювелирные изделия; **sakosi, sakytis** говорить о себе; **reikalas** дело, вопрос; **pavogtas** украденный.||Words for the text: **juvelyrika (juvelyrikos)** jewellery; **sakosi, sakytis** to claim; **reikalas** matter; **pavogtas** stolen.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **… kad jis nekaltas.** · 2 **… kur buvau vakar (dieną prieš tai).** · 3 **… ar matėme jį.** · 4 **… palauktume.** |
+| 2 | {возможные ответы||possible answers}: 1 **Netikiu, tai klastotė.** · 2 **Tikiu, nes taip sakė per radiją.** · 3 **Abejoju, ar tai tiesa.** |
+| 3 | {ювелирный магазин, в пятницу около полуночи · трое, двое задержаны · что спал · отпечатки пальцев · свидетелей позвонить||a jeweller's, on Friday around midnight · three, two detained · that he was asleep · fingerprints · witnesses to call} |
+| 4 | 1 **plėšikas** · 2 **budėti** · 3 **šūvis** · 4 **kyšis** · 5 **nekaltas** |
+| 5 | {1 неверно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 false · 2 false · 3 true · 4 false · 5 true} |
+| 6 | 1 **nemačiusi** · 2 **buvę** · 3 **būta** · 4 **nerasta** · 5 **žinąs** · 6 **Kaltinamąjį** |
+| 7 | 1 **… buvusi namuose.** · 2 **… pinigus radęs.** · 3 **… nieko nepavogę.** · 4 **… girdėjusi šūvį.** |
+| 8 | 1 **Įsilaužta pro langą.** · 2 **Čia būta vaikų.** · 3 **Nieko nerasta.** · 4 **Čia rūkyta.** |
+| 9 | 1 **apvogė** · 2 **sulaikė** · 3 **nuteisė** · 4 **budi** · 5 **neigia** · 6 **slapstosi** |
+| 10 | 1 **kaltinamąjį** · 2 **atspaudų** · 3 **nuosprendžio** · 4 **nepilnamečiams** · 5 **sukčiavimą** · 6 **kalėjime** |
+| 12 | 1 **Kaltinamasis tvirtina nieko nematęs.** · 2 **Įsilaužta pro virtuvės langą.** · 3 **Policija sulaikė du įtariamuosius.** · 4 **Čia, matyt, būta žmonių.** · 5 **Advokatas apskundė teismo nuosprendį.** |
+| 13 | 1 **Kaltinamasis tvirtina nieko nematęs.** · 2 **Mus apvogė!** · 3 **Įsilaužta pro langą.** · 4 **Jis neturi alibi.** · 5 **Jis esą sirgęs.** · 6 **Reikia imtis priemonių.** |
+| 14 | 1 **Ona sakosi nieko nemačiusi.** · 2 **Kaltinamasis tyli.** · 3 **Čia būta žmonių.** · 4 **Jis neturi alibi.** · 5 **Jie tvirtina buvę namuose.** |
+| {Тест||Test} | 1) {старые часы||an old clock} · 2) {два года условно||two years on probation} · 3) {доказательство||proof} · 4) **advokatas** · 5) **nemačiusi** · 6) **buvę** · 7) **žmonių** · 8) **žinąs** · 9) **radęs** · 10) **Įsilaužta** · 11) **be alibi** · 12) **sulaikė** · 13) **Reikia imtis priemonių.** · 14) **Mus apvogė!** · 15) **ar** · 16) **policijos** · 17) **gatvę** · 18) **draugų** · 19) **pastatytas** · 20) **buvo** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

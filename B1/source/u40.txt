@@ -1,0 +1,483 @@
+# {B1, урок 40: Здоровый образ жизни||B1 unit 40: Healthy living}
+
+{После этого урока вы сможете говорить о привычках, сне, стрессе и питании, объяснять причины и давать советы. В уроке 80 новых слов и шесть способов назвать причину: **dėl ligos, iš baimės, nuo saulės, per klaidą, už pagalbą, draugų dėka**. А ещё дательный цели: **vaistai širdžiai**, «лекарство для сердца». После урока вас ждёт контрольная 10.||After this unit you can talk about habits, sleep, stress and food, explain causes and give advice. The unit has 80 new words and six ways to name a cause: **dėl ligos, iš baimės, nuo saulės, per klaidą, už pagalbą, draugų dėka**. Plus the dative of purpose: **vaistai širdžiai**, "medicine for the heart". Checkpoint 10 comes after this unit.}
+
+## {80 новых слов||80 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (19)
+bė́gti, bė́ga, bė́go|бежать|to run|
+mankštìntis, mankštìnasi, mankštìnosi|делать зарядку|to exercise|
+priáugti, priáuga, priáugo|прибавить (в весе)|to put on (weight)|
+atsigáuti, atsigáuna, atsigãvo|прийти в себя, поправиться|to recover|
+nustóti, nustója, nustójo|перестать|to stop doing|
+pérsivalgyti, pérsivalgo, pérsivalgė|переесть|to overeat|
+išsimiegóti, išsimiẽga, išsimiegójo|выспаться|to get enough sleep|
+nèrvintis, nèrvinasi, nèrvinosi|нервничать|to be nervous|
+nusiramìnti, nusiramìna, nusiramìno|успокоиться|to calm down|
+atsipalaidúoti, atsipalaidúoja, atsipalaidãvo|расслабиться|to relax|
+véngti, véngia, véngė|избегать|to avoid|
+keñkti, keñkia, keñkė|вредить|to harm|
+skãtinti, skãtina, skãtino|побуждать, стимулировать|to encourage|
+péršalti, péršąla, péršalo|простудиться|to catch a cold|
+stiprė́ti, stiprė́ja, stiprė́jo|крепнуть|to get stronger|
+silpnė́ti, silpnė́ja, silpnė́jo|слабеть|to get weaker|
+badáuti, badáuja, badãvo|голодать|to starve, to fast|
+džiaũgtis, džiaũgiasi, džiaũgėsi|радоваться|to be glad|
+pérvargti, pérvargsta, pérvargo|переутомиться|to be overtired|
+G {Тело и питание||Body and food} (16)
+mitýba|питание|nutrition, diet|
+vitamìnas|витамин|vitamin|
+báltymas|белок|protein|
+riebalaĩ (E4)|жиры|fat|
+svõris|вес|weight|
+nutukìmas|ожирение|obesity|
+raumuõ (E1)|мышца|muscle|raumens raumenį raumenys raumenų raumenis raumeniui raumenims
+sąnarỹs|сустав|joint|sąnario sąnarį sąnariai sąnarių sąnarius sąnariams
+stùburas|позвоночник|spine|
+smẽgenys (E4)|мозг|brain|smegenų smegenis smegenims
+imunitètas|иммунитет|immunity|
+ìnkstas|почка|kidney|
+dietà|диета|diet (regime)|
+ener̃gija|энергия|energy|
+infèkcija|инфекция|infection|
+vìrusas|вирус|virus|
+G {Привычки и состояние||Habits and state} (24)
+gyvénsena|образ жизни|way of life|
+mankštà|зарядка, гимнастика|exercise|
+miẽgas|сон (состояние)|sleep|
+sãpnas|сновидение|dream|
+savìjauta|самочувствие|how one feels|
+ramýbė|покой|peace, calm|
+į́tampa|напряжение|tension|
+nẽrimas|тревога|anxiety|
+deprèsija|депрессия|depression|
+báimė|страх|fear|
+priklausomýbė|зависимость|addiction|
+alkohòlis|алкоголь|alcohol|
+póveikis|воздействие|effect|
+pasekmė̃|последствие|consequence|
+preveñcija|профилактика|prevention|
+žalà|вред|harm|
+naudà|польза|benefit|
+saĩkas|мера, умеренность|moderation|
+higienà|гигиена|hygiene|
+tem̃pas|темп|pace|
+psichològas, psichològė|психолог|psychologist|
+masãžas|массаж|massage|
+jogà|йога|yoga|
+sveikuõlis, sveikuõlė|приверженец здорового образа жизни|health enthusiast|
+G {Какой? Какая?||What kind?} (12)
+kenksmìngas, kenksmìnga|вредный|harmful|
+aktyvùs, aktyvì|активный|active|
+sėslùs, sėslì|сидячий, малоподвижный|sedentary|
+subalansúotas, subalansúota|сбалансированный|balanced|
+judrùs, judrì|подвижный|lively, mobile|
+nervìngas, nervìnga|нервный|nervous|
+emòcinis, emòcinė|эмоциональный|emotional|
+fìzinis, fìzinė|физический|physical|
+psìchinis, psìchinė|психический|mental|
+líesas, liesà|худой; нежирный|thin; lean|
+saikìngas, saikìnga|умеренный|moderate|
+atsparùs, atsparì|стойкий, устойчивый|resistant|
+G {Коротко||Short words} (9)
+dėkà|благодаря|thanks to|
+reguliariaĩ|регулярно|regularly|
+palaipsniuĩ|постепенно|gradually|
+pernelýg|чересчур|excessively|
+pakañkamai|достаточно|enough|
+beñt|хотя бы|at least|
+víen|только, одно лишь|only, solely|
+iš daliẽs|отчасти|partly|
+tuščiù skrandžiù|натощак|on an empty stomach|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E1 | {-uo с родительным -ens||-uo with the genitive -ens} | **raumuo** | **raumens, raumenį; raumenys, raumenų** |
+| E4 | {только множественное||plural only} | **riebalai, smegenys** | **riebalų; smegenų, smegenis** |
+
+{**Miegas** это сон как состояние, **sapnas** то, что снится. **Dėka** стоит после слова: **gydytojos dėka**.||**Miegas** is sleep, **sapnas** is a dream. **Dėka** follows its noun: **gydytojos dėka**.}
+
+## {Шаг 1. Разминка: урок 39 и раньше||Step 1. Warm-up: unit 39 and earlier}
+
+__{Читаем вслух: слова урока 39||Read aloud: words of unit 39}__
+
+**Mokykloje minėjome istorijos dieną. Istorikas pasakojo apie viduramžius: valdovas valdė, bajoras rinko karalių, valstietis dirbo, aukštuomenė šoko. Pagoniškas kraštas, vėlyvas krikštas, mūšis po mūšio, galinga kunigaikštystė… Vėliau kaimynų imperija užpuolė šalį, žmonės priešinosi. Kruvinas sukilimas žlugo, bet raštas išliko: slaptą spaudą platino knygnešys. Tarpukaris davė laisvę, respublika buvo paskelbta, bet priešas ją vėl okupavo. Okupacija, tremtis, žiauri kova: partizanas gynė mišką, kareivis šaudė, tremtinys rašė namo. Galiausiai Sąjūdis viską pakeitė. Visuomenė buvo vieninga, tauta sukilo taikiai, valdžia pasitraukė, sovietinis laikotarpis pasibaigė. Valstybę atkūrė amžiams! „Vadinasi, mes nugalėjome?“ – paklausė mokinys. „Taip, nepaisant visko. Vienybė yra galybė.“ Tuo metu rodė filmą: daugybė žmonių susivienijo ir stovėjo susikibę. Pasak mokytojo, demokratinė santvarka, politinė laisvė ir lygybė yra tikslai, kurių reikia siekti ir kuriuos reikia remti. Jaunuomenė klausė tyliai. Renginio metu kiekvienas narys gavo ženklą: herbas, istorinis simbolis. Dauguma verkė, kai skaitė laiškus iš archyvo. Šaltinis tikras: senolio, kurį ištrėmė, dienoraštis. Atminimas eina iš kartos į kartą. Senovė, karalystė, krikščioniškas pasaulis, sąjunga, teritorija, žmonija… Kiek daug žodžių! O auka viena: laikas.**
+
+{Слова к тексту: **vėlyvas** поздний; **šaudyti, šaudo, šaudė** стрелять; **susikibę** взявшись за руки; **santvarka** строй; **senolis** старец, предок; **dienoraštis** дневник; **rinkti, renka, rinko** выбирать.||Words for the text: **vėlyvas** late; **šaudyti, šaudo, šaudė** to shoot; **susikibę** holding hands; **santvarka** system; **senolis** old man, forefather; **dienoraštis** diary; **rinkti, renka, rinko** to elect.}
+
+EX 1 3 {Скажите коротко||Say it in short}: **kai saulė teka → …, kai lyja → …, kai svečiai išėjo → …, kai karas pasibaigė → …**
+
+EX 2 3 {Один или разные?||Same or different subject?} **… (eiti) namo, Jonas dainavo. · Jonui … (eiti) namo, lijo. · Vaikams … (miegoti), skaitau. · … (vairuoti) Ona nekalba telefonu.**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. У врача||Dialogue 1. At the doctor's}__
+
+- **Daktare, visą laiką esu pavargusi. Nuo ko tai?**
+- **Kiek valandų miegate?**
+- **Penkias. Dėl darbo nespėju išsimiegoti.**
+- **Štai ir priežastis. Miegas svarbesnis už vitaminus.**
+- **O gal reikia vaistų nuo streso?**
+- **Reikia ramybės. Ir bent pusvalandžio gryname ore.**
+
+__{Диалог 2. Спортзал||Dialogue 2. The gym}__
+
+- **Pradėjau sportuoti! Man skauda visus raumenis.**
+- **Nuo ko? Vakar tik bėgai.**
+- **Iš džiaugsmo pernelyg pasistengiau.**
+- **Didink tempą palaipsniui, kitaip pervargsi.**
+- **O kada pamatysiu rezultatą?**
+- **Reguliariai mankštindamasis, po dviejų mėnesių.**
+
+__{Диалог 3. Диета||Dialogue 3. The diet}__
+
+- **Vėl badauji? Tai kenkia sveikatai.**
+- **Priaugau penkis kilogramus per šventes!**
+- **Dieta be baltymų nepadės. Svarbi subalansuota mityba.**
+- **O pyragas gimtadienio proga?**
+- **Saikingai galima. Kartais reikia ir džiaugtis!**
+- **Tavo dėka jau jaučiuosi geriau. Kur šakutė?**
+
+__{Диалог 4. Как я бросил курить||Dialogue 4. How I quit smoking}__
+
+- **Kaip tau pavyko nustoti rūkyti?**
+- **Žmonos dėka. Ir iš baimės: gydytojas parodė plaučių nuotrauką.**
+- **Ar buvo sunku?**
+- **Pirmąją savaitę nervinausi dėl kiekvienos smulkmenos.**
+- **O dabar?**
+- **Kvėpuoju giliau, miegu ramiau. Priklausomybė nugalėta.**
+
+__{Диалог 5. Экзамены||Dialogue 5. Exams}__
+
+- **Kodėl nemiegi?**
+- **Iš nerimo. Rytoj egzaminas.**
+- **Nusiramink. Atsigulk, giliai kvėpuok.**
+- **Negaliu! Per tą egzaminą sapnuoju košmarus.**
+- **Viskas bus gerai. Sapnai ne tiesa.**
+- **Ačiū už palaikymą, mama.**
+
+__{Диалог 6. Моржи||Dialogue 6. Winter swimmers}__
+
+- **Jūs maudotės žiemą? Ar neperšąlate?**
+- **Atvirkščiai! Imunitetas stiprėja. Nesirgau dešimt metų.**
+- **Bet širdžiai tai kenkia?**
+- **Jeigu pradedi palaipsniui, nauda didesnė už žalą.**
+- **Aš iš šalčio nustočiau kvėpuoti!**
+- **Pabandykite nuo šalto dušo. Bent minutę.**
+
+{Слова к тексту: **daktaras** доктор; **pusvalandis** полчаса; **grynas oras** свежий воздух; **pasistengti, pasistengia, pasistengė** постараться; **didinti, didina, didino** увеличивать; **kitaip** иначе; **pamatyti, pamato, pamatė** увидеть; **smulkmena** мелочь; **sapnuoti, sapnuoja, sapnavo** видеть во сне; **košmaras** кошмар; **palaikymas** поддержка; **pabandyti, pabando, pabandė** попробовать; **pradėti, pradeda, pradėjo** начать.||Words for the text: **daktaras** doctor; **pusvalandis** half an hour; **grynas oras** fresh air; **pasistengti, pasistengia, pasistengė** to make an effort; **didinti, didina, didino** to increase; **kitaip** otherwise; **pamatyti, pamato, pamatė** to see; **smulkmena** trifle; **sapnuoti, sapnuoja, sapnavo** to dream; **košmaras** nightmare; **palaikymas** support; **pabandyti, pabando, pabandė** to try; **pradėti, pradeda, pradėjo** to begin.}
+
+__{Текст. Год без спешки||Text. A year without hurry}__
+
+**Prieš dvejus metus Mindaugas, sėkmingas vadybininkas, vieną rytą negalėjo atsikelti. Ne dėl ligos: rodikliai buvo geri. Dėl nuovargio. Dešimt metų jis gyveno įtemptai: miegojo po penkias valandas, valgė prie kompiuterio, gėrė šešis puodelius kavos, o šeštadieniais iš nerimo tikrino darbo laiškus. „Kūnas pasakė „ne“ anksčiau už mane“, – juokiasi jis dabar. Psichologė paklausė: „Kada paskutinį kartą džiaugėtės be priežasties?“ Mindaugas neprisiminė. Per ligą jis praleido du mėnesius darbo, bet atrado tylą. Pradėjo nuo mažų dalykų: išjungtas telefonas po aštuonių, ryto mankšta, pusryčiai su vaikais. Vietoj dietos paprastas maistas, vietoj sporto klubo miškas. Palaipsniui grįžo miegas, paskui energija, paskui humoras. Šeimos ir draugų dėka jis atsigavo. Dabar dirba tą patį darbą, bet kitu tempu. „Anksčiau sveikata man buvo priemonė darbui, – sako jis. – Dabar darbas yra priemonė gyvenimui.“ Kolegos iš pradžių šaipėsi, o šį pavasarį pusė skyriaus vaikšto pietų metu parke.**
+
+{Слова к тексту: **rodiklis** показатель; **įtemptai** напряжённо; **atrasti, atranda, atrado** открыть для себя; **tyla** тишина; **priemonė** средство; **šaipytis, šaiposi, šaipėsi** посмеиваться.||Words for the text: **rodiklis** indicator; **įtemptai** under pressure; **atrasti, atranda, atrado** to discover; **tyla** silence; **priemonė** means; **šaipytis, šaiposi, šaipėsi** to make fun.}
+
+__{Читаем вслух: почему?||Read aloud: why?}__
+
+| {Причина||Cause} | {Пример||Example} |
+|---|---|
+| **dėl** + {родительный||genitive} | **Dėl ligos praleidau dvi treniruotes.** |
+| **iš** + {родительный: чувство||genitive: a feeling} | **Verkė iš džiaugsmo, drebėjo iš baimės.** |
+| **nuo** + {родительный: внешнее||genitive: something outside} | **Oda parausta nuo saulės.** |
+| **per** + {винительный: помеха||accusative: an obstacle} | **Per triukšmą nieko negirdėjau.** |
+| **už** + {винительный: благодарность, наказание||accusative: thanks, punishment} | **Ačiū už pagalbą. Bauda už greitį.** |
+| {родительный||genitive} + **dėka** | **Gydytojų dėka jis pasveiko.** |
+
+{Слова к тексту: **drebėti, dreba, drebėjo** дрожать; **parausti, parausta, paraudo** покраснеть.||Words for the text: **drebėti, dreba, drebėjo** to tremble; **parausti, parausta, paraudo** to turn red.}
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Sportuok bent du kartus per savaitę! Sportavau jaunystėje, sportuosiu ir senatvėje.**
+- **Senelis mankštinasi kasdien. Mankštinuosi prie lango. Mankštinkitės drauge!**
+- **Ryto mankšta trunka dešimt minučių. Mankšta stuburui, mankšta akims.**
+- **Priaugo svorio per žiemą. Kiek priaugai? Vaikas priauga po kilogramą.**
+- **Svoris nesikeičia. Koks tavo svoris? Svorio nesakysiu!**
+- **Po operacijos atsigavo greitai. Atsigausime! Miestas atsigauna po audros.**
+- **Nustok nervintis! Lietus nustojo. Nustojau gerti kavą vakare.**
+- **Persivalgiau! Per Kalėdas visi persivalgo. Persivalgyti kenksminga.**
+- **Pagaliau išsimiegojau. Ar išsimiegojai? Neišsimiegojęs žmogus piktas. Reikia išsimiegoti.**
+- **Ko nerviniesi? Nesinervink dėl smulkmenų. Tėvas nervinasi eismo kamštyje.**
+- **Nusiramink! Vaikas nusiramino, kai atėjo mama. Muzika padeda nusiraminti.**
+- **Moku atsipalaiduoti: vonia, knyga, tyla. Atsipalaiduok! Pirtyje atsipalaidavome.**
+- **Venkite streso. Jis vengia riebalų, ji vengia žmonių. Vengiu cukraus.**
+- **Rūkymas kenkia. Kas kenkia akims? Alkoholis kenkia smegenims, kenkia ir širdžiai.**
+- **Gydytojai skatina judėti. Kas tave skatina? Mokykla skatina sportuoti.**
+- **Peršalau! Peršalti galima ir vasarą. Vaikai peršąla dažnai.**
+- **Raumenys stiprėja, kūnas stiprėjo palaipsniui. Vėjas stiprėja. Ligonis stiprėja kasdien.**
+- **Akys silpnėja, atmintis silpnėja. Lietus silpnėjo. Senatvėje silpnėja klausa.**
+- **Badauti pavojinga. Kodėl badauji? Karo metu žmonės badavo.**
+- **Džiaugiuosi tavo sėkme! Džiaukis gyvenimu! Vaikai džiaugėsi sniegu.**
+- **Pervargau per savaitę. Pervargusios smegenys klysta. Nepervark! Pervargę žmonės serga.**
+- **Vaikų mityba svarbi. Sveika mityba, mitybos specialistas, subalansuota mityba.**
+- **Vitaminai imunitetui. Vitaminas C stiprina imunitetą. Vitaminų daug uogose.**
+- **Žuvyje daug baltymų. Baltymai reikalingi raumenims. Baltymas ar riebalai?**
+- **Riebalų per daug! Riebalai būtini smegenims, bet saikingai.**
+- **Nutukimas yra liga. Vaikų nutukimas didėja. Nutukimo priežastis sėslus gyvenimas. Nutukimo prevencija!**
+- **Raumuo skauda, raumenį patempiau. Raumenų masažas po treniruotės.**
+- **Skauda sąnarius. Sąnarys nejuda. Mankšta sąnariams, tepalas sąnariams.**
+- **Stuburas tiesus? Stuburo skausmas nuo sėdėjimo. Plaukimas stiprina stuburą.**
+- **Smegenys ilsisi miegant. Smegenims reikia vandens.**
+- **Imunitetas silpnas po ligos. Imunitetą stiprina miegas.**
+- **Inkstai dirba dieną ir naktį. Skauda inkstus? Vanduo sveika inkstams. Inkstas gali būti padovanotas.**
+- **Dieta ne visiems. Dieta griežta, dietos trumpos. Be dietų!**
+- **Neturiu energijos. Iš kur tiek energijos? Energija grįžo, vaikų energija nesibaigia.**
+- **Žaizdoje infekcija. Infekcijos plinta greitai. Plaukite rankas dėl infekcijų! Virusas plinta oru.**
+- **Nuo virusų antibiotikai nepadeda. Virusai keičiasi, gripo virusas taip pat. Žiemą virusų daug.**
+- **Sveika gyvensena madinga. Gyvensena svarbesnė už vaistus. Keičiu gyvenseną. Jo gyvensena sėsli.**
+- **Miego trūkumas pavojingas. Gilus miegas, geras miegas.**
+- **Sapnavau keistą sapną. Sapne skridau. Saldžių sapnų! Sapnas baigėsi, prasidėjo pirmadienis.**
+- **Kokia savijauta? Savijauta gera. Savijauta priklauso nuo miego. Kaip jūsų savijauta šiandien?**
+- **Noriu ramybės! Ramybė brangi. Duokite man ramybę! Miško ramybė gydo.**
+- **Įtampa darbe, įtampa namie. Įtampą mažina humoras. Nuo įtampos skauda galvą.**
+- **Nerimas dėl vaikų normalus. Nerimo priežastis? Nerimas praėjo.**
+- **Depresija yra liga, ne tingumas. Depresiją gydo gydytojas. Depresijos požymiai, depresija po gimdymo.**
+- **Iš baimės pabėgo. Baimė mažina greitį. Aukščio baimė, tamsos baimė.**
+- **Priklausomybė nuo telefono. Priklausomybę galima gydyti. Priklausomybių centras.**
+- **Alkoholis ne vaistai. Alkoholio nevartoju. Be alkoholio šventė linksmesnė.**
+- **Muzikos poveikis sveikatai. Koks vaistų poveikis? Poveikis greitas. Saulės poveikis odai.**
+- **Pasekmės aiškios. Kokios ligos pasekmės? Pasekmė viena: nemiga. Sprendimas be pasekmių.**
+- **Prevencija pigesnė už gydymą. Ligų prevencija, širdies ligų prevencija. Skiepai yra prevencija.**
+- **Žalos daugiau negu naudos. Rūkymo žala, saulės žala odai. Kokia žala?**
+- **Kokia iš to nauda? Jogos nauda, sporto nauda. Naudos nėra.**
+- **Viskam reikia saiko. Saikas svarbiausia! Valgyk su saiku. Be saiko nė žingsnio.**
+- **Burnos higiena, rankų higiena. Higiena ligoninėje, higienos taisyklės.**
+- **Gyvenimo tempas greitas. Bėgu lėtu tempu. Koks tempas! Tempo nedidink.**
+- **Psichologas klauso. Psichologė padėjo. Eik pas psichologą, psichologo patarimai naudingi.**
+- **Nugaros masažas, kaklo masažas. Masažo kaina. Po masažo miegojau.**
+- **Lankau jogą. Joga ryte, joga nugarai. Jogos mokytoja.**
+- **Sveikuolis valgo žaliavas, sveikuolė plaukia lede. Sveikuolių klubas, sveikuoliai linksmi.**
+- **Kenksmingas įprotis, kenksmingas darbas, kenksminga dieta. Dulkės kenksmingos.**
+- **Aktyvus poilsis, aktyvi moteris, aktyvūs senjorai.**
+- **Sėslus darbas, sėslus gyvenimas: skauda nugarą.**
+- **Subalansuotas maistas, subalansuotas gyvenimas.**
+- **Judrus vaikas, judri gatvė, judrus šuo. Būkite judrūs!**
+- **Nervingas žmogus, nervinga diena, nervingas juokas. Kodėl toks nervingas?**
+- **Emocinis nuovargis, emocinė pagalba, emocinis ryšys, emocinė sveikata.**
+- **Fizinis darbas, fizinė sveikata, fizinis krūvis.**
+- **Psichinė sveikata, psichinės ligos, psichinis nuovargis. Psichinė būsena.**
+- **Liesa mėsa, liesas pienas, liesas berniukas. Nebūk toks liesas!**
+- **Saikingas gyvenimas, saikingas krūvis, saikinga porcija. Vartokite saikingai.**
+- **Atsparus stresui, atsparūs vaikai, atspari medžiaga. Organizmas atsparus.**
+- **Tavo dėka išmokau plaukti. Mokslo dėka gyvename ilgiau. Kieno dėka?**
+- **Valgykite reguliariai. Reguliariai tikrinkite kraujospūdį. Vaistus gerkite reguliariai.**
+- **Viskas gerėja palaipsniui. Keisk įpročius palaipsniui. Palaipsniui pripratau.**
+- **Pernelyg griežta dieta. Pernelyg karšta! Nesijaudink pernelyg.**
+- **Ar geri pakankamai vandens? Pakankamai ilsėjausi. Miegok pakankamai.**
+- **Išgerk bent stiklinę. Pailsėk bent valandą! Nusišypsok bent kartą.**
+- **Vien darbas ir darbas! Vien vaistai nepadės. Vien dėl tavęs.**
+- **Iš dalies sutinku. Iš dalies tai mano kaltė. Iš dalies dėl oro. Tu teisi, bet iš dalies.**
+- **Kraujo tyrimas atliekamas tuščiu skrandžiu. Negerk kavos tuščiu skrandžiu. Vaistai geriami tuščiu skrandžiu. Bėgti tuščiu skrandžiu?**
+- **Vaistai širdžiai, tepalas rankoms, šampūnas vaikams, laikas poilsiui.**
+
+{Слова к тексту: **trukti, trunka, truko** длиться; **keistis, keičiasi, keitėsi** меняться; **rūkymas** курение; **judėti, juda, judėjo** двигаться; **specialistas** специалист; **didėti, didėja, didėjo** увеличиваться; **patempti, patempia, patempė** потянуть; **plisti, plinta, plito** распространяться; **keistas** странный; **mažinti, mažina, mažino** уменьшать; **praeiti, praeina, praėjo** пройти; **požymis (požymiai)** признак; **gimdymas** роды; **pabėgti, pabėga, pabėgo** убежать; **aukštis (aukščio)** высота; **tamsa** темнота; **žingsnis** шаг; **žaliavos** сырьё, сырая еда; **senjoras** пожилой человек; **ryšys** связь; **krūvis** нагрузка; **būsena** состояние; **organizmas** организм; **gerėti, gerėja, gerėjo** улучшаться; **jaudintis, jaudinasi, jaudinosi** волноваться; **nusišypsoti, nusišypso, nusišypsojo** улыбнуться; **kaltė** вина; **atlikti, atlieka, atliko** выполнить; **reikalingas** нужный; **mokslas** наука; **teisus, teisi** прав; **klausa** слух; **normalus** нормальный; **sėdėjimas** сидение; **juokas** смех.||Words for the text: **trukti, trunka, truko** to last; **keistis, keičiasi, keitėsi** to change; **rūkymas** smoking; **judėti, juda, judėjo** to move; **specialistas** specialist; **didėti, didėja, didėjo** to grow; **patempti, patempia, patempė** to strain; **plisti, plinta, plito** to spread; **keistas** strange; **mažinti, mažina, mažino** to reduce; **praeiti, praeina, praėjo** to pass; **požymis (požymiai)** sign; **gimdymas** childbirth; **pabėgti, pabėga, pabėgo** to run away; **aukštis (aukščio)** height; **tamsa** darkness; **žingsnis** step; **žaliavos** raw food; **senjoras** senior; **ryšys** bond; **krūvis** load; **būsena** state; **organizmas** body, organism; **gerėti, gerėja, gerėjo** to improve; **jaudintis, jaudinasi, jaudinosi** to worry; **nusišypsoti, nusišypso, nusišypsojo** to smile; **kaltė** fault; **atlikti, atlieka, atliko** to carry out; **reikalingas** needed; **mokslas** science; **teisus, teisi** right; **klausa** hearing; **normalus** normal; **sėdėjimas** sitting; **juokas** laughter.}
+
+EX 3 1 {Послушайте врача. Запишите советы||Listen to the doctor. Write down the advice}: {сон, движение, еда, чего избегать, когда прийти снова||sleep, movement, food, what to avoid, when to come back}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **raumuo · sąnarys · stuburas · sapnas**
+2. **nerimas · baimė · įtampa · ramybė**
+3. **vitaminas · baltymas · riebalai · masažas**
+4. **aktyvus · judrus · sportuoti · sėslus**
+5. **stiprėti · atsigauti · išsimiegoti · kenkti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Moteris miega per mažai.** ({диалог 1||dialogue 1})
+2. **Badauti sveika.** ({диалог 3||dialogue 3})
+3. **Vyras nustojo rūkyti savo žmonos dėka.** ({диалог 4||dialogue 4})
+4. **Žmogus, kuris maudosi žiemą, dažnai serga.** ({диалог 6||dialogue 6})
+5. **Mindaugas pakeitė darbą.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Шесть причин||Six kinds of cause}
+
+| {Слово||Word} | {Когда||When} | {Пример||Example} |
+|---|---|---|
+| **dėl** | {любая причина||any reason} | **dėl lietaus, dėl darbo** |
+| **iš** | {чувство внутри||a feeling inside} | **iš meilės, iš pykčio, iš nuobodulio** |
+| **nuo** | {что-то подействовало||something had an effect} | **nuo saulės, nuo vėjo; vaistai nuo kosulio** |
+| **per** | {кто или что помешало||who or what got in the way} | **per tave pavėlavau** |
+| **už** | {за что благодарят или наказывают||what one is thanked or punished for} | **už darbą, už klaidą** |
+| **dėka** | {благодаря, только хорошее||thanks to, only good things} | **tavo dėka, mokslo dėka** |
+
+{Слова к тексту: **pyktis (pykčio)** злость; **nuobodulys (nuobodulio)** скука.||Words for the text: **pyktis (pykčio)** anger; **nuobodulys (nuobodulio)** boredom.}
+
+### {Для кого, для чего: дательный||For whom, for what: the dative}
+
+| {Литовский||Lithuanian} | {Смысл||Meaning} |
+|---|---|
+| **vaistai širdžiai** | {лекарство для сердца||medicine for the heart} |
+| **laikas poilsiui** | {время для отдыха||time for rest} |
+| **knyga vaikams** | {книга для детей||a book for children} |
+
+{Сравните: **vaistai nuo galvos skausmo** (против боли), **vaistai širdžiai** (для сердца).||Compare: **vaistai nuo galvos skausmo** (against a headache), **vaistai širdžiai** (for the heart).}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Pravirko iš / nuo laimės.**
+2. **Tavo dėka / per išlaikiau egzaminą.**
+3. **Vaistai nuo / iš gripo.**
+4. **Per / Nuo triukšmą nemiegojau.**
+5. **Tai kremas rankoms / rankų.**
+6. **Gavau baudą už / dėl greitį.**
+
+EX 7 3 {Вставьте **dėl, iš, nuo, per, už**||Put in **dėl, iš, nuo, per, už**} 1 **Raudonas … šalčio.** 2 **Dovana … gerą darbą.** 3 **… ligos neatėjau.** 4 **… tave pavėlavome!** 5 **Šoko … džiaugsmo.**
+
+EX 8 3 {Для чего? Дательный||For what? The dative}: **mankšta – nugara, laikas – šeima, kremas – veidas, vaistai – širdis, vitaminai – vaikai**
+
+{Слова к тексту: **kremas** крем; **pravirkti, pravirksta, pravirko** расплакаться.||Words for the text: **kremas** cream; **pravirkti, pravirksta, pravirko** to burst into tears.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Prieš metus aš … rūkyti.** (nustoti)
+2. **Jeigu daugiau miegotum, ne…** (pervargti, tu)
+3. **Raumenys …, kai reguliariai sportuoji.** (stiprėti)
+4. **Gydytojas patarė … streso.** (vengti)
+5. **Vakar per gimtadienį visi …** (persivalgyti)
+6. **Vaikai … pirmuoju sniegu.** (džiaugtis, {вчера||yesterday})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Mankštinu nugaros …** (raumenys)
+2. **Draugų … greitai atsigavau.** (dėka)
+3. **Reikia vengti … maisto.** (kenksmingas)
+4. **Vanduo sveika …** (inkstai)
+5. **Jis dirba … darbą.** (fizinis)
+6. **Neturiu … sportuoti.** (energija)
+
+{Слова к тексту: **mankštinti, mankština, mankštino** разминать.||Words for the text: **mankštinti, mankština, mankštino** to exercise.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **ligos / treniruotes / dėl / praleidau / dvi**
+2. **dėka / atsigavo / draugų / jis**
+3. **iš / verkė / ji / džiaugsmo**
+4. **pakankamai / gerkite / vandens / kasdien**
+5. **kenkia / alkoholis / smegenims / ir / širdžiai**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я не выспался (не выспалась).||I did not get enough sleep.}
+2. {Успокойся, всё будет хорошо.||Calm down, everything will be fine.}
+3. {Из-за болезни я не работал (не работала).||I did not work because of illness.}
+4. {Благодаря тебе я научился (научилась) плавать.||Thanks to you I learned to swim.}
+5. {Курение вредит здоровью.||Smoking harms your health.}
+6. {Мне нужно время для отдыха.||I need time for rest.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Dėl tave pavėlavau.
+2. Verkiu nuo džiaugsmo.
+3. Rūkymas kenkia sveikatą.
+4. Vengiu riebalus.
+5. Dėka gydytojos pasveikau.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Советы другу||Advice to a friend}. {Друг жалуется: плохо спит, нервничает, ничего не успевает. Спросите о привычках, найдите три причины и дайте пять советов. Друг соглашается или спорит.||A friend complains of poor sleep, nerves and no time. Ask about habits, find three causes and give five pieces of advice. The friend agrees or argues.}
+
+EX 16 5 {Мой образ жизни||My way of life}. {Напишите десять-двенадцать предложений: как вы спите, едите, двигаетесь, что вам вредит и почему, что помогло измениться, чья это заслуга.||Write ten to twelve sentences: how you sleep, eat and move, what harms you and why, what helped you change and thanks to whom.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Четыре разных слова причины: **dėl, iš, nuo, per, už, dėka**||Four different cause words: **dėl, iš, nuo, per, už, dėka**}
+- {После каждого верный падеж||Each has the right case}
+- {Есть дательный цели: **laikas poilsiui**||The dative of purpose is used: **laikas poilsiui**}
+- {**Kenkti** с дательным, **vengti** с родительным||**Kenkti** takes the dative, **vengti** the genitive}
+- {Есть два совета в повелительном наклонении||Two pieces of advice in the imperative}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 10.** Задания 15–20 повторяют уроки 1–39.||20 items, one point each. **16 points open checkpoint 10.** Items 15 to 20 repeat units 1 to 39.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Почему он не пришёл?||Why did he not come?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Чего ей надо избегать?||What should she avoid?} | 1 | {Слова||Words} |
+| 3 | {Что значит **poveikis**?||What does **poveikis** mean?} | 1 | {Слова||Words} |
+| 4 | {То, что снится||What you see when you sleep}: **sapnas / saikas / svoris** | 1 | {Слова||Words} |
+| 5 | **Iš / Nuo baimės ji negalėjo kalbėti.** | 2 | {Причина||Cause} |
+| 6 | **Per triukšmą / triukšmo nieko negirdžiu.** | 2 | {Причина||Cause} |
+| 7 | **Kava kenkia miegui / miegą.** | 2 | {Падеж||Case} |
+| 8 | **Dėl … neatvykau.** (liga) | 3 | {Причина||Cause} |
+| 9 | **… dėka išmokau lietuviškai.** (mokytoja) | 3 | {Причина||Cause} |
+| 10 | **Reikia laiko …** (poilsis) | 3 | {Дательный цели||Dative of purpose} |
+| 11 | **daug** + raumuo → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar pagaliau aš …** (išsimiegoti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **dėka / tavo / geriau / jaučiuosi** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Успокойся!»||In Lithuanian: *Calm down!*} | 4 | {Фразы||Phrases} |
+| 15 | **… pasibaigus, žmonės grįžo.** (karas) | 3 | {Урок 39||Unit 39} |
+| 16 | **Nepaisant …, išėjome.** (lietus) | 3 | {Урок 39||Unit 39} |
+| 17 | **Čia rūkyti …** (drausti) | 3 | {Урок 38||Unit 38} |
+| 18 | **… dieną žygiavome.** (antra) | 3 | {Урок 37||Unit 37} |
+| 19 | **Durys jau …** (nudažyti) | 3 | {Урок 36||Unit 36} |
+| 20 | **Pasitikiu …** (jie) | 3 | {Урок 34||Unit 34} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Iš** для чувств: **iš baimės** «от страха, из страха». **Nuo** для внешнего: **nuo saulės**.
+- **Per tave** «из-за тебя» звучит как упрёк, **tavo dėka** «благодаря тебе» как похвала.
+- «Для» по-литовски чаще всего просто дательный: **laikas poilsiui, knyga vaikams**.
+- **Kenkti** с дательным, как «вредить»: **kenkia sveikatai**. **Vengti** с родительным, как «избегать».
+- «От кашля» **nuo kosulio**: то же **nuo**, что и у внешней причины.
+@en
+- **Because of** is usually **dėl** with the genitive. For feelings use **iš**: **iš baimės** (out of fear).
+- **Per tave** blames someone ("because of you"); **tavo dėka** thanks someone ("thanks to you").
+- **For** is very often just the dative: **laikas poilsiui** (time for rest), **knyga vaikams** (a book for children).
+- **Medicine for a cough** is **vaistai nuo kosulio**, literally "from a cough".
+- **To harm** takes the dative (**kenkia sveikatai**), **to avoid** the genitive (**vengiu streso**).
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Turite miegoti bent aštuonias valandas. Kasdien pusvalandį vaikščiokite gryname ore. Valgykite reguliariai, daugiau baltymų. Venkite kavos vakare. Ateikite po mėnesio.** |
+| 11 | 1 **Dėl ligos praleidau dvi treniruotes.** · 2 **Draugų dėka greitai atsigavau.** · 3 **Per triukšmą negalėjau išsimiegoti.** · 4 **Sėslus gyvenimas kenkia stuburui.** · 5 **Vaikai šokinėjo iš džiaugsmo.** |
+| {Тест||Test} 1 | **Atsiprašau, vakar neatėjau dėl temperatūros.** |
+| {Тест||Test} 2 | **Jums reikia vengti alkoholio ir įtampos.** |
+
+{Слова к тексту: **šokinėti, šokinėja, šokinėjo** прыгать.||Words for the text: **šokinėti, šokinėja, šokinėjo** to jump.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **saulei tekant, lyjant, svečiams išėjus, karui pasibaigus** |
+| 2 | **Eidamas, einant, miegant, Vairuodama** |
+| 3 | {спать не меньше восьми часов · полчаса гулять каждый день · есть регулярно, больше белков · кофе вечером · через месяц||sleep at least eight hours · walk half an hour daily · eat regularly, more protein · coffee in the evening · in a month} |
+| 4 | 1 **sapnas** · 2 **ramybė** · 3 **masažas** · 4 **sėslus** · 5 **kenkti** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 неверно||1 true · 2 false · 3 true · 4 false · 5 false} |
+| 6 | 1 **iš** · 2 **dėka** · 3 **nuo** · 4 **Per** · 5 **rankoms** · 6 **už** |
+| 7 | 1 **nuo** · 2 **už** · 3 **Dėl** · 4 **Per** · 5 **iš** |
+| 8 | **mankšta nugarai, laikas šeimai, kremas veidui, vaistai širdžiai, vitaminai vaikams** |
+| 9 | 1 **nustojau** · 2 **nepervargtum** · 3 **stiprėja** · 4 **vengti** · 5 **persivalgė** · 6 **džiaugėsi** |
+| 10 | 1 **raumenis** · 2 **dėka** · 3 **kenksmingo** · 4 **inkstams** · 5 **fizinį** · 6 **energijos** |
+| 12 | 1 **Dėl ligos praleidau dvi treniruotes.** · 2 **Draugų dėka jis atsigavo.** · 3 **Ji verkė iš džiaugsmo.** · 4 **Kasdien gerkite pakankamai vandens.** · 5 **Alkoholis kenkia širdžiai ir smegenims.** |
+| 13 | 1 **Neišsimiegojau.** · 2 **Nusiramink, viskas bus gerai.** · 3 **Dėl ligos nedirbau.** · 4 **Tavo dėka išmokau plaukti.** · 5 **Rūkymas kenkia sveikatai.** · 6 **Man reikia laiko poilsiui.** |
+| 14 | 1 **Per tave pavėlavau.** · 2 **Verkiu iš džiaugsmo.** · 3 **Rūkymas kenkia sveikatai.** · 4 **Vengiu riebalų.** · 5 **Gydytojos dėka pasveikau.** |
+| {Тест||Test} | 1) {из-за температуры||because of a temperature} · 2) {алкоголя и напряжения||alcohol and tension} · 3) {воздействие||effect} · 4) **sapnas** · 5) **Iš** · 6) **triukšmą** · 7) **miegui** · 8) **ligos** · 9) **Mokytojos** · 10) **poilsiui** · 11) **raumenų** · 12) **išsimiegojau** · 13) **Tavo dėka jaučiuosi geriau.** · 14) **Nusiramink!** · 15) **Karui** · 16) **lietaus** · 17) **draudžiama** · 18) **Antrąją** · 19) **nudažytos** · 20) **jais** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

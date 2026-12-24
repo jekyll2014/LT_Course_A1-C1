@@ -1,0 +1,418 @@
+# {A1, урок 14: Здоровье||A1 unit 14: Health}
+
+{После этого урока вы сможете сказать, что у вас болит и как вы себя чувствуете, купить лекарство в аптеке и понять простой совет врача. В уроке 50 новых слов и дательный падеж местоимений: **man šalta, man reikia**.||After this unit you can say what hurts and how you feel, buy medicine at a pharmacy and understand simple advice from a doctor. The unit has 50 new words and the dative of pronouns: **man šalta, man reikia**.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Тело||Body} (15)
+galvà|голова|head|
+akìs (E3)|глаз|eye|
+ausìs (E3)|ухо|ear|
+nósis (E3)|нос|nose|
+burnà|рот|mouth|
+dantìs (E3)|зуб|tooth|
+gerklė̃|горло|throat|
+rankà|рука|arm, hand|
+kója|нога|leg, foot|
+nùgara|спина|back|
+pil̃vas|живот|stomach|
+širdìs (E3)|сердце|heart|
+pir̃štas|палец|finger|
+pláukas, plaukaĩ|волос, волосы|hair (one, all)|
+véidas|лицо|face|
+G {Болезнь||Illness} (8)
+ligà|болезнь|illness|
+péršalimas|простуда|cold|
+grìpas|грипп|flu|
+slogà|насморк|runny nose|
+kosulỹs|кашель|cough|
+temperatūrà|температура|temperature, fever|
+skaũsmas|боль|pain|
+ligónis, ligónė|больной, больная|patient, sick person|
+G {Аптека||Pharmacy} (7)
+váistinė|аптека|pharmacy|
+váistai|лекарство, лекарства|medicine|vaistų vaistus
+tablètė|таблетка|tablet|
+recèptas|рецепт|prescription; recipe|
+váistininkas, váistininkė|аптекарь (мужчина, женщина)|pharmacist (man, woman)|
+sìrupas|сироп|syrup|
+termomètras|термометр|thermometer|
+G {В ванной||In the bathroom} (5)
+muĩlas|мыло|soap|
+šampū̃nas|шампунь|shampoo|
+rañkšluostis|полотенце|towel|
+dantų̃ pastà|зубная паста|toothpaste|
+dantų̃ šepetė̃lis|зубная щётка|toothbrush|
+G {Глаголы||Verbs} (7)
+skaudė́ti, skaũda, skaudė́jo|болеть (о части тела)|to hurt|
+reikė́ti, reĩkia, reikė́jo|быть нужным|to be needed|
+sir̃gti, ser̃ga, sir̃go|болеть (о человеке)|to be ill|
+kósėti, kósėja, kósėjo|кашлять|to cough|
+matúoti, matúoja, matãvo|измерять|to measure|
+kviẽsti, kviẽčia, kviẽtė|звать, вызывать; приглашать|to call, to invite|
+jaučiúosi, jautíesi, jaũčiasi|чувствую себя, чувствуешь, чувствует|I feel, you feel, he or she feels|jaučiamės jaučiatės jaustis
+G {Кому?||To whom?} (4)
+mùms|нам|to us|
+jùms|вам|to you (several, polite)|
+jíems|им (мужчины или все)|to them (men or mixed)|
+jóms|им (женщины)|to them (women)|
+G {Коротко||Short words} (4)
+nuõ|от|from, against|
+blogaĩ|плохо|badly|
+sil̃pnas, silpnà|слабый, слабая|weak|silpni silpnos silpnesnis silpnesnė
+skubiaĩ|срочно|urgently|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что||What} | {Нет||None of} | {Болит||Hurts} | {Много||Many} |
+|---|---|---|---|---|
+| E3 | **akis, akys** ({ж||f}) | **nėra akies** | **skauda akį, akis** | **daug akių** |
+| E3 | **ausis, ausys** ({ж||f}) | **nėra ausies** | **skauda ausį, ausis** | **daug ausų** |
+| E3 | **nosis** ({ж||f}) | **nėra nosies** | **skauda nosį** | |
+| E3 | **širdis** ({ж||f}) | **nėra širdies** | **skauda širdį** | |
+| E3 | **dantis, dantys** ({м||m}) | **nėra danties** | **skauda dantį, dantis** | **daug dantų** |
+
+## {Шаг 1. Разминка: урок 13 и раньше||Step 1. Warm-up: unit 13 and earlier}
+
+__{Читаем вслух: слова урока 13||Read aloud: words of unit 13}__
+
+**Mano namas yra didžiausias, o kaimyno namas geriausias. Stogas naujas, durys plačios, sienos baltos. Svetainė šviesi, koridorius tamsus ir siauras, miegamasis jaukus. Vidury kiemo yra sodas, šalia garažas. Balkono nėra. Ant grindų guli kilimas, virš fotelio kaba lentyna, ant lentynos radijas. Baldai patogūs: lova platesnė negu sofa. Užuolaidos švarios, pagalvė ir antklodė taip pat, vakar skalbiau. Vonia didesnė, ten skalbyklė ir veidrodis. Virtuvėje viryklė ir tuščias šaldytuvas. Lubos baltos, veidrodis geresnis negu senas. Atidarau langą, plaunu grindis, uždarau duris. Lygintuvas ir dulkių siurblys čia. Kaimynas nuomoja kambarį. Vietos daugiau negu bute!**
+
+EX 1 3 {После nėra||After nėra}: **kilimas, svetainė, garažas, durys, veidrodis**
+
+EX 2 3 {Более: какой?||More} {Образец||Example}: **senas → senesnis**: **jaunas, gražus, didelis, geras, šviesus**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. У врача||Dialogue 1. At the doctor's}__
+
+- **Laba diena, gydytoja. Aš blogai jaučiuosi.**
+- **Kas jums yra? Ką skauda?**
+- **Skauda galvą ir gerklę. Ir kosėju.**
+- **Ar matavote temperatūrą?**
+- **Taip, trisdešimt aštuoni.**
+- **Tai peršalimas. Jums reikia gulėti ir gerti daug arbatos. Čia receptas.**
+
+{**Tai** значит «это».||**Tai** means "this is" or "it is".}
+
+__{Диалог 2. В аптеке||Dialogue 2. At the pharmacy}__
+
+- **Laba diena! Man reikia vaistų nuo slogos.**
+- **Prašom. Čia tabletės. Ar kosulys taip pat yra?**
+- **Taip, vaikas kosėja. Jam reikia sirupo.**
+- **Prašom, čia sirupas nuo kosulio.**
+- **Ar reikia recepto?**
+- **Ne, recepto nereikia. Vaistininkė visada padeda!**
+
+__{Диалог 3. Ребёнок болеет||Dialogue 3. The child is ill}__
+
+- **Mama, man šalta! Ir skauda pilvą.**
+- **Tavo veidas karštas. Kur termometras?**
+- **Vonioje, šalia muilo.**
+- **Temperatūra trisdešimt devyni! Skubiai kviečiu gydytoją.**
+- **Ne, mama, nekviesk! Man jau gerai.**
+- **Tu sergi. Gulėk, čia šilta antklodė.**
+
+__{Диалог 4. На работе||Dialogue 4. At work}__
+
+- **Kur Paulius? Mums reikia programuotojo!**
+- **Paulius serga. Jam gripas.**
+- **O Marta ir Eglė?**
+- **Joms taip pat blogai: Marta kosėja, o Eglė labai silpna.**
+- **O kaip tu jautiesi?**
+- **Aš jaučiuosi gerai, tik akis skauda: daug dirbau.**
+
+__{Диалог 5. Зуб||Dialogue 5. A tooth}__
+
+- **Tau skauda dantį?**
+- **Taip, labai. Skausmas didelis! Naktį nemiegojau.**
+- **Tau reikia skubiai eiti pas gydytoją.**
+- **Ne, noriu miegoti.**
+- **Ar turi vaistų nuo skausmo?**
+- **Turiu tabletę, bet ji nepadeda.**
+
+__{Диалог 6. В магазине||Dialogue 6. In the shop}__
+
+- **Ko mums reikia?**
+- **Mums reikia muilo ir šampūno. Ir dantų pastos.**
+- **Dantų pasta yra namie. Bet nėra dantų šepetėlio.**
+- **Gerai, perku šepetėlį ir du rankšluosčius.**
+- **O vaikai? Ar jiems reikia šampūno?**
+- **Taip, jiems reikia šampūno. Jų plaukai gražūs!**
+
+__{Текст. Лукас болеет||Text. Lukas is ill}__
+
+**Lukas serga. Vakar jis buvo miške ir žaidė futbolą, buvo šalta. Šiandien jam skauda gerklę, galvą ir kojas, jis kosėja, o nosis raudona. Tai peršalimas arba gripas. Lukas matuoja temperatūrą, termometras yra ant lovos: trisdešimt aštuoni. Jis jaučiasi blogai ir kviečia gydytoją. Gydytoja žiūri gerklę, akis ir ausis. Širdis gera, bet Lukas silpnas. Jam reikia gulėti lovoje, gerti vaistus nuo kosulio ir daug vandens. Eglė eina į vaistinę. Vaistininkas skaito receptą ir duoda tabletes ir sirupą. Vakare ligonis jau valgo sriubą. Temperatūros jau nėra, skausmo taip pat nėra. Lukas jaučiasi gerai ir nori žaisti futbolą!**
+
+__{Читаем вслух: что болит, что нужно||Read aloud: what hurts, what is needed}__
+
+| {Что болит?||What hurts?} | {Что нужно?||What is needed?} |
+|---|---|
+| **Man skauda galvą.** | **Man reikia tabletės nuo skausmo.** |
+| **Tau skauda gerklę.** | **Tau reikia arbatos su medumi.** |
+| **Jam skauda ranką.** | **Jam reikia gydytojo.** |
+| **Jai skauda ausį.** | **Jai reikia vaistų nuo skausmo.** |
+| **Mums skauda kojas.** | **Mums reikia sėdėti.** |
+| **Jums skauda nugarą.** | **Jums reikia gulėti ant grindų.** |
+| **Jiems skauda akis.** | **Jiems reikia miegoti.** |
+| **Joms skauda pilvą.** | **Joms reikia arbatos be cukraus.** |
+| **Man skauda pirštą.** | **Man reikia vandens ir muilo.** |
+| **Tau skauda dantis.** | **Tau reikia dantų pastos ir šepetėlio!** |
+| **Jam skauda širdį.** | **Jam skubiai reikia vaistų.** |
+
+__{Читаем вслух: тело||Read aloud: the body}__
+
+- **Žmogus turi dvi akis, dvi ausis, vieną nosį ir vieną burną.**
+- **Ranka turi penkis pirštus. Koja taip pat turi penkis pirštus.**
+- **Burnoje yra dantys, daug dantų. Dantys balti.**
+- **Jos plaukai juodi, akys žalios, veidas gražus.**
+- **Jo plaukai balti, nugara plati, rankos ir kojos silpnos.**
+- **Širdis yra kairėje.**
+- **Vaiko nosis maža, burna maža, pilvas didelis!**
+- **Rytą plaunu veidą, rankas ir plaukus.**
+
+__{Читаем вслух: вопросы и ответы||Read aloud: questions and answers}__
+
+- **Kaip jaučiatės? – Ačiū, gerai. O jūs? – Mes taip pat jaučiamės gerai.**
+- **Kokia liga? – Gripas. Liga bloga, bet ligonis jaunas.**
+- **Kas ligonis? – Ligonė yra mano teta, ji serga jau savaitę. Ligonės vyras kviečia gydytoją.**
+- **Kur vaistinė? – Vaistinė yra šalia ligoninės. Vaistinėje dirba vaistininkas ir vaistininkė.**
+- **Kas vonioje? – Muilas, šampūnas, rankšluostis, dantų pasta ir dantų šepetėlis.**
+- **Ar gripas yra bloga liga? – Taip, ligonis silpnas ir turi temperatūrą.**
+- **Ar tau reikėjo termometro? – Taip, vakar man reikėjo termometro: matavau temperatūrą.**
+- **Kam reikia rankšluosčio? – Man! Rankšluostis yra ant kėdės, muilas ir šampūnas ant lentynos.**
+- **Ar vakar tau skaudėjo galvą? – Taip, skaudėjo. Sirgau.**
+- **Ar vaikai sirgo? – Taip, sirgo ir kosėjo. Jiems buvo sloga.**
+- **Sirupas skanus? – Ne, sirupas kartus, bet geras nuo kosulio.**
+- **Skubiai kvieskite gydytoją! Ligonis blogai jaučiasi!**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Ar tau skauda burną? – Ne, burnos neskauda, skauda gerklę. Gerklė raudona.**
+- **Senelis silpnas, senelė taip pat silpna. Jos veidas baltas.**
+- **Ar tau skauda pirštą? – Taip, pirštas raudonas.**
+- **Sloga nėra didelė liga. O peršalimas? Peršalimas taip pat yra liga.**
+- **Gydytojas matuoja temperatūrą. Aš taip pat matuoju, bet termometras senas.**
+- **Vaistininkas klausia, vaistininkė duoda sirupą.**
+- **Daug tortų ir pyragų? Dabar vaikas guli: skauda pilvą!**
+- **Mano plaukai juodi, tavo plaukai balti. Veidai gražūs!**
+
+EX 3 1 {Послушайте. Что с ним?||Listen. What is wrong with him?} {Пять деталей||Five details}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **ranka · koja · galva · tabletė**
+2. **muilas · šampūnas · gripas · rankšluostis**
+3. **sloga · kosulys · gripas · nugara**
+4. **vaistinė · ligoninė · akis · receptas**
+5. **jums · mums · joms · nuo**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Gydytoja duoda receptą.** ({диалог 1||dialogue 1})
+2. **Jam reikia recepto.** ({диалог 2||dialogue 2})
+3. **Mama kviečia gydytoją.** ({диалог 3||dialogue 3})
+4. **Paulius jaučiasi gerai.** ({диалог 4||dialogue 4})
+5. **Lukas gulėjo ligoninėje.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Кому? Дательный падеж местоимений||To whom? The dative of pronouns}
+
+{Вопрос: **Kam?**||The question is **Kam?**}
+
+| **aš** | **tu** | **jis** | **ji** | **mes** | **jūs** | **jie** | **jos** |
+|---|---|---|---|---|---|---|---|
+| **man** | **tau** | **jam** | **jai** | **mums** | **jums** | **jiems** | **joms** |
+
+{Человек, который что-то чувствует, стоит в дательном падеже: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**||The person who feels something is in the dative: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**}
+
+### {Болит||It hurts}
+
+| {Кому?||To whom?} | {Глагол||Verb} | {Что? Винительный||What? Accusative} |
+|---|---|---|
+| **man** | **skauda** | **galvą, gerklę, dantį** |
+| **jam** | **skaudėjo** | **akis, kojas** |
+
+{Форма **skauda** не меняется: **skauda ranką, skauda rankas**.||The form **skauda** never changes: **skauda ranką, skauda rankas**.}
+
+### {Нужно||Need}
+
+| {Кому?||To whom?} | {Глагол||Verb} | {Чего? Родительный||What? Genitive} | {Или что делать?||Or an action} |
+|---|---|---|---|
+| **man** | **reikia** | **vaistų, vandens** | **gulėti, miegoti** |
+| **mums** | **nereikia** | **recepto** | **laukti** |
+
+### {От чего?||Against what?}
+
+{После **nuo** стоит родительный: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.||**Nuo** takes the genitive: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.}
+
+### {Как вы себя чувствуете?||How do you feel?}
+
+**jaučiuosi · jautiesi · jaučiasi · jaučiamės · jaučiatės**: **Kaip jaučiatės? Jaučiuosi gerai.**
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Aš / Man šalta.**
+2. **Jam skauda galva / galvą.**
+3. **Mums reikia vaistų / vaistus.**
+4. **Tabletės nuo skausmas / skausmo.**
+5. **Jie / Jiems reikia miegoti.**
+6. **Kaip tu jaučiuosi / jautiesi?**
+
+EX 7 3 {Что болит?||What hurts?} **Man skauda…**: **ranka, gerklė, nugara, pilvas, dantis**
+
+EX 8 3 {Кому холодно?||Who is cold?} {Образец||Example}: **aš → Man šalta.**
+
+1. **jis**
+2. **mes**
+3. **jos**
+4. **jūs**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vaikas … jau savaitę.** (sirgti)
+2. **Man … vandens.** (reikėti)
+3. **Vakar jai … galvą.** (skaudėti)
+4. **Aš … temperatūrą.** (matuoti)
+5. **Mes … gydytoją.** (kviesti)
+6. **Ar tu dažnai …?** (kosėti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **vaistai nuo …** (gripas)
+2. **Jam skauda …** (ausis)
+3. **Mums reikia …** (muilas)
+4. **sirupas nuo …** (kosulys)
+5. **Jai skauda …** (akys)
+6. **Man nereikia …** (tabletės)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **skauda / gerklę / man / labai**
+2. **nuo / reikia / skausmo / vaistų / jam**
+3. **jaučiatės / kaip / šiandien / jūs**
+4. **gydytoją / skubiai / kvieskite**
+5. **šampūno / nėra / vonioje**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {У меня болит голова.||I have a headache.}
+2. {Ей нужно лекарство от кашля.||She needs medicine for a cough.}
+3. {Нам холодно.||We are cold.}
+4. {Я плохо себя чувствую.||I feel ill.}
+5. {Где аптека?||Where is the pharmacy?}
+6. {Ребёнок болел и кашлял.||The child was ill and coughed.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Aš šalta.
+2. Man skauda galva.
+3. Jam reikia vaistus.
+4. Tabletės nuo peršalimas.
+5. Ji skauda dantį.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {У врача||At the doctor's}. {Один врач, другой больной. Врач спрашивает, как больной себя чувствует, что болит, есть ли температура и кашель, и даёт два совета с **jums reikia**. Потом сходите в аптеку.||One is the doctor, the other the patient. The doctor asks how the patient feels, what hurts and whether there is a temperature or a cough, and gives two pieces of advice with **jums reikia**. Then go to the pharmacy.}
+
+EX 16 5 {Напишите коллеге, почему вы не на работе||Write to a colleague why you are not at work}. {Восемь предложений: как вы себя чувствуете, что болит, что сказал врач, что вам нужно, когда вы болели раньше.||Eight sentences: how you feel, what hurts, what the doctor told you to do, what you need, and when you were ill before.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Три раза верно использовано **skauda**||**Skauda** is used correctly three times}
+- {Два раза есть **reikia** с родительным или с глаголом||**Reikia** is used twice, with the genitive or a verb}
+- {Есть **nuo** с верной формой||**Nuo** is used with the right form}
+- {Три разных местоимения в дательном падеже||Three different pronouns are in the dative}
+- {Есть **jaučiuosi** или **jaučiasi**||**Jaučiuosi** or **jaučiasi** is used}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 15.** Задания 15–20 повторяют уроки 1–13.||20 items, one point each. **16 points open unit 15.** Items 15 to 20 repeat units 1 to 13.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что у неё болит?||What hurts?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что ему нужно?||What does he need?} | 1 | {Слова||Words} |
+| 3 | {Что значит **sloga**?||What does **sloga** mean?} | 1 | {Слова||Words} |
+| 4 | {Где покупают лекарство||Where do you buy medicine}: **vaistinė / vonia / paštas** | 1 | {Слова||Words} |
+| 5 | **Ji / Jai karšta.** | 2 | {Кому?||To whom?} |
+| 6 | **Man skauda koja / koją.** | 2 | skauda |
+| 7 | **Mums reikia muilo / muilą.** | 2 | reikia |
+| 8 | **… reikia miegoti.** (jie) | 3 | {Кому?||To whom?} |
+| 9 | **vaistai nuo** + sloga → … | 3 | nuo |
+| 10 | **man skauda** + akis → … | 3 | {Слова-исключения||Special words} |
+| 11 | **Vaikai vakar …** (sirgti) | 3 | {Глаголы||Verbs} |
+| 12 | **Aš gerai …** (jaustis) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **reikia / dantų / tau / šepetėlio** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «У него болит спина».||In Lithuanian: *His back hurts.*} | 4 | {Фразы||Phrases} |
+| 15 | **Kambaryje nėra** + fotelis → … | 3 | {Урок 13||Unit 13} |
+| 16 | **Butas didesnis / didžiausias negu namas.** | 2 | {Урок 13||Unit 13} |
+| 17 | **eiti, jūs** ({просьба||request}) → … | 3 | {Урок 12||Unit 12} |
+| 18 | **Vakar mes … kine.** (būti) | 3 | {Урок 11||Unit 11} |
+| 19 | **dešimt** + kiaušinis → … | 3 | {Урок 9||Unit 9} |
+| 20 | **neturiu** + sesuo → … | 3 | {Урок 5||Unit 5} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Мне холодно, мне нужно** строятся как по-русски: **man šalta, man reikia**.
+- **Болит голова:** в литовском голова стоит в винительном падеже: **man skauda galvą**.
+- **Нужно** требует родительного: **reikia vandens**, а не винительного.
+- **Болеть** это два глагола: **skauda** (болит рука) и **serga** (человек болеет).
+- **Лекарство от** чего: **nuo**, как «от» в русском, и тоже с родительным.
+- **Не путайте:** **akis** (глаз и «глаза» в винительном) и **ausis** (ухо), **ranka** и **rankšluostis**.
+@en
+- **I am cold** is **man šalta**, word for word "to me it is cold". **Aš šaltas** would mean you are a cold person.
+- **It hurts me the head:** in **man skauda galvą** the person is in the dative and the body part in the accusative.
+- **To need** has no "I": **man reikia vandens**, with the genitive.
+- **Medicine for a cough** is medicine "from" a cough: **vaistai nuo kosulio**.
+- **No "my":** Lithuanian says **skauda ranką**, not "my hand hurts".
+- **Vaistai** is usually plural, even for one medicine.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Jonas šiandien serga. Jam skauda gerklę ir galvą, jis kosėja. Temperatūros nėra. Jam reikia gulėti.** |
+| 11 | 1 **Man skauda nugarą.** · 2 **Mums reikia vaistų nuo slogos.** · 3 **Ligonis jaučiasi blogai.** · 4 **Vaistinė yra už kampo.** · 5 **Jiems šalta.** |
+| {Тест||Test} 1 | **Gydytojau, man labai skauda ausį.** |
+| {Тест||Test} 2 | **Jam reikia sirupo nuo kosulio.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **nėra kilimo, svetainės, garažo, durų, veidrodžio** |
+| 2 | **jaunesnis, gražesnis, didesnis, geresnis, šviesesnis** |
+| 3 | {болит горло, болит голова, кашляет, нет температуры, нужно лежать||sore throat, headache, cough, no temperature, needs to stay in bed} |
+| 4 | 1 **tabletė** · 2 **gripas** · 3 **nugara** · 4 **akis** · 5 **nuo** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 неверно||1 true · 2 false · 3 true · 4 false · 5 false} |
+| 6 | 1 **Man** · 2 **galvą** · 3 **vaistų** · 4 **skausmo** · 5 **Jiems** · 6 **jautiesi** |
+| 7 | **man skauda ranką, gerklę, nugarą, pilvą, dantį** |
+| 8 | 1 **Jam šalta.** · 2 **Mums šalta.** · 3 **Joms šalta.** · 4 **Jums šalta.** |
+| 9 | 1 **serga** · 2 **reikia** · 3 **skaudėjo** · 4 **matuoju** · 5 **kviečiame** · 6 **kosėji** |
+| 10 | 1 **gripo** · 2 **ausį** · 3 **muilo** · 4 **kosulio** · 5 **akis** · 6 **tablečių** |
+| 12 | 1 **Man labai skauda gerklę.** · 2 **Jam reikia vaistų nuo skausmo.** · 3 **Kaip jūs šiandien jaučiatės?** · 4 **Skubiai kvieskite gydytoją!** · 5 **Vonioje nėra šampūno.** |
+| 13 | 1 **Man skauda galvą.** · 2 **Jai reikia vaistų nuo kosulio.** · 3 **Mums šalta.** · 4 **Aš blogai jaučiuosi.** · 5 **Kur yra vaistinė?** · 6 **Vaikas sirgo ir kosėjo.** |
+| 14 | 1 **Man šalta.** · 2 **Man skauda galvą.** · 3 **Jam reikia vaistų.** · 4 **Tabletės nuo peršalimo.** · 5 **Jai skauda dantį.** |
+| {Тест||Test} | 1) {ухо||an ear} · 2) {сироп от кашля||cough syrup} · 3) {насморк||runny nose} · 4) **vaistinė** · 5) **Jai** · 6) **koją** · 7) **muilo** · 8) **Jiems** · 9) **slogos** · 10) **akį** · 11) **sirgo** · 12) **jaučiuosi** · 13) **Tau reikia dantų šepetėlio.** · 14) **Jam skauda nugarą.** · 15) **fotelio** · 16) **didesnis** · 17) **eikite** · 18) **buvome** · 19) **kiaušinių** · 20) **sesers** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

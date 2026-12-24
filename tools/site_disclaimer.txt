@@ -1,0 +1,24 @@
+[en]
+**About this textbook.** This is a free, independent study book. Its texts, explanations and exercises were created with the help of AI.
+
+The book does not replace a teacher or an official exam preparation course. The levels A1 to C1 show our own estimate of difficulty, not a certificate.
+
+Because the content was created with AI, it may contain mistakes. It is provided "as is", without any warranty of accuracy, completeness or fitness for a particular purpose. To the extent permitted by law, the administration is not liable for any loss resulting from its use.
+
+**Help us improve.** If a text or exercise looks wrong, please write to {email} and name the unit and the exercise. By writing to us, you agree that we may use your comment to improve the book.
+
+**Rights holders.** If you believe any material here infringes your rights, contact us at {email} and we will review it and remove it promptly if needed.
+
+**Cookies.** The book saves only your choices in this browser: language, light or dark theme, whether the answers panel is open, and that you have closed the notice. They are kept for one year and are not used for advertising or tracking.
+[ru]
+**Об учебнике.** Это бесплатный независимый учебник. Его тексты, объяснения и упражнения созданы с помощью ИИ.
+
+Учебник не заменяет преподавателя или официальную подготовку к экзамену. Уровни A1–C1 показывают нашу собственную оценку сложности и не являются сертификатом.
+
+Поскольку содержание создано с помощью ИИ, в нём могут быть ошибки. Оно предоставляется «как есть», без каких-либо гарантий точности, полноты или пригодности для определённой цели. В пределах, допускаемых законом, администрация не несёт ответственности за любой ущерб, возникший в результате его использования.
+
+**Помогите нам стать лучше.** Если текст или упражнение кажется вам ошибочным, напишите нам на {email} и укажите урок и упражнение. Отправляя сообщение, вы соглашаетесь, что мы можем использовать его для улучшения учебника.
+
+**Правообладателям.** Если вы считаете, что какой-либо материал здесь нарушает ваши права, напишите нам на {email} — мы рассмотрим обращение и при необходимости оперативно удалим материал.
+
+**Файлы cookie.** Учебник сохраняет в этом браузере только ваш выбор: язык, светлую или тёмную тему, открыта ли панель ответов и то, что вы закрыли уведомление. Эти данные хранятся один год и не используются для рекламы или отслеживания.

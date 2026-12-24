@@ -1,0 +1,470 @@
+# {B2, урок 55: Спорт и медицина||B2 unit 55: Sport and medicine}
+
+{После этого урока вы сможете рассказать о тренировке и матче, описать травму и лечение и понять рекомендации врача. В уроке 105 новых слов и приставки результата и меры: **pabėgiojau parke ir greitai atsigavau**, «побегал в парке и быстро пришёл в себя». Одна приставка превращает «бегать» в «побегать немного», «добежать» или «перебегать лишнего».||After this unit you can talk about training and matches, describe an injury and its treatment and follow a doctor's advice. The unit has 105 new words and the prefixes of result and amount: **pabėgiojau parke ir greitai atsigavau**, "I had a run in the park and soon felt better". One prefix turns *run* into *run a bit*, *run all the way* or *overdo it*.}
+
+## {105 новых слов||105 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (40)
+trenirúoti, trenirúoja, treniràvo|тренировать|to coach, to train|
+pasportúoti, pasportúoja, pasportãvo|позаниматься спортом|to do a bit of sport|
+pabėgióti, pabėgiója, pabėgiójo|побегать|to have a run|
+pasėdė́ti, pasė̃di, pasėdė́jo|посидеть|to sit for a while|
+pagulė́ti, pàguli, pagulė́jo|полежать|to lie down for a while|
+pasikalbė́ti, pasìkalba, pasikalbė́jo|поговорить|to have a talk|
+nubė́gti, nubė́ga, nubė́go|добежать, пробежать|to run (to, a distance)|
+nuplaũkti, nuplaũkia, nuplaũkė|проплыть, доплыть|to swim (to, a distance)|
+varžýtis, var̃žosi, var̃žėsi|соревноваться|to compete|
+įmèsti, į̃meta, į̃metė|забросить, забить|to throw in, to score|
+pakélti, pàkelia, pakė́lė|поднять|to lift|
+ištem̃pti, ištem̃pia, ìštempė|растянуть|to stretch|
+apšìlti, apšỹla, apšìlo|разогреться|to warm up|
+prakaitúoti, prakaitúoja, prakaitãvo|потеть|to sweat|
+atsikvė̃pti, atsìkvepia, atsìkvėpė|перевести дух|to catch one's breath|
+pavar̃gti, pavar̃gsta, pavar̃go|устать|to get tired|
+pérsistengti, pérsistengia, pérsistengė|перестараться|to overdo it|
+pramiegóti, pramiẽga, pramiegójo|проспать|to oversleep, to sleep through|
+prisiválgyti, prisiválgo, prisiválgė|наесться|to eat one's fill|
+prisigérti, prisìgeria, prisigė́rė|напиться|to drink a lot, to get drunk|
+numèsti, nùmeta, nùmetė|сбросить|to throw down, to lose (weight)|
+sulieknė́ti, sulieknė́ja, sulieknė́jo|похудеть|to slim down|
+pasvérti, pàsveria, pàsvėrė|взвесить|to weigh|
+nusil̃pti, nusil̃psta, nusil̃po|ослабеть|to grow weak|
+sustiprė́ti, sustiprė́ja, sustiprė́jo|окрепнуть|to get stronger|
+apal̃pti, apal̃psta, apal̃po|потерять сознание|to faint|
+griū́ti, griū̃va, griùvo|падать, рушиться|to fall over, to collapse|
+susitreñkti, susìtrenkia, susìtrenkė|удариться|to bump oneself|
+susiláužyti, susiláužo, susiláužė|сломать себе|to break (a bone)|
+sutvárstyti, sutvársto, sutvárstė|перевязать|to bandage|
+operúoti, operúoja, operãvo|оперировать|to operate on|
+slaugýti, slaũgo, slaũgė|ухаживать (за больным)|to nurse|
+skiẽpyti, skiẽpija, skiẽpijo|прививать|to vaccinate|
+gýti, gỹja, gìjo|заживать|to heal|
+išgýdyti, išgýdo, išgýdė|вылечить|to cure|
+sveĩkti, sveĩksta, sveĩko|выздоравливать|to be recovering|
+pỹkinti, pỹkina, pỹkino|тошнить|to make one feel sick|
+užsikrė̃sti, užsìkrečia, užsìkrėtė|заразиться|to catch (a disease)|
+pagẽrinti, pagẽrina, pagẽrino|улучшить|to improve|
+pasitìkrinti, pasitìkrina, pasitìkrino|провериться|to have a check-up|
+G {Люди||People} (10)
+žaidė́jas, žaidė́ja|игрок|player|
+krẽpšininkas, krẽpšininkė|баскетболист|basketball player|
+čempiònas, čempiònė|чемпион|champion|
+varžõvas, varžõvė|соперник|opponent|
+nugalė́tojas, nugalė́toja|победитель|winner|
+plaukìkas, plaukìkė|пловец|swimmer|
+chirùrgas, chirùrgė|хирург|surgeon|
+pacieñtas, pacieñtė|пациент|patient|
+mèdikas, mèdikė|медик|medic|
+kineziterapeũtas, kineziterapeũtė|физиотерапевт|physiotherapist|
+G {Спорт||Sport} (17)
+čempionãtas|чемпионат|championship|
+lýga|лига|league|
+sezònas|сезон|season|
+finãlas|финал|final|
+rekòrdas|рекорд|record|
+į́vartis (E5)|гол|goal|įvarčio įvartį įvarčiai įvarčių įvarčius
+lýgiosios (E4)|ничья|draw|lygiosiomis lygiųjų lygiąsias
+olìmpinės žaidỹnės (E4)|олимпийские игры|Olympic Games|olimpinių žaidynių olimpines žaidynes olimpinėse žaidynėse
+stártas|старт|start|
+fìnišas|финиш|finish|
+pralaimė́jimas|поражение|defeat|
+bėgìmas|бег, забег|running, race|
+maratònas|марафон|marathon|
+treniruõklis|тренажёр|exercise machine|
+tiñklas|сеть, сетка|net|
+ištvermė̃|выносливость|stamina|
+jėgà|сила|strength|
+G {Тело и медицина||Body and medicine} (26)
+medicinà|медицина|medicine|
+organìzmas|организм|body, organism|
+òrganas|орган|organ|
+káulas|кость|bone|
+čiùrna|щиколотка|ankle|
+ríešas|запястье|wrist|
+krūtìnė|грудь|chest|
+ner̃vas|нерв|nerve|
+kẽpenys (E4)|печень|liver|kepenų kepenis kepenims
+pùlsas|пульс|pulse|
+kvėpãvimas|дыхание|breathing|
+diagnòzė|диагноз|diagnosis|
+reabilitãcija|реабилитация|rehabilitation|
+procedūrà|процедура|procedure|
+gìpsas|гипс|plaster cast|
+rameñtai (E4)|костыли|crutches|
+uždegìmas|воспаление|inflammation|
+váistas|лекарство|medicine, drug|
+dòzė|доза|dose|
+epidèmija|эпидемия|epidemic|
+insùltas|инсульт|stroke|
+infárktas|инфаркт|heart attack|
+karščiãvimas|жар|fever|
+są́monė|сознание|consciousness|
+palatà|палата|ward|
+añtsvoris (E5)|лишний вес|excess weight|antsvorio antsvorį
+G {Какой? Как?||What kind? How?} (7)
+sveĩkas, sveikà|здоровый|healthy|
+energìngas, energìnga|энергичный|energetic|
+skausmìngas, skausmìnga|болезненный|painful|
+lėtìnis, lėtìnė|хронический|chronic|
+ùžkrečiamas, ùžkrečiama|заразный|infectious|
+ištvermìngas, ištvermìnga|выносливый|tough, enduring|
+giliaĩ|глубоко|deeply|
+G {Выражения||Expressions} (5)
+pirmóji pagálba|первая помощь|first aid|pirmosios pagalbos pirmąją pagalbą
+skubì pagálba|неотложная помощь|emergency care|skubios pagalbos skubią pagalbą
+šalutìnis póveikis|побочное действие|side effect|šalutinio poveikio šalutinį poveikį
+kraũjo tyrìmas|анализ крови|blood test|kraujo tyrimo kraujo tyrimą kraujo tyrimai kraujo tyrimus
+spòrto sãlė|спортзал|gym|sporto salės sporto salę sporto salėje
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {женский род, только множественное||feminine, plural only} | **kepenys** | **kepenų, kepenis, kepenims** |
+| E4 | {обычно во множественном||usually plural} | **plaučiai, ramentai** | **plaučių, su ramentais** |
+| E4 | {определённое, множественное||definite, plural} | **lygiosios** | **sužaidė lygiosiomis** |
+| E5 | {-tis с родительным -čio||-tis with the genitive -čio} | **įvartis** | **įvarčio, įvarčiai** |
+| {безличное||impersonal} | {кого тошнит: винительный||the person is in the accusative} | **pykinti** | **mane pykina, ją pykino** |
+
+## {Шаг 1. Разминка: урок 54 и раньше||Step 1. Warm-up: unit 54 and earlier}
+
+__{Читаем вслух: слова урока 54||Read aloud: words of unit 54}__
+
+**Teismas pradėjo svarstyti seną bylą. Kaltinamasis – sukčius, kuris dešimt metų sukčiavo, o jo bendrininkas, buvęs sargas, slapstėsi. Prokuroras skaitė kaltinimą: apiplėšimas, įsilaužimas, sukčiavimas, kyšis pareigūnui, kontrabanda, net narkotikai. „Jie apiplėšė banką, apvogė muziejų, įsilaužė į seifą, išlaužė duris, papirko apsaugininką, grasino liudytojai“, – vardijo jis. Įtariamasis viską neigė: esą nieko nemušė, nieko nesumušė, nepagrobė, ginklo neturi. Neva tą naktį miegojo; alibi – katė. Advokatas gynėsi motyvu: „Nėra motyvo, nėra nusikaltimo!“ Tyrėja, kuri bylą tyrė ir ištyrė, atnešė įrodymą: pirštų atspaudas ant seifo. Krata, protokolas, antrankiai, areštas – viskas teisėta. Plėšikas grasinimą vadino pokštu, šantažą – laišku draugui. Nepilnametis brolis davė parodymus, bet prisiekti jam neleista: priesaika tik suaugusiems. Kas jį persekiojo, kas gaudė ir pagavo? Pareigūnai, kurie patruliavo mieste ir budėjo naktį. Niekas nešaudė; tik vienas šūvis į orą. Įtarimas pasitvirtino. Teisėjas surašė nuosprendį: vieną nuteisė, kitą, nekaltą, išteisino ir paleido. Žudikas? Ne, čia nieko nenužudė, nors laikraštis tariamai žinojo, kad jam gresia kalėjimas iki gyvos galvos. „Teisingas nuosprendis, garbingas teisėjas“, – sakė vieni. „Neteisėtas! Nesąžiningas! Pažeidė konstituciją ir kodeksą!“ – šaukė kiti. Gynyba apskundė: apeliacija po mėnesio. Kalinys gavo dvejus metus lygtinai, bet turės atlyginti žalą. Smurtas nebuvo įrodytas, tyčinis pažeidimas įrodytas. Nusikaltėlis sėdi, teisingumas įvykdytas, bausmė griežta. Ar bausti visada verta? Korupcija neišnyks, jei tik suimsime ir sulaikysime; reikia imtis priemonių anksčiau. Ką dar įtarti? Vogti lengviau negu dirbti? Įtartina mintis. O ieškinys dėl katės? Baudžiamoji byla baigta, katės niekas neapkaltino.**
+
+{Слова к тексту: **svarstyti, svarsto, svarstė** рассматривать; **vardyti, vardija, vardijo** перечислять; **vadinti, vadina, vadino** называть; **pasitvirtinti, pasitvirtina, pasitvirtino** подтвердиться; **grėsti, gresia, grėsė** грозить; **jei** если; **buvęs** бывший; **suaugęs (suaugusiems)** взрослый.||Words for the text: **svarstyti, svarsto, svarstė** to consider; **vardyti, vardija, vardijo** to list; **vadinti, vadina, vadino** to call; **pasitvirtinti, pasitvirtina, pasitvirtino** to be confirmed; **grėsti, gresia, grėsė** to threaten; **jei** if; **buvęs** former; **suaugęs (suaugusiems)** adult.}
+
+EX 1 3 {Уберите **kad**||Remove **kad**} 1 **Jis sako, kad nieko nematė. → Jis sakosi …** 2 **Ona tvirtina, kad buvo namuose. → Ona tvirtina …** 3 **Jie teigia, kad rado pinigus. → Jie teigia …** 4 **Kažkas čia buvo. Žmonės? → Čia būta …**
+
+EX 2 3 {Дайте показания в четырёх фразах: что вы видели вчера вечером у магазина||Give a statement in four sentences: what you saw outside the shop last night}.
+
+{Слова к тексту: **sakosi, sakytis** говорить о себе.||Words for the text: **sakosi, sakytis** to claim.}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. После пробежки||Dialogue 1. After a run}__
+
+- **Tu visas šlapias! Lyja?**
+- **Ne, pabėgiojau parke. Penkis kilometrus nubėgau!**
+- **O kodėl šlubuoji?**
+- **Persistengiau. Griuvau per šunį.**
+- **O šuo?**
+- **Šuo atsikvėpė ir nubėgo toliau. Jis ištvermingas.**
+
+__{Диалог 2. В приёмном покое||Dialogue 2. In casualty}__
+
+- **Kas atsitiko?**
+- **Susilaužiau riešą. Atrodo.**
+- **Kaip tai įvyko?**
+- **Kėliau treniruoklį.**
+- **Ant treniruoklio treniruojamasi. Jo nekelia!**
+- **Dabar žinau. Ar gipsas gali būti žalias?**
+
+__{Диалог 3. Матч||Dialogue 3. The match}__
+
+- **Koks rezultatas?**
+- **Lygiosios. Paskutinę minutę mūsiškis įmetė įvartį.**
+- **Puiku!**
+- **Į savo vartus.**
+- **O treneris?**
+- **Pasėdėjo, pagulėjo ir išėjo. Sako, kitą sezoną treniruos šachmatininkus.**
+
+__{Диалог 4. У семейного врача||Dialogue 4. At the family doctor's}__
+
+- **Kraujo tyrimas geras. Bet antsvoris yra.**
+- **Daktare, aš jau numečiau tris kilogramus!**
+- **Kada?**
+- **Pernai. Paskui jie grįžo su draugais.**
+- **Sportuokite, giliai kvėpuokite, vakare neprisivalgykite.**
+- **O vaisto nėra? Tokio, su šokoladu?**
+
+__{Диалог 5. Навещаем больного||Dialogue 5. Visiting a patient}__
+
+- **Kaip sveiksti?**
+- **Gyja. Chirurgas operavo dvi valandas, o aš viską pramiegojau.**
+- **Kas tave slaugo?**
+- **Visa palata. Kaimynas skaito man horoskopus.**
+- **Kada paleis?**
+- **Kai išmoksiu vaikščioti su ramentais, neapverčiant gėlių.**
+
+__{Диалог 6. Прививка||Dialogue 6. A jab}__
+
+- **Pasiskiepijai nuo gripo?**
+- **Dar ne. Bijau šalutinio poveikio.**
+- **O epidemijos nebijai?**
+- **Bijau ir jos.**
+- **Tai ko bijai labiau?**
+- **Adatos. Kartą apalpau, kai skiepijo šunį.**
+
+{Слова к тексту: **šokoladas (šokoladu)** шоколад; **šlubuoti, šlubuoja, šlubavo** хромать; **atsitikti, atsitinka, atsitiko** случиться; **mūsiškis** наш (игрок); **šachmatininkas (šachmatininkus)** шахматист; **horoskopas (horoskopus)** гороскоп; **apversti, apverčia (neapverčiant)** опрокинуть; **pasiskiepyti, pasiskiepija, pasiskiepijo** привиться; **adata (adatos)** игла; **kelti, kelia, kėlė** поднимать; **daktaras (daktare)** доктор.||Words for the text: **šokoladas (šokoladu)** chocolate; **šlubuoti, šlubuoja, šlubavo** to limp; **atsitikti, atsitinka, atsitiko** to happen; **mūsiškis** our man; **šachmatininkas (šachmatininkus)** chess player; **horoskopas (horoskopus)** horoscope; **apversti, apverčia (neapverčiant)** to knock over; **pasiskiepyti, pasiskiepija, pasiskiepijo** to get vaccinated; **adata (adatos)** needle; **kelti, kelia, kėlė** to lift; **daktaras (daktare)** doctor.}
+
+__{Текст. Последний на финише||Text. Last over the line}__
+
+**Į Kauno maratoną Algis užsirašė iš pykčio. Šešiasdešimt antrojo gimtadienio proga gydytoja pasvėrė jį, pasitikrino kraujospūdį ir pasakė: „Arba judėsite, arba susitiksime dažniau.“ Algis nupirko sportbačius ir pirmą rytą nubėgo iki kampo. Ten jis atsikvėpė, pasėdėjo ant suoliuko ir parėjo pėsčias. Po savaitės pasiekė parką. Po mėnesio jau pabėgiodavo pusvalandį, o prakaituodavo už visą komandą.**
+
+**Žiemą jis griuvo ant ledo ir išsitempė čiurną. Kineziterapeutė Rūta liepė mėnesį nebėgioti. „Bėgsite tik tada, kai atlaikysite mano pratimus“, – juokėsi ji. Algis atlaikė. Numetė dvylika kilogramų, sustiprėjo, išmoko giliai kvėpuoti ir net pagerino miegą. Žmona pripažino, kad knarkti jis beveik nustojo.**
+
+**Rugsėjį jis stovėjo prie starto linijos tarp tūkstančio jaunų ir energingų žmonių. Dešimtame kilometre pavargo, dvidešimtame norėjo mesti, trisdešimt penktame jį pralenkė močiutė su vežimėliu. Finišą Algis pasiekė paskutinis, po šešių valandų. Nugalėtojas jau buvo pavalgęs pietus. Tačiau prie linijos stovėjo gydytoja, laikė jo medalį ir plojo. „Na, pasitikrinkime pulsą“, – tarė ji. „Nereikia, – atsakė Algis. – Jis čia, girdėti iki Vilniaus.“**
+
+{Слова к тексту: **pėsčias** пешком; **pusvalandis (pusvalandį)** полчаса; **sportbačiai (sportbačius)** кроссовки; **liepti, liepia, liepė** велеть; **atlaikyti, atlaiko, atlaikė** выдержать; **knarkti, knarkia** храпеть; **linija (linijos)** линия; **pralenkti, pralenkia, pralenkė** обогнать; **močiutė** бабушка; **vežimėlis (vežimėliu)** коляска; **pavalgyti, pavalgo, pavalgė** поесть; **tarti, taria, tarė** сказать; **na** ну; **Algis** Альгис; **Rūta** Рута; **išsitempti, išsitempia, išsitempė** растянуть (себе); **pasakyti, pasako, pasakė** сказать.||Words for the text: **pėsčias** on foot; **pusvalandis (pusvalandį)** half an hour; **sportbačiai (sportbačius)** trainers; **liepti, liepia, liepė** to order; **atlaikyti, atlaiko, atlaikė** to withstand; **knarkti, knarkia** to snore; **linija (linijos)** line; **pralenkti, pralenkia, pralenkė** to overtake; **močiutė** grandma; **vežimėlis (vežimėliu)** pram; **pavalgyti, pavalgo, pavalgė** to have eaten; **tarti, taria, tarė** to say; **na** well; **Algis** Algis; **Rūta** Rūta; **išsitempti, išsitempia, išsitempė** to sprain; **pasakyti, pasako, pasakė** to say.}
+
+__{Читаем вслух: одна основа, разные приставки||Read aloud: one root, many prefixes}__
+
+| {Приставка||Prefix} | {Смысл||Meaning} | {Пример||Example} |
+|---|---|---|
+| **pa-** | {немного, какое-то время||a little, for a while} | **pabėgioti, pasėdėti, pagulėti, pasikalbėti** |
+| **pri-** + **-si-** | {вдоволь, много (родительный)||one's fill, a lot (genitive)} | **prisivalgyti uogų, prisigerti vandens** |
+| **per-** + **-si-** | {слишком||too much} | **persistengti, persivalgyti, persidirbti** |
+| **iš-, su-** | {до результата||to a result} | **išgydyti, sutvarstyti, suvalgyti** |
+| **nu-** | {до цели; потеря||to the end; loss} | **nubėgti maratoną; numesti svorio, nusilpti** |
+| **at-** | {обратно к норме||back to normal} | **atsikvėpti, atsigauti, atsigerti** |
+| **pra-** | {весь срок; пропустить; начать||all through; to miss; to begin} | **pramiegoti naktį, pramiegoti autobusą, prabilti** |
+| **už-** | {начало состояния||start of a state} | **užmigti, užsikrėsti** |
+
+{Слова к тексту: **persidirbti, persidirba** переработать; **atsigerti, atsigeria** попить; **prabilti, prabyla, prabilo** заговорить.||Words for the text: **persidirbti, persidirba** to overwork; **atsigerti, atsigeria** to have a drink; **prabilti, prabyla, prabilo** to start speaking.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Kas jus treniruoja? Treniravo jaunius. Treniruoju vaikus. Pasportavau pusvalandį. Eikime pasportuoti! Vakare pasportuoja. Pabėgiok su manimi! Pabėgiojo ir pailsėjo. Pasėdėk su mumis! Pasėdėjome iki vidurnakčio. Dar pasėdėsiu. Pagulėjau valandą. Pagulėkite dvi dienas. Pasikalbėkime! Pasikalbėjome atvirai. Reikia pasikalbėti.**
+- **Nubėgo į parduotuvę. Nubėgsiu dešimt kilometrų. Kas greičiau nubėgs? Nuplaukė iki salos. Nuplauksi? Nuplaukia kilometrą. Varžosi du klubai. Varžėsi dėl medalio. Nesivaržyk su broliu! Įmetė tris taškus. Įmesk kamuolį! Kas įmes? Pakėlė šimtą kilogramų. Pakelk ranką! Nepakelsiu.**
+- **Ištempk nugarą! Ištempė raumenį. Po bėgimo ištempia kojas. Pirma apšilk! Apšilome ir pradėjome. Neapšilęs nebėk. Prakaituoja per treniruotę. Prakaitavo iš baimės. Neprakaituoju. Leisk atsikvėpti! Atsikvėpė ir tęsė. Atsikvėpsime ant suoliuko. Labai pavargau. Pavargsta akys. Ar nepavargai?**
+- **Nepersistenk! Persistengė per treniruotę. Persistengiau su druska. Pramiegojau darbą. Pramiegos visą filmą! Kas pramiegojo? Prisivalgiau braškių. Prisivalgė ir užmigo. Vaikai prisivalgo saldainių. Prisigėrė vandens. Prisigėręs alaus. Prisigersi kavos ir nemiegosi. Numetė penkis kilogramus. Numesk kamuolį! Sunku numesti svorio.**
+- **Sulieknėjo per vasarą. Tu sulieknėjai! Nori sulieknėti. Pasverkite obuolius. Pasvėrė lagaminą. Kas pasvers? Nusilpo po ligos. Širdis nusilpusi. Nusilps, jei nevalgys. Sustiprėjo raumenys. Vėjas sustiprės. Ligonis sustiprėjo. Apalpo nuo karščio. Kas apalpo? Vos neapalpau.**
+- **Griuvo medis. Negriūk! Namas griūva. Susitrenkė galvą. Susitrenkiau kelį. Ar stipriai susitrenkei? Susilaužė koją. Nesusilaužyk rankos! Susilaužiau dantį. Sutvarstė žaizdą. Sutvarstysiu pirštą. Slaugytoja sutvarstė. Rytoj operuos. Operavo širdį. Jau operuotas.**
+- **Slaugo motiną. Slaugė ligonius. Kas slaugys? Skiepija vaikus. Skiepijo nuo gripo. Skiepyti būtina. Žaizda gyja. Greitai gijo. Kaulas gis ilgai. Išgydė peršalimą. Laikas viską išgydo. Išgydyti galima. Pamažu sveiksta. Sveik! Sveiko tris savaites.**
+- **Mane pykina. Ją pykino autobuse. Ar pykina? Užsikrėtė gripu. Neužsikrėsk! Užsikrečia nuo kitų. Pagerino rekordą. Pagerink rezultatą. Vaistai pagerina miegą. Pasitikrink akis! Pasitikrino sveikatą. Kasmet pasitikrinu.**
+- **Geriausias žaidėjas. Žaidėjai pavargo. Komandos žaidėja. Aukštas krepšininkas. Krepšininkų autobusas. Krepšininkė įmetė. Pasaulio čempionas. Čempionė verkia. Čempionų taurė. Stiprus varžovas. Varžovai laimėjo. Varžovės paspaudė rankas. Kas nugalėtojas? Nugalėtojų sąrašas. Nugalėtoja šypsosi. Greitas plaukikas. Plaukikė iš Alytaus. Plaukikų treneris.**
+- **Patyręs chirurgas. Chirurgė operuoja. Chirurgo rankos. Kantrus pacientas. Pacientų eilė. Pacientė sveiksta. Budintis medikas. Medikai išgelbėjo. Medikų brigada. Geras kineziterapeutas. Kineziterapeutė rodo pratimą. Pas kineziterapeutą.**
+- **Europos čempionatas. Čempionato bilietai. Krepšinio lyga. Lygos lyderis. Pirma lyga. Naujas sezonas. Sezono pradžia. Slidinėjimo sezonas. Finalas rytoj. Finalo rungtynės. Pateko į finalą. Naujas rekordas. Rekordą pagerino. Lietuvos rekordas.**
+- **Pirmas įvartis. Įvarčio autorius. Du įvarčiai. Rungtynės baigėsi lygiosiomis. Vėl lygiosios. Lygiosios tenkina. Olimpinės žaidynės vasarą. Olimpinių žaidynių medalis. Dalyvavo olimpinėse žaidynėse. Prie starto. Startas devintą. Starto linija. Pasiekė finišą. Finišas arti. Po finišo griuvo.**
+- **Skaudus pralaimėjimas. Pralaimėjimo priežastys. Po pralaimėjimo. Rytinis bėgimas. Bėgimo klubas. Bėgimas gerina nuotaiką. Pirmas maratonas. Maratono trasa. Bėga maratoną. Naujas treniruoklis. Treniruoklių salė. Treniruoklis sugedo. Kamuolys tinkle! Teniso tinklas. Žvejo tinklas.**
+- **Ištvermės pratimai. Trūksta ištvermės. Ištvermė auga. Daug jėgos. Jėgos treniruotė. Iš visų jėgų. Sporto medicina. Medicinos universitetas. Medicina brangsta. Stiprus organizmas. Organizmui reikia vandens. Organizmas silpnas. Vidaus organai. Organų donoras. Jutimo organas. Stiprūs nervai. Skauda nervą. Nervų liga. Sužeistas nervas.**
+- **Lūžo kaulas. Kaulų daktaras. Šuo graužia kaulą. Patino čiurna. Čiurnos trauma. Skauda čiurną. Kairysis riešas. Riešo lūžis. Laikrodis ant riešo. Skauda krūtinę. Krūtinės skausmas. Krūtinė ir pilvas. Sveiki plaučiai. Plaučių uždegimas. Plaučius tikrina. Jo kepenys nesveikos. Kepenų liga. Kepenims kenkia alkoholis.**
+- **Dažnas pulsas. Matuoja pulsą. Pulsas normalus. Sunkus kvėpavimas. Kvėpavimo pratimai. Kvėpavimas sustojo. Aiški diagnozė. Diagnozės dar nėra. Pasakė diagnozę. Ilga reabilitacija. Reabilitacijos centras. Po reabilitacijos. Skausminga procedūra. Procedūros kaina. Vandens procedūros. Uždėjo gipsą. Su gipsu. Gipsas niežti.**
+- **Vaikšto su ramentais. Be ramentų. Ramentai kampe. Ausies uždegimas. Uždegimo požymiai. Gydo uždegimą. Geras vaistas. Vaistas nepadeda. Vaisto kaina. Didelė dozė. Vaikiška dozė. Neviršyk dozės. Gripo epidemija. Epidemijos pradžia. Epidemija baigėsi. Ištiko insultas. Po insulto. Insulto požymiai. Patyrė infarktą. Infarkto rizika. Po infarkto.**
+- **Aukštas karščiavimas. Karščiavimas praėjo. Nuo karščiavimo. Neteko sąmonės. Sąmonė grįžo. Be sąmonės. Trečia palata. Palatos kaimynas. Guli palatoje. Didelis antsvoris. Antsvorio problema. Turi antsvorio.**
+- **Sveikas vaikas. Sveika galvosena. Sveiki dantys. Energingas senelis. Energinga muzika. Energingi vaikai. Skausmingas prisilietimas. Skausminga tema. Skausmingi prisiminimai. Lėtinis nuovargis. Lėtinė liga. Lėtinis skausmas. Užkrečiama liga. Juokas užkrečiamas. Užkrečiamas ligonis. Ištvermingas bėgikas. Ištverminga moteris. Ištvermingi šunys. Giliai įkvėpkite! Giliai miega. Kvėpuok giliai.**
+- **Suteikė pirmąją pagalbą. Pirmosios pagalbos kursai. Pirmoji pagalba svarbi. Skubi pagalba reikalinga. Skubios pagalbos skyrius. Skubi pagalba veikia naktį. Šalutinis poveikis retas. Be šalutinio poveikio. Koks šalutinis poveikis? Atliko kraujo tyrimą. Kraujo tyrimas rytą. Kraujo tyrimai geri. Nauja sporto salė. Eina į sporto salę. Sporto salėje karšta.**
+
+{Слова к тексту: **saldainis (saldainių)** конфета; **karštis (karščio)** жара; **vidus (vidaus)** внутренность; **kairysis** левый; **dažnas** частый; **sužeistas** повреждённый; **jaunis (jaunius)** юниор; **motina (motiną)** мать; **sąrašas** список; **paspausti, paspaudžia, paspaudė ranką** пожать руку; **brigada** бригада; **patekti, patenka, pateko** попасть; **tenkinti, tenkina** устраивать; **linija** линия; **rytinis** утренний; **gerinti, gerina** улучшать; **trasa** трасса; **žvejys (žvejo)** рыбак; **donoras** донор; **jutimas (jutimo)** чувство, ощущение; **patinti, patinsta, patino** опухнуть; **niežėti, niežti** чесаться; **požymis (požymiai)** признак; **vaikiškas (vaikiška)** детский; **ištikti, ištinka, ištiko** поразить; **netekti, netenka, neteko** лишиться; **galvosena** образ мыслей; **prisilietimas** прикосновение; **bėgikas** бегун; **įkvėpti, įkvepia, įkvėpė** вдохнуть; **reikalingas (reikalinga)** нужный; **matuoti, matuoja** мерить; **normalus** нормальный; **daktaras** доктор; **rizika** риск; **uždėti, uždeda, uždėjo** наложить; **pasakyti, pasako, pasakė** сказать; **silpti, nusilpęs (nusilpusi)** ослабевший; **operuotas** прооперированный; **jei** если; **slidinėjimas (slidinėjimo)** катание на лыжах.||Words for the text: **saldainis (saldainių)** sweet; **karštis (karščio)** heat; **vidus (vidaus)** inside; **kairysis** left; **dažnas** frequent, fast; **sužeistas** injured; **jaunis (jaunius)** junior; **motina (motiną)** mother; **sąrašas** list; **paspausti, paspaudžia, paspaudė ranką** to shake hands; **brigada** team; **patekti, patenka, pateko** to get (into); **tenkinti, tenkina** to satisfy; **linija** line; **rytinis** morning; **gerinti, gerina** to improve; **trasa** route; **žvejys (žvejo)** fisherman; **donoras** donor; **jutimas (jutimo)** sense; **patinti, patinsta, patino** to swell; **niežėti, niežti** to itch; **požymis (požymiai)** symptom, sign; **vaikiškas (vaikiška)** children's; **ištikti, ištinka, ištiko** to strike; **netekti, netenka, neteko** to lose; **galvosena** mindset; **prisilietimas** touch; **bėgikas** runner; **įkvėpti, įkvepia, įkvėpė** to breathe in; **reikalingas (reikalinga)** needed; **matuoti, matuoja** to measure; **normalus** normal; **daktaras** doctor; **rizika** risk; **uždėti, uždeda, uždėjo** to put on; **pasakyti, pasako, pasakė** to tell; **silpti, nusilpęs (nusilpusi)** weakened; **operuotas** operated on; **jei** if; **slidinėjimas (slidinėjimo)** skiing.}
+
+EX 3 1 {Послушайте спортивные новости. Запишите||Listen to the sports news. Write down}: {кто выиграл, кто забил и сколько, что с капитаном, что сказал врач, когда финал||who won, who scored and how many, what happened to the captain, what the doctor said, when the final is}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **čempionatas · lyga · finalas · palata**
+2. **plaučiai · kepenys · kaulas · startas**
+3. **griūti · susitrenkti · susilaužyti · pagerinti**
+4. **gipsas · ramentai · vaistas · tinklas**
+5. **chirurgas · medikas · kineziterapeutas · varžovas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Bėgikas griuvo per šunį.** ({диалог 1||dialogue 1})
+2. **Rungtynės baigėsi lygiosiomis.** ({диалог 3||dialogue 3})
+3. **Ligonis per operaciją nemiegojo.** ({диалог 5||dialogue 5})
+4. **Algis pradėjo bėgioti gydytojos patartas.** ({текст||text})
+5. **Maratone jis buvo pirmas.** ({текст||text})
+
+{Слова к тексту: **bėgikas** бегун; **patarti, pataria, patarė (patartas)** посоветовать; **Algis** Альгис.||Words for the text: **bėgikas** runner; **patarti, pataria, patarė (patartas)** to advise; **Algis** Algis.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Сколько и до чего: приставки||How much and how far: prefixes}
+
+| {Без приставки||Without a prefix} | {С приставкой||With a prefix} | {Разница||Difference} |
+|---|---|---|
+| **bėgiojau** | **pabėgiojau** | {бегал → побегал немного||was running → had a run} |
+| **bėgau maratoną** | **nubėgau maratoną** | {бежал → пробежал весь||was running → ran it all} |
+| **gydė** | **išgydė** | {лечил → вылечил||treated → cured} |
+| **valgiau uogas** | **prisivalgiau uogų** | {ел → наелся||ate → ate my fill} |
+| **stengiausi** | **persistengiau** | {старался → перестарался||tried → overdid it} |
+| **miegojau** | **pramiegojau darbą** | {спал → проспал||slept → overslept} |
+
+### {Вид: процесс или результат||Aspect: process or result}
+
+| {Вопрос||Question} | {Процесс||Process} | {Результат||Result} |
+|---|---|---|
+| {сколько времени?||how long?} | **Gydė ligonį mėnesį.** | {за сколько: **per mėnesį**||in how long: **per mėnesį**} **Išgydė per mėnesį.** |
+| {после **pradėti, baigti, nustoti**||after **pradėti, baigti, nustoti**} | **Pradėjo tvarstyti.** | {приставка результата не ставится||no result prefix here} |
+| {настоящее время||present tense} | **Dabar tvarsto.** | **Sutvarsto per minutę** {(каждый раз)||(every time)} |
+
+### {Родительный после «много» и «потери»||The genitive after "plenty" and "loss"}
+
+| {Глагол||Verb} | {Пример||Example} |
+|---|---|
+| **prisivalgyti, prisigerti** | **prisivalgyti braškių, prisigerti vandens** |
+| **numesti** {сколько-то||some} | **numesti svorio** {, но||, but} **numesti penkis kilogramus** |
+
+{Слова к тексту: **tvarstyti, tvarsto** перевязывать.||Words for the text: **tvarstyti, tvarsto** to bandage.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Truputį pabėgiojau / nubėgau ir grįžau.**
+2. **Per tris valandas ji nubėgo / bėgo visą maratoną.**
+3. **Prisivalgiau braškių / braškes.**
+4. **Gydytojas mane gydė / išgydė visą mėnesį, bet nepadėjo.**
+5. **Slaugytoja pradėjo sutvarstyti / tvarstyti žaizdą.**
+6. **Atsiprašau, kad vėluoju: pamiegojau / pramiegojau.**
+
+{Слова к тексту: **tvarstyti, tvarsto** перевязывать; **pamiegoti, pamiega, pamiegojo** поспать.||Words for the text: **tvarstyti, tvarsto** to bandage; **pamiegoti, pamiega, pamiegojo** to sleep a little.}
+
+EX 7 3 {Вставьте приставку: **pa-, nu-, prisi-, persi-, iš-, pra-**||Put in the prefix: **pa-, nu-, prisi-, persi-, iš-, pra-**} 1 **…valgėme vyšnių ir atsigulėme po medžiu.** 2 **Tik truputį …sėdėsiu ir eisiu.** 3 **Šis vaistas mane greitai …gydė.** 4 **…miegojau savo stotelę!** 5 **…plaukė iki salos ir atgal.** 6 **Nekelk tiek daug, …stengsi!**
+
+EX 8 3 {Процесс или результат?||Process or result?} 1 **Kaulas … tris mėnesius.** (gijo / sugijo) 2 **Chirurgas operaciją … per valandą.** (darė / padarė) 3 **Vaikas … visus vaistus.** (gėrė / išgėrė) 4 **Kasdien … po pusvalandį.** (sportuoju / pasportavau)
+
+{Слова к тексту: **sugyti, sugyja, sugijo** зажить.||Words for the text: **sugyti, sugyja, sugijo** to heal up.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar jis … koją.** (susilaužyti)
+2. **Žaizda greitai …** (gyti, {сейчас||now})
+3. **Ji … nuo karščio.** (apalpti, {прошлое||past})
+4. **Per metus Algis … dešimt kilogramų.** (numesti, {прошлое||past})
+5. **Kas … ligonius šioje palatoje?** (slaugyti, {сейчас||now})
+6. **Paskutinę minutę jis … įvartį.** (įmesti, {прошлое||past})
+
+{Слова к тексту: **Algis** Альгис.||Words for the text: **Algis** Algis.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Skauda …** (krūtinė)
+2. **Jam … uždegimas.** (plaučiai)
+3. **Rungtynės baigėsi …** (lygiosios)
+4. **Vaikšto su …** (ramentai)
+5. **Buvo trys …** (įvartis)
+6. **… pykina autobuse.** (ji)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **parke / ir / pabėgiojau / atsigavau / greitai**
+2. **susilaužė / krepšininkas / prieš / čiurną / finalą**
+3. **pagalbą / jam / pirmąją / suteikė / medikai**
+4. **uogų / ir / prisivalgėme / užmigome**
+5. **kvėpuokite / giliai / pasėdėkite / ir**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я побегал в парке и быстро пришёл в себя.||I had a run in the park and soon felt better.}
+2. {Он сломал запястье.||He broke his wrist.}
+3. {Матч закончился вничью.||The match ended in a draw.}
+4. {Меня тошнит.||I feel sick.}
+5. {Сделайте анализ крови.||Have a blood test done.}
+6. {Не перестарайтесь!||Don't overdo it!}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Prisivalgiau uogas.
+2. Aš pykinu.
+3. Slaugytoja pradėjo sutvarstyti žaizdą.
+4. Mano kepenis nesveikas.
+5. Rungtynės baigėsi lygiosios.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Тренер и врач||The coach and the doctor}. {Вдвоём. Игрок получил травму перед финалом. Тренер хочет, чтобы он играл, врач против. Обсудите диагноз, лечение, сроки и риск, придите к решению.||In pairs. A player is injured before the final. The coach wants him to play, the doctor is against it. Discuss the diagnosis, treatment, timing and risk, and reach a decision.}
+
+EX 16 5 {Мой путь к форме||How I got fit}. {Напишите 130–160 слов: с чего начали, как уставали, что болело, кто помогал, чего достигли. Не меньше восьми глаголов с приставками меры и результата.||Write 130 to 160 words: how you started, how tired you got, what hurt, who helped, what you achieved. Use at least eight verbs with prefixes of amount and result.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**Pa-** для «немного», **nu-, iš-, su-** для «до конца»||**Pa-** for "a little", **nu-, iš-, su-** for "to the end"}
+- {После **prisi-** родительный||The genitive follows **prisi-**}
+- {После **pradėti, nustoti** глагол без приставки результата||No result prefix after **pradėti, nustoti**}
+- {**Mane pykina**, а не «aš pykinu»||**Mane pykina**, not "aš pykinu"}
+- {**Kepenys, plaučiai** во множественном||**Kepenys, plaučiai** in the plural}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 56.** Задания 15–20 повторяют уроки 1–54.||20 items, one point each. **16 points open unit 56.** Items 15 to 20 repeat units 1 to 54.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что сломал игрок?||What did the player break?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что советует врач?||What does the doctor advise?} | 1 | {Слова||Words} |
+| 3 | {Что значит **įvartis**?||What does **įvartis** mean?} | 1 | {Слова||Words} |
+| 4 | {Болезнь, которая передаётся другим||An illness you can pass on}: **užkrečiama / lėtinė / skausminga** | 1 | {Слова||Words} |
+| 5 | **Truputį pagulėjau / pramiegojau ir atsikėliau.** | 2 | {Приставки||Prefixes} |
+| 6 | **Vaistas jį gydė / išgydė per savaitę.** | 2 | {Приставки||Prefixes} |
+| 7 | **Prisivalgėme uogų / uogas.** | 2 | {Приставки||Prefixes} |
+| 8 | **Ji nustojo rūkyti / parūkyti.** | 2 | {Приставки||Prefixes} |
+| 9 | **Vėluoju, nes …miegojau.** | 3 | {Приставки||Prefixes} |
+| 10 | **Jis …bėgo visą maratoną per keturias valandas.** | 3 | {Приставки||Prefixes} |
+| 11 | **… uždegimas** (plaučiai) | 3 | {Слова-исключения||Special words} |
+| 12 | **… pykina.** (aš) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **kvėpuokite / giliai / prašom** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Не перестарайся!»||In Lithuanian: *Don't overdo it!*} | 4 | {Фразы||Phrases} |
+| 15 | **Ona tvirtina nieko nemačiusi / nematęs.** | 2 | {Урок 54||Unit 54} |
+| 16 | **Čia būta …** (žmonės) | 3 | {Урок 54||Unit 54} |
+| 17 | **Paklausk, … jis ateis.** ({ли||whether}) | 3 | {Урок 53||Unit 53} |
+| 18 | **…važiavome spūstį.** ({вокруг||round}) | 3 | {Урок 52||Unit 52} |
+| 19 | **Didžiuojuosi savo …** (dukra) | 3 | {Урок 51||Unit 51} |
+| 20 | **Buvo … statyti tiltą.** (nuspręsti) | 3 | {Урок 50||Unit 50} |
+
+{Слова к тексту: **parūkyti, parūko** покурить; **dukra** дочь.||Words for the text: **parūkyti, parūko** to have a smoke; **dukra** daughter.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Pabėgioti, pasėdėti, pagulėti** как «побегать, посидеть, полежать»: **pa-** совпадает с «по-».
+- «Наесться ягод»: **prisivalgyti uogų**, приставка **pri-**, а не «на-».
+- «Перестараться»: **persistengti**; «проспать»: **pramiegoti**.
+- «Меня тошнит»: **mane pykina**, винительный, как по-русски.
+- «Сломать руку»: **susilaužyti ranką**, с **-si-**, без «себе».
+- «Ничья»: **lygiosios**, всегда множественное: **baigėsi lygiosiomis**.
+@en
+- **Pa-** gives *have a run, have a sit, have a lie-down*: a small amount.
+- **Prisi-** is *one's fill*: **prisivalgyti uogų**, with the genitive.
+- **Persi-** is *over-*: **persistengti** overdo it, **persivalgyti** overeat.
+- **Pra-** can mean *miss by doing*: **pramiegoti autobusą** (sleep through your bus).
+- *I feel sick* is **mane pykina**, with the person in the accusative.
+- *I broke my arm* is **susilaužiau ranką**: the **-si-** replaces *my*.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Sporto naujienos. Kauno krepšininkai nugalėjo varžovus devyniasdešimt dviem taškais prieš aštuoniasdešimt aštuonis. Trisdešimt taškų įmetė jaunasis Paulius Jonaitis. Komandos kapitonas griuvo ir ištempė čiurną, tačiau gydytojas tikina, kad iki finalo jis pasveiks. Finalas vyks šeštadienį.** |
+| 11 | 1 **Pabėgiojau parke ir greitai atsigavau.** · 2 **Žaidėjas griuvo ir susilaužė riešą.** · 3 **Rungtynės baigėsi lygiosiomis.** · 4 **Giliai kvėpuokite ir truputį pagulėkite.** · 5 **Vaistas mane išgydė per savaitę.** |
+| {Тест||Test} 1 | **Paskutinę minutę žaidėjas susilaužė riešą.** |
+| {Тест||Test} 2 | **Gydytoja liepė dvi dienas pagulėti ir daug gerti.** |
+
+{Слова к тексту: **kapitonas** капитан; **tikinti, tikina** уверять; **liepti, liepia, liepė** велеть; **Paulius Jonaitis** Паулюс Йонайтис; **jaunasis** юный.||Words for the text: **kapitonas** captain; **tikinti, tikina** to assure; **liepti, liepia, liepė** to order; **Paulius Jonaitis** Paulius Jonaitis; **jaunasis** young.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **… nieko nematęs.** · 2 **… buvusi namuose.** · 3 **… radę pinigus.** · 4 **… žmonių.** |
+| 2 | {возможный ответ||a possible answer}: **Vakar vakare stovėjau prie parduotuvės. Mačiau du vyrus. Vienas išlaužė duris, kitas laukė automobilyje. Paskambinau policijai.** |
+| 3 | {баскетболисты Каунаса · Паулюс, 30 очков · растянул щиколотку · до финала поправится · в субботу||the Kaunas basketball players · Paulius, 30 points · he sprained his ankle · he will recover before the final · on Saturday} |
+| 4 | 1 **palata** · 2 **startas** · 3 **pagerinti** · 4 **tinklas** · 5 **varžovas** |
+| 5 | {1 верно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 true · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **pabėgiojau** · 2 **nubėgo** · 3 **braškių** · 4 **gydė** · 5 **tvarstyti** · 6 **pramiegojau** |
+| 7 | 1 **Prisi** · 2 **pa** · 3 **iš** · 4 **Pra** · 5 **Nu** · 6 **persi** |
+| 8 | 1 **gijo** · 2 **padarė** · 3 **išgėrė** · 4 **sportuoju** |
+| 9 | 1 **susilaužė** · 2 **gyja** · 3 **apalpo** · 4 **numetė** · 5 **slaugo** · 6 **įmetė** |
+| 10 | 1 **krūtinę** · 2 **plaučių** · 3 **lygiosiomis** · 4 **ramentais** · 5 **įvarčiai** · 6 **Ją** |
+| 12 | 1 **Pabėgiojau parke ir greitai atsigavau.** · 2 **Krepšininkas prieš finalą susilaužė čiurną.** · 3 **Medikai suteikė jam pirmąją pagalbą.** · 4 **Prisivalgėme uogų ir užmigome.** · 5 **Pasėdėkite ir giliai kvėpuokite.** |
+| 13 | 1 **Pabėgiojau parke ir greitai atsigavau.** · 2 **Jis susilaužė riešą.** · 3 **Rungtynės baigėsi lygiosiomis.** · 4 **Mane pykina.** · 5 **Atlikite kraujo tyrimą.** · 6 **Nepersistenkite!** |
+| 14 | 1 **Prisivalgiau uogų.** · 2 **Mane pykina.** · 3 **Slaugytoja pradėjo tvarstyti žaizdą.** · 4 **Mano kepenys nesveikos.** · 5 **Rungtynės baigėsi lygiosiomis.** |
+| {Тест||Test} | 1) {запястье||a wrist} · 2) {два дня полежать и много пить||lie down for two days and drink a lot} · 3) {гол||a goal} · 4) **užkrečiama** · 5) **pagulėjau** · 6) **išgydė** · 7) **uogų** · 8) **rūkyti** · 9) **pra** · 10) **nu** · 11) **Plaučių** · 12) **Mane** · 13) **Prašom, kvėpuokite giliai. (Kvėpuokite giliai, prašom.)** · 14) **Nepersistenk!** · 15) **nemačiusi** · 16) **žmonių** · 17) **ar** · 18) **Ap** · 19) **dukra** · 20) **nuspręsta** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

@@ -1,0 +1,509 @@
+# {C1, урок 68: Литовский литературный||C1 unit 68: Literary Lithuanian}
+
+{После этого урока вы сможете читать литовскую прозу и стихи, слышать стиль и рассказывать историю сами. В уроке 130 новых слов, прерванное действие: **buvau beišeinanti, kai suskambo telefonas**, «я уже выходила, когда зазвонил телефон», местоимения для двоих **mudu, juodu**, старые формы направления **miškan, vakarop**, которые достаточно узнавать, и полная пунктуация.||After this unit you can read Lithuanian prose and poetry, hear the style and tell a story yourself. The unit has 130 new words, interrupted action: **buvau beišeinanti, kai suskambo telefonas**, "I was just leaving when the phone rang", the pronouns for two **mudu, juodu**, the old direction forms **miškan, vakarop**, which you only need to recognise, and full punctuation.}
+
+## {130 новых слов||130 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (30)
+prabìlti, prabỹla, prabìlo|заговорить|to begin to speak|
+prašnèkti, prašnẽka, prašnẽko|заговорить, вымолвить|to start talking|
+užkálbinti, užkálbina, užkálbino|заговорить с кем-то|to strike up a talk with|
+kuždė́ti, kùžda, kuždė́jo|нашёптывать|to whisper softly|
+murmė́ti, mùrma, murmė́jo|бормотать|to murmur|
+niūniúoti, niūniúoja, niūniãvo|напевать, мурлыкать|to hum|
+dejúoti, dejúoja, dejãvo|стонать, жаловаться|to moan|
+atsidùsti, atsidū̃sta, atsidùso|вздохнуть|to sigh|
+aimanúoti, aimanúoja, aimanãvo|причитать|to lament|
+suklùsti, suklū̃sta, suklùso|насторожиться, прислушаться|to prick up one's ears|
+stàbtelėti, stàbteli, stàbtelėjo|приостановиться|to pause for a moment|
+dìrstelėti, dìrsteli, dìrstelėjo|глянуть украдкой|to steal a glance|
+žvel̃gti, žvel̃gia, žvel̃gė|взирать, глядеть|to gaze|
+regė́ti, rẽgi, regė́jo|видеть, зреть|to behold|
+išvýsti, išvýsta, išvýdo|увидеть, узреть|to catch sight of|
+nuvýsti, nuvýsta, nuvýto|увянуть|to wither|
+švìsti, šviñta, švìto|светать|to dawn|
+témti, témsta, tẽmo|темнеть|to grow dark|
+mirgė́ti, mìrga, mirgė́jo|мелькать, рябить|to flicker, to shimmer|
+žibė́ti, žìba, žibė́jo|блестеть|to glitter|
+spindė́ti, spiñdi, spindė́jo|сиять|to shine|
+švytė́ti, švỹti, švytė́jo|светиться|to glow|
+gèsti, gę̃sta, gẽso|гаснуть|to go out (of light)|
+plazdė́ti, plãzda, plazdė́jo|трепетать, развеваться|to flutter|
+virpė́ti, vir̃pa, virpė́jo|дрожать, трепетать|to quiver|
+girgždė́ti, gìrgžda, girgždė́jo|скрипеть|to creak|
+dū̃zgti, dū̃zgia, dū̃zgė|жужжать|to buzz|
+siūbúoti, siūbúoja, siūbãvo|качаться|to sway|
+čiurlénti, čiurlẽna, čiurlẽno|журчать|to babble (of water)|
+rimúoti, rimúoja, rimãvo|рифмовать|to rhyme|
+G {Люди и существа||People and beings} (14)
+pròzininkas, pròzininkė|прозаик|prose writer|
+pãsakotojas, pãsakotoja|рассказчик|narrator|
+leidė́jas, leidė́ja|издатель|publisher|
+ámžininkas, ámžininkė|современник|contemporary|
+klãsikas, klãsikė|классик|classic author|
+romántikas, romántikė|романтик|romantic|
+skaitõvas, skaitõvė|чтец|reciter|
+bùrtininkas, bùrtininkė|волшебник|wizard|
+karaláitis, karaláitė (E5)|королевич, королевна|prince, princess|karalaičio karalaitį karalaičiai karalaičių karalaičiui
+slìbinas|дракон, змей|dragon|
+áitvaras|айтварас (домашний дух)|aitvaras (household spirit)|
+kaũkas|каукас (дух-карлик)|kaukas (goblin)|
+vėlė̃|душа умершего|spirit of the dead|
+mū́za|муза|muse|
+G {Литература||Literature} (34)
+literatūrà|литература|literature|
+novèlė|новелла|short story|
+apýsaka|повесть|novella|
+sakmė̃|быличка, предание|folk tale of spirits|
+padavìmas|легенда о месте|local legend|
+mìtas|миф|myth|
+mitològija|мифология|mythology|
+pasakė́čia|басня|fable|
+balãdė|баллада|ballad|
+sonètas|сонет|sonnet|
+raudà|плач, причитание|lament|
+mįslė̃|загадка|riddle|
+príežodis (E1)|поговорка|saying|priežodžio priežodį priežodžiai priežodžių
+põsmas|строфа|stanza|
+eilùtė|строка|line|
+rìmas|рифма|rhyme|
+metãfora|метафора|metaphor|
+epitètas|эпитет|epithet|
+palýginimas|сравнение|simile, comparison|
+alegòrija|аллегория|allegory|
+pótekstė|подтекст|subtext|
+į́vaizdis (E1)|образ|image|įvaizdžio įvaizdį įvaizdžiai įvaizdžių
+lỹrika|лирика|lyric poetry|
+realìzmas|реализм|realism|
+rinkinỹs (E1)|сборник|collection|rinkinio rinkinį rinkiniai rinkinių
+tòmas|том|volume|
+antològija|антология|anthology|
+rañkraštis (E5)|рукопись|manuscript|rankraščio rankraštį rankraščiai rankraščių rankraštyje
+dienóraštis (E5)|дневник|diary|dienoraščio dienoraštį dienoraščiai dienoraščių dienoraštyje
+paraštė̃|поле страницы|margin|
+ìšnaša|сноска|footnote|
+prològas|пролог|prologue|
+epilògas|эпилог|epilogue|
+kreipinỹs (E1)|обращение|form of address|kreipinio kreipinį kreipiniai kreipinių
+G {Знаки и язык||Signs and language} (10)
+skyrýba|пунктуация|punctuation|
+dvìtaškis (E1)|двоеточие|colon|dvitaškio dvitaškį dvitaškiai dvitaškių
+kabliãtaškis (E1)|точка с запятой|semicolon|kabliataškio kabliataškį kabliataškiai kabliataškių
+daũgtaškis (E1)|многоточие|ellipsis|daugtaškio daugtaškį daugtaškiai daugtaškių
+brūkšnỹs (E1)|тире|dash|brūkšnio brūkšnį brūkšniai brūkšnių
+kabùtės (E4)|кавычки|quotation marks|kabučių kabutes kabutėse kabutėms
+skliaũstai (E4)|скобки|brackets|skliaustų skliaustus skliaustuose
+klaustùkas|вопросительный знак|question mark|
+šauktùkas|восклицательный знак|exclamation mark|
+príesaga|суффикс|suffix|
+G {Мир и настроение||World and mood} (16)
+ū́kana|дымка|haze|
+šer̃kšnas|иней|hoarfrost|
+pūgà|метель|blizzard|
+pusnìs (E3)|сугроб|snowdrift|pusnies pusnį pusnys pusnių pusnyje
+griaustìnis (E1)|гром|thunder|griaustinio griaustinį griaustiniai
+ošìmas|шелест, шум (леса, моря)|rustle, murmur (of forest, sea)|
+atódūsis (E1)|вздох|sigh|atodūsio atodūsį atodūsiai atodūsių
+áimana|стон, причитание|moan|
+žvil̃gsnis (E1)|взгляд|glance, look|žvilgsnio žvilgsnį žvilgsniai žvilgsnių žvilgsniu
+akìmirka|мгновение|moment|
+amžinýbė|вечность|eternity|
+melanchòlija|меланхолия|melancholy|
+brandà|зрелость|maturity|
+trapùmas|хрупкость|fragility|
+dalià|доля, участь|lot, fate|
+keraĩ (E4)|чары|spell|kerų kerus kerais
+G {Для двоих||For two} (4)
+mùdu, mùdvi|мы вдвоём|the two of us|mudviejų mudviem
+jùdu, jùdvi|вы вдвоём|the two of you|judviejų judviem
+juõdu, jiẽdvi|они вдвоём|the two of them|juodviejų jųdviejų juodviem
+abùdu, abìdvi|оба, обе|both|abiejų abiem
+G {Куда||Where to} (5)
+laukañ|вон, наружу|out, outside|
+viduñ|внутрь|inside|
+šaliñ|прочь|away|
+tolỹn|вдаль, дальше|farther away|
+artỹn|ближе|closer|
+G {Какой? Какая?||What kind?} (17)
+literatū̃rinis, literatū̃rinė|литературный|literary|
+poètiškas, poètiška|поэтичный|poetic|
+lỹrinis, lỹrinė|лирический|lyrical|
+romántinis, romántinė|романтический (о стиле)|Romantic|
+realìstinis, realìstinė|реалистический|realist|
+metãforiškas, metãforiška|метафоричный|metaphorical|
+melanchòliškas, melanchòliška|меланхоличный|melancholic|
+trapùs, trapì|хрупкий|fragile|
+svajìngas, svajìnga|мечтательный|dreamy|
+mįslìngas, mįslìnga|загадочный|enigmatic|
+gūdùs, gūdì|глухой, жуткий|eerie, desolate|
+niūrùs, niūrì|мрачный|gloomy|
+ūkanótas, ūkanóta|туманный|hazy|
+brandùs, brandì|зрелый|mature|
+stebuklìngas, stebuklìnga|чудесный, волшебный|miraculous, magic|
+archãjiškas, archãjiška|архаичный|archaic|
+lakòniškas, lakòniška|лаконичный|laconic|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E5 | {-tis с -čio||-tis with -čio} | **rankraštis, dienoraštis** | **rankraščio, dienoraščio** |
+| E3 | {женский род на -is||feminine in -is} | **pusnis** | **pusnies, pusnį, pusnys** |
+| E1 | {-ys, -is с -io||-ys, -is with -io} | **žvilgsnis, brūkšnys** | **žvilgsnio, brūkšnio** |
+| {двойственное||dual} | {только для двоих||only for two} | **mudu, juodu** | **mudviejų, mudviem; juodviejų, juodviem** |
+
+## {Шаг 1. Разминка: урок 67 и раньше||Step 1. Warm-up: unit 67 and earlier}
+
+__{Читаем вслух: слова урока 67||Read aloud: words of unit 67}__
+
+**Dėdė Pranas pats sau projektuotojas, statytojas ir urbanistas. Jo troba – ne troba, o visa architektūra: rąstinis namas, šiaudinis stogas, betoninis priestatas, barokinis portalas ir gotikinis bokštelis. Suprojektavo per naktį, be jokio brėžinio, mastelis – sprindis. Fasadas balkšvas, tinkas gelsvas, langinė rausva; simetrija – buržuazinis išradimas. Pamatai? „Yra atrama, yra sija, ko daugiau?“ Aukštis – kiek užteko rąstų, plotis ir ilgis – kiek leido tvora, gylis – pusė metro, tūris nežinomas. Perstatė svirną: dabar tai menė, su arka, skliautu ir kolona iš plieno; niša katinui, apvalus langas, lenktas karnizas, plokščias kupolas. Vestibiulis talpus, puošnus: marmurinis stalas, molinis šuo, plieninis šviestuvas, raižinys, ornamentas, puošyba iki lubų. Pertvara iš stiklo, turėklai iš granito, slenkstis aukštas, palangė pailga, suolas posenis ir pokreivis. Palėpė tapo mansarda, veranda – varpine. Dizainas funkcionalus, estetiškas, architektūrinis stilius: gotika, barokas, renesansas, klasicizmas, modernizmas – viskas viename. „Interjeras modernistinis, simetriškas“, – giriasi dėdė, bet kvadratas panašus į trikampį, trikampis – į stačiakampį. Atvyko paveldosaugininkas: „Statinys stūkso be leidimo. Paveldosauga reikalauja griauti!“ – „Griovė jau vieni, – atsako Pranas, – mūras stipresnis už popierių.“ Suderino: rekonstrukcija, ne renovacija. Rekonstravo, renovavo, tinkavo, dengė, uždengė čerpe, apšvietė, apželdino, apstatė. Patalpa po patalpos. Derina spalvas, grindžia kiemą: grindinys, veja, gėlynas. Smailus siluetas dominuoja, iškilo kaip dangoraižis; vila tarp pievų. Užstatė pusę sodo. Nuo stogo atsiveria panorama. Proporcija keista, bet jaukumas tikras. Lankymasis nemokamas, naudojimasis pirtimi – irgi; žavėjimasis privalomas, domėjimasis kaina draudžiamas; elgimasis – kaip namie; keitimasis kepurėmis prie durų. Maketas stovi ant betono sluoksnio kieme: jo funkcija – būde šuniui. Pernai sugriuvo tik viena siena. Estetika išliko.**
+
+{Слова к тексту: **sprindis** пядь; **sau** себе; **buržuazinis** буржуазный; **katinas (katinui)** кот; **girtis, giriasi** хвалиться; **būda (būde)** конура; **irgi** тоже; **Pranas** Пранас; **joks (jokio)** никакой.||Words for the text: **sprindis** hand span; **sau** to oneself; **buržuazinis** bourgeois; **katinas (katinui)** tomcat; **girtis, giriasi** to boast; **būda (būde)** kennel; **irgi** also; **Pranas** Pranas; **joks (jokio)** any.}
+
+EX 1 3 {Скажите короче, творительным||Shorten it with the instrumental}. **Namas, kurio stogas raudonas → namas raudonu stogu** 1 **troba, kurios langinės mėlynos** 2 **bokštas, kurio stogas smailus** 3 **vyras, kurio paltas pilkas** 4 **menė, kurios lubos aukštos**
+
+EX 2 3 {Какую историю вам рассказывали в детстве? Кто был рассказчиком? Чем она кончалась?||Which story were you told as a child? Who was the narrator? How did it end?}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Издатель||Dialogue 1. The publisher}__
+
+- **Perskaičiau jūsų rankraštį.**
+- **Ir?**
+- **Prologas puikus. Epilogas irgi.**
+- **O tarp jų?**
+- **Keturi šimtai puslapių apie ūkaną.**
+- **Tai potekstė.**
+
+{Слова к тексту: **irgi** тоже.||Words for the text: **irgi** also.}
+
+__{Диалог 2. Двое||Dialogue 2. The two of us}__
+
+- **Mudu su Petru buvome beišeiną, kai prasidėjo pūga.**
+- **Ir ką judu darėte?**
+- **Grįžome vidun, išvirėme arbatos.**
+- **O paskui?**
+- **Paskui praėjo trisdešimt metų.**
+
+{Слова к тексту: **Petras (Petru)** Пятрас.||Words for the text: **Petras (Petru)** Petras.}
+
+__{Диалог 3. Уроки||Dialogue 3. Homework}__
+
+- **Kas yra metafora?**
+- **Pavyzdžiui: tavo kambarys – mūšio laukas.**
+- **O epitetas?**
+- **„Gūdus“ kambarys.**
+- **O alegorija?**
+- **Alegorija bus, kai jį sutvarkysi.**
+
+{Слова к тексту: **sutvarkyti (sutvarkysi)** убрать.||Words for the text: **sutvarkyti (sutvarkysi)** to tidy up.}
+
+__{Диалог 4. Поэт и муза||Dialogue 4. The poet and the muse}__
+
+- **Kodėl nerašai?**
+- **Mūza išėjo.**
+- **Kur?**
+- **Laukan. Su šiukšlėmis.**
+- **Tai grįš.**
+- **Ji sakė: grįšiu, kai surimuosi indus su „išplauti“.**
+
+{Слова к тексту: **surimuoti (surimuosi)** срифмовать.||Words for the text: **surimuoti (surimuosi)** to make rhyme.}
+
+__{Диалог 5. Знаки препинания||Dialogue 5. Punctuation}__
+
+- **Kodėl laiške tiek daugtaškių?**
+- **Tai melancholija…**
+- **O šitas šauktukas?**
+- **Čia kava išsiliejo.**
+- **Tada klaustukas gale kieno?**
+- **Mano. Ar ateisi?**
+
+{Слова к тексту: **išsilieti, išsiliejo** пролиться; **šitas** этот; **kieno** чей; **tiek** столько.||Words for the text: **išsilieti, išsiliejo** to spill; **šitas** this; **kieno** whose; **tiek** so many.}
+
+__{Диалог 6. Духи дома||Dialogue 6. Spirits}__
+
+- **Senele, ar kaukai tikrai gyvena rūsyje?**
+- **Gyveno. Kol neatsirado šaldytuvas.**
+- **O aitvaras?**
+- **Aitvaras išskrido, kai pasirodė bankai.**
+- **O vėlės?**
+- **Vėlės lieka. Jos skaito, ką rašai.**
+
+
+__{Новелла. Как кончается сказка||A short story. How the tale ends}__
+
+**Senelis mokėjo vieną sakmę, bet niekada nepasakojo jos vienodai. Bernas eina naktį per mišką, temsta, gūdu, girgžda eglės, ir staiga jis išvysta švieselę. Vienąkart tai būdavo aitvaras, kitąkart – vėlė su žvake, dar kitąkart – pavargęs burtininkas, pametęs akinius. „Seneli, o kaip iš tikrųjų?“ – klausdavome mudu su broliu. Jis atsidusdavo: „Iš tikrųjų švieselė mirga ir tolsta. O jūs norite, kad stovėtų vietoje.“**
+
+**Paskutinį vakarą, jau ligoninėje, jis prašneko pats. Už lango degė žibintas, ant stiklo žydėjo šerkšnas. „Eina bernas miškan, – murmėjo, – regi: žiburėlis. Ir buvo beeinąs artyn, kai…“ Stabtelėjo. Suklusau. Kažkur koridoriuje sugirgždėjo durys; senelis dirstelėjo į jas, tartum ką išgirdęs, ir nusišypsojo. „Na, – tarė, – toliau judu patys.“**
+
+**Šiandien esu tokio amžiaus, kokio jis buvo tada. Anūkė sėdi ant lovos krašto, žvelgia tiesiai į mane: iš jos žvilgsnio nepabėgsi. „Ir ką jis pamatė?“ Buvau besakanti: aitvarą. Buvau besakanti: vėlę. O prabilau visai kitaip: „Priėjo artyn ir pamatė senelį. Sėdi prie laužo, taiso akinius. „Pagaliau, – sako. – Maniau, neateisi.“ Anūkė patylėjo. „Čia tikra pabaiga?“ – „Ne, – atsakiau. – Čia šiandienos.“**
+
+{Слова к тексту: **degti, degė** гореть; **šiandiena (šiandienos)** сегодняшний день; **vienodai** одинаково; **bernas** парень; **švieselė** огонёк; **vienąkart** один раз; **kitąkart** в другой раз; **pametęs** потерявший; **tolti, tolsta** удаляться; **žiburėlis** огонёк; **sugirgždėti, sugirgždėjo** скрипнуть; **išgirsti (išgirdęs)** услышать; **na** ну; **toliau** дальше; **pamatyti, pamatė** увидеть; **patylėti, patylėjo** помолчать; **tarti, tarė** сказать.||Words for the text: **degti, degė** to burn; **šiandiena (šiandienos)** today; **vienodai** in the same way; **bernas** lad; **švieselė** small light; **vienąkart** once; **kitąkart** another time; **pametęs** having lost; **tolti, tolsta** to recede; **žiburėlis** little light; **sugirgždėti, sugirgždėjo** to give a creak; **išgirsti (išgirdęs)** to hear; **na** well; **toliau** go on; **pamatyti, pamatė** to see; **patylėti, patylėjo** to be silent for a while; **tarti, tarė** to say.}
+
+__{Читаем вслух: одна мысль, три стиля||Read aloud: one thought, three styles}__
+
+| {Разговорный||Everyday} | {Нейтральный||Neutral} | {Литературный||Literary} |
+|---|---|---|
+| **pamačiau** | **pastebėjau** | **išvydau, regėjau** |
+| **sako** | **kalba** | **prabyla, taria** |
+| **eik lauk** | **išeik** | **eik šalin, eik laukan** |
+| **mes su broliu** | **mudu su broliu** | **mudu, du broliai** |
+| **vakare** | **vakare** | **vakarop** |
+
+{Слова к тексту: **pamatyti (pamačiau)** увидеть; **tarti, taria** молвить.||Words for the text: **pamatyti (pamačiau)** to see; **tarti, taria** to utter.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Prabilo po tylos. Akmenys prabyla. Bijojo prabilti. Prašneko lietuviškai. Vaikas prašneka. Pagaliau prašneko! Užkalbino nepažįstamąjį. Lengvai užkalbina. Bijau užkalbinti. Kužda į ausį. Kuždėjo maldą. Ką judu kuždate? Murma po nosimi. Murmėjo kažką. Nemurmėk! Niūniuoja melodiją. Niūniavo virtuvėje. Mėgsta niūniuoti. Dejuoja dėl orų. Dejavo visą naktį. Gana dejuoti!**
+- **Giliai atsiduso. Atsidūsta ir tyli. Senelis atsiduso. Aimanuoja dėl kainų. Aimanavo prie kapo. Neaimanuok! Šuo sukluso. Suklūsta visa klasė. Suklusau ir aš. Stabtelėjo prie durų. Stabteli kas žingsnis. Stabtelėk akimirkai! Dirstelėjo į laikrodį. Dirsteli pro langą. Slapta dirstelėjo. Žvelgia tolyn. Žvelgė pro ūkaną. Žvelk drąsiai! Regi sapną. Regėjo stebuklą. Akys neberegi.**
+- **Išvydo jūrą. Išvysta šviesą. Tikėjosi išvysti. Gėlės nuvyto. Rožė nuvysta. Meilė nenuvys. Jau švinta. Švito lėtai. Tuoj švis. Anksti temsta. Temo, kai grįžome. Jau temo. Akyse mirga. Mirgėjo šviesos. Vanduo mirga. Žiba žvaigždės. Žibėjo akys. Ne viskas auksas, kas žiba. Saulė spindi. Spindėjo iš laimės. Langai spindi. Veidas švyti. Švytėjo ekranas. Švyti tamsoje.**
+- **Žvakė gęsta. Viltis geso. Šviesos gęsta. Vėliava plazda. Širdis plazdėjo. Plazda burės. Balsas virpa. Virpėjo lūpos. Lapai virpa. Durys girgžda. Girgždėjo laiptai. Sniegas girgžda. Bitės dūzgia. Dūzgė muselė. Telefonas dūzgia. Laivas siūbuoja. Siūbavo medžiai. Lempa siūbuoja. Upelis čiurlena. Vanduo čiurleno. Girdžiu čiurlenant. Rimuoja lengvai. Rimavo sveikinimus. Nemoku rimuoti.**
+- **Jaunas prozininkas. Prozininko dienoraštis. Garsi prozininkė. Senas pasakotojas. Pasakotojo balsas. Pasakotoja nutilo. Knygų leidėjas. Leidėjo laiškas. Leidėja vėluoja. Mano amžininkas. Amžininkų nuomonė. Poeto amžininkė. Tautos klasikas. Klasikų raštai. Gyva klasikė. Tikras romantikas. Romantikų karta. Romantikė ir realistas. Eilių skaitovas. Skaitovų konkursas. Skaitovė susijaudino.**
+- **Senas burtininkas. Burtininko lazda. Gera burtininkė. Trečias karalaitis. Karalaičio arklys. Miegančioji karalaitė. Trigalvis slibinas. Slibino urvas. Nugalėjo slibiną. Namų aitvaras. Aitvaro dovana. Skrenda aitvaras. Rūsio kaukas. Kaukų pėdos. Kaukai neša grūdus. Senelio vėlė. Vėlių metas. Vėlės grįžta. Poeto mūza. Mūzos tyli. Laukia mūzos.**
+- **Lietuvių literatūra. Literatūros pamoka. Skaito literatūrą. Trumpa novelė. Novelės pabaiga. Novelių konkursas. Ilga apysaka. Apysakos veikėjai. Apysaka vaikams. Sena sakmė. Sakmės apie kaukus. Sakmių rinkinys. Ežero padavimas. Padavimo vieta. Graikų mitas. Mito herojus. Tai tik mitas. Baltų mitologija. Mitologijos žodynas. Domisi mitologija. Lapės pasakėčia. Pasakėčios moralas. Rašo pasakėčias.**
+- **Liūdna baladė. Baladės herojus. Dainuoja baladę. Meilės sonetas. Soneto forma. Keturiolika soneto eilučių. Kaimo rauda. Raudos žodžiai. Motinos rauda. Sunki mįslė. Įmink mįslę! Mįslių vakaras. Liaudies priežodis. Priežodžių knyga. Kaip sako priežodis. Pirmas posmas. Posmo ritmas. Dainos posmai. Paskutinė eilutė. Eilučių skaičius. Nauja eilutė. Tikslus rimas. Rimo ieško. Be rimo.**
+- **Drąsi metafora. Metaforos galia. Metaforų kalba. Taiklus epitetas. Epitetų daug. Spalvingi epitetai. Gražus palyginimas. Palyginimo esmė. Netikslus palyginimas. Politinė alegorija. Alegorijos raktas. Alegorijų nesupranta. Slapta potekstė. Potekstės ieško. Skaito potekstę. Moters įvaizdis. Įvaizdžių gausa. Medžio įvaizdis. Meilės lyrika. Lyrikos vakaras. Senoji lyrika. Griežtas realizmas. Realizmo epocha. Magiškas realizmas.**
+- **Eilių rinkinys. Rinkinio autorius. Nauji rinkiniai. Pirmas tomas. Dviejų tomų romanas. Storas tomas. Poezijos antologija. Antologijos sudarytojas. Išleido antologiją. Senas rankraštis. Rankraščio paieškos. Sudegino rankraštį. Karo dienoraštis. Dienoraščio lapas. Rašau dienoraštį. Plati paraštė. Pastaba paraštėje. Paraštės tuščios. Mokslinė išnaša. Išnašos apačioje. Skaito tik išnašas.**
+- **Romano prologas. Prologo nėra. Ilgas prologas. Liūdnas epilogas. Epilogo eilutės. Be epilogo. Mandagus kreipinys. Kreipinio kablelis. Laiško kreipinys. Sunki skyryba. Skyrybos klaidos. Mokosi skyrybos. Po dvitaškio. Dvitaškis ir sąrašas. Padėk dvitaškį. Retas kabliataškis. Kabliataškio nemėgsta. Čia tinka kabliataškis. Ilgas daugtaškis. Daugtaškio pauzė. Per daug daugtaškių.**
+- **Ilgas brūkšnys. Brūkšnio nereikia. Brūkšnys vietoj „yra“. Atidaryk kabutes. Žodis kabutėse. Lietuviškos kabutės. Tekstas skliaustuose. Skliaustų pora. Uždaryk skliaustus. Didelis klaustukas. Klaustuko nėra. Gyvenimo klaustukai. Trys šauktukai. Šauktuko nereikia. Vienas šauktukas. Mažybinė priesaga. Priesagos reikšmė. Žodis be priesagos.**
+- **Ryto ūkana. Ūkanos sklaidosi. Praeities ūkana. Baltas šerkšnas. Šerkšno raštai. Medžiai su šerkšnu. Sniego pūga. Pūgos naktis. Siaučia pūga. Gili pusnis. Įklimpo pusnyje. Pusnys iki langų. Tolimas griaustinis. Griaustinio bijo. Griaudžia griaustinis. Jūros ošimas. Ošimo klausosi. Pušų ošimas. Gilus atodūsis. Atodūsių tiltas. Paskutinis atodūsis. Vėjo aimana. Aimanų nesiklauso. Tyli aimana.**
+- **Griežtas žvilgsnis. Žvilgsnio nenuleido. Susitiko žvilgsniai. Laiminga akimirka. Akimirkos laimė. Lauk akimirką. Laukė visą amžinybę. Amžinybės nėra. Amžinybė praėjo. Rudens melancholija. Melancholijos nuotaika. Lengva melancholija. Kūrybos branda. Brandos egzaminas. Vėlyva branda. Gyvenimo trapumas. Stiklo trapumas. Trapumo jausmas. Sunki dalia. Dalios nepasirinksi. Našlaitės dalia. Meilės kerai. Kerų knyga. Kerai nebeveikia.**
+- **Mudu draugai. Mudviejų paslaptis. Mudvi seserys. Mudviem gera. Judu abu? Judviejų valia. Judvi vėluojate. Juodu tyli. Juodviejų namai. Jiedvi juokiasi. Abudu teisūs. Abidvi dukros. Abudu pavargo. Eik laukan! Išbėgo laukan. Laukan iš čia! Eikime vidun. Žvilgtelėjo vidun. Vidun neleido. Eik šalin! Nuėjo šalin. Šalin rankas! Plaukia tolyn. Kuo tolyn, tuo tyliau. Tolyn nuo miesto. Eik artyn! Žiema artyn. Artyn prie ugnies.**
+- **Literatūrinis vakaras. Literatūrinė kalba. Literatūriniai ginčai. Poetiškas vardas. Poetiška nuotaika. Poetiški žodžiai. Lyrinis herojus. Lyrinė daina. Lyriniai eilėraščiai. Romantinis herojus. Romantinė baladė. Romantiniai peizažai. Realistinis romanas. Realistinė proza. Realistiniai vaizdai. Metaforiškas pavadinimas. Metaforiška kalba. Metaforiškai tariant. Melancholiškas valsas. Melancholiška šypsena. Melancholiškos akys. Trapus ledas. Trapi laimė. Trapūs santykiai.**
+- **Svajingas žvilgsnis. Svajinga mergaitė. Svajingos akys. Mįslingas laiškas. Mįslinga šypsena. Mįslingi ženklai. Gūdi naktis. Gūdus miškas. Gūdūs laikai. Niūrus dangus. Niūri nuotaika. Niūrūs namai. Ūkanotas rytas. Ūkanota ateitis. Ūkanoti kalnai. Brandus kūrinys. Brandi rašytoja. Brandūs vaisiai. Stebuklingas žiedas. Stebuklinga lazda. Stebuklingi žodžiai. Archajiška kalba. Archajiškas žodis. Archajiškos formos. Lakoniškas atsakymas. Lakoniška proza. Lakoniški sakiniai.**
+
+{Слова к тексту: **lazda** палка, жезл; **tyla (tylos)** тишина; **gana** хватит; **sapnas (sapną)** сон; **tamsa (tamsoje)** темнота; **burė (burės)** парус; **lūpa (lūpos)** губа; **muselė** мушка; **miegantis (miegančioji)** спящий; **trigalvis** трёхглавый; **urvas** пещера; **pėda (pėdos)** ступня, след; **motina (motinos)** мать; **įminti (įmink)** отгадать; **liaudis (liaudies)** народ; **moralas** мораль; **taiklus** меткий; **gausa** обилие; **magiškas** магический; **apačia (apačioje)** низ; **mažybinis (mažybinė)** уменьшительный; **sklaidytis, sklaidosi** рассеиваться; **siausti, siaučia** бушевать; **įklimpti, įklimpo** увязнуть; **griausti, griaudžia** греметь; **nuleisti (nenuleido)** опустить; **vėlyvas (vėlyva)** поздний; **dukra (dukros)** дочь; **valsas** вальс; **dangus** небо; **nebeveikti (nebeveikia)** больше не действовать; **neberegėti (neberegi)** больше не видеть; **baltai (baltų)** балты; **graikai (graikų)** греки; **realistas** реалист; **galia** сила; **sudarytojas** составитель.||Words for the text: **lazda** staff, wand; **tyla (tylos)** silence; **gana** enough; **sapnas (sapną)** dream; **tamsa (tamsoje)** darkness; **burė (burės)** sail; **lūpa (lūpos)** lip; **muselė** little fly; **miegantis (miegančioji)** sleeping; **trigalvis** three-headed; **urvas** cave; **pėda (pėdos)** foot; **motina (motinos)** mother; **įminti (įmink)** to guess; **liaudis (liaudies)** folk; **moralas** moral; **taiklus** apt; **gausa** abundance; **magiškas** magic; **apačia (apačioje)** bottom; **mažybinis (mažybinė)** diminutive; **sklaidytis, sklaidosi** to lift, to clear; **siausti, siaučia** to rage; **įklimpti, įklimpo** to get stuck; **griausti, griaudžia** to thunder; **nuleisti (nenuleido)** to lower; **vėlyvas (vėlyva)** late; **dukra (dukros)** daughter; **valsas** waltz; **dangus** sky; **nebeveikti (nebeveikia)** to work no longer; **neberegėti (neberegi)** to see no more; **baltai (baltų)** the Balts; **graikai (graikų)** Greeks; **realistas** realist; **galia** power; **sudarytojas** compiler.}
+
+EX 3 1 {Послушайте анонс литературного вечера. Запишите||Listen to the announcement of a literary evening. Write down}: {кто выступает, что будут читать, о чём книга, когда и где||who will appear, what will be read, what the book is about, when and where}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **novelė · apysaka · sonetas · pūga**
+2. **dvitaškis · brūkšnys · kabutės · rauda**
+3. **aitvaras · kaukas · slibinas · leidėjas**
+4. **mudu · judu · juodu · tolyn**
+5. **žibėti · spindėti · švytėti · dejuoti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Leidėjui labiausiai patiko romano vidurys.** ({диалог 1||dialogue 1})
+2. **Per pūgą juodu grįžo į namus.** ({диалог 2||dialogue 2})
+3. **Aitvaras išskrido, kai atsirado bankai.** ({диалог 6||dialogue 6})
+4. **Senelis sakmę visada baigdavo vienodai.** ({текст||text})
+5. **Pasakotoja pati sugalvojo naują pabaigą.** ({текст||text})
+
+{Слова к тексту: **vidurys** середина; **vienodai** одинаково; **sugalvoti, sugalvojo** придумать.||Words for the text: **vidurys** middle; **vienodai** in the same way; **sugalvoti, sugalvojo** to think up.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Прерванное действие: **buvo be-** + причастие||Interrupted action: **buvo be-** + participle}
+
+{Кто-то уже собирался что-то сделать или начинал, но вмешалось другое.||Somebody was about to do something, or had just begun, when something else cut in.}
+
+| {Кто||Who} | {Форма||Form} | {Пример||Example} |
+|---|---|---|
+| {он||he} | **beišeinąs** | **Jis buvo beišeinąs, kai suskambo telefonas.** |
+| {она||she} | **beišeinanti** | **Buvau beišeinanti, kai prasidėjo pūga.** |
+| {они, м.||they, m.} | **beišeiną** | **Mudu buvome beišeiną.** |
+| {они, ж.||they, f.} | **beišeinančios** | **Mudvi buvome beišeinančios.** |
+
+{В разговоре то же говорят проще||In speech people say it more simply}: **Jau ėjau, kai…**
+
+### {Местоимения для двоих||Pronouns for two}
+
+| {Им.||Nom.} | {Род.||Gen.} | {Дат.||Dat.} | {Женский род||Feminine} |
+|---|---|---|---|
+| **mudu** | **mudviejų** | **mudviem** | **mudvi** |
+| **judu** | **judviejų** | **judviem** | **judvi** |
+| **juodu** | **juodviejų** | **juodviem** | **jiedvi** |
+
+{Глагол обычный||The verb is the ordinary one}: **Mudu einame, judu tylite.** {В старых текстах есть и особое окончание||Old texts also have a special ending}: **einava, tylita**.
+
+### {Старые формы места: только узнавать||Old place forms: recognise only}
+
+| {Форма||Form} | {Смысл||Meaning} | {Где живёт сегодня||Where it lives today} |
+|---|---|---|
+| **miškan, dangun, širdin** | {в лес, в небо, в сердце||into the forest, sky, heart} | **laukan, vidun, šalin** |
+| **vakarop, rudeniop** | {к вечеру, к осени||towards evening, autumn} | **galop, velniop** |
+
+### {Полная пунктуация||Full punctuation}
+
+| {Знак||Sign} | {Когда||When} | {Пример||Example} |
+|---|---|---|
+| {тире||dash} | {вместо **yra**||instead of **yra**} | **Miškas – mano namai.** |
+| {двоеточие||colon} | {объяснение, перечень||explanation, list} | **Regi: žiburėlis.** |
+| {точка с запятой||semicolon} | {между длинными частями||between long parts} | **Temo; upelis čiurleno.** |
+| {кавычки||quotation marks} | {внизу и вверху||low, then high} | **„Eik artyn“, – tarė.** |
+
+{Слова к тексту: **galop** наконец; **velniop** к чёрту; **žiburėlis** огонёк; **tarti, tarė** молвить; **suskambėti, suskambo** зазвонить.||Words for the text: **galop** at last; **velniop** to hell; **žiburėlis** little light; **tarti, tarė** to say; **suskambėti, suskambo** to ring.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Jis buvo beišeinąs / beišeinanti, kai prasidėjo lietus.**
+2. **Mudu / Mudvi seserys gyvenome kartu.**
+3. **Tai mudviejų / mudviem paslaptis.**
+4. **Eik vidun / viduje, lauke šalta.**
+5. **Knyga – / : geriausia dovana.**
+6. **Jis pasakė viena / : „Lik.“**
+
+EX 7 3 {Скажите через **buvo be-**||Say it with **buvo be-**}. **Ji jau ėjo miegoti, bet… → Ji buvo beeinanti miegoti, kai…** 1 **Jis jau rašė laišką, bet dingo elektra.** 2 **Ji jau užmigo, bet suskambo telefonas. (užmigti: beužmieganti)** 3 **Mudu jau išvažiavome, bet prasidėjo pūga. (išvažiuoti: beišvažiuoją)**
+
+EX 8 3 {Скажите литературно||Say it in a literary way} 1 **Mes su seserimi pamatėme jūrą.** 2 **Eik iš čia!** 3 **Jie abu tyli.** 4 **Jis pradėjo kalbėti.**
+
+{Слова к тексту: **suskambėti, suskambo** зазвонить; **pamatyti (pamatėme)** увидеть.||Words for the text: **suskambėti, suskambo** to ring; **pamatyti (pamatėme)** to see.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Rudenį anksti …** (temti, {сейчас||now})
+2. **Senelis giliai …** (atsidusti, {прошлое||past})
+3. **Pro ūkaną jie … salą.** (išvysti, {прошлое||past})
+4. **Danguje … žvaigždės.** (žibėti, {сейчас||now})
+5. **Po ilgos tylos jis …** (prabilti, {прошлое||past})
+6. **Išgirdęs žingsnius, šuo …** (suklusti, {прошлое||past})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Rado seno … lapą.** (rankraštis)
+2. **Rašo pastabas …** (paraštė, {где||where})
+3. **Įklimpo gilioje …** (pusnis)
+4. **Nenuleido …** (žvilgsnis)
+5. **Tai … paslaptis.** (mudu)
+6. **Žodis …** (kabutės, {где||where})
+
+{Слова к тексту: **tyla (tylos)** тишина; **išgirsti (išgirdęs)** услышать; **įklimpti, įklimpo** увязнуть; **nuleisti (nenuleido)** опустить; **dangus (danguje)** небо.||Words for the text: **tyla (tylos)** silence; **išgirsti (išgirdęs)** to hear; **įklimpti, įklimpo** to get stuck; **nuleisti (nenuleido)** to lower; **dangus (danguje)** sky.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **beišeinanti / telefonas / kai / buvau / suskambo**
+2. **mudu / broliu / su / vidun / grįžome**
+3. **artyn / regi / eina / žiburėlis / bernas**
+4. **paslaptis / mudviejų / tai**
+5. **giliai / prabilo / ir / atsiduso / senelis**
+
+{Слова к тексту: **suskambėti, suskambo** зазвонить; **bernas** парень; **žiburėlis** огонёк.||Words for the text: **suskambėti, suskambo** to ring; **bernas** lad; **žiburėlis** little light.}
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я уже выходила, когда зазвонил телефон.||I was just leaving when the phone rang.}
+2. {Мы вдвоём с братом вернулись внутрь.||My brother and I went back inside.}
+3. {Это наша с тобой тайна.||This is a secret between the two of us.}
+4. {Дедушка глубоко вздохнул и заговорил.||Grandfather sighed deeply and began to speak.}
+5. {Светает.||Day is breaking.}
+6. {Лес мой дом.||The forest is my home.}
+
+{Слова к тексту: **suskambėti, suskambo** зазвонить.||Words for the text: **suskambėti, suskambo** to ring.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Ji buvo beišeinąs, kai prasidėjo pūga.
+2. Mudu seserys grįžome namo.
+3. Tai mudu paslaptis.
+4. Miškas mano – namai.
+5. Rado rankraštio lapą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {История по кругу||A story in a circle}. {Втроём или вчетвером. Первый начинает: **Temo. Juodu buvo beišeiną, kai…** Каждый добавляет три предложения и передаёт дальше. Обязательны одно сравнение, один звук и одна пауза. Последний придумывает конец.||In threes or fours. The first begins: **Temo. Juodu buvo beišeiną, kai…** Each adds three sentences and passes it on. You must include one simile, one sound and one pause. The last person invents the ending.}
+
+EX 16 5 {Новелла||A short story}. {Напишите новеллу на 200–220 слов об одном вечере. Два героя (**mudu** или **juodu**), одно прерванное действие, диалог в литовских кавычках, тире и двоеточие. Последняя фраза должна менять смысл начала.||Write a short story of 200 to 220 words about one evening. Two characters (**mudu** or **juodu**), one interrupted action, a dialogue in Lithuanian quotation marks, a dash and a colon. The last sentence should change the meaning of the beginning.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**Buvo be-** согласовано: **beeinąs, beeinanti**||**Buvo be-** agrees: **beeinąs, beeinanti**}
+- {**mudu** мужчины или смешанная пара, **mudvi** женщины||**mudu** for men or a mixed pair, **mudvi** for women}
+- {Кавычки внизу и вверху||Quotation marks low, then high}
+- {Старые формы только там, где нужен стиль||Old forms only where the style needs them}
+- {Показано, а не объяснено||Shown, not explained}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 17.** Задания 15–20 повторяют уроки 1–67.||20 items, one point each. **16 points open checkpoint 17.** Items 15 to 20 repeat units 1 to 67.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что случилось, когда они выходили?||What happened as they were leaving?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что нашёл издатель?||What did the publisher find?} | 1 | {Слова||Words} |
+| 3 | {Что значит **potekstė**?||What does **potekstė** mean?} | 1 | {Слова||Words} |
+| 4 | {Дракон||A dragon}: **slibinas / kaukas / skaitovas** | 1 | {Слова||Words} |
+| 5 | **Ji buvo beišeinąs / beišeinanti.** | 2 | {Прерванное||Interrupted action} |
+| 6 | **Eik vidun / viduje!** | 2 | {Направление||Direction} |
+| 7 | **… su broliu grįžome.** ({мы вдвоём||the two of us}) | 3 | {Для двоих||For two} |
+| 8 | **Tai … namai.** (juodu) | 3 | {Для двоих||For two} |
+| 9 | {Какой знак||Which sign}: **Miškas … mano namai.** | 3 | {Пунктуация||Punctuation} |
+| 10 | **Seno … lapas** (dienoraštis) | 3 | {Слова-исключения||Special words} |
+| 11 | **gilioje …** (pusnis) | 3 | {Слова-исключения||Special words} |
+| 12 | **Rytuose jau …** (švisti, {сейчас||now}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **atsiduso / giliai / pasakotojas** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Это наша с тобой тайна».||In Lithuanian: *This is a secret between the two of us.*} | 4 | {Фразы||Phrases} |
+| 15 | **namas raudonu …** (stogas) | 3 | {Урок 67||Unit 67} |
+| 16 | **Nėra nė gyvos …** (dvasia) | 3 | {Урок 67||Unit 67} |
+| 17 | **Ne tiek ilga, … ištęsta.** | 3 | {Урок 66||Unit 66} |
+| 18 | **Girdėjau … dainuojant.** (jie) | 3 | {Урок 65||Unit 65} |
+| 19 | **Viena vertus, … vertus** | 3 | {Урок 64||Unit 64} |
+| 20 | **Kad ir kas …, liksime.** (būti) | 3 | {Урок 63||Unit 63} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Я уже выходила, когда…»: **buvau beišeinanti**. По-русски оттенок передаёт «уже» или «было»: «пошла было».
+- «Мы с братом»: **mudu su broliu**. Русское «мы вдвоём» короче по-литовски.
+- Две женщины: **mudvi, jiedvi**. Мужчина и женщина: **mudu, juodu**.
+- **Laukan, vidun** куда; **lauke, viduje** где.
+- Тире вместо «есть» работает как в русском: **Miškas – mano namai**.
+@en
+- *I was just leaving when…* → **buvau beišeinanti** (a woman), **buvau beišeinąs** (a man).
+- *My brother and I* → **mudu su broliu**, literally "we two with brother".
+- Two women are **mudvi, jiedvi**; a man and a woman are **mudu, juodu**.
+- **Laukan, vidun** say where to; **lauke, viduje** say where.
+- A dash replaces **yra** between two nouns: **Miškas – mano namai**. English needs *is*.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Ketvirtadienį šeštą vakaro miesto bibliotekoje – literatūrinis vakaras. Prozininkė Elena Girdenytė pristatys novelių rinkinį „Šerkšno raštai“, ištraukas skaitys skaitovas Paulius Rimša. Knyga pasakoja apie dvi seseris, kurios per pūgą randa svetimą dienoraštį. Po vakaro – arbata ir mįslės.** |
+| 11 | 1 **Buvau beišeinanti, kai suskambo telefonas.** · 2 **Mudu su broliu grįžome vidun.** · 3 **Eina bernas artyn, regi: žiburėlis.** · 4 **Tai mudviejų paslaptis.** · 5 **Senelis giliai atsiduso ir prabilo.** |
+| {Тест||Test} 1 | **Juodu buvo beišeiną, kai prasidėjo pūga.** |
+| {Тест||Test} 2 | **Leidėjas palėpėje rado seną rankraštį.** |
+
+{Слова к тексту: **pristatyti (pristatys)** представить; **suskambėti, suskambo** зазвонить; **bernas** парень; **žiburėlis** огонёк; **Elena Girdenytė** Элена Гирдените; **Paulius Rimša** Паулюс Римша.||Words for the text: **pristatyti (pristatys)** to present; **suskambėti, suskambo** to ring; **bernas** lad; **žiburėlis** little light; **Elena Girdenytė** Elena Girdenytė; **Paulius Rimša** Paulius Rimša.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **troba mėlynomis langinėmis** · 2 **bokštas smailiu stogu** · 3 **vyras pilku paltu** · 4 **menė aukštomis lubomis** |
+| 2 | {возможный ответ||a possible answer}: **Močiutė pasakodavo apie žvirblį, kuris pavogė saulę. Pabaigos ji niekada nepasakė, nes užmigdavo pirma.** |
+| 3 | {прозаик Элена Гирдените и чтец Паулюс Римша · сборник новелл «Узоры инея» · две сестры находят в метель чужой дневник · четверг, 18:00, городская библиотека||the prose writer Elena Girdenytė and the reciter Paulius Rimša · the story collection "Patterns of Frost" · two sisters find a stranger's diary in a blizzard · Thursday, 6 p.m., the city library} |
+| 4 | 1 **pūga** · 2 **rauda** · 3 **leidėjas** · 4 **tolyn** · 5 **dejuoti** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 верно||1 false · 2 true · 3 true · 4 false · 5 true} |
+| 6 | 1 **beišeinąs** · 2 **Mudvi** · 3 **mudviejų** · 4 **vidun** · 5 **–** · 6 **:** |
+| 7 | 1 **Jis buvo berašąs laišką, kai dingo elektra.** · 2 **Ji buvo beužmieganti, kai suskambo telefonas.** · 3 **Mudu buvome beišvažiuoją, kai prasidėjo pūga.** |
+| 8 | 1 **Mudu (Mudvi) su seserimi išvydome jūrą.** · 2 **Eik šalin (laukan)!** · 3 **Juodu tyli.** · 4 **Jis prabilo.** |
+| 9 | 1 **temsta** · 2 **atsiduso** · 3 **išvydo** · 4 **žiba** · 5 **prabilo** · 6 **sukluso** |
+| 10 | 1 **rankraščio** · 2 **paraštėje** · 3 **pusnyje** · 4 **žvilgsnio** · 5 **mudviejų** · 6 **kabutėse** |
+| 12 | 1 **Buvau beišeinanti, kai suskambo telefonas.** · 2 **Mudu su broliu grįžome vidun.** · 3 **Eina bernas artyn, regi: žiburėlis.** · 4 **Tai mudviejų paslaptis.** · 5 **Senelis giliai atsiduso ir prabilo.** |
+| 13 | 1 **Buvau beišeinanti, kai suskambo telefonas.** · 2 **Mudu su broliu grįžome vidun.** · 3 **Tai mudviejų paslaptis.** · 4 **Senelis giliai atsiduso ir prabilo.** · 5 **Švinta.** · 6 **Miškas – mano namai.** |
+| 14 | 1 **Ji buvo beišeinanti, kai prasidėjo pūga.** · 2 **Mudvi seserys grįžome namo.** · 3 **Tai mudviejų paslaptis.** · 4 **Miškas – mano namai.** · 5 **Rado rankraščio lapą.** |
+| {Тест||Test} | 1) {началась метель||a blizzard began} · 2) {старую рукопись на чердаке||an old manuscript in the attic} · 3) {подтекст||subtext} · 4) **slibinas** · 5) **beišeinanti** · 6) **vidun** · 7) **Mudu** · 8) **juodviejų** · 9) **–** · 10) **dienoraščio** · 11) **pusnyje** · 12) **švinta** · 13) **Pasakotojas giliai atsiduso.** · 14) **Tai mudviejų paslaptis.** · 15) **stogu** · 16) **dvasios** · 17) **kiek** · 18) **juos** · 19) **kita (antra)** · 20) **būtų** |
+
+{Слова к тексту: **suskambėti, suskambo** зазвонить; **bernas** парень; **žiburėlis** огонёк; **močiutė** бабушка.||Words for the text: **suskambėti, suskambo** to ring; **bernas** lad; **žiburėlis** little light; **močiutė** grandma.}
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

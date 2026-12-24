@@ -1,0 +1,387 @@
+# {A1, урок 8: Еда дома||A1 unit 8: Food at home}
+
+{После этого урока вы сможете рассказать, что вы едите и пьёте, что вам нравится и чего вы не едите, и что вы покупаете. В уроке 45 новых слов, глаголы на -o и винительный падеж множественного числа.||After this unit you can say what you eat and drink, what you like, what you do not eat and what you buy. The unit has 45 new words, verbs in -o and the accusative plural.}
+
+## {45 новых слов||45 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Еда||Food} (12)
+maĩstas|еда|food|
+sriubà|суп|soup|
+mėsà|мясо|meat|
+žuvìs (E3)|рыба|fish|žuvies žuvį žuvys
+vištíena|курица (мясо)|chicken (meat)|
+sū́ris|сыр|cheese|
+svíestas|масло (сливочное)|butter|
+kiaušìnis|яйцо|egg|
+rỹžiai|рис (только множественное)|rice (plural only)|ryžius
+cùkrus|сахар|sugar|
+druskà|соль|salt|
+tòrtas|торт|cake|
+G {Овощи, фрукты, сладкое||Vegetables, fruit, sweet things} (9)
+daržóvė|овощ|vegetable|
+bùlvė|картофелина; bùlvės картошка|potato|
+morkà|морковь|carrot|
+pomidòras|помидор|tomato|
+agur̃kas|огурец|cucumber|
+vaĩsius|фрукт|(piece of) fruit|
+obuolỹs|яблоко|apple|
+banãnas|банан|banana|
+sausaĩnis|печенье|biscuit|
+G {Напитки||Drinks} (2)
+vanduõ (E1)|вода|water|vandens vandenį
+sùltys|сок (только множественное)|juice (plural only)|sultis
+G {Когда едим||Meals} (3)
+pùsryčiai|завтрак (только множественное)|breakfast (plural only)|pusryčius
+piẽtūs (E4)|обед (только множественное)|lunch (plural only)|pietus
+vakariẽnė|ужин|dinner|
+G {Глаголы||Verbs} (8)
+válgyti, válgo|есть|to eat|
+gamìnti, gamìna|готовить|to cook, to make|
+matýti, mãto|видеть|to see|
+žinóti, žìno|знать|to know|
+skaitýti, skaĩto|читать|to read|
+darýti, dãro|делать|to do|
+pir̃kti, per̃ka|покупать|to buy|
+mán patiñka|мне нравится|I like (it pleases me)|patinka nepatinka
+G {На кухне||In the kitchen} (5)
+virtùvė|кухня|kitchen|
+šaldytùvas|холодильник|fridge|
+lėkštė̃|тарелка|plate|
+puodẽlis|чашка|cup, mug|
+šakùtė|вилка|fork|
+G {Какая еда||What the food is like} (6)
+skanùs, skanì|вкусный, вкусная|tasty|
+saldùs, saldì|сладкий, сладкая|sweet|
+šviẽžias, šviežià|свежий, свежая|fresh|
+kárštas, karštà|горячий, горячая|hot|
+šáltas, šaltà|холодный, холодная|cold|
+skanaũs!|приятного аппетита!|enjoy your meal!|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Что?||What?} | {ем, пью…||I eat, drink…} | {не ем, не пью…||I do not eat, drink…} |
+|---|---|---|---|---|
+| E1 | {основа удлиняется||the stem grows} | **vanduo** | **geriu vandenį** | **negeriu vandens** |
+| E3 | {на -is, но женский род||ends in -is but is feminine} | **žuvis** | **valgau žuvį** | **nevalgau žuvies** |
+| E4 | {только множественное||plural only} | **pietūs** | **gaminu pietus** | |
+| E4 | {только множественное||plural only} | **sultys, ryžiai, pusryčiai** | **geriu sultis, valgau ryžius, valgau pusryčius** | |
+
+## {Шаг 1. Разминка: урок 7 и раньше||Step 1. Warm-up: unit 7 and earlier}
+
+__{Читаем вслух: слова урока 7||Read aloud: words of unit 7}__
+
+**Mano kambarys mažas. Čia yra lova, sena spinta ir žalia sofa. Paveikslas ir laikrodis juodi. Kuprinė raudona, šalia yra sąsiuvinis, rašiklis ir mėlynas pieštukas. Kompiuteris blogas, labai senas. O čia mūsų klasė: vaikinai aukšti ir linksmi, merginos jaunos ir draugiškos. Mokytoja yra jauna moteris, ji mano kaimynė. Kokios spalvos yra jūsų klasė?**
+
+EX 1 3 {Много||Many}: **stalas, gėlė, medis, žmogus, knyga**
+
+EX 2 3 {После turiu||After turiu}: **katė, dviratis, sūnus, nuotrauka, šuo**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Завтрак||Dialogue 1. Breakfast}__
+
+- **Labas rytas! Ką valgai?**
+- **Valgau kiaušinį, duoną ir sūrį. O tu ką valgai?**
+- **Aš pusryčius valgau vėlai. Dabar tik geriu kavą.**
+- **Kava karšta? Čia yra pienas ir cukrus.**
+- **Ačiū, cukraus nevalgau. Skanaus!**
+
+__{Диалог 2. Что в холодильнике?||Dialogue 2. What is in the fridge?}__
+
+- **Ką darai?**
+- **Gaminu pietus. Ar matai šaldytuve mėsą?**
+- **Ne, mėsos nematau. Matau vištieną, agurkus ir pomidorus.**
+- **O bulves?**
+- **Bulvės yra virtuvėje, prie lango. Morkos taip pat.**
+- **Gerai! Gaminu sriubą. Ar tau patinka sriuba?**
+- **Taip, man labai patinka karšta sriuba!**
+
+__{Диалог 3. Что купить?||Dialogue 3. What are you buying?}__
+
+- **Labas, Ona! Ar tu parduotuvėje? Ką perki?**
+- **Perku maistą: žuvį, ryžius, daržoves ir vaisius.**
+- **O kokie vaisiai šiandien švieži?**
+- **Bananai ir obuoliai. Perku bananus ir obuolius. Jie labai skanūs.**
+- **Ar perki sausainius?**
+- **Ne, bet perku tortą. Žinau, tau patinka tortas!**
+
+__{Диалог 4. За столом||Dialogue 4. At the table}__
+
+- **Prašom! Čia lėkštė, šakutė ir puodelis. Skanaus!**
+- **Ačiū! Žuvis labai skani. Ar tu nevalgai žuvies?**
+- **Ne, žuvies nevalgau, man nepatinka. Valgau ryžius ir daržoves.**
+- **O ką geri?**
+- **Geriu vandenį. Vanduo šaltas. O tau patinka sultys?**
+- **Taip, bet jos labai saldžios. Aš taip pat geriu vandenį.**
+
+__{Диалог 5. Читаем рецепт||Dialogue 5. Reading a recipe}__
+
+- **Ką skaitai?**
+- **Skaitau knygą. Čia įdomi sriuba: morkos, bulvės, sviestas, druska…**
+- **O ar mėsa taip pat?**
+- **Ne, mėsos ten nematau. Tik daržovės ir vanduo.**
+- **Nežinau… Man patinka mėsa!**
+
+__{Диалог 6. Холодный ужин||Dialogue 6. A cold dinner}__
+
+- **Ką darote virtuvėje?**
+- **Gaminame maistą! Čia šviežias agurkas, o čia druska.**
+- **Ar maistas karštas?**
+- **Ne, šaltas: agurkai, pomidorai, kiaušiniai ir sūris.**
+- **Labai gerai! Bet kur mano puodelis ir šakutė?**
+- **Puodelis virtuvėje, prie lango, o šakutė čia. Skanaus!**
+- **Ačiū, skanaus! Labai skanus maistas. Tik druskos dar nematau.**
+
+__{Текст. Семья на кухне||Text. The family in the kitchen}__
+
+**Mūsų virtuvė maža, bet graži. Čia yra stalas, keturios kėdės ir didelis šaldytuvas. Pusryčiai yra septintą valandą. Mama valgo kiaušinį ir pomidorą, geria kavą. Tėvas valgo duoną, sviestą ir sūrį. Brolis valgo bananą ir sausainį, jis geria sultis. Pietus valgome kavinėje, o vakarienė visada namie. Vakarienę gamina tėvas. Pirmadienį jis gamina žuvį ir ryžius, antradienį vištieną ir bulves, trečiadienį sriubą. Šeštadienį mama perka tortą. Tortas saldus ir labai skanus! Mano šuo taip pat mato tortą, bet cukraus šuo nevalgo.**
+
+__{Читаем вслух: что лежит, что едим||Read aloud: what there is, what we eat}__
+
+| {Что есть||What there is} | {Что делаем||What we do} |
+|---|---|
+| **Čia yra šviežias agurkas ir šviežias pomidoras.** | **Valgome agurką ir pomidorą.** |
+| **Čia yra šviežios morkos ir šviežios daržovės.** | **Perkame morkas ir daržoves.** |
+| **Čia yra skanūs obuoliai ir saldūs bananai.** | **Valgome obuolius ir bananus.** |
+| **Čia yra skanūs sausainiai ir saldus tortas.** | **Matome sausainius ir tortą.** |
+| **Čia yra karšta vištiena ir karštos bulvės.** | **Gaminame vištieną ir bulves.** |
+| **Čia yra šalti kiaušiniai ir šaltas sviestas.** | **Perkame kiaušinius ir sviestą.** |
+| **Čia yra saldžios sultys ir šaltas vanduo.** | **Geriame sultis ir vandenį.** |
+| **Čia yra balti ryžiai ir skani žuvis.** | **Gaminame ryžius ir žuvį.** |
+| **Čia yra lėkštės, šakutės ir puodeliai.** | **Perkame lėkštes, šakutes ir puodelius.** |
+| **Čia yra saldus vaisius, čia daržovė.** | **Valgome vaisius ir daržoves.** |
+
+__{Читаем вслух: да и нет||Read aloud: yes and no}__
+
+- **Ar dabar valgai pietus? – Taip. – Skanaus!**
+- **Ar valgai mėsą? – Ne, mėsos nevalgau.**
+- **Ar valgai sūrį? – Ne, sūrio nevalgau. Man sūris nepatinka.**
+- **Ar perki sviestą? – Ne, sviesto neperku.**
+- **Ar matai druską? – Ne, druskos nematau. Matau tik cukrų.**
+- **Ar skaitai knygą? – Ne, knygos neskaitau. Skaitau anketą.**
+- **Ar žinai adresą? – Ne, adreso nežinau.**
+- **Ar gamini vakarienę? – Ne, vakarienės negaminu. Šiandien valgome kavinėje.**
+
+{**Ką** это вопрос «что?» к глаголу: **Ką valgai?** Слово **kas** вы уже знаете.||**Ką** is "what" as an object: **Ką valgai?** You already know **kas**.}
+
+EX 3 1 {Послушайте. Что он ест, а что нет?||Listen. What does he eat, and what does he not eat?}: {пять продуктов||five foods}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **obuolys · bananas · morka · šakutė**
+2. **vanduo · sultys · mėsa · pienas**
+3. **pusryčiai · lėkštė · pietūs · vakarienė**
+4. **vištiena · cukrus · sausainis · tortas**
+5. **skanus · saldus · karštas · šaldytuvas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Mėsa yra šaldytuve.** ({диалог 2||dialogue 2})
+2. **Ona perka tortą.** ({диалог 3||dialogue 3})
+3. **Žuvis yra skani.** ({диалог 4||dialogue 4})
+4. **Vakarienę gamina mama.** ({текст||text})
+5. **Šuo nevalgo cukraus.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Глаголы на -o||Verbs in -o}
+
+| | **valgyti** | **skaityti** | **matyti** | **žinoti** | {сравните: **pirkti**||compare: **pirkti**} |
+|---|---|---|---|---|---|
+| **aš** | **valgau** | **skaitau** | **matau** | **žinau** | **perku** |
+| **tu** | **valgai** | **skaitai** | **matai** | **žinai** | **perki** |
+| **jis, ji, jie, jos** | **valgo** | **skaito** | **mato** | **žino** | **perka** |
+| **mes** | **valgome** | **skaitome** | **matome** | **žinome** | **perkame** |
+| **jūs** | **valgote** | **skaitote** | **matote** | **žinote** | **perkate** |
+
+{Так же: **darau, darai, daro**. Теперь вы знаете все три типа: -a, -i и -o. Слово **mokausi** тоже отсюда: **mokau-si**. Глаголы **pirkti** и **gaminti** относятся к типу -a.||**Darau, darai, daro** goes the same way. You now know all three types: -a, -i and -o. **Mokausi** belongs here too: **mokau-si**. The verbs **pirkti** and **gaminti** are of the -a type.}
+
+### {Винительный падеж множественного числа||The accusative plural}
+
+| {Один||One} | {Много: что есть||Many: what there is} | {Много: что ем, покупаю||Many: what I eat, buy} |
+|---|---|---|
+| **bananas** | **bananai** | **bananus** |
+| **obuolys, sausainis** | **obuoliai, sausainiai** | **obuolius, sausainius** |
+| **vaisius** | **vaisiai** | **vaisius** |
+| **morka** | **morkos** | **morkas** |
+| **bulvė** | **bulvės** | **bulves** |
+
+{Здесь все окончания короткие: **-us, -ius, -as, -es**. «Носика» во множественном числе нет.||All the endings here are short: **-us, -ius, -as, -es**. There is no tail in the plural.}
+
+### {Не ем, не вижу: родительный падеж||I do not eat, I do not see: the genitive}
+
+{После любого глагола с **ne-** прямое дополнение стоит в родительном падеже, как после **neturiu**.||After any verb with **ne-** the object goes into the genitive, as after **neturiu**.}
+
+**Valgau mėsą. → Nevalgau mėsos. · Geriu pieną. → Negeriu pieno. · Matau sūrį. → Nematau sūrio. · Perku žuvį. → Neperku žuvies.**
+
+{Пока делаем это только в единственном числе. «Не ем бананов» будет в уроке 9.||For now do this in the singular only. "I do not eat bananas" comes in unit 9.}
+
+### {Мне нравится: man patinka||I like: man patinka}
+
+{То, что нравится, стоит в именительном падеже: **Man patinka sriuba. Man patinka obuoliai. Man nepatinka žuvis.** Глагол не меняется. Кому: **man, tau, jam, jai**.||The thing you like is in the basic form: **Man patinka sriuba. Man patinka obuoliai. Man nepatinka žuvis.** The verb does not change. To whom: **man, tau, jam, jai**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Valgau bulvės / bulves.**
+2. **Nevalgau sūrio / sūrį.**
+3. **Man patinka tortas / tortą.**
+4. **Mes skaitome / skaitame.**
+5. **Perku obuoliai / obuolius.**
+6. **Negeriu vandens / vandenį.**
+
+EX 7 3 {Покупаю||I buy}. **Perku…**: **bananas, daržovė, kiaušinis, lėkštė, pomidoras** ({много||many})
+
+EX 8 3 {Не…||Not…} {Образец||Example}: **Valgau mėsą. → Nevalgau mėsos.**
+
+1. **Geriu arbatą.**
+2. **Matau šaldytuvą.**
+3. **Perku duoną.**
+4. **Valgau vištieną.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Fill in the verb}
+
+1. **Aš … knygą.** (skaityti)
+2. **Mes … daržoves.** (valgyti)
+3. **Ką jūs …?** (daryti)
+4. **Tu … adresą?** (žinoti)
+5. **Jie … maistą turguje.** (pirkti)
+6. **Aš … pietus.** (gaminti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Valgau …** (žuvis)
+2. **Geriame …** (sultys)
+3. **Nevalgau …** (cukrus)
+4. **Perkame …** (vaisiai)
+5. **Man patinka …** (sausainiai)
+6. **Nematau …** (puodelis)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **patinka / ar / sūris / tau**
+2. **gamina / vakarienę / kas / šiandien**
+3. **mėsos / mano / nevalgo / sesuo**
+4. **obuolius / turguje / perkame / ir / morkas**
+5. **virtuvėje / skaito / tėvas**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Мне нравится суп.||I like soup.}
+2. {Что ты ешь?||What are you eating?}
+3. {Я не пью кофе.||I do not drink coffee.}
+4. {Она покупает яблоки и печенье.||She buys apples and biscuits.}
+5. {Мы готовим ужин.||We are cooking dinner.}
+6. {Ему не нравится рыба.||He does not like fish.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Valgau mėsa.
+2. Nevalgau sriubą.
+3. Aš patinka tortas.
+4. Jis valga bananą.
+5. Geriu vanduo.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Общий ужин||Dinner together}. {Вы готовите ужин вдвоём. Спросите, что партнёр ест и чего не ест, что ему нравится. Решите, что вы готовите и что покупаете: **Ar valgai…? Ar tau patinka…? Ką perkame?**||You are cooking dinner for two. Ask what your partner eats, does not eat and likes. Decide what you are cooking and buying: **Ar valgai…? Ar tau patinka…? Ką perkame?**}
+
+EX 16 5 {Напишите, что вы едите за день||Write what you eat in a day}. {Восемь предложений: завтрак, обед, ужин, напитки, что нравится и что нет.||Eight sentences: breakfast, lunch, dinner, drinks, what you like and do not like.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы шесть продуктов или напитков||Six foods or drinks are named}
+- {Есть два слова в винительном падеже множественного числа||Two words are in the accusative plural}
+- {После глагола с **ne-** стоит родительный падеж||The genitive follows a verb with **ne-**}
+- {Есть **man patinka** и **man nepatinka**||**Man patinka** and **man nepatinka** are used}
+- {Глаголы на -o стоят в нужном лице||Verbs in -o are in the right person}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 2.** Задания 15–20 повторяют уроки 1–7.||20 items, one point each. **16 points open checkpoint 2.** Items 15 to 20 repeat units 1 to 7.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте. Что она пьёт?||Listen. What does she drink?} | 1 | {Слова||Words} |
+| 2 | {Послушайте. Чего он не ест?||Listen. What does he not eat?} | 1 | {Слова||Words} |
+| 3 | {Что значит **šaldytuvas**?||What does **šaldytuvas** mean?} | 1 | {Слова||Words} |
+| 4 | {Найдите противоположное слово||Give the opposite}: **karštas** | 1 | {Слова||Words} |
+| 5 | **Perku morkos / morkas.** | 2 | {Винительный||Accusative} |
+| 6 | **Nevalgau mėsos / mėsą.** | 2 | {Родительный||Genitive} |
+| 7 | **Man patinka bulvės / bulves.** | 2 | patinka |
+| 8 | **Mes … knygą.** (skaityti) | 3 | {Глаголы на -o||Verbs in -o} |
+| 9 | **Aš … adresą.** (žinoti) | 3 | {Глаголы на -o||Verbs in -o} |
+| 10 | **geriu** + vanduo → … | 3 | {Слова-исключения||Special words} |
+| 11 | **nevalgau** + žuvis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **perku** + pomidorai → … | 3 | {Винительный||Accusative} |
+| 13 | {Составьте||Put in order}: **patinka / jai / sultys** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Я не ем сыр».||In Lithuanian: *I do not eat cheese.*} | 4 | {Фразы||Phrases} |
+| 15 | {Много||Many}: **raktas** → … | 3 | {Урок 7||Unit 7} |
+| 16 | **Lempa yra naujas / nauja.** | 2 | {Урок 7||Unit 7} |
+| 17 | {Куда?||Where to?} **turgus** → **į …** | 3 | {Урок 6||Unit 6} |
+| 18 | **neturiu** + sesuo → … | 3 | {Урок 5||Unit 5} |
+| 19 | **telefonas** → **Koks … numeris?** | 3 | {Урок 4||Unit 4} |
+| 20 | **Ji … iš Lietuvos.** (nebūti) | 3 | {Урок 2||Unit 2} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Отрицание строже, чем в русском.** По-русски можно «не ем мясо» и «не ем мяса», по-литовски только **nevalgau mėsos**.
+- **Man patinka** строится как «мне нравится», но глагол один для всех чисел: «нравятся яблоки», **patinka obuoliai**.
+- **Рис, сок, завтрак и обед** в литовском множественного числа: **ryžiai yra balti, sultys yra saldžios**.
+- **Картошка** как еда тоже множественное: **valgau bulves**.
+- **Vaisius** значит и «фрукт», и «фрукты» после глагола: **valgau vaisius**.
+- **Не путайте:** **geriu** (пью) и **geri** (пьёшь или «хорошие»).
+@en
+- **After "not", the object changes:** **valgau mėsą**, but **nevalgau mėsos**. This happens with every verb.
+- **"I like" is turned around:** **man patinka sriuba** means "soup pleases me", so the soup stays in the basic form.
+- **Some food words are always plural:** **ryžiai** (rice), **sultys** (juice), **pusryčiai** (breakfast), **pietūs** (lunch).
+- **No word for "some":** **perku duoną** is "I am buying some bread".
+- **Two endings in the plural:** **bananai** are what there is, **bananus** are what you eat.
+- **Skanaus!** is said before a meal, to everyone at the table.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Valgau daržoves, vištieną ir ryžius. Mėsos nevalgau. Sūrio taip pat nevalgau.** |
+| 11 | 1 **Ką valgai vakare?** · 2 **Perkame kiaušinius ir sviestą.** · 3 **Man patinka saldūs obuoliai.** · 4 **Cukraus nevalgau.** · 5 **Vanduo yra šaltas.** |
+| {Тест||Test} 1 | **Marta negeria kavos, ji geria arbatą.** |
+| {Тест||Test} 2 | **Lukas valgo daržoves ir mėsą, bet žuvies nevalgo.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **stalai, gėlės, medžiai, žmonės, knygos** |
+| 2 | **turiu katę, dviratį, sūnų, nuotrauką, šunį** |
+| 3 | {ест овощи, курицу, рис; не ест мяса и сыра||eats vegetables, chicken and rice; does not eat meat or cheese} |
+| 4 | 1 **šakutė** · 2 **mėsa** · 3 **lėkštė** · 4 **vištiena** · 5 **šaldytuvas** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 верно||1 false · 2 true · 3 true · 4 false · 5 true} |
+| 6 | 1 **bulves** · 2 **sūrio** · 3 **tortas** · 4 **skaitome** · 5 **obuolius** · 6 **vandens** |
+| 7 | **perku bananus, daržoves, kiaušinius, lėkštes, pomidorus** |
+| 8 | 1 **Negeriu arbatos.** · 2 **Nematau šaldytuvo.** · 3 **Neperku duonos.** · 4 **Nevalgau vištienos.** |
+| 9 | 1 **skaitau** · 2 **valgome** · 3 **darote** · 4 **žinai** · 5 **perka** · 6 **gaminu** |
+| 10 | 1 **žuvį** · 2 **sultis** · 3 **cukraus** · 4 **vaisius** · 5 **sausainiai** · 6 **puodelio** |
+| 12 | 1 **Ar tau patinka sūris?** · 2 **Kas šiandien gamina vakarienę?** · 3 **Mano sesuo nevalgo mėsos.** · 4 **Turguje perkame obuolius ir morkas.** · 5 **Tėvas skaito virtuvėje.** |
+| 13 | 1 **Man patinka sriuba.** · 2 **Ką tu valgai?** · 3 **Kavos negeriu.** · 4 **Ji perka obuolius ir sausainius.** · 5 **Mes gaminame vakarienę.** · 6 **Jam nepatinka žuvis.** |
+| 14 | 1 **Valgau mėsą.** · 2 **Nevalgau sriubos.** · 3 **Man patinka tortas.** · 4 **Jis valgo bananą.** · 5 **Geriu vandenį.** |
+| {Тест||Test} | 1) {чай||tea} · 2) {рыбу||fish} · 3) {холодильник||fridge} · 4) **šaltas** · 5) **morkas** · 6) **mėsos** · 7) **bulvės** · 8) **skaitome** · 9) **žinau** · 10) **vandenį** · 11) **žuvies** · 12) **pomidorus** · 13) **Jai patinka sultys.** · 14) **Sūrio nevalgau.** · 15) **raktai** · 16) **nauja** · 17) **turgų** · 18) **sesers** · 19) **telefono** · 20) **nėra** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

@@ -1,0 +1,352 @@
+# {A1, урок 7: Люди и вещи вокруг меня||A1 unit 7: People and things around me}
+
+{После этого урока вы сможете описать человека, комнату и класс, назвать цвета и сказать, сколько вокруг вещей. В уроке 45 новых слов, множественное число и согласование прилагательных.||After this unit you can describe a person, a room and a classroom, name colours and say how many things there are. The unit has 45 new words, the plural, and adjectives that agree with nouns.}
+
+## {45 новых слов||45 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения. У прилагательных даны две формы: мужская и женская.||The stress mark is only a learning aid. The mark **(E)** shows special words. Adjectives are given in two forms: masculine and feminine.}
+
+WORDS
+G {Люди||People} (5)
+žmogùs, žmónės (E2)|человек, люди|person, people|žmogaus žmogų
+móteris (E3)|женщина|woman|moters moterį moterys
+kaimýnas, kaimýnė|сосед, соседка|neighbour (man, woman)|
+vaikìnas|парень|young man|
+merginà|девушка|young woman|
+G {Комната||The room} (12)
+kambarỹs|комната|room|
+stãlas|стол|table|
+kėdė̃|стул|chair|
+lóva|кровать|bed|
+sofà|диван|sofa|
+spìnta|шкаф|wardrobe, cupboard|
+lémpa|лампа|lamp|
+lángas|окно|window|
+pavéikslas|картина|picture|
+laĩkrodis|часы|clock, watch|
+gėlė̃|цветок|flower|
+mẽdis|дерево|tree|
+G {Класс||The classroom} (8)
+klãsė|класс|classroom|
+knygà|книга|book|
+są́siuvinis|тетрадь|exercise book|
+rašìklis|ручка|pen|
+pieštùkas|карандаш|pencil|
+kuprìnė|рюкзак|backpack|
+kompiùteris|компьютер|computer|
+rãktas|ключ|key|
+G {Какой? Какая?||What kind?} (12)
+gẽras, gerà|хороший, хорошая|good|
+blõgas, blogà|плохой, плохая|bad|
+naũjas, naujà|новый, новая|new|
+sẽnas, senà|старый, старая|old|
+jáunas, jaunà|молодой, молодая|young|
+mãžas, mažà|маленький, маленькая|small|
+dìdelis, dìdelė (E9)|большой, большая|big|
+áukštas, aukštà|высокий, высокая|tall, high|
+gražùs, gražì|красивый, красивая|beautiful, handsome|
+įdomùs, įdomì|интересный, интересная|interesting|
+liñksmas, linksmà|весёлый, весёлая|cheerful|
+draũgiškas, draũgiška|дружелюбный, дружелюбная|friendly|
+G {Цвета||Colours} (6)
+spalvà|цвет; kokiõs spalvõs? какого цвета?|colour; kokiõs spalvõs? what colour?|spalvos
+báltas, baltà|белый, белая|white|
+júodas, juodà|чёрный, чёрная|black|
+raudónas, raudóna|красный, красная|red|
+žãlias, žalià|зелёный, зелёная|green|
+mė́lynas, mė́lyna|синий, синяя|blue|
+G {Сколько и какие||How many and what kind} (2)
+dvì, kẽturios, peñkios, šẽšios, septýnios, aštuõnios, devýnios|2, 4–9 (с женским родом)|2, 4 to 9 (with feminine words)|
+kokiẽ, kókios|какие (мужской род, женский род)|what kind of (plural: masculine, feminine)|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Один||One} | {Много||Many} |
+|---|---|---|---|
+| E2 | {две основы, как «человек» и «люди»||two stems, like "person" and "people"} | **žmogus** | **žmonės** |
+| E3 | {на -is, но женский род||ends in -is but is feminine} | **moteris** | **moterys** |
+| E1 | {из урока 5: основа удлиняется||from unit 5: the stem grows} | **sesuo, duktė, šuo** | **seserys, dukterys, šunys** |
+| E9 | {особое сравнение, оно будет в уроке 13||compares in its own way; see unit 13} | **didelis** | **dideli** |
+
+## {Шаг 1. Разминка: уроки 5 и 6||Step 1. Warm-up: units 5 and 6}
+
+__{Читаем вслух: слова урока 6||Read aloud: words of unit 6}__
+
+**Šiandien trečiadienis. Tomas keliasi anksti, šeštą valandą, pusryčiauja septintą valandą ir važiuoja į darbą. Darbą pradeda aštuntą valandą, o baigia pirmą valandą. Paskui jis mokosi. Kartais jis sportuoja ir grįžta namo vėlai, devintą valandą. Paskui vakarieniauja, o dešimtą valandą jau miega. Kavą geria kasdien. O rytoj? Rytoj jis taip pat mokosi. Kada jis nedirba? Penktadienį ir šeštadienį. Kokia savaitė!**
+
+EX 1 3 {Куда? į или pas||Where to? į or pas}: **darbas, kinas, dėdė, paskaita, sesuo**
+
+EX 2 3 {Когда?||When?}: **pirmadienis, naktis, savaitgalis, ketvirtadienis, sekmadienis**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Моя комната||Dialogue 1. My room}__
+
+- **Ar čia tavo kambarys?**
+- **Taip. Kambarys mažas, bet gražus. Čia stalas ir kėdė, o ten lova ir spinta.**
+- **Kokios spalvos yra lova?**
+- **Balta. Spinta taip pat balta, o sofa mėlyna.**
+- **Koks gražus paveikslas! Ar jis naujas?**
+- **Ne, paveikslas labai senas. Jis yra mano senelės.**
+
+__{Диалог 2. Новая соседка||Dialogue 2. A new neighbour}__
+
+- **Ar tu turi kaimynę?**
+- **Taip! Kaimynė jauna, linksma ir labai draugiška. O jos vyras aukštas.**
+- **Ar jie geri žmonės?**
+- **Labai geri. O tavo kaimynas?**
+- **Mano kaimynas senas, bet draugiškas. Jis įdomus žmogus. O jo šunys… Du dideli, juodi šunys!**
+
+__{Диалог 3. Чей рюкзак?||Dialogue 3. Whose backpack?}__
+
+- **Kieno čia kuprinė?**
+- **Kokios spalvos?**
+- **Raudona. Šalia yra trys knygos, du sąsiuviniai ir keturi pieštukai.**
+- **O koks rašiklis?**
+- **Rašiklis žalias, o raktas mažas ir juodas.**
+- **Raktas mano! Kuprinė taip pat mano. Ačiū!**
+
+__{Диалог 4. На фотографии||Dialogue 4. In the photo}__
+
+- **Kas čia, nuotraukoje?**
+- **Čia mūsų klasė. Čia vaikinai, o ten merginos.**
+- **O moteris? Kokia graži moteris!**
+- **Ji yra mūsų mokytoja.**
+- **Ar visada klasėje dirbate kartu?**
+- **Taip. Klasė didelė, langai aukšti, kompiuteriai nauji. Tik kėdės blogos, labai senos.**
+
+__{Текст. Класс Оксаны||Text. Oksana's classroom}__
+
+**Mūsų klasė yra didelė ir balta. Čia yra šeši langai, septyni stalai ir devynios kėdės. Stalai žali, o kėdės raudonos. Prie lango stovi gėlės: dvi baltos, penkios raudonos ir viena mėlyna. Šalia mokyklos yra medžiai, jie seni ir labai aukšti. Klasėje yra aštuoni kompiuteriai, vienas laikrodis ir keturios lempos. Kompiuteriai geri, bet laikrodis blogas! Paveikslai įdomūs. Žmonės klasėje jauni, linksmi ir draugiški: keturi vaikinai ir penkios merginos. Mokytoja yra jauna moteris, linksma ir draugiška.**
+
+__{Читаем вслух: один и много||Read aloud: one and many}__
+
+| {Один||One} | {Много||Many} |
+|---|---|
+| **vienas senas stalas, viena bloga kėdė** | **trys seni stalai, trys blogos kėdės** |
+| **vienas įdomus paveikslas, viena įdomi knyga** | **du įdomūs paveikslai, dvi įdomios knygos** |
+| **vienas naujas kompiuteris, viena nauja lempa** | **penki nauji kompiuteriai, penkios naujos lempos** |
+| **vienas gražus medis, viena graži gėlė** | **šeši gražūs medžiai, šešios gražios gėlės** |
+| **vienas mažas raktas, viena maža spinta** | **septyni maži raktai, septynios mažos spintos** |
+| **vienas juodas laikrodis, viena juoda sofa** | **aštuoni juodi laikrodžiai, aštuonios juodos sofos** |
+| **vienas žalias pieštukas, viena žalia kuprinė** | **devyni žali pieštukai, devynios žalios kuprinės** |
+| **vienas mėlynas sąsiuvinis, viena mėlyna lova** | **keturi mėlyni sąsiuviniai, keturios mėlynos lovos** |
+| **vienas aukštas vaikinas, viena aukšta mergina** | **trys aukšti vaikinai, trys aukštos merginos** |
+| **vienas geras kaimynas, viena gera kaimynė** | **du geri kaimynai, dvi geros kaimynės** |
+| **vienas linksmas žmogus, viena linksma moteris** | **šeši linksmi žmonės, šešios linksmos moterys** |
+| **vienas blogas rašiklis, viena didelė klasė** | **septyni blogi rašikliai, dvi didelės klasės** |
+| **vienas didelis kambarys, viena balta spalva** | **du dideli kambariai, dvi gražios spalvos** |
+
+__{Вопросы партнёру||Questions for your partner}__
+
+- **Kokie žmonės gyvena šalia? Ar jie draugiški?**
+- **Kokios knygos įdomios? Kokie filmai geri?**
+- **Kokios spalvos yra tavo kuprinė? Kokios spalvos yra tavo sofa ir spinta?**
+- **Kokios spalvos yra tavo sąsiuvinis ir tavo pieštukas? Ar pieštukas naujas?**
+- **Ar tavo mokytojas jaunas? Ar mokytoja jauna?**
+- **Koks tavo kambarys? Kokie paveikslai ten yra?**
+
+EX 3 1 {Послушайте. Какого цвета?||Listen. What colour?}: {рюкзак, лампа, ручка, диван, стулья||backpack, lamp, pen, sofa, chairs}.
+
+EX 4 1 {Соедините противоположные слова||Match the opposites}
+
+| | |
+|---|---|
+| 1) **geras** | a) **naujas** |
+| 2) **juodas** | b) **mažas** |
+| 3) **senas** ({о вещи||of a thing}) | c) **jaunas** |
+| 4) **didelis** | d) **blogas** |
+| 5) **senas** ({о человеке||of a person}) | e) **baltas** |
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Paveikslas yra naujas.** ({диалог 1||dialogue 1})
+2. **Kaimynė yra draugiška.** ({диалог 2||dialogue 2})
+3. **Raktas yra raudonas.** ({диалог 3||dialogue 3})
+4. **Stalai yra žali.** ({текст||text})
+5. **Klasėje yra devynios kėdės.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Множественное число||The plural}
+
+| {Один||One} | {Много||Many} | {Примеры||Examples} |
+|---|---|---|
+| -as | -ai | **stalas → stalai, langas → langai** |
+| -is, -ys | -iai | **brolis → broliai, kambarys → kambariai** |
+| -us | -ūs | **sūnus → sūnūs** |
+| -a | -os | **knyga → knygos, lempa → lempos** |
+| -ė | -ės | **kėdė → kėdės, gėlė → gėlės** |
+
+{Перед -iai звуки меняются: **t → č**, **d → dž**: **dviratis → dviračiai, medis → medžiai, laikrodis → laikrodžiai**.||Before -iai two sounds change: **t → č**, **d → dž**: **dviratis → dviračiai, medis → medžiai, laikrodis → laikrodžiai**.}
+
+{Слово **mokytojas** и другие на -jas: **mokytojai, gydytojai, virėjai**.||Words such as **mokytojas** in -jas: **mokytojai, gydytojai, virėjai**.}
+
+### {Прилагательное идёт за существительным||The adjective follows the noun}
+
+| | {Он||He} | {Она||She} | {Они||They (men, mixed)} | {Они (женский род)||They (women)} |
+|---|---|---|---|---|
+| -as | **geras** | **gera** | **geri** | **geros** |
+| -us | **gražus** | **graži** | **gražūs** | **gražios** |
+| -is | **didelis** | **didelė** | **dideli** | **didelės** |
+
+**Geras brolis, gera sesuo, geri broliai, geros seserys. · Stalas yra naujas. Lempa yra nauja. Stalai yra nauji. Lempos yra naujos.**
+
+{Слово **žalias** во множественном числе: **žali, žalios**.||The plural of **žalias** is **žali, žalios**.}
+
+### {Числа 1–9 тоже согласуются||Numbers 1 to 9 agree too}
+
+| | 1 | 2 | 3 | 4 | 5 | 9 |
+|---|---|---|---|---|---|---|
+| {мужской||masculine} | **vienas** | **du** | **trys** | **keturi** | **penki** | **devyni** |
+| {женский||feminine} | **viena** | **dvi** | **trys** | **keturios** | **penkios** | **devynios** |
+
+{После чисел 2–9 стоит обычное множественное число: **penki stalai, penkios knygos**. Числа от 10 работают иначе, это урок 9.||After 2 to 9 comes the plain plural: **penki stalai, penkios knygos**. Numbers from 10 work in another way; see unit 9.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Kambarys yra didelis / didelė.**
+2. **Knygos yra įdomūs / įdomios.**
+3. **Mano broliai aukštas / aukšti.**
+4. **Čia yra du / dvi lempos.**
+5. **Čia yra penki / penkios langai.**
+
+EX 7 3 {Много||Many}: **stalas, spinta, gėlė, kaimynas, raktas, medis, sūnus, moteris, žmogus, šuo**
+
+EX 8 3 {Измените прилагательное||Change the adjective}: **(naujas) sofa, (gražus) mergina, (senas) žmonės, (juodas) katės, (įdomus) filmai**
+
+{**Итог шага:** 80% (16 из 20).||**Step result:** 80% (16 of 20).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Один → много||One → many}. {Образец||Example}: **Stalas naujas. → Stalai nauji.**
+
+1. **Kėdė sena.**
+2. **Langas didelis.**
+3. **Gėlė raudona.**
+4. **Žmogus draugiškas.**
+5. **Kambarys gražus.**
+6. **Sesuo linksma.**
+
+EX 10 3 {Напишите число словом||Write the number as a word}: 2 **knygos**, 4 **raktai**, 6 **kėdės**, 9 **sąsiuviniai**, 2 **vaikinai**, 8 **lovos**.
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **spalvos / kuprinė / kokios / tavo / yra**
+2. **kaimynai / mano / draugiški / labai**
+3. **yra / lempos / klasėje / keturios**
+4. **senas / laikrodis / bet / gražus / yra**
+5. **šalia / aukšti / stovi / medžiai**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Моя комната маленькая.||My room is small.}
+2. {Дети весёлые.||The children are cheerful.}
+3. {Какого цвета стулья?||What colour are the chairs?}
+4. {Здесь две кровати и один шкаф.||There are two beds and one wardrobe here.}
+5. {Люди здесь дружелюбные.||People here are friendly.}
+6. {Её сёстры высокие.||Her sisters are tall.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Mama yra jaunas.
+2. Čia yra trys knyga.
+3. Žmogūs yra geri.
+4. Lempos yra balti.
+5. Čia yra dvi stalai.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Найдите пять отличий||Find five differences}. {Каждый рисует комнату: мебель, цвета, число вещей. Не показывая рисунок, спрашивайте: **Ar turi stalą? Kokios spalvos? Ar lempos didelės?** Найдите пять отличий.||Each partner draws a room with furniture, colours and numbers of things. Without showing it, ask: **Ar turi stalą? Kokios spalvos? Ar lempos didelės?** Find five differences.}
+
+EX 16 5 {Опишите человека и его комнату||Describe a person and their room}. {Восемь предложений: какой он, какие вещи в комнате, сколько их, какого они цвета.||Eight sentences: what the person is like, what is in the room, how many things and what colour.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть четыре прилагательных о человеке или вещах||Four adjectives describe the person or the things}
+- {Род прилагательных верен хотя бы в трёх случаях из четырёх||The gender of adjectives is right at least three times out of four}
+- {Есть три слова во множественном числе||There are three words in the plural}
+- {Есть два числа со словами, например **dvi kėdės**||Two numbers stand with words, such as **dvi kėdės**}
+- {Названы два цвета||Two colours are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 8.** Задания 15–20 повторяют уроки 1–6.||20 items, one point each. **16 points open unit 8.** Items 15 to 20 repeat units 1 to 6.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте. Какого цвета диван?||Listen. What colour is the sofa?} | 1 | {Цвета||Colours} |
+| 2 | {Послушайте. Сколько здесь окон?||Listen. How many windows are there?} | 1 | {Числа||Numbers} |
+| 3 | {Что значит **raktas**?||What does **raktas** mean?} | 1 | {Слова||Words} |
+| 4 | {Найдите противоположное слово||Give the opposite}: **blogas** | 1 | {Слова||Words} |
+| 5 | **Spinta yra baltas / balta.** | 2 | {Согласование||Agreement} |
+| 6 | **Vaikinai yra linksmi / linksmos.** | 2 | {Согласование||Agreement} |
+| 7 | **Šeši / Šešios kėdės** | 2 | {Числа||Numbers} |
+| 8 | {Много||Many}: **laikrodis** → … | 3 | {Множественное||Plural} |
+| 9 | {Много||Many}: **knyga** → … | 3 | {Множественное||Plural} |
+| 10 | {Много||Many}: **žmogus** → … | 3 | {Слова-исключения||Special words} |
+| 11 | {Много||Many}: **sesuo** → … | 3 | {Слова-исключения||Special words} |
+| 12 | **(gražus) gėlės** → … | 3 | {Согласование||Agreement} |
+| 13 | {Составьте||Put in order}: **spalvos / kokios / sofa / yra** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Мои соседи молодые».||In Lithuanian: *My neighbours are young.*} | 4 | {Фразы||Phrases} |
+| 15 | {Когда?||When?} **antradienis** → … | 3 | {Урок 6||Unit 6} |
+| 16 | **Einu … teatrą.** (į, pas) | 2 | {Урок 6||Unit 6} |
+| 17 | **neturiu** + teta → … | 3 | {Урок 5||Unit 5} |
+| 18 | **turiu** + vaikas → … | 3 | {Урок 5||Unit 5} |
+| 19 | {Напишите 16 словом||Write 16 as a word} | 3 | {Урок 4||Unit 4} |
+| 20 | **Jūs … kavinėje?** (pietauti) | 3 | {Урок 3||Unit 3} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Краткой формы нет:** «красивая девушка» и «девушка красивая» говорят одинаково: **graži mergina, mergina graži**.
+- **Во множественном числе род остаётся:** «новые столы» и «новые лампы», но **nauji stalai** и **naujos lempos**.
+- **Два рода и у чисел от 4 до 9:** **keturi stalai**, но **keturios lempos**. По-русски два рода есть только у «один» и «два».
+- **После 2–4 не нужен родительный:** «три стола», но **trys stalai**, буквально «три столы».
+- **Senas** говорят и о человеке, и о вещи.
+- **Род слова может не совпасть:** «стул» мужского рода, а **kėdė** женского; «картина» женского, а **paveikslas** мужского.
+@en
+- **Adjectives change with the noun.** In English "good" is always "good"; here it is **geras, gera, geri, geros**.
+- **Look at the noun's ending first**, then choose the adjective: **balta lempa, baltas stalas**.
+- **Numbers have two forms:** **penki stalai**, but **penkios lempos**. Only **trys** is the same for both.
+- **There is no "there is" to learn:** **Čia yra du langai** means "there are two windows here".
+- **The adjective stands before the noun or after "is"**, exactly as in English.
+- **People:** **žmogus** is one person, **žmonės** are people.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Mano kuprinė mėlyna. Lempa balta. Rašiklis juodas. Sofa žalia, o kėdės raudonos.** |
+| 11 | 1 **Mūsų kaimynai labai draugiški.** · 2 **Čia dvi didelės spintos.** · 3 **Medžiai seni ir aukšti.** · 4 **Jos kambarys gražus.** · 5 **Kokios spalvos raktas?** |
+| {Тест||Test} 1 | **Lova balta, o sofa raudona.** |
+| {Тест||Test} 2 | **Klasė didelė, čia yra septyni langai ir penkios lempos.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **į darbą, į kiną, pas dėdę, į paskaitą, pas seserį** |
+| 2 | **pirmadienį, naktį, savaitgalį, ketvirtadienį, sekmadienį** |
+| 3 | {рюкзак синий · лампа белая · ручка чёрная · диван зелёный · стулья красные||backpack blue · lamp white · pen black · sofa green · chairs red} |
+| 4 | 1d · 2e · 3a · 4b · 5c |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 верно · 5 верно||1 false · 2 true · 3 false · 4 true · 5 true} |
+| 6 | 1 **didelis** · 2 **įdomios** · 3 **aukšti** · 4 **dvi** · 5 **penki** |
+| 7 | **stalai, spintos, gėlės, kaimynai, raktai, medžiai, sūnūs, moterys, žmonės, šunys** |
+| 8 | **nauja sofa, graži mergina, seni žmonės, juodos katės, įdomūs filmai** |
+| 9 | 1 **Kėdės senos.** · 2 **Langai dideli.** · 3 **Gėlės raudonos.** · 4 **Žmonės draugiški.** · 5 **Kambariai gražūs.** · 6 **Seserys linksmos.** |
+| 10 | **dvi knygos, keturi raktai, šešios kėdės, devyni sąsiuviniai, du vaikinai, aštuonios lovos** |
+| 12 | 1 **Kokios spalvos yra tavo kuprinė?** · 2 **Mano kaimynai labai draugiški.** · 3 **Klasėje yra keturios lempos.** · 4 **Laikrodis yra senas, bet gražus.** · 5 **Šalia stovi aukšti medžiai.** |
+| 13 | 1 **Mano kambarys mažas.** · 2 **Vaikai linksmi.** · 3 **Kokios spalvos yra kėdės?** · 4 **Čia yra dvi lovos ir viena spinta.** · 5 **Žmonės čia draugiški.** · 6 **Jos seserys aukštos.** |
+| 14 | 1 **Mama yra jauna.** · 2 **Čia yra trys knygos.** · 3 **Žmonės yra geri.** · 4 **Lempos yra baltos.** · 5 **Čia yra du stalai.** |
+| {Тест||Test} | 1) {красный||red} · 2) 7 · 3) {ключ||key} · 4) **geras** · 5) **balta** · 6) **linksmi** · 7) **Šešios** · 8) **laikrodžiai** · 9) **knygos** · 10) **žmonės** · 11) **seserys** · 12) **gražios** · 13) **Kokios spalvos yra sofa?** · 14) **Mano kaimynai jauni.** · 15) **antradienį** · 16) **į** · 17) **tetos** · 18) **vaiką** · 19) **šešiolika** · 20) **pietaujate** |

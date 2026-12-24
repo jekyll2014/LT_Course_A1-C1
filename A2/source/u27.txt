@@ -1,0 +1,430 @@
+# {A2, урок 27: Школа и детство||A2 unit 27: School and childhood}
+
+{После этого урока вы сможете рассказать о детстве, школе и учёбе, сказать, что вы раньше делали часто, и назвать важные даты жизни. В уроке 55 новых слов, прошедшее многократное время (**gyvendavau**, «я обычно жил»), предложения с **kai, kol, kada**, глаголы на **-inėti** и **-ioti** и уменьшительные слова: **namelis, sesutė**.||After this unit you can talk about childhood, school and studies, say what you used to do, and give important dates in your life. The unit has 55 new words, the past frequentative (**gyvendavau**, "I used to live"), clauses with **kai, kol, kada**, verbs in **-inėti** and **-ioti**, and diminutives: **namelis, sesutė**.}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (18)
+gìmti, gìmsta, gìmė|родиться|to be born|
+áugti, áuga, áugo|расти|to grow, to grow up|
+mókyti, móko, mókė|учить (кого)|to teach|
+išmókti, išmóksta, išmóko|научиться, выучить|to learn (finish)|
+įstóti, įstója, įstójo|поступить|to enter (a school), to join|
+lankstýti, lañksto, lañkstė|складывать, сгибать|to fold|
+skaičiúoti, skaičiúoja, skaičiãvo|считать|to count|
+kartóti, kartója, kartójo|повторять|to repeat, to revise|
+prisimiñti, prisìmena, prisìminė|вспоминать, помнить|to remember|
+svajóti, svajója, svajójo|мечтать|to dream, to daydream|
+bijóti, bìjo, bijójo|бояться (+ род.)|to be afraid (+ gen.)|
+ver̃kti, ver̃kia, ver̃kė|плакать|to cry|
+prasidė́ti, prasìdeda, prasidė́jo|начаться|to begin (by itself)|
+gáuti, gáuna, gãvo|получить|to get, to receive|
+laikýti, laĩko, laĩkė|держать; сдавать (экзамен)|to hold; to take (an exam)|
+išlaikýti, išlaĩko, išlaĩkė|сдать (экзамен)|to pass (an exam)|
+važinė́ti, važinė́ja, važinė́jo|ездить|to ride, to go about|
+nešióti, nešiója, nešiójo|носить|to carry about, to wear|
+G {Школа||School} (22)
+mokinỹs, mokinė̃|ученик|pupil|
+stùdijos (E4)|учёба в вузе|university studies|studijų studijas studijoms
+daržẽlis|детский сад; садик|nursery school|
+pradìnė mokyklà|начальная школа|primary school|pradinę pradinės pradinėje
+gimnãzija|гимназия|upper secondary school|
+fakultètas|факультет|faculty|
+pamokà|урок|lesson|
+dalỹkas|предмет; вещь|subject; thing|
+matemãtika|математика|mathematics|
+fìzika|физика|physics|
+chèmija|химия|chemistry|
+geogrãfija|география|geography|
+kalbà|язык|language|
+taisỹklė|правило|rule|
+pratìmas|упражнение|exercise|
+namų̃ darbaĩ|домашнее задание|homework|
+pažymỹs|оценка|mark, grade|
+egzãminas|экзамен|exam|
+diplòmas|диплом|diploma, degree|
+stipeñdija|стипендия|grant, scholarship|
+lentà|доска|board|
+vadovė̃lis|учебник|textbook|
+G {Детство||Childhood} (9)
+vaikỹstė|детство|childhood|
+jaunỹstė|молодость|youth|
+gyvẽnimas|жизнь|life|
+žaĩslas|игрушка|toy|
+lėlė̃|кукла|doll|
+pãsaka|сказка|fairy tale|
+prisiminìmas|воспоминание|memory|
+svajõnė|мечта|dream|
+draugỹstė|дружба|friendship|
+G {Коротко||Short words} (6)
+kaĩ|когда (в придаточном)|when|
+kõl|пока|while, until|
+anksčiaũ|раньше|earlier, before|
+víeną kar̃tą|однажды|once, one day|
+pagaliaũ|наконец|at last|
+iš tikrų̃jų|на самом деле|really, in fact|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {только множественное||plural only} | **studijos** | **studijų metai, per studijas** |
+| — | {уменьшительные||diminutives} | **namelis, sesutė** | **namas → namelis, sesuo → sesutė, brolis → broliukas** |
+
+{**Kalba** это и «язык», и «он говорит»: **Ji kalba dviem kalbomis**.||**Kalba** is both "language" and "he speaks": **Ji kalba dviem kalbomis**.}
+
+## {Шаг 1. Разминка: урок 26 и раньше||Step 1. Warm-up: unit 26 and earlier}
+
+__{Читаем вслух: слова урока 26||Read aloud: words of unit 26}__
+
+**Pernai Rūta buvo bedarbė. Ji siuntė gyvenimo aprašymą kartą, du kartus, dešimt kartų, bet niekas neatsakė. Pati manė: „Todėl kad neturiu patirties.“ Paskui vienas darbdavys rašė jai, ir Rūta atėjo į darbo pokalbį. „Kokia jūsų profesija?“ – „Buhalterė.“ Pokalbis užtruko valandą, viršininkė viską suprato ir Rūta įsidarbino. Tai didelė įmonė: gamykla, penki skyriai, šimtas darbuotojų. Statybininkai dirba naktinėse pamainose, vadybininkai ir teisininkai turi nuotolinį darbą. Rūtos darbo sutartis nuolatinė, atlyginimas geras, uždirba daugiau, viršvalandžių mažiau. Jos pareigos: spausdinti ataskaitas ir pavaduoti sekretorę. Direktorius vadovauja komandai, tęsia posėdžius be pertraukos, samdo ir atleidžia žmones. Rūta atsakinga ir punktuali, turi teisę į atostogas. Ji nori kurti karjerą ir tapti direktore, o jos tėvas ūkininkas laukia pensijos.**
+
+EX 1 3 {Как долго? Винительный||How long? The accusative}: **dirbau…** (dvi dienos), (trys savaitės), (keturi mėnesiai), (viena valanda), (penkios minutės)
+
+EX 2 3 {Кем?||As what?} **Noriu tapti…**: **teisininkas, gydytoja, direktorius, mokytojas, buhalterė**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Где ты вырос?||Dialogue 1. Where did you grow up?}__
+
+- **Kur tu gimei?**
+- **Gimiau Kaune, bet augau kaime pas senelius.**
+- **Ar prisimeni vaikystę?**
+- **Žinoma! Vasarą plaukdavome ežere ir važinėdavome dviračiais.**
+- **O žiemą?**
+- **Žiemą senelė pasakodavo pasakas.**
+
+__{Диалог 2. Любимый предмет||Dialogue 2. The favourite subject}__
+
+- **Koks dalykas tau patikdavo mokykloje?**
+- **Geografija. O matematikos bijodavau!**
+- **Kodėl?**
+- **Mokytojas buvo piktas. Kai jis įeidavo, visi bijodavo.**
+- **O man patikdavo fizika ir chemija.**
+- **Tu iš tikrųjų protinga!**
+
+__{Диалог 3. Домашнее задание||Dialogue 3. Homework}__
+
+- **Ar jau padarei namų darbus?**
+- **Dar ne. Pratimas per sunkus!**
+- **Kokia taisyklė? Parodyk vadovėlį.**
+- **Čia. Kartoju, kartoju, bet nesuprantu.**
+- **Kol aš gaminsiu vakarienę, tu skaičiuok. Paskui padėsiu.**
+- **Ačiū, mama! Pagaliau!**
+
+__{Диалог 4. Экзамен||Dialogue 4. The exam}__
+
+- **Kada laikysi egzaminą?**
+- **Rytoj devintą. Labai bijau.**
+- **Nebijok! Kiek pratimų padarei?**
+- **Visus. Išmokau ir visas taisykles.**
+- **Tada tikrai išlaikysi!**
+- **Kai išlaikysiu, švęsime!**
+
+__{Диалог 5. Учёба||Dialogue 5. University}__
+
+- **Kur įstojai?**
+- **Į Vilniaus universitetą, į istorijos fakultetą.**
+- **Ar gausi stipendiją?**
+- **Taip, jeigu pažymiai bus geri.**
+- **Kada prasidės studijos?**
+- **Rugsėjį. O paskui gausiu diplomą!**
+
+__{Диалог 6. Старая фотография||Dialogue 6. An old photo}__
+
+- **Kas ši maža mergaitė su lėle?**
+- **Tai aš, kai lankiau darželį!**
+- **O kodėl verki?**
+- **Vienas berniukas žaidė su mano žaislu.**
+- **Ar prisimeni jo vardą?**
+- **Žinoma. Jis dabar mano vyras!**
+
+__{Текст. Дедушкина школа||Text. Grandfather's school}__
+
+**Kai senelis buvo mažas, jis gyvendavo labai paprastai. Gimė jis kaime, mažame namelyje prie upės. Pradinė mokykla buvo toli: senelis kasdien eidavo valandą pėsčiomis. Vadovėlių trūkdavo, todėl du mokiniai skaitydavo vieną knygą. Mokytoja mokydavo visus dalykus: kalbą, matematiką, geografiją. Kai mokiniai nepadarydavo namų darbų, jie stovėdavo prie lentos. Senelis bijodavo tik matematikos. Po pamokų jis padėdavo tėvams, o vakare svajodavo. Kokia buvo jo svajonė? Vairuoti lėktuvą! Vieną kartą senelis su dideliu skėčiu lipo ant stogo, nukrito ir susižeidė koją. „Verkiau tris dienas, – prisimena jis, – bet svajojau ir kitą dieną.“ Jaunystėje senelis įstojo į gimnaziją, vėliau į universitetą, išlaikė visus egzaminus ir pagaliau gavo diplomą. Lėktuvų jis nevairavo. Senelis tapo matematikos mokytoju, ir mokiniai jo nebijodavo!**
+
+__{Читаем вслух: раньше и сейчас||Read aloud: then and now}__
+
+| {Обычно, раньше||Used to} | {Один раз||Once} | {Сейчас||Now} |
+|---|---|---|
+| **gyvendavau** | **gyvenau** | **gyvenu** |
+| **žaisdavai** | **žaidei** | **žaidi** |
+| **rašydavo** | **rašė** | **rašo** |
+| **eidavome** | **ėjome** | **einame** |
+| **būdavote** | **buvote** | **esate** |
+| **mokydavosi** | **mokėsi** | **mokosi** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Gimiau birželį, brolis gimė sausį, o sesutė gimė per Kalėdas.**
+- **Vaikai auga greitai. Gėlės auga lėtai. Mes augome kartu.**
+- **Anksčiau rašydavau laiškus, dabar rašau žinutes.**
+- **Anksčiau mokiniai nešiodavo sunkias kuprines, dabar nešioja kompiuterius.**
+- **Ji moko vaikus muzikos. Kas tave mokė šokti?**
+- **Išmokau plaukti, kai lankiau darželį. Kada išmokai važiuoti dviračiu?**
+- **Kol lyja, žaidžiame namie. Kol tu miegojai, aš dirbau.**
+- **Kai būsiu didelis, tapsiu gydytoju. Kai buvau mažas, svajodavau tapti dainininku.**
+- **Mokinys rašo ant lentos, mokinė skaito vadovėlį. Mokiniai kartoja taisykles.**
+- **Lenta juoda, pažymys raudonas. Koks pažymys? – Dešimt!**
+- **Lietuvoje pažymiai yra nuo vieno iki dešimties. Dešimt labai gerai!**
+- **Pirma pamoka matematika, antra chemija, trečia fizika. Kiek pamokų šiandien?**
+- **Geografija įdomi, chemija sunki, fizika dar sunkesnė.**
+- **Lietuvių kalba sena ir graži. Kiek kalbų moki? – Moku tris kalbas.**
+- **Kalbos taisyklė paprasta: kartok, kartok ir dar kartą kartok!**
+- **Pratimas lengvas, penktas pratimas sunkesnis.**
+- **Namų darbai ilgi, mokinys verkia, tėvas skaičiuoja.**
+- **Skaičiuoju iki šimto: vienas, du, trys… Vaikai skaičiuoja žaislus.**
+- **Sesutė turi keturias lėles. Lėlė sėdi ant kėdės, žaislai guli po lova.**
+- **Senelė sako: „Klausykite pasakos.“ Pasakos ilgos, vaikai užmiega.**
+- **Brolis lanko darželį, sesuo pradinę mokyklą, aš gimnaziją.**
+- **Gimnazijoje laikėme keturis egzaminus. Pradinėje mokykloje egzaminų nebūdavo.**
+- **Laikiau egzaminą, bet neišlaikiau. Kitą kartą išlaikysiu!**
+- **Įstojau į fakultetą, gavau stipendiją. Mūsų fakultete šeši šimtai studentų.**
+- **Studijos patinka? – Studijos įdomios, bet stipendija maža.**
+- **Diplomas ant sienos, bet iš tikrųjų svarbesnė patirtis.**
+- **Vaikystė trumpa, jaunystė dar trumpesnė, o prisiminimai ilgi.**
+- **Mano gyvenimas prasidėjo Kaune. Gyvenimas gražus!**
+- **Vaikystėje turėjau svajonę. Kokia tavo svajonė? Svajonių daug!**
+- **Mūsų draugystė sena: draugystė nuo pradinės mokyklos.**
+- **Prisimenu mokytoją, prisimenu klasę. Tai geras prisiminimas.**
+- **Bijau šunų, o vaikystėje bijodavau ir kačių. Ko tu bijai?**
+- **Lankstau laivelį: laivelis, paukštelis! Vaikai mėgsta lankstyti.**
+- **Lanksčiau servetėles šventei. Kas lanksto rankšluosčius?**
+- **Vieną kartą pamiršau vadovėlį. Vieną kartą neatėjau į pamoką.**
+- **Pagaliau atostogos! Pagaliau vasara!**
+- **Važinėjome po Lietuvą. Tėvas anksčiau važinėdavo motociklu.**
+- **Kiekvienas dalykas įdomus, kai mokytojas geras.**
+- **Vėliau supratau: jaunystė buvo geriausias laikas.**
+- **Svajoju apie jūrą, tu svajoji apie kalnus. Vaikystėje svajojome kartu.**
+- **Mama nešioja mažą vaiką ant rankų. Kas nešiojo tą kepurę?**
+- **Darželis prasideda aštuntą, darželio kiemas didelis. Mūsų darželyje daug žaislų.**
+- **Draugystė prasidėjo darželyje. Gera draugystė svarbiau negu pažymiai!**
+- **Gražūs prisiminimai: vaikystės vasaros, senelių namai. Mano pirmas prisiminimas: pasaka.**
+- **Pamokos prasideda aštuntą, o atostogos prasidės birželį.**
+- **Iš tikrųjų nieko nebijau. O tu verkdavai mokykloje?**
+
+EX 3 1 {Послушайте. Запишите||Listen. Write down}: {в каком месяце родился, где рос, любимый предмет, куда поступил, кем стал||month of birth, where the person grew up, favourite subject, where they studied, what they became}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **fizika · chemija · geografija · stipendija**
+2. **lėlė · žaislas · pasaka · egzaminas**
+3. **gimnazija · fakultetas · darželis · pažymys**
+4. **vaikystė · jaunystė · gyvenimas · lenta**
+5. **kartoti · išmokti · skaičiuoti · verkti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Vyras gimė kaime.** ({диалог 1||dialogue 1})
+2. **Moteriai patikdavo fizika ir chemija.** ({диалог 2||dialogue 2})
+3. **Egzaminas bus rytoj.** ({диалог 4||dialogue 4})
+4. **Mergaitė nuotraukoje juokiasi.** ({диалог 6||dialogue 6})
+5. **Senelis tapo fizikos mokytoju.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Раньше часто: прошедшее многократное||Used to: the past frequentative}
+
+{Берём инфинитив без **-ti** и ставим **-dav-**: **gyven-ti → gyvendavau**.||Take the infinitive without **-ti** and add **-dav-**: **gyven-ti → gyvendavau**.}
+
+| | **gyventi** | **eiti** | **mokytis** |
+|---|---|---|---|
+| **aš** | **gyvendavau** | **eidavau** | **mokydavausi** |
+| **tu** | **gyvendavai** | **eidavai** | **mokydavaisi** |
+| **jis, ji, jie, jos** | **gyvendavo** | **eidavo** | **mokydavosi** |
+| **mes** | **gyvendavome** | **eidavome** | **mokydavomės** |
+| **jūs** | **gyvendavote** | **eidavote** | **mokydavotės** |
+
+### {Kai, kol, kada||Kai, kol, kada}
+
+| {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
+|---|---|---|
+| **kada?** | {вопрос||a question} | **Kada gimei?** |
+| **kai** | {когда, в придаточном||when, joining two parts} | **Kai buvau maža, bijojau šunų.** |
+| **kol** | {пока||while, until} | **Kol lyja, būsime namie.** |
+
+### {Туда-сюда: -ioti, -inėti||Here and there: -ioti, -inėti}
+
+| {Один раз, в одну сторону||One way} | {Много раз, туда-сюда||Many times, about} |
+|---|---|
+| **važiuoti** | **važinėti** |
+| **nešti** | **nešioti** |
+| **eiti** | **vaikščioti** |
+
+### {Маленький и милый||Small and dear}
+
+| {Окончание||Ending} | {Примеры||Examples} |
+|---|---|
+| **-elis, -elė** ({два слога||short words}) | **namas → namelis, knyga → knygelė** |
+| **-ėlis, -ėlė** ({длиннее||longer words}) | **paveikslas → paveikslėlis** |
+| **-ukas** | **brolis → broliukas, vaikas → vaikiukas** |
+| **-utė, -ytė** | **sesuo → sesutė, mergaitė → mergytė** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Vaikystėje kasdien žaidžiau / žaisdavau futbolą.** ({обычно||used to})
+2. **Vakar aš žiūrėdavau / žiūrėjau vieną filmą.**
+3. **Kada / Kai buvau mažas, gyvenau kaime.**
+4. **Kol / Kai mama gamina, aš skaitau.** ({пока||while})
+5. **Vaikai kasdien važiuoja / važinėja dviračiais po kiemą.**
+6. **Kada / Kai prasideda pamoka?**
+
+EX 7 3 {Раньше обычно||Used to}. {Образец||Example}: **Dabar skaitau. → Anksčiau skaitydavau.**
+
+1. **Dabar bėgioju.**
+2. **Dabar jis dainuoja.**
+3. **Dabar rašome laiškus.**
+4. **Dabar jie keliasi anksti.**
+5. **Dabar tu bijai.**
+
+EX 8 3 {Сделайте маленьким||Make it small}: **namas, knyga, sesuo, brolis, paveikslas**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте многократное прошедшее||Put in the past frequentative}
+
+1. **Senelė mums … pyragus.** (kepti)
+2. **Kiekvieną vasarą mes … prie jūros.** (važiuoti)
+3. **Ką tu … po pamokų?** (veikti)
+4. **Aš … su seneliais.** (gyventi)
+5. **Mokiniai … prie lentos.** (stovėti)
+6. **Ar jūs dažnai …?** (juoktis)
+
+{**Veikti** о человеке в вопросе: **Ką veiki?**, «Что делаешь?»||**Veikti** is used of people in one question: **Ką veiki?**, "What are you doing?"}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Bijau …** (egzaminas)
+2. **Kalbu trimis …** (kalba)
+3. **Įstojau į …** (gimnazija)
+4. **Neturiu …** (vadovėlis)
+5. **Pasakojo apie savo …** (vaikystė)
+6. **Mokau … matematikos.** (vaikai)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **senelius / gyvendavau / vasarą / pas**
+2. **mažas / buvau / bijodavau / kai / šunų**
+3. **egzaminą / pagaliau / išlaikiau**
+4. **mokykloje / dalykas / patikdavo / koks / tau**
+5. **tu / kol / miegojai / dirbau / aš**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Когда я был маленьким, я жил в деревне.||When I was little, I lived in the country.}
+2. {Мы раньше играли в футбол каждый день.||We used to play football every day.}
+3. {Я боялся математики.||I was afraid of mathematics.}
+4. {Когда ты родился?||When were you born?}
+5. {Я сдал экзамен!||I passed the exam!}
+6. {Пока идёт дождь, мы дома.||While it is raining, we are at home.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Kada buvau maža, turėjau lėlę.
+2. Vakar aš eidavau į kiną.
+3. Bijau egzaminą.
+4. Anksčiau jis gyvensdavo Kaune.
+5. Ji išlaikė egzaminas.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Детство||Childhood}. {Спросите собеседника: где он родился и рос, во что играл, какие предметы любил, чего боялся, о чём мечтал. Расскажите о себе, используйте формы на **-davau**.||Ask your partner where they were born and grew up, what they used to play, which subjects they liked, what they were afraid of and what they dreamed about. Tell them about yourself, using **-davau** forms.}
+
+EX 16 5 {Моя школа||My school}. {Напишите восемь-десять предложений о школьных годах: где была школа, как вы туда добирались, какие были предметы и учителя, что вы обычно делали после уроков, один случай, который вы помните.||Write eight to ten sentences about your school years: where the school was, how you got there, subjects and teachers, what you used to do after lessons, one event you remember.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Есть три формы на **-dav-**||There are three **-dav-** forms}
+- {Разовое событие стоит в простом прошедшем||A single event is in the simple past}
+- {Есть **kai** в середине или в начале фразы||**kai** joins two parts of a sentence}
+- {Названы два школьных предмета||Two school subjects are named}
+- {Есть одно уменьшительное слово||There is one diminutive}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 28.** Задания 15–20 повторяют уроки 1–26.||20 items, one point each. **16 points open unit 28.** Items 15 to 20 repeat units 1 to 26.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что она делала летом?||What did she use to do in summer?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Какой экзамен он сдал?||Which exam did he pass?} | 1 | {Слова||Words} |
+| 3 | {Что значит **svajonė**?||What does **svajonė** mean?} | 1 | {Слова||Words} |
+| 4 | {По нему учатся||You learn from it}: **vadovėlis / žaislas / pažymys** | 1 | {Слова||Words} |
+| 5 | **Vaikystėje dažnai sirgdavau / sirgau.** ({обычно||used to}) | 2 | **-dav-** |
+| 6 | **Kada / Kai baigiau mokyklą, įstojau į universitetą.** | 2 | **kai** |
+| 7 | **Vakar mes ėjome / eidavome į muziejų.** | 2 | **-dav-** |
+| 8 | **Jis kasdien …** (sportuoti, {раньше||used to}) | 3 | **-dav-** |
+| 9 | **Mes … daug knygų.** (skaityti, {раньше||used to}) | 3 | **-dav-** |
+| 10 | **Tu … anksti.** (keltis, {раньше||used to}) | 3 | **-dav-** |
+| 11 | **stalas** {маленький||small} → … | 3 | {Уменьшительные||Diminutives} |
+| 12 | **Vakar aš … gerą pažymį.** (gauti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **kai / dirba / lyja / jis / namie** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Я боюсь собак»||In Lithuanian: *I am afraid of dogs*} | 4 | {Фразы||Phrases} |
+| 15 | **Dirbu … (virėjas).** | 3 | {Урок 26||Unit 26} |
+| 16 | **kalbuosi su** + du kaimynai → … | 3 | {Урок 26||Unit 26} |
+| 17 | **Sergu …** (gripas) | 3 | {Урок 25||Unit 25} |
+| 18 | **Batai** {слишком||too} **… (siauras)** | 3 | {Урок 24||Unit 24} |
+| 19 | **po** + stalas ({под||under}) → … | 3 | {Урок 23||Unit 23} |
+| 20 | **Vakar aš … dešimtą.** (atsigulti) | 3 | {Урок 21||Unit 21} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **-dav-** значит «обычно, не раз»: **rašydavau**, «я писал, бывало». Для одного случая оно не подходит.
+- **Kada** в вопросе, **kai** в придаточном. По-русски оба «когда».
+- **Bijoti** с родительным: **bijau šunų**, «боюсь собак».
+- **Mokytis** учиться, **mokyti** учить кого-то; **mokau vaikus matematikos**.
+- **Laikyti egzaminą** сдавать, **išlaikyti** сдать.
+- Уменьшительных слов в литовском много, как и в русском: **namelis** домик, **sesutė** сестричка.
+@en
+- **Used to** is one verb form: **gyvendavau**, "I used to live". Do not use it for a single event.
+- **When** is **kada** in a question and **kai** inside a sentence: **Kai buvau maža…**
+- **Kol** covers both "while" and "until".
+- **To be afraid of** takes the genitive: **bijau šunų**.
+- **Take an exam** is **laikyti egzaminą**; **pass it** is **išlaikyti**.
+- **Diminutives** show size and affection: **namelis** (little house), **sesutė** (little sister). Lithuanians use them often.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Gimiau rugsėjį. Augau Klaipėdoje. Mokykloje man patikdavo chemija. Įstojau į Kauno universitetą. Dabar esu vaistininkė.** |
+| 11 | 1 **Kai buvau maža, gyvendavau pas senelius.** · 2 **Vasarą važinėdavome dviračiais.** · 3 **Bijojau matematikos egzamino.** · 4 **Kol lyja, kartojame taisykles.** · 5 **Pagaliau gavau diplomą.** |
+| {Тест||Test} 1 | **Vaikystėje vasarą plaukdavau upėje.** |
+| {Тест||Test} 2 | **Vakar išlaikiau fizikos egzaminą!** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **dvi dienas, tris savaites, keturis mėnesius, vieną valandą, penkias minutes** |
+| 2 | **teisininku, gydytoja, direktoriumi, mokytoju, buhaltere** |
+| 3 | {сентябрь · Клайпеда · химия · Каунасский университет · аптекарь||September · Klaipėda · chemistry · the university in Kaunas · pharmacist} |
+| 4 | 1 **stipendija** · 2 **egzaminas** · 3 **pažymys** · 4 **lenta** · 5 **verkti** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 неверно||1 false · 2 true · 3 true · 4 false · 5 false} |
+| 6 | 1 **žaisdavau** · 2 **žiūrėjau** · 3 **Kai** · 4 **Kol** · 5 **važinėja** · 6 **Kada** |
+| 7 | 1 **Anksčiau bėgiodavau.** · 2 **Anksčiau jis dainuodavo.** · 3 **Anksčiau rašydavome laiškus.** · 4 **Anksčiau jie keldavosi anksti.** · 5 **Anksčiau tu bijodavai.** |
+| 8 | **namelis, knygelė, sesutė, broliukas, paveikslėlis** |
+| 9 | 1 **kepdavo** · 2 **važiuodavome** · 3 **veikdavai** · 4 **gyvendavau** · 5 **stovėdavo** · 6 **juokdavotės** |
+| 10 | 1 **egzamino** · 2 **kalbomis** · 3 **gimnaziją** · 4 **vadovėlio** · 5 **vaikystę** · 6 **vaikus** |
+| 12 | 1 **Vasarą gyvendavau pas senelius.** · 2 **Kai buvau mažas, bijodavau šunų.** · 3 **Pagaliau išlaikiau egzaminą.** · 4 **Koks dalykas tau patikdavo mokykloje?** · 5 **Kol tu miegojai, aš dirbau.** |
+| 13 | 1 **Kai buvau mažas (maža), gyvenau kaime.** · 2 **Kasdien žaisdavome futbolą.** · 3 **Bijojau matematikos.** · 4 **Kada tu gimei?** · 5 **Išlaikiau egzaminą!** · 6 **Kol lyja, esame namie.** |
+| 14 | 1 **Kai buvau maža, turėjau lėlę.** · 2 **Vakar aš ėjau į kiną.** · 3 **Bijau egzamino.** · 4 **Anksčiau jis gyvendavo Kaune.** · 5 **Ji išlaikė egzaminą.** |
+| {Тест||Test} | 1) {плавала в реке||swam in the river} · 2) {физику||physics} · 3) {мечта||dream} · 4) **vadovėlis** · 5) **sirgdavau** · 6) **Kai** · 7) **ėjome** · 8) **sportuodavo** · 9) **skaitydavome** · 10) **keldavaisi** · 11) **stalelis** · 12) **gavau** · 13) **Kai lyja, jis dirba namie.** · 14) **Bijau šunų.** · 15) **virėju** · 16) **dviem kaimynais** · 17) **gripu** · 18) **per siauri** · 19) **stalu** · 20) **atsiguliau** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

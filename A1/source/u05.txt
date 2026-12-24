@@ -1,0 +1,383 @@
+# {A1, урок 5: Моя семья||A1 unit 5: My family}
+
+{После этого урока вы сможете рассказать о своей семье, назвать возраст, сказать, что у вас есть и чего нет, и чьё это. В уроке 45 новых слов, глаголы на -i и винительный падеж.||After this unit you can talk about your family, say how old people are, say what you have and do not have, and say whose something is. The unit has 45 new words, verbs in -i and the accusative case.}
+
+## {45 новых слов||45 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения: их формы надо запомнить отдельно.||The stress mark is only a learning aid. The mark **(E)** shows special words: learn their forms separately.}
+
+WORDS
+G {Семья||Family} (14)
+šeimà|семья|family|
+tė́vas|отец|father|
+mamà|мама|mum, mother|
+brólis|брат|brother|
+sesuõ (E1)|сестра|sister|sesers seserį
+sūnùs|сын|son|
+duktė̃ (E1)|дочь|daughter|dukters dukterį
+výras|муж; мужчина|husband; man|
+žmonà|жена|wife|
+vaĩkas|ребёнок|child|
+senẽlis|дедушка|grandfather|
+senẽlė|бабушка|grandmother|
+dė̃dė (E6)|дядя|uncle|
+tetà|тётя|aunt|
+G {Кто ещё||Other people} (4)
+berniùkas|мальчик|boy|
+mergáitė|девочка|girl|
+vẽdęs|женат (о мужчине)|married (of a man)|
+ištekė́jusi|замужем (о женщине)|married (of a woman)|
+G {Животные||Pets} (3)
+šuõ (E1)|собака|dog|šuns šunį
+katė̃|кошка|cat|
+paũkštis|птица|bird|
+G {Чей?||Whose?} (7)
+kienõ?|чей? чья? чьё?|whose?|
+màno|мой, моя, моё|my|
+tàvo|твой, твоя, твоё|your (one friend)|
+jõ|его|his|
+jõs|её|her|
+mū́sų|наш, наша|our|
+jū́sų|ваш, ваша|your (several people, or politely)|
+G {Возраст||Age} (4)
+mẽtai (E4), mẽtų|годы, лет|years, years old|metų
+kíek?|сколько?|how many? how much?|
+mán, táu|мне, тебе|to me, to you|
+jám, jái|ему, ей|to him, to her|
+G {Глаголы на -i||Verbs in -i} (7)
+turė́ti, tùri|иметь: tùri значит «у него есть»|to have|
+neturė́ti, netùri|не иметь|not to have|
+mylė́ti, mýli|любить (людей)|to love (people)|
+sėdė́ti, sė́di|сидеть|to sit|sėdžiu
+stovė́ti, stóvi|стоять|to stand|
+gulė́ti, gùli|лежать|to lie|
+žiūrė́ti, žiū̃ri|смотреть|to look, to watch|
+G {Вещи||Things} (3)
+núotrauka|фотография|photo|
+automobìlis|машина|car|
+dvìratis|велосипед|bicycle|
+G {Короткие слова||Small words} (3)
+tìk|только|only|
+jaũ|уже|already|
+dár|ещё|still, yet|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Кто? Что?||Who? What?} | {turiu…||turiu…} | {neturiu…||neturiu…} |
+|---|---|---|---|---|
+| E1 | {основа удлиняется||the stem grows} | **sesuo** | **seserį** | **sesers** |
+| E1 | {основа удлиняется||the stem grows} | **duktė** | **dukterį** | **dukters** |
+| E1 | {основа удлиняется||the stem grows} | **šuo** | **šunį** | **šuns** |
+| E4 | {только множественное||plural only} | **metai** | | **metų** ({лет||years old}) |
+| E6 | {на -ė, но мужчина||ends in -ė but is a man} | **dėdė** | **dėdę** | **dėdės** |
+
+## {Шаг 1. Разминка: уроки 1–4||Step 1. Warm-up: units 1 to 4}
+
+__{Читаем вслух: слова урока 4||Read aloud: words of unit 4}__
+
+**Skambina Ona Petraitienė. Čia anketa: vardas Ona, pavardė Petraitienė. Adresas: Teatro gatvė septyniolika, butas šešiolika, kodas aštuoniolika. Telefono numeris: šešiasdešimt, devyniolika, šimtas. Elektroninis paštas: Ona, taškas, Petraitienė. Teatras yra arti, šalia bažnyčios, prie aikštės.**
+
+EX 1 3 {После iš или prie||After iš or prie}: **prie (stotelė), iš (bankas), prie (muziejus), iš (mokykla), prie (tiltas)**
+
+EX 2 3 {Напишите словами||Write in words}: 10, 12, 20, 40, 70.
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Фотография||Dialogue 1. The photo}__
+
+- **Kieno čia nuotrauka?**
+- **Mano. Čia mūsų šeima.**
+- **Kas čia stovi?**
+- **Čia stovi mano tėvas Jonas, o mama sėdi šalia.**
+- **O kas jis? Ar jis tavo brolis?**
+- **Taip, jis mano brolis Rytis. Jis jau vedęs. Jo žmona yra Eglė.**
+- **Ar tu turi seserį?**
+- **Taip. Mano sesuo Marta stovi ten. Ji ištekėjusi, jos vyras yra Lukas.**
+
+__{Диалог 2. Сколько лет?||Dialogue 2. How old?}__
+
+- **Ar jūs turite vaiką?**
+- **Taip, turime sūnų ir dukterį.**
+- **Kiek jam metų?**
+- **Jam dvylika metų. Jis dar berniukas.**
+- **O kiek jai metų?**
+- **Jai jau dvidešimt metų. Mūsų duktė studijuoja.**
+- **O kiek tau metų, Tomai?**
+- **Man keturiasdešimt metų.**
+
+__{Диалог 3. Собака и кошка||Dialogue 3. A dog and a cat}__
+
+- **Kieno čia šuo?**
+- **Mūsų. O katė yra jūsų?**
+- **Taip, mūsų. Ji dažnai guli čia. Ar jūsų šuo myli katę?**
+- **Ne, bet mano duktė myli šunį ir katę. O tu turi paukštį?**
+- **Ne, neturiu. Mano teta turi paukštį.**
+
+__{Диалог 4. Машины нет||Dialogue 4. No car}__
+
+- **Ar tu turi automobilį?**
+- **Ne, automobilio neturiu. Turiu tik dviratį.**
+- **O kieno čia automobilis?**
+- **Čia mano dėdės automobilis. Dėdė dabar pietauja.**
+- **O teta?**
+- **Teta sėdi namie ir žiūri nuotrauką.**
+
+{В диалогах слово **yra** часто пропускают: **Jis mano brolis. Jis vedęs.**||In conversation **yra** is often left out: **Jis mano brolis. Jis vedęs.**}
+
+__{Текст. Семья Эммы||Text. Emma's family}__
+
+**Aš esu Emma. Čia mano šeima. Senelis sėdi, o senelė stovi šalia. Jam jau aštuoniasdešimt metų, o jai dar tik septyniasdešimt. Tėvas ir mama gyvena kaime. Tėvas turi automobilį, o mama turi tik dviratį. Dėdė Paulius jau vedęs, jo žmona yra mano teta Ona. Sesuo Oksana taip pat ištekėjusi, bet ji ir jos vyras gyvena toli. Kas dar? Berniukas yra mano brolis, jam dešimt metų. O mergaitė? Mergaitė yra dėdės duktė, jai vienuolika metų. Šuo guli šalia, katė taip pat guli, o paukštis sėdi. Mano šeima myli šunį!**
+
+__{Читаем вслух: у кого что есть||Read aloud: who has what}__
+
+{Прочитайте строку, потом спросите партнёра: **Ar tu turi brolį?**||Read the line, then ask your partner: **Ar tu turi brolį?**}
+
+| {Кто||Who} | **turi…** | **neturi…** |
+|---|---|---|
+| **mano tėvas** | **brolį ir seserį** | **tetos** |
+| **tavo mama** | **dėdę ir tetą** | **brolio** |
+| **mūsų senelis** | **žmoną, sūnų ir dukterį** | **automobilio** |
+| **jūsų senelė** | **vyrą ir katę** | **šuns** |
+| **jo brolis** | **šunį ir dviratį** | **katės** |
+| **jos sesuo** | **vaiką ir paukštį** | **dviračio** |
+| **tavo vaikas** | **senelį ir senelę** | **sesers** |
+| **jūsų dėdė** | **automobilį ir nuotrauką** | **paukščio** |
+| **mano teta** | **sūnų** | **dukters** |
+
+__{Читаем вслух: возраст||Read aloud: ages}__
+
+**Kiek man metų? Man trisdešimt metų. Kiek tau metų? Tau dvidešimt metų. Kiek jam metų? Jam keturiolika metų, jis dar berniukas. Kiek jai metų? Jai dešimt metų, ji dar mergaitė.**
+
+__{Вопросы партнёру||Questions for your partner}__
+
+- **Kieno čia berniukas? Ar berniukas jūsų? – Taip, mūsų! – O mergaitė? – Mergaitė taip pat mūsų.**
+- **Ar tavo senelis ir tavo senelė gyvena kartu? – Taip, senelis ir senelė gyvena kaime.**
+- **Ar tavo teta jau ištekėjusi? – Ne, tik mano sesuo ištekėjusi.**
+
+EX 3 1 {Послушайте и запишите возраст цифрами||Listen and write the ages in figures}: {пять человек||five people}.
+
+EX 4 1 {Соедините вопрос и ответ||Match the question and the answer}
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| 1) **Kieno čia šuo?** | a) **Jam vienuolika metų.** |
+| 2) **Kiek jam metų?** | b) **Ne, aš dar nevedęs.** |
+| 3) **Ar tu turi seserį?** | c) **Mano dėdės.** |
+| 4) **Ar tu vedęs?** | d) **Mano žmona.** |
+| 5) **Kas ji?** | e) **Ne, turiu tik brolį.** |
+
+EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? Dialogues 1 to 4}
+
+1. **Rytis yra vedęs.** ({диалог 1||dialogue 1})
+2. **Marta yra Ryčio žmona.** ({диалог 1||dialogue 1})
+3. **Tomas turi dukterį.** ({диалог 2||dialogue 2})
+4. **Teta turi paukštį.** ({диалог 3||dialogue 3})
+5. **Dėdė turi automobilį.** ({диалог 4||dialogue 4})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Глаголы на -i||Verbs in -i}
+
+| | **turėti** | **mylėti** | **sėdėti** | **stovėti** | **gulėti** | **žiūrėti** |
+|---|---|---|---|---|---|---|
+| **aš** | **turiu** | **myliu** | **sėdžiu** | **stoviu** | **guliu** | **žiūriu** |
+| **tu** | **turi** | **myli** | **sėdi** | **stovi** | **guli** | **žiūri** |
+| **jis, ji, jie, jos** | **turi** | **myli** | **sėdi** | **stovi** | **guli** | **žiūri** |
+| **mes** | **turime** | **mylime** | **sėdime** | **stovime** | **gulime** | **žiūrime** |
+| **jūs** | **turite** | **mylite** | **sėdite** | **stovite** | **gulite** | **žiūrite** |
+
+{Сравните с глаголами на -a: **dirbame**, но **turime**. Отрицание, как раньше: **neturiu, nesėdi**. В слове **sėdžiu** звук **d** меняется на **dž**.||Compare the verbs in -a: **dirbame**, but **turime**. The negative works as before: **neturiu, nesėdi**. In **sėdžiu** the **d** turns into **dž**.}
+
+### {Винительный падеж: turiu brolį||The accusative case: turiu brolį}
+
+{Кого? Что? После **turėti**, **mylėti**, **žiūrėti** слово получает «носик»: **ą, į, ų, ę**.||Whom? What? After **turėti**, **mylėti** and **žiūrėti** the word gets a letter with a tail: **ą, į, ų, ę**.}
+
+| {Слово||Word} | {Новое окончание||New ending} | {Примеры||Examples} |
+|---|---|---|
+| -as | -ą | **vaikas → vaiką, vyras → vyrą** |
+| -is | -į | **brolis → brolį, dviratis → dviratį** |
+| -us | -ų | **sūnus → sūnų** |
+| -a | -ą | **teta → tetą, šeima → šeimą** |
+| -ė | -ę | **katė → katę, dėdė → dėdę** |
+
+### {У меня нет: neturiu brolio||I do not have: neturiu brolio}
+
+{После **neturėti** стоит родительный падеж. Вы его знаете по уроку 4.||After **neturėti** use the genitive. You know it from unit 4.}
+
+**Turiu brolį. → Neturiu brolio. · Turiu tetą. → Neturiu tetos. · Turiu katę. → Neturiu katės. · Turiu sūnų. → Neturiu sūnaus.**
+
+### {Чей? mano, tavo, jo, jos||Whose? mano, tavo, jo, jos}
+
+{Эти слова не меняются и стоят первыми: **mano tėvas, mano mama, mano brolį**. Имя тоже стоит первым: **Martos vyras, dėdės automobilis**.||These words never change and come first: **mano tėvas, mano mama, mano brolį**. A name also comes first: **Martos vyras, dėdės automobilis**.}
+
+### {Сколько лет||How old}
+
+{Пока говорим готовой фразой: **Man trisdešimt metų.** Так можно с числами 10–20 и с круглыми десятками. Для возраста 5 или 25 нужны другие формы, они будут позже.||For now use a ready phrase: **Man trisdešimt metų.** It works with 10 to 20 and with round tens. Ages such as 5 or 25 need other forms, which come later.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Turiu brolis / brolį.**
+2. **Neturiu sesers / seserį.**
+3. **Mes turime / turi sūnų.**
+4. **Ji myli tetą / teta.**
+5. **Jūs sėdi / sėdite namie.**
+6. **Neturime automobilį / automobilio.**
+
+EX 7 2 {**Jo** или **jos**?||**Jo** or **jos**?} {Образец||Example}: Tomas, žmona → **jo žmona**
+
+1. Ona, vyras
+2. Rytis, šuo
+3. Eglė, tėvas
+4. Lukas, dviratis
+
+EX 8 3 {После turiu||After turiu}: **tėvas, mama, brolis, sūnus, katė, duktė, šuo, automobilis, nuotrauka, dėdė**
+
+{**Итог шага:** 80% (16 из 20).||**Step result:** 80% (16 of 20).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Fill in the verb}
+
+1. **Aš … katę ir šunį.** (turėti)
+2. **Mes … nuotrauką.** (žiūrėti)
+3. **Senelė … namie.** (sėdėti)
+4. **Jūs … stotelėje?** (stovėti)
+5. **Aš … šeimą.** (mylėti)
+6. **Šuo … šalia.** (gulėti)
+
+EX 10 3 {Ответьте «нет»||Answer no}. {Образец||Example}: **Ar tu turi brolį? – Ne, brolio neturiu.**
+
+1. **Ar tu turi katę?**
+2. **Ar tu turi dviratį?**
+3. **Ar tu turi sūnų?**
+4. **Ar tu turi šunį?**
+5. **Ar tu turi seserį?**
+
+EX 11 3 {Чья вещь? Чей человек?||Whose is it?} {Образец||Example}: Marta, brolis → **Martos brolis**
+
+1. Tomas, žmona
+2. Ona, sesuo
+3. mano dėdė, šuo
+4. mūsų teta, automobilis
+
+EX 12 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 13 4 {Составьте фразу||Put the words in order}
+
+1. **turi / seserį / ar / tu**
+2. **metų / kiek / jai**
+3. **automobilio / neturi / brolis / mano**
+4. **katė / kieno / čia**
+5. **jau / sesuo / ištekėjusi / jo**
+
+EX 14 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {У меня есть сын и дочь.||I have a son and a daughter.}
+2. {У него нет собаки.||He does not have a dog.}
+3. {Чей это велосипед?||Whose bicycle is this?}
+4. {Мне сорок лет.||I am forty.}
+5. {Её муж ещё работает.||Her husband is still working.}
+6. {Мы любим бабушку.||We love our grandmother.} ({без «наша»||leave out "our"})
+
+EX 15 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Turiu sesuo.
+2. Neturiu brolį.
+3. Aš turi katę.
+4. Mes stovame prie banko.
+5. Myliu šuo.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 16 5 {Семейная фотография||A family photo}. {Партнёр А показывает фотографию или рисунок, партнёр Б задаёт пять вопросов: **Kas čia? Kieno…? Kiek jam metų? Ar jis vedęs? Ar tu turi…?**||Partner A shows a photo or a drawing, partner B asks five questions: **Kas čia? Kieno…? Kiek jam metų? Ar jis vedęs? Ar tu turi…?**}
+
+EX 17 5 {Напишите о своей семье||Write about your family}. {Восемь предложений. Можно придумать семью.||Eight sentences. You may invent a family.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы не меньше четырёх человек||At least four people are named}
+- {После **turiu** стоит винительный падеж||The accusative follows **turiu**}
+- {После **neturiu** стоит родительный падеж||The genitive follows **neturiu**}
+- {Правильно сказан возраст одного человека||One person's age is given correctly}
+- {Есть **mano**, **jo** или **jos** и одно слово-исключение||**Mano**, **jo** or **jos** and one special word are used}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 6.** Задания 15–20 повторяют уроки 1–4.||20 items, one point each. **16 points open unit 6.** Items 15 to 20 repeat units 1 to 4.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте. Сколько ей лет?||Listen. How old is she?} | 1 | {Возраст||Age} |
+| 2 | {Послушайте. Что есть у дяди?||Listen. What does the uncle have?} | 1 | {Слова||Words} |
+| 3 | {Что значит **kieno**?||What does **kieno** mean?} | 1 | {Слова||Words} |
+| 4 | {Кто это: **senelė**?||Who is a **senelė**?} | 1 | {Слова||Words} |
+| 5 | **Turiu teta / tetą.** | 2 | {Винительный||Accusative} |
+| 6 | **Neturiu dviračio / dviratį.** | 2 | {Родительный||Genitive} |
+| 7 | **Mes sėdime / sėdame namie.** | 2 | {Глаголы на -i||Verbs in -i} |
+| 8 | **turiu** + sūnus → … | 3 | {Винительный||Accusative} |
+| 9 | **turiu** + duktė → … | 3 | {Слова-исключения||Special words} |
+| 10 | **neturiu** + šuo → … | 3 | {Слова-исключения||Special words} |
+| 11 | **Jūs … nuotrauką.** (žiūrėti) | 3 | {Глаголы на -i||Verbs in -i} |
+| 12 | {Чей?||Whose?} Eglė, brolis → … | 3 | {Чей||Whose} |
+| 13 | {Составьте||Put in order}: **metų / tau / kiek** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «У меня нет машины».||In Lithuanian: *I do not have a car.*} | 4 | {Фразы||Phrases} |
+| 15 | **iš** + viešbutis → … | 3 | {Урок 4||Unit 4} |
+| 16 | **Koks / Kokia** pavardė? | 2 | {Урок 4||Unit 4} |
+| 17 | {Напишите 90 словом||Write 90 as a word} | 3 | {Урок 4||Unit 4} |
+| 18 | {Где?||Where?} **ligoninė** → … | 3 | {Урок 3||Unit 3} |
+| 19 | **Mes … lietuviškai.** (kalbėti) | 3 | {Урок 2||Unit 2} |
+| 20 | {Что значит **atsiprašau**?||What does **atsiprašau** mean?} | 1 | {Урок 1||Unit 1} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **«У меня есть»** это один глагол: **turiu**. Предлог «у» не нужен: «у брата есть сын», **brolis turi sūnų**.
+- **«У меня нет»** это **neturiu** и родительный падеж, как в русском: «нет брата», **neturiu brolio**.
+- **В единственном числе винительный падеж всегда отличается от именительного:** «есть велосипед», но **turiu dviratį**.
+- **Mano, tavo, jo, jos не меняются** ни по роду, ни по падежу.
+- **Возраст** строится как по-русски: «мне тридцать лет», **man trisdešimt metų**.
+- **Буквы ą, į, ų, ę** читаются долго. «Носик» показывает падеж, поэтому пропускать его нельзя.
+@en
+- **Lithuanian marks the object.** In "I have a brother" the word for brother changes: **brolis**, but **turiu brolį**.
+- **After "not have" it changes differently:** **neturiu brolio**. Think "I have none of a brother".
+- **Mano never changes.** It stays the same in every phrase, like English "my".
+- **Age is given to you, not something you are:** **man trisdešimt metų** means "to me thirty years".
+- **Turi** is both "you have" and "he, she, they have".
+- **The letters ą, į, ų, ę are long vowels.** The tail shows the case, so do not leave it out.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | 1 **Rytis, jam dvidešimt metų.** · 2 **Ona, jai penkiasdešimt metų.** · 3 **Mano brolis, jam trylika metų.** · 4 **Senelis, jam devyniasdešimt metų.** · 5 **Mūsų duktė, jai penkiolika metų.** |
+| 12 | 1 **Turiu brolį ir seserį.** · 2 **Jos vyras dabar namie.** · 3 **Neturiu automobilio.** · 4 **Kiek tau metų?** · 5 **Mūsų šuo guli šalia.** |
+| {Тест||Test} 1 | **Mano sesuo dar studijuoja. Jai dvidešimt metų.** |
+| {Тест||Test} 2 | **Dėdė neturi automobilio, jis turi dviratį.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **prie stotelės, iš banko, prie muziejaus, iš mokyklos, prie tilto** |
+| 2 | **dešimt, dvylika, dvidešimt, keturiasdešimt, septyniasdešimt** |
+| 3 | 20 · 50 · 13 · 90 · 15 |
+| 4 | 1c · 2a · 3e · 4b · 5d |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 верно · 5 верно||1 true · 2 false · 3 true · 4 true · 5 true} |
+| 6 | 1 **brolį** · 2 **sesers** · 3 **turime** · 4 **tetą** · 5 **sėdite** · 6 **automobilio** |
+| 7 | 1 **jos vyras** · 2 **jo šuo** · 3 **jos tėvas** · 4 **jo dviratis** |
+| 8 | **turiu tėvą, mamą, brolį, sūnų, katę, dukterį, šunį, automobilį, nuotrauką, dėdę** |
+| 9 | 1 **turiu** · 2 **žiūrime** · 3 **sėdi** · 4 **stovite** · 5 **myliu** · 6 **guli** |
+| 10 | 1 **Ne, katės neturiu.** · 2 **Ne, dviračio neturiu.** · 3 **Ne, sūnaus neturiu.** · 4 **Ne, šuns neturiu.** · 5 **Ne, sesers neturiu.** |
+| 11 | 1 **Tomo žmona** · 2 **Onos sesuo** · 3 **mano dėdės šuo** · 4 **mūsų tetos automobilis** |
+| 13 | 1 **Ar tu turi seserį?** · 2 **Kiek jai metų?** · 3 **Mano brolis neturi automobilio.** · 4 **Kieno čia katė?** · 5 **Jo sesuo jau ištekėjusi.** |
+| 14 | 1 **Turiu sūnų ir dukterį.** · 2 **Jis neturi šuns.** · 3 **Kieno čia dviratis?** · 4 **Man keturiasdešimt metų.** · 5 **Jos vyras dar dirba.** · 6 **Mes mylime senelę.** |
+| 15 | 1 **Turiu seserį.** · 2 **Neturiu brolio.** · 3 **Aš turiu katę.** · 4 **Mes stovime prie banko.** · 5 **Myliu šunį.** |
+| {Тест||Test} | 1) 20 · 2) {велосипед||a bicycle} · 3) {чей||whose} · 4) {бабушка||grandmother} · 5) **tetą** · 6) **dviračio** · 7) **sėdime** · 8) **sūnų** · 9) **dukterį** · 10) **šuns** · 11) **žiūrite** · 12) **Eglės brolis** · 13) **Kiek tau metų?** · 14) **Neturiu automobilio.** · 15) **iš viešbučio** · 16) **Kokia** · 17) **devyniasdešimt** · 18) **ligoninėje** · 19) **kalbame** · 20) {извините||excuse me, sorry} |

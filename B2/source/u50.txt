@@ -1,0 +1,466 @@
+# {B2, урок 50: Бизнес и экономика||B2 unit 50: Business and economy}
+
+{После этого урока вы сможете понимать новости экономики, рассказать о фирме, сделке и госбюджете, писать деловым тоном. В уроке 100 новых слов и составной пассив: **fabrikas statomas**, «завод строится», и **fabrikas bus pastatytas**, «завод будет построен». А ещё безличное: **buvo nuspręsta**, «было решено».||After this unit you can follow economic news, talk about a company, a deal and public money, and write in a business tone. The unit has 100 new words and the compound passive: **fabrikas statomas**, "the factory is being built", and **fabrikas bus pastatytas**, "the factory will be built". Plus the impersonal **buvo nuspręsta**, "it was decided".}
+
+## {100 новых слов||100 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (26)
+prekiáuti, prekiáuja, prekiãvo|торговать|to trade|
+tiẽkti, tiẽkia, tiẽkė|поставлять|to supply|
+eksportúoti, eksportúoja, eksportãvo|экспортировать|to export|
+importúoti, importúoja, importãvo|импортировать|to import|
+bankrutúoti, bankrutúoja, bankrutãvo|обанкротиться|to go bankrupt|
+apmókestinti, apmókestina, apmókestino|облагать налогом|to tax|
+reklamúoti, reklamúoja, reklamãvo|рекламировать|to advertise|
+išáugti, išáuga, išáugo|вырасти|to grow, to increase|
+sumažė́ti, sumažė́ja, sumažė́jo|уменьшиться|to decrease|
+padidė́ti, padidė́ja, padidė́jo|увеличиться|to increase|
+atpìgti, atpiñga, atpìgo|подешеветь|to become cheaper|
+pabrángti, pabrángsta, pabrángo|подорожать|to become more expensive|
+parem̃ti, pàremia, pàrėmė|поддержать|to support|
+finansúoti, finansúoja, finansãvo|финансировать|to finance|
+prognozúoti, prognozúoja, prognozãvo|прогнозировать|to forecast|
+įvèsti, į̃veda, į̃vedė|ввести|to introduce|
+panaikìnti, panaikìna, panaikìno|отменить, упразднить|to abolish|
+nustatýti, nustãto, nustãtė|установить|to set, to establish|
+táikyti, táiko, táikė|применять|to apply|
+pastatýti, pãstato, pastãtė|построить; поставить|to build; to put|
+plė̃sti, plẽčia, plė̃tė|расширять|to expand|
+įsigýti, įsigỹja, įsigìjo|приобрести|to acquire|
+atsipir̃kti, atsiper̃ka, atsipir̃ko|окупиться|to pay for itself|
+steĩgti, steĩgia, steĩgė|учреждать|to set up|
+gabénti, gabẽna, gabẽno|перевозить (груз)|to transport|
+padìdinti, padìdina, padìdino|увеличить|to increase (something)|
+G {Люди||People} (9)
+ver̃slininkas, ver̃slininkė|предприниматель|business person|
+gamìntojas, gamìntoja|производитель|manufacturer|
+tiekė́jas, tiekė́ja|поставщик|supplier|
+investúotojas, investúotoja|инвестор|investor|
+ãkcininkas, ãkcininkė|акционер|shareholder|
+skõlininkas, skõlininkė|должник|debtor|
+vežė́jas, vežė́ja|перевозчик|carrier|
+pradiniñkas, pradiniñkė|основоположник|pioneer|
+konkureñtas, konkureñtė|конкурент|competitor|
+G {Предприятие и рынок||Company and market} (43)
+bendróvė|компания, общество|company|
+fãbrikas|фабрика, завод|factory|
+gamýba|производство|production|
+gaminỹs|изделие|product|
+impòrtas|импорт|import|
+ekspòrtas|экспорт|export|
+paklausà|спрос|demand|
+pasiūlà|предложение|supply|
+bankròtas|банкротство|bankruptcy|
+investìcija|инвестиция|investment|
+bìrža|биржа|stock exchange|
+fòndas|фонд|fund|
+muĩtas|пошлина|customs duty|
+ìždas|казна|treasury|
+sándoris|сделка|deal|
+apývarta|оборот|turnover|
+sándėlis|склад|warehouse|
+krovinỹs|груз|cargo|
+statýba|строительство|construction|
+filiãlas|филиал|branch|
+bū́stinė|штаб-квартира|headquarters|
+startuõlis|стартап|start-up|
+naujóvė|новинка|innovation|
+pãtentas|патент|patent|
+augìmas|рост|growth|
+kritìmas|падение|fall|
+núosmukis|спад|recession|
+plėtrà|развитие, расширение|expansion|
+paramà|поддержка|support|
+finansãvimas|финансирование|funding|
+prãmonė|промышленность|industry|
+žãliava|сырьё|raw material|
+naftà|нефть|oil|
+energètika|энергетика|energy sector|
+elektrìnė|электростанция|power station|
+monopòlija|монополия|monopoly|
+príežiūra|надзор, уход|supervision, care|
+rodìklis|показатель|indicator|
+nuosavýbė|собственность|property, ownership|
+kapitãlas|капитал|capital|
+prognòzė|прогноз|forecast|
+kokýbė|качество|quality|
+partnerỹstė|партнёрство|partnership|
+G {Какой? Какая?||What kind?} (10)
+pelnìngas, pelnìnga|прибыльный|profitable|
+nuostolìngas, nuostolìnga|убыточный|loss-making|
+pramonìnis, pramonìnė|промышленный|industrial|
+konkurencìngas, konkurencìnga|конкурентоспособный|competitive|
+akivaizdùs, akivaizdì|очевидный|obvious|
+didmenìnis, didmenìnė|оптовый|wholesale|
+mažmenìnis, mažmenìnė|розничный|retail|
+ãtviras, atvirà|открытый|open|
+paklausùs, paklausì|востребованный|in demand|
+abejótinas, abejótina|сомнительный|doubtful|
+G {Выражения||Expressions} (12)
+žẽmės ū́kis|сельское хозяйство|agriculture|žemės ūkio žemės ūkį žemės ūkyje
+dárbo jėgà|рабочая сила|workforce|darbo jėgos darbo jėgą
+minimalì algà|минимальная зарплата|minimum wage|minimalios algos minimalią algą
+prẽkės žénklas|товарный знак, бренд|brand|prekės ženklo prekės ženklą prekių ženklai
+smulkùsis ver̃slas|малый бизнес|small business|smulkiojo verslo smulkųjį verslą
+viešàsis pirkìmas|госзакупка|public procurement|viešojo pirkimo viešuosius pirkimus viešieji pirkimai
+sàvo są́skaita|за свой счёт|at one's own expense|
+kìtąmet|в будущем году|next year|
+atitiñkamai|соответственно|accordingly|
+spar̃čiai|быстрыми темпами|rapidly|
+ùrmu|оптом|in bulk|
+ikì gãlo|до конца|to the end, fully|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| {управление||case} | {**su** с творительным||**su** with the instrumental} | **atsiskaityti** | **atsiskaityti su tiekėju** |
+| {управление||case} | {торговать чем: творительный||to trade in: the instrumental} | **prekiauti** | **prekiauti mediena, grūdais** |
+| {управление||case} | {дательный||the dative} | **taikyti, tiekti** | **taikyti nuolaidą klientams; tiekti dujas miestui** |
+
+{**Smulkusis verslas** и **viešasis pirkimas** с определённой формой: это термины. Склоняются обе части: **smulkiojo verslo**.||**Smulkusis verslas** and **viešasis pirkimas** use the definite form because they are set terms. Both parts decline: **smulkiojo verslo**.}
+
+{Слова к тексту: **mediena** древесина; **grūdai** зерно.||Words for the text: **mediena** timber; **grūdai** grain.}
+
+## {Шаг 1. Разминка: урок 49 и раньше||Step 1. Warm-up: unit 49 and earlier}
+
+__{Читаем вслух: слова урока 49||Read aloud: words of unit 49}__
+
+**Naujoji direktorė Austė pirmąją savaitę visų pirma klausė ir užsirašinėjo. Padalinys buvo pavargęs: krizė, konfliktas dėl algų, atleidimas po atleidimo, vienam gresia perdegimas, kitas jau perdegė. Senbuvis nesikalbėjo su naujokais, pavaldinys bijojo vadovo, pavaduotojas viską darė vienas. „Pasitarkime“, – pasakė Austė ir sukvietė susirinkimą. Darbotvarkė buvo trumpa: planavimas, našumas, pusiausvyra. Kiekvienas dalyvis galėjo pasakyti pastabą. Diskusija truko ilgai, kritika buvo aštri, bet naudinga. Austė apibendrino: „Peržiūrėsime strategiją, pasiskirstysime darbus, žingsnis po žingsnio atrinksime, kas svarbiausia.“ Ji koordinavo, motyvavo, pagyrė iniciatyvius ir kūrybiškus, paskatino persikvalifikuoti tuos, kurie to norėjo. Profsąjunga, savo ruožtu, įsitraukė į derybas; valdyba įsipareigojo laikinai nieko nepažeminti ir neatleisti. Ekspertas parengė lyderystės mokymus, patarėjas suorganizavo konferenciją. Personalas pasijuto svarbus. Iki tol niekas nebuvo sutaręs, kas už ką atsako; jau tada buvo aišku, kad reikia pakeitimo. Du naujokai savarankiškai įgyvendino savo idėją, vieną jų paaukštino, ir paaukštinimas buvo pelnytas. Austė prisiėmė atsakomybę už klaidas, perėmė sunkiausius klientus, paskirstė pinigus, be kita ko, dirbtuvei. „Lyderis nėra tas, kas stovi viršūnėje, – sakė ji. – Kiekvienas laiptelis svarbus.“ Po metų etapas buvo sėkmingai užbaigtas, pažanga matoma, atsiliepimai geri. Komandinis darbas, lankstumas, veiksmingi, ryžtingi sprendimai: tiek daug nuveikė per vienus metus! Steigėjas pretendavo į Austės vietą, tačiau galutinis sprendimas buvo kitas: ji susidorojo, todėl lieka. Autoritetas nėra tarnybinis kabinetas, jis pelnomas. Kompetentinga, organizuota, autoritetinga vadovė imasi naujo strateginio plano: įsteigti filialą, įdarbinti dar dešimt, kuo greičiau išplėsti veiklą. Našus darbas ir ambicija bendrai gali daug; atranka galutinai baigta, siekis aiškus, tarpusavyje sutariame, ir viskas vyksta vienu metu.**
+
+{Слова к тексту: **Austė** Аусте; **užsirašinėti, užsirašinėja, užsirašinėjo** записывать; **grėsti, gresia, grėsė** грозить; **sukviesti, sukviečia, sukvietė** созвать; **atsakyti už** отвечать за; **pelnyti, pelno, pelnė** заслужить; **pasijusti, pasijunta, pasijuto** почувствовать себя; **veikla** деятельность; **matomas** видимый; **pavargti, pavargsta, pavargo** устать.||Words for the text: **Austė** Austė; **užsirašinėti, užsirašinėja, užsirašinėjo** to take notes; **grėsti, gresia, grėsė** to threaten; **sukviesti, sukviečia, sukvietė** to call together; **atsakyti už** to answer for; **pelnyti, pelno, pelnė** to earn; **pasijusti, pasijunta, pasijuto** to come to feel; **veikla** activity; **matomas** visible; **pavargti, pavargsta, pavargo** to get tired.}
+
+EX 1 3 {Что было раньше? Соедините через **kai … jau buvo**||What came first? Join with **kai … jau buvo**} 1 **Atėjau. Visi išėjo anksčiau.** 2 **Paskambinai. Aš užmigau anksčiau.** 3 **Lietus prasidėjo. Mes grįžome anksčiau.** 4 **Direktorė atvyko. Derybos baigėsi anksčiau.**
+
+EX 2 3 {Поставьте **esu, buvau, būsiu**||Put in **esu, buvau, būsiu**} 1 **Iki vakaro … viską parašęs.** 2 **Aš jau kartą … buvęs Romoje, žinau tą miestą.** 3 **Kai tu grįžai, aš … išvirusi sriubą.** 4 **Niekada n… matęs tokios žiemos.**
+
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Кофе и бизнес-план||Dialogue 1. Coffee and a business plan}__
+
+- **Noriu steigti kavinę. Kiek reikia kapitalo?**
+- **Priklauso nuo vietos. Ar rinka jau ištirta?**
+- **Šioje gatvėje kavos paklausa akivaizdi: nė vienos kavinės.**
+- **O gal todėl ir nėra, kad jos visos bankrutavo?**
+- **Trys. Buvo uždarytos per dvejus metus.**
+- **Tada pirma išsiaiškink kodėl, o paskui pirk puodelius.**
+
+__{Диалог 2. С поставщиком||Dialogue 2. With a supplier}__
+
+- **Kada bus pristatytas mūsų krovinys?**
+- **Jis jau pakrautas ir gabenamas į jūsų sandėlį.**
+- **Taip buvo sakoma ir praėjusią savaitę.**
+- **Suprantu. Šį kartą muitinėje viskas sutvarkyta.**
+- **Jeigu vėluosite, atsiskaitysime tik už pusę.**
+- **Sutarta. Sutartyje taip ir parašyta.**
+
+__{Диалог 3. Повышение цен||Dialogue 3. Prices go up}__
+
+- **Kodėl duona vėl pabrango?**
+- **Pabrango elektra, grūdai ir darbo jėga.**
+- **O kai jie atpinga, duona kodėl nepinga?**
+- **Geras klausimas. Jis užduodamas kasmet.**
+- **Ir ką atsako gamintojai?**
+- **Kad „kaina nustatoma rinkos“.**
+
+__{Диалог 4. Газетный заголовок||Dialogue 4. A headline}__
+
+- **Skaitei? Mieste bus pastatytas naujas fabrikas!**
+- **Kas bus gaminama?**
+- **Baterijos. Sukurta bus trys šimtai darbo vietų.**
+- **O kur? Tik ne prie ežero!**
+- **Dar nenuspręsta. Kitąmet bus rengiamas viešas aptarimas.**
+- **Būtinai ateisiu. Ir su klausimais apie ežerą.**
+
+__{Диалог 5. Стартап||Dialogue 5. A start-up}__
+
+- **Mūsų startuolis sukūrė dubenį, kuris šuniui skaičiuoja kalorijas.**
+- **Ar gaminys paklausus?**
+- **Šunims labai nepatinka. Šeimininkams patinka.**
+- **Kada investicija atsipirks?**
+- **Prognozuojame, kad po trejų metų.**
+- **O kas bus, jeigu šunys susiras kitus šeimininkus?**
+
+__{Диалог 6. Налоги||Dialogue 6. Taxes}__
+
+- **Nuo sausio įvedamas naujas mokestis.**
+- **Vėl? O senasis panaikintas?**
+- **Ne. Jis tik pavadintas kitaip.**
+- **Smulkiajam verslui taikomos lengvatos, ar ne?**
+- **Taikomos, jeigu apyvarta nedidelė.**
+- **Tada mums tinka. Mūsų apyvarta visai kukli.**
+
+{Слова к тексту: **ištirti, ištiria, ištyrė** исследовать; **nė** ни; **išsiaiškinti, išsiaiškina, išsiaiškino** выяснить; **pakrauti, pakrauna, pakrovė** погрузить; **sutvarkyti, sutvarko, sutvarkė** уладить; **grūdai** зерно; **užduoti, užduoda, uždavė** задать; **aptarimas** обсуждение; **kalorija** калория; **susirasti, susiranda, susirado** найти себе; **pavadinti, pavadina, pavadino** назвать; **kitaip** иначе; **praėjęs (praėjusią)** прошлый; **rengti, rengia, rengė** проводить, готовить.||Words for the text: **ištirti, ištiria, ištyrė** to study; **nė** not a (single); **išsiaiškinti, išsiaiškina, išsiaiškino** to find out; **pakrauti, pakrauna, pakrovė** to load; **sutvarkyti, sutvarko, sutvarkė** to sort out; **grūdai** grain; **užduoti, užduoda, uždavė** to ask (a question); **aptarimas** discussion; **kalorija** calorie; **susirasti, susiranda, susirado** to find oneself; **pavadinti, pavadina, pavadino** to name; **kitaip** differently; **praėjęs (praėjusią)** last, past; **rengti, rengia, rengė** to hold, to prepare.}
+
+__{Текст. История одной спички||Text. The story of a match}__
+
+**1901 metais mažame mieste prie upės buvo pastatytas degtukų fabrikas. Mediena buvo gabenama upe, dirbo du šimtai žmonių, o dėžutės su raudonu gaidžiu buvo žinomos visame krašte. Tuo metu nieko nereikėjo reklamuoti: degtukų reikėjo visiems. Po karo fabrikas buvo nacionalizuotas, vėliau vėl privatizuotas, dalis pastatų parduota. Paklausa krito, nes žmonės įsigijo elektrines virykles. 2003 metais buvo paskelbtas bankrotas, o pastate ilgai niekas negyveno, tik balandžiai.**
+
+**Prieš šešerius metus fabriką įsigijo verslininkė Indrė, senojo meistro anūkė. Bankas jos planą vadino abejotinu, todėl pradžia buvo finansuojama jos pačios pinigais ir Europos fondo parama. Dabar čia gaminami ilgi degtukai židiniams: brangūs, spalvoti, dėžutėje su tuo pačiu gaidžiu. Devyni dešimtadaliai gaminių eksportuojama, daugiausia į Japoniją ir Daniją. Praėjusiais metais apyvarta išaugo trečdaliu, bendrovė tapo pelninga, nors žaliavos pabrango.**
+
+**Paklausta apie sėkmės paslaptį, Indrė rodo seną dėžutę: „Visi sakė, kad degtukų laikas baigėsi. Buvo pamiršta tik viena: žmonėms patinka uždegti ugnį patiems.“ Kitąmet bus atidarytas muziejus. Bilietas į jį bus, žinoma, degtukas. Išdegęs.**
+
+{Слова к тексту: **degtukas** спичка; **mediena** древесина; **gaidys (gaidžiu)** петух; **nacionalizuoti** национализировать; **privatizuotas** приватизированный; **praėjęs (praėjusiais)** прошлый; **balandis (balandžiai)** голубь; **Indrė** Индре; **vadinti, vadina, vadino** называть; **spalvotas** цветной; **Japonija** Япония; **Danija** Дания; **daugiausia** главным образом; **išdegti, išdega, išdegė** сгореть до конца.||Words for the text: **degtukas** match; **mediena** timber; **gaidys (gaidžiu)** rooster; **nacionalizuoti** to nationalise; **privatizuotas** privatised; **praėjęs (praėjusiais)** last, past; **balandis (balandžiai)** pigeon; **Indrė** Indrė; **vadinti, vadina, vadino** to call; **spalvotas** coloured; **Japonija** Japan; **Danija** Denmark; **daugiausia** mostly; **išdegti, išdega, išdegė** to burn out.}
+
+__{Читаем вслух: строится, построен||Read aloud: being built, built}__
+
+| | {Идёт процесс||Going on} | {Есть результат||Finished} |
+|---|---|---|
+| {сейчас||now} | **Fabrikas (yra) statomas.** | **Fabrikas (yra) pastatytas.** |
+| {в прошлом||past} | **Fabrikas buvo statomas dvejus metus.** | **Fabrikas buvo pastatytas pernai.** |
+| {часто в прошлом||repeatedly} | **Čia būdavo statomi laivai.** | |
+| {в будущем||future} | **Fabrikas bus statomas prie upės.** | **Fabrikas bus pastatytas kitąmet.** |
+| {условно||conditional} | **Būtų statomas, jei būtų pinigų.** | **Būtų pastatytas, bet pritrūko pinigų.** |
+
+{Слова к тексту: **pritrūkti, pritrūksta, pritrūko** не хватить.||Words for the text: **pritrūkti, pritrūksta, pritrūko** to run short.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Prekiaujame mediena. Prekiavo automobiliais. Kuo jie prekiauja? Čia prekiaujama urmu. Pirkti urmu pigiau. Parduodama tik urmu.**
+- **Dujos tiekiamos iš Norvegijos. Kas tiekia vandenį? Tiekė duoną mokykloms. Tiekėjas vėluoja. Naujas tiekėjas. Tiekėjų sąrašas.**
+- **Eksportuojame sūrį. Eksportavo grūdus. Importuojami vaisiai. Importuoja automobilius. Importuoti brangu. Eksportas auga. Eksporto rinkos. Importas sumažėjo. Importo muitai.**
+- **Įmonė bankrutavo. Bankrutuoja dėl skolų. Gali bankrutuoti. Bankroto byla. Gresia bankrotas. Skolininkų sąrašas. Skolininkas nemoka. Aš tavo skolininkas!**
+- **Pajamos apmokestinamos. Apmokestino degalus. Neapmokestinama suma. Muitas padidėjo. Muitų nėra. Įvedė muitą.**
+- **Reklamuojame naują gaminį. Reklamuoja vaistus. Reklamuoti draudžiama. Naujas prekės ženklas. Prekės ženklo vertė. Garsūs prekių ženklai.**
+- **Kainos išaugo. Vaikas išaugo batus. Poreikis išaugs. Paklausa sumažėjo. Skola sumažės. Darbuotojų sumažėjo. Pelnas padidėjo. Padidės algos. Padidino algas. Padidinkime gamybą! Išlaidos padidėja.**
+- **Bananai atpigo. Kuras atpigs. Niekas neatpinga. Butai pabrango. Viskas pabrangs. Pabrangsta kava. Mus parėmė fondas. Paremkite mokyklą! Kas parems?**
+- **Projektą finansuoja valstybė. Finansavo kelionę. Kas finansuos? Finansavimas baigėsi. Finansavimo šaltinis. Gavome finansavimą. Ekonomistai prognozuoja augimą. Prognozavo nuosmukį. Gera prognozė. Prognozės nepasitvirtino. Orų prognozė.**
+- **Įvedė eurą. Įves naują tvarką. Kada įves? Mokestis panaikintas. Panaikino vizas. Reikia panaikinti. Kas nustato kainas? Nustatė tvarką. Nustatyta kaina. Taikome nuolaidą. Taikė naują metodą. Netaikoma vaikams.**
+- **Pastatė tiltą. Pastatyk puodą! Namas pastatytas greitai. Plečiame gamybą. Plėtė miestą. Reikia plėsti. Įsigijo butą. Kur įsigyti bilietų? Įsigyju akcijų.**
+- **Investicija atsipirko. Ar atsipirks? Greitai atsiperka. Steigia mokyklą. Steigė laikraštį. Steigiamas muziejus. Gabena krovinį. Gabeno laivu. Kroviniai gabenami naktį. Krovinių vežėjas. Sunkus krovinys.**
+- **Atsiskaitėme su tiekėjais. Atsiskaitykite kortele. Ar atsiskaitei? Verslininkas iš Kauno. Jauna verslininkė. Verslininkų klubas. Baldų gamintojas. Gamintojas atsako už kokybę. Lietuvos gamintojai.**
+- **Investuotojas iš Švedijos. Investuotojų pinigai. Atsargūs investuotojai. Akcininkų susirinkimas. Akcininkė balsavo prieš. Didžiausias akcininkas. Krovinio vežėjas. Vežėjai streikuoja. Patikimas vežėjas.**
+- **Spaudos pradininkas. Energetikos pradininkas Lietuvoje. Mados pradininkė. Pagrindinis konkurentas. Konkurentų kainos. Mūsų konkurentė bankrutavo. Konkurento gaminys. Akcinė bendrovė. Bendrovės vadovas. Uždaroji bendrovė.**
+- **Tekstilės fabrikas. Fabriko kaminas. Fabrike triukšminga. Gamyba sustojo. Gamybos planas. Gamybą perkėlė. Kokybiškas gaminys. Gaminio kaina. Odos gaminiai.**
+- **Didelė paklausa. Paklausa didesnė už pasiūlą. Pasiūla ir paklausa. Pasiūlos netrūksta. Tiesioginės investicijos. Investicijų fondas. Pensijų fondas. Akcijų birža. Biržoje kilo panika. Biržos kursas. Bulvių birža.**
+- **Valstybės iždas. Ižde trūksta pinigų. Iždo pajamos. Pelningas sandoris. Sandorio suma. Sudarė sandorį. Metinė apyvarta. Apyvartos augimas. Prekės sandėlyje. Sandėlio vadovas. Sandėlis tuščias.**
+- **Namų statyba. Statybos leidimas. Statyba sustojo. Banko filialas. Filialo adresas. Atidarė filialą. Įmonės būstinė. Būstinė Briuselyje. Būstinės adresas. Startuolių konkursas. Jaunas startuolis. Startuolio idėja.**
+- **Technikos naujovė. Naujovės gąsdina. Naujovių mugė. Turi patentą. Patento savininkas. Patentas galioja. Ekonomikos augimas. Augimo tempas. Spartus augimas. Kainų kritimas. Pelno kritimas. Laisvas kritimas.**
+- **Ekonomikos nuosmukis. Po nuosmukio. Gilus nuosmukis. Miesto plėtra. Plėtros planas. Verslo plėtra. Valstybės parama. Paramos fondas. Ačiū už paramą!**
+- **Lengvoji pramonė. Pramonės įmonė. Maisto pramonė. Žaliavų kainos. Pigi žaliava. Trūksta žaliavos. Naftos kaina. Nafta pabrango. Be naftos. Žalioji energetika. Energetikos sektorius. Energetika keičiasi. Vėjo elektrinė. Elektrinės kaminas. Atominė elektrinė.**
+- **Valstybės monopolija. Monopolijos kaina. Monopolija draudžiama. Bankų priežiūra. Vaikų priežiūra. Priežiūros tarnyba. Svarbus rodiklis. Rodikliai gerėja. Ekonominiai rodikliai. Privati nuosavybė. Nuosavybės teisė. Žemės nuosavybė. Pradinis kapitalas. Kapitalo trūksta. Žmogiškasis kapitalas.**
+- **Aukšta kokybė. Kokybės ženklas. Dėl kokybės. Ilgalaikė partnerystė. Partnerystės sutartis. Partnerystė su mokykla. Pelningas verslas. Pelningi metai. Nuostolinga įmonė. Nuostolingas projektas. Nuostolingi maršrutai. Pramoninis rajonas. Pramoninė gamyba. Pramoniniai miestai.**
+- **Konkurencinga kaina. Konkurencingas produktas. Konkurencingi atlyginimai. Akivaizdus melas. Akivaizdi klaida. Akivaizdu, kad brangu. Didmeninė prekyba. Didmeninė kaina. Didmeninis sandėlis. Mažmeninė kaina. Mažmeninė prekyba. Mažmeniniai pirkėjai.**
+- **Atviras klausimas. Atvira rinka. Atviri duomenys. Paklausus specialistas. Paklausi prekė. Paklausios profesijos. Abejotinas sandoris. Abejotina kokybė. Abejotinos reklamos.**
+- **Žemės ūkio gaminiai. Dirba žemės ūkyje. Parama žemės ūkiui. Žemės ūkis keičiasi. Pigi darbo jėga. Trūksta darbo jėgos. Darbo jėga brangsta. Minimali alga didėja. Gauna minimalią algą. Kokia minimali alga? Smulkusis verslas laukia. Parama smulkiajam verslui. Smulkiojo verslo dalis.**
+- **Viešasis pirkimas paskelbtas. Viešojo pirkimo konkursas. Laimėjo viešąjį pirkimą. Važiavau savo sąskaita. Remontas savo sąskaita. Mokosi savo sąskaita. Kitąmet bus geriau. Kitąmet statysime. Kainos auga, algos atitinkamai didėja. Mokėsite atitinkamai mažiau. Atitinkamai keičiasi ir planas.**
+- **Miestas sparčiai auga. Technika sparčiai keičiasi. Sparčiai mažėja. Perskaityk iki galo. Nesuprantu iki galo. Ėjome iki galo.**
+
+{Слова к тексту: **Norvegija** Норвегия; **sąrašas** список; **grūdai** зерно; **byla** дело (судебное); **grėsti, gresia, grėsė** грозить; **vertė** стоимость, ценность; **kuras** топливо, горючее; **pasitvirtinti, pasitvirtina, pasitvirtino** подтвердиться; **metodas** метод; **atsakyti už** отвечать за; **Švedija** Швеция; **streikuoti, streikuoja, streikavo** бастовать; **mada** мода; **tekstilė** текстиль; **kaminas** труба; **perkelti, perkelia, perkėlė** перевести, перенести; **Briuselis** Брюссель; **gąsdinti, gąsdina, gąsdino** пугать; **atominis** атомный; **gerėti, gerėja, gerėjo** улучшаться; **pradinis** начальный; **žmogiškasis** человеческий; **technika** техника; **akcinis** акционерный; **uždaroji** закрытая; **vaistas (vaistus)** лекарство.||Words for the text: **Norvegija** Norway; **sąrašas** list; **grūdai** grain; **byla** (court) case; **grėsti, gresia, grėsė** to threaten; **vertė** value; **kuras** fuel; **pasitvirtinti, pasitvirtina, pasitvirtino** to prove true; **metodas** method; **atsakyti už** to answer for; **Švedija** Sweden; **streikuoti, streikuoja, streikavo** to be on strike; **mada** fashion; **tekstilė** textiles; **kaminas** chimney; **perkelti, perkelia, perkėlė** to move; **Briuselis** Brussels; **gąsdinti, gąsdina, gąsdino** to frighten; **atominis** nuclear; **gerėti, gerėja, gerėjo** to improve; **pradinis** initial; **žmogiškasis** human; **technika** technology; **akcinis** joint-stock; **uždaroji** private (limited); **vaistas (vaistus)** medicine.}
+
+EX 3 1 {Послушайте новости экономики. Запишите||Listen to the business news. Write down}: {что откроют и где, сколько рабочих мест, кто финансирует, что произошло с ценами на топливо, что будет с минимальной зарплатой||what will open and where, how many jobs, who is financing it, what happened to fuel prices, what will happen to the minimum wage}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **eksportas · importas · muitas · filialas**
+2. **tiekėjas · vežėjas · gamintojas · rodiklis**
+3. **išaugti · padidėti · pabrangti · bankrutuoti**
+4. **didmeninis · mažmeninis · urmu · akivaizdus**
+5. **nafta · žaliava · mediena · birža**
+
+{Слова к тексту: **mediena** древесина.||Words for the text: **mediena** timber.}
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Gatvėje dabar yra trys kavinės.** ({диалог 1||dialogue 1})
+2. **Fabriko vieta jau nustatyta.** ({диалог 4||dialogue 4})
+3. **Senas mokestis tikrai panaikintas.** ({диалог 6||dialogue 6})
+4. **Bankas iškart patikėjo Indrės planu.** ({текст||text})
+5. **Didžioji gaminių dalis parduodama užsienyje.** ({текст||text})
+
+{Слова к тексту: **patikėti, patiki, patikėjo** поверить.||Words for the text: **patikėti, patiki, patikėjo** to believe.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Строится или построен?||Being built or built?}
+
+| | {Процесс: **-mas**||Process: **-mas**} | {Результат: **-tas**||Result: **-tas**} |
+|---|---|---|
+| {сейчас||now} | **(yra) statomas, statoma** | **(yra) pastatytas, pastatyta** |
+| {в прошлом||past} | **buvo statomas** | **buvo pastatytas** |
+| {в будущем||future} | **bus statomas** | **bus pastatytas** |
+
+{Кто делает, стоит в родительном перед причастием: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.||The doer goes in the genitive: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.}
+
+### {Никто не назван||No one is named}
+
+| {Безлично, форма на **-ta, -ma**||Impersonal, in **-ta, -ma**} | {Смысл||Meaning} |
+|---|---|
+| **Buvo nuspręsta pastatyti mokyklą.** | {было решено||it was decided} |
+| **Kitąmet bus taupoma.** | {будут экономить||savings will be made} |
+| **Sutartyje parašyta aiškiai.** | {написано||it says} |
+| **Apie tai nekalbama.** | {об этом не говорят||it is not talked about} |
+
+### {Лично или официально||Personal or official}
+
+| {В разговоре||In talk} | {В документе||In a document} |
+|---|---|
+| **Mes nusprendėme uždaryti filialą.** | **Buvo nuspręsta uždaryti filialą.** |
+| **Pinigus grąžinsime per savaitę.** | **Pinigai bus grąžinti per savaitę.** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Tiltas dar statomas / pastatytas, važiuoti negalima.**
+2. **Sutartis bus pasirašoma / pasirašyta iki penktadienio, ir viskas.**
+3. **Projektas finansuojamas fondas / fondo.**
+4. **Buvo nuspręsta / nuspręstas padidinti algas.**
+5. **Nauji mokesčiai bus įvesti / įvestas kitąmet.**
+6. **Apie krizę daug kalbamas / kalbama.**
+
+
+EX 7 3 {Сделайте официально||Make it official}. **Bendrovė pastatė fabriką. → Fabrikas buvo pastatytas.** 1 **Vyriausybė įvedė mokestį.** 2 **Kitąmet atidarys filialą.** 3 **Čia gamina baldus.** 4 **Jau pasirašė sutartį.**
+
+EX 8 3 {Безлично||Without a subject} 1 **Valdyba nusprendė laukti. → Buvo …** 2 **Visi apie tai kalba. → Apie tai …** 3 **Čia žmonės nerūko. → Čia …** 4 **Kitais metais taupysime. → Kitais metais bus …**
+
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте причастие||Put in the participle}
+
+1. **Dujos … iš Norvegijos.** (tiekti, {сейчас||now})
+2. **Tiltas bus … kitąmet.** (pastatyti)
+3. **Seni mokesčiai buvo …** (panaikinti)
+4. **Krovinys dar … į sandėlį.** (gabenti, {сейчас||now})
+5. **Naujovės buvo … viso pasaulio spaudoje.** (reklamuoti, {процесс||process})
+6. **Kainos … kasmet.** (nustatyti, {сейчас||now})
+
+{Слова к тексту: **Norvegija** Норвегия.||Words for the text: **Norvegija** Norway.}
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Įmonė prekiauja vaikų …** (baldai)
+2. **Paklausa didesnė už …** (pasiūla)
+3. **Reikia atsiskaityti su visais …** (tiekėjas)
+4. **Dirbame žemės …** (ūkis)
+5. **Lengvatos taikomos smulkiajam …** (verslas)
+6. **Tai garsus prekės …** (ženklas)
+
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **bus / fabrikas / naujas / kitąmet / pastatytas**
+2. **nuspręsta / uždaryti / buvo / filialą**
+3. **finansuojamas / projektas / fondo / Europos**
+4. **gabenamas / krovinys / jau / sandėlį / į**
+5. **mokestis / nuo / įvedamas / naujas / sausio**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Новый завод будет построен в следующем году.||A new factory will be built next year.}
+2. {Было решено закрыть филиал.||It was decided to close the branch.}
+3. {Дом ещё строится.||The house is still being built.}
+4. {Почему снова подорожал хлеб?||Why has bread gone up again?}
+5. {Инвестиция окупится через три года.||The investment will pay for itself in three years.}
+6. {Спрос больше предложения.||Demand is greater than supply.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Fabrikas bus pastatyta kitąmet.
+2. Buvo nuspręstas laukti.
+3. Projektas finansuojamas per valstybę.
+4. Įmonė prekiauja baldus.
+5. Namas buvo pastatomas pernai.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Идея на миллион||A million-euro idea}. {Один представляет стартап: что производится, для кого, сколько нужно денег, когда окупится. Другой инвестор: спрашивает о спросе, качестве и рисках. Решите, будет ли сделка.||One presents a start-up: what is made, for whom, how much money is needed, when it will pay off. The other is an investor who asks about demand, quality and risks. Decide whether there will be a deal.}
+
+EX 16 5 {Новость экономики||A business news item}. {Напишите сообщение в 120–150 слов для сайта города: что построено, что строится, кто финансирует, что решено и что будет сделано в следующем году. Не менее шести пассивных форм.||Write a report of 120 to 150 words for a town website: what has been built, what is being built, who is paying, what was decided and what will be done next year. Use at least six passive forms.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**-mas** для процесса, **-tas** для результата||**-mas** for a process, **-tas** for a result}
+- {Причастие согласовано со словом: **mokykla pastatyta**||The participle agrees with the noun: **mokykla pastatyta**}
+- {Исполнитель в родительном||The doer is in the genitive}
+- {Одна безличная фраза с **buvo nuspręsta**||One impersonal sentence with **buvo nuspręsta**}
+- {Восемь новых слов урока||Eight new words from the unit}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 51.** Задания 15–20 повторяют уроки 1–49.||20 items, one point each. **16 points open unit 51.** Items 15 to 20 repeat units 1 to 49.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что будет построено?||What will be built?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что было решено?||What was decided?} | 1 | {Слова||Words} |
+| 3 | {Что значит **paklausa**?||What does **paklausa** mean?} | 1 | {Слова||Words} |
+| 4 | {Место, где хранят товар||A place where goods are kept}: **sandėlis / birža / iždas** | 1 | {Слова||Words} |
+| 5 | **Kelias dar taisomas / sutaisytas, važiuokite aplink.** | 2 | {Пассив||Passive} |
+| 6 | **Mokykla bus atidaryta / atidarytas rudenį.** | 2 | {Пассив||Passive} |
+| 7 | **Buvo nuspręsta / nuspręsti laukti.** | 2 | {Пассив||Passive} |
+| 8 | **Pernai … pastatyti trys namai.** (būti) | 3 | {Пассив||Passive} |
+| 9 | **Čia … baldai.** (gaminti, {сейчас||now}) | 3 | {Пассив||Passive} |
+| 10 | **Projektas … finansuojamas.** (valstybė) | 3 | {Пассив||Passive} |
+| 11 | **Dirbu … ūkyje.** (žemė) | 3 | {Слова-исключения||Special words} |
+| 12 | **Šiemet duona labai …** (pabrangti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **pasirašyta / sutartis / jau** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Когда это окупится?»||In Lithuanian: *When will it pay for itself?*} | 4 | {Фразы||Phrases} |
+| 15 | **Kai atėjau, jie jau … išėję.** (būti) | 3 | {Урок 49||Unit 49} |
+| 16 | **Ona … dirbusi užsienyje.** (būti, {опыт||experience}) | 3 | {Урок 49||Unit 49} |
+| 17 | **Jeigu būtum …, būčiau atvažiavęs.** (paskambinti, {женщина||a woman}) | 3 | {Урок 48||Unit 48} |
+| 18 | **Mažas šuns vaikas yra …** ({с **-iukas**||with **-iukas**}) | 3 | {Урок 47||Unit 47} |
+| 19 | **Ačiū …!** (visi) | 3 | {Урок 46||Unit 46} |
+| 20 | **Užuot …, paskambink.** (rašyti, {мужчина||a man}) | 3 | {Урок 41||Unit 41} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Завод строится» и «завод построен»: **statomas** и **pastatytas**. Приставка почти всегда идёт с результатом.
+- «Было решено» это **buvo nuspręsta**, на **-ta**, а не **nuspręstas**.
+- «Кем» по-литовски не творительный, а родительный: **valstybės finansuojamas**.
+- **Paklausa** «спрос», **pasiūla** «предложение», а **pasiūlymas** «предложение, которое вы кому-то сделали».
+- **Prekiauti** с творительным: **prekiauti baldais**.
+@en
+- **Is being built** is **statomas**; **has been built** is **pastatytas**; **will be built** is **bus pastatytas**.
+- **By the state** is the plain genitive before the participle: **valstybės finansuojamas**.
+- **It was decided** is **buvo nuspręsta**, in **-ta**.
+- **Supply** is **pasiūla**; an offer you make to someone is **pasiūlymas**.
+- **To trade in furniture** is **prekiauti baldais**, with the instrumental.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Ekonomikos naujienos. Kitąmet Šiauliuose bus atidarytas dviračių fabrikas, jame dirbs du šimtai žmonių. Statyba finansuojama Švedijos investuotojų. Degalai per mėnesį atpigo trimis procentais. Vakar taip pat buvo nuspręsta nuo sausio padidinti minimalią algą.** |
+| 11 | 1 **Naujas fabrikas bus pastatytas kitąmet.** · 2 **Buvo nuspręsta panaikinti seną mokestį.** · 3 **Krovinys jau gabenamas į mūsų sandėlį.** · 4 **Paklausa auga, o pasiūla mažėja.** · 5 **Projektas finansuojamas Europos fondo.** |
+| {Тест||Test} 1 | **Prie upės bus pastatyta nauja elektrinė.** |
+| {Тест||Test} 2 | **Buvo nuspręsta uždaryti nuostolingą filialą.** |
+
+{Слова к тексту: **Švedija** Швеция.||Words for the text: **Švedija** Sweden.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Kai atėjau, visi jau buvo išėję.** · 2 **Kai paskambinai, aš jau buvau užmigęs (užmigusi).** · 3 **Kai prasidėjo lietus, mes jau buvome grįžę.** · 4 **Kai direktorė atvyko, derybos jau buvo pasibaigusios.** |
+| 2 | 1 **būsiu** · 2 **esu** · 3 **buvau** · 4 **nesu** |
+| 3 | {завод велосипедов в Шяуляе · 200 · шведские инвесторы · подешевело на 3 % · увеличат с января||a bicycle factory in Šiauliai · 200 · Swedish investors · down 3 % · it will rise from January} |
+| 4 | 1 **filialas** · 2 **rodiklis** · 3 **bankrutuoti** · 4 **akivaizdus** · 5 **birža** |
+| 5 | {1 неверно · 2 неверно · 3 неверно · 4 неверно · 5 верно||1 false · 2 false · 3 false · 4 false · 5 true} |
+| 6 | 1 **statomas** · 2 **pasirašyta** · 3 **fondo** · 4 **nuspręsta** · 5 **įvesti** · 6 **kalbama** |
+| 7 | 1 **Buvo įvestas mokestis.** · 2 **Kitąmet bus atidarytas filialas.** · 3 **Čia gaminami baldai.** · 4 **Sutartis jau pasirašyta.** |
+| 8 | 1 **Buvo nuspręsta laukti.** · 2 **Apie tai (visur) kalbama.** · 3 **Čia nerūkoma.** · 4 **Kitais metais bus taupoma.** |
+| 9 | 1 **tiekiamos** · 2 **pastatytas** · 3 **panaikinti** · 4 **gabenamas** · 5 **reklamuojamos** · 6 **nustatomos** |
+| 10 | 1 **baldais** · 2 **pasiūlą** · 3 **tiekėjais** · 4 **ūkyje** · 5 **verslui** · 6 **ženklas** |
+| 12 | 1 **Naujas fabrikas bus pastatytas kitąmet.** · 2 **Buvo nuspręsta uždaryti filialą.** · 3 **Projektas finansuojamas Europos fondo.** · 4 **Krovinys jau gabenamas į sandėlį.** · 5 **Nuo sausio įvedamas naujas mokestis.** |
+| 13 | 1 **Naujas fabrikas bus pastatytas kitąmet.** · 2 **Buvo nuspręsta uždaryti filialą.** · 3 **Namas dar statomas.** · 4 **Kodėl vėl pabrango duona?** · 5 **Investicija atsipirks po trejų metų.** · 6 **Paklausa didesnė už pasiūlą.** |
+| 14 | 1 **Fabrikas bus pastatytas kitąmet.** · 2 **Buvo nuspręsta laukti.** · 3 **Projektas valstybės finansuojamas (finansuojamas valstybės).** · 4 **Įmonė prekiauja baldais.** · 5 **Namas buvo pastatytas pernai.** |
+| {Тест||Test} | 1) {электростанция||a power station} · 2) {закрыть убыточный филиал||to close a loss-making branch} · 3) {спрос||demand} · 4) **sandėlis** · 5) **taisomas** · 6) **atidaryta** · 7) **nuspręsta** · 8) **buvo** · 9) **gaminami** · 10) **valstybės** · 11) **žemės** · 12) **pabrango** · 13) **Sutartis jau pasirašyta.** · 14) **Kada tai atsipirks?** · 15) **buvo** · 16) **yra** · 17) **paskambinusi** · 18) **šuniukas** · 19) **visiems** · 20) **rašęs** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

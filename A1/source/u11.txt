@@ -1,0 +1,403 @@
+# {A1, урок 11: Мои выходные||A1 unit 11: My weekend}
+
+{После этого урока вы сможете рассказать, что вы делали вчера и на выходных, что вы любите делать, что умеете и чего хотите. В уроке 50 новых слов и прошедшее время.||After this unit you can say what you did yesterday and at the weekend, what you like doing, what you can do and what you want. The unit has 50 new words and the past tense.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+{У новых глаголов три формы: что делать, что делает, что делал.||New verbs are given in three forms: to do, does, did.}
+
+WORDS
+G {Глаголы||Verbs} (16)
+norė́ti, nóri, norė́jo|хотеть|to want|
+mė́gti, mė́gsta, mė́go|любить (что-то делать)|to like (doing)|
+gróti, grója, grójo|играть (на инструменте)|to play (an instrument)|
+dainúoti, dainúoja, dainãvo|петь|to sing|
+šókti, šóka, šóko|танцевать|to dance|
+piẽšti, piẽšia, piẽšė|рисовать|to draw|
+fotografúoti, fotografúoja, fotografãvo|фотографировать|to take photos|
+keliáuti, keliáuja, keliãvo|путешествовать|to travel|
+plaũkti, plaũkia, plaũkė|плавать, плыть|to swim|
+žaĩsti, žaĩdžia, žaĩdė|играть (в игру)|to play (a game)|
+klausýti, klaũso, klaũsė|слушать|to listen|
+rašýti, rãšo, rãšė|писать|to write|
+susitìkti, susitiñka, susitìko|встречаться|to meet|
+lankýti, lañko, lañkė|навещать, посещать|to visit|
+tvarkýti, tvar̃ko, tvar̃kė|убирать, приводить в порядок|to tidy|
+bėgióti, bėgiója, bėgiójo|бегать|to run, to jog|
+G {Свободное время||Free time} (11)
+pómėgis|хобби, увлечение|hobby|
+laisvãlaikis|свободное время|free time|
+mùzika|музыка|music|
+dainà|песня|song|
+gitarà|гитара|guitar|
+fùtbolas|футбол|football|
+krepšìnis|баскетбол|basketball|
+televìzorius|телевизор|television|
+žurnãlas|журнал|magazine|
+láiškas|письмо|letter|
+bìlietas|билет|ticket|
+G {Куда ходим и ездим||Where we go} (7)
+koncer̃tas|концерт|concert|
+spektãklis|спектакль|play, show|
+parodà|выставка|exhibition|
+mìškas|лес|forest|
+ẽžeras|озеро|lake|
+jū́ra|море|sea|
+keliõnė|поездка, путешествие|trip|
+G {Когда?||When?} (7)
+vãkar|вчера|yesterday|
+ùžvakar|позавчера|the day before yesterday|
+ilgaĩ|долго|for a long time|
+niekadà|никогда|never|
+retaĩ|редко|rarely|
+tadà|тогда|then|
+kodė̃l|почему|why|
+G {Какой? Какая?||What kind?} (6)
+pavar̃gęs, pavar̃gusi|уставший, уставшая|tired|pavargę pavargusios
+laimìngas, laimìnga|счастливый, счастливая|happy|
+liū̃dnas, liūdnà|грустный, грустная|sad|
+nuobodùs, nuobodì|скучный, скучная|boring|nuobodu
+puikùs, puikì|прекрасный, прекрасная|great|puiku
+smagùs, smagì|весёлый (о деле); smagù весело|fun; smagù it is fun|smagu
+G {Люди||People} (3)
+svẽčias, viešnià|гость, гостья|guest (man, woman)|
+ãktorius, ãktorė|актёр, актриса|actor, actress|
+daininiñkas, daininiñkė|певец, певица|singer (man, woman)|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Глагол||Verb} | {Сейчас||Now} | {Вчера||Yesterday} |
+|---|---|---|---|
+| E8 | **būti** | **yra** | **buvo** |
+| E8 | **eiti** | **eina** | **ėjo** |
+| E8 | **imti** | **ima** | **ėmė** |
+
+## {Шаг 1. Разминка: урок 10 и раньше||Step 1. Warm-up: unit 10 and earlier}
+
+__{Читаем вслух: слова урока 10||Read aloud: words of unit 10}__
+
+**Ar čia laisva vieta? – Žinoma! Staliukas prie lango. Gal galėtumėte atnešti meniu? – Mielai! Aš alkanas ir užsakau tris patiekalus: šaltibarščius, cepeliną su padažu ir desertą. Brolis ima kepsnį ir porciją salotų. Sesuo vegetarė, ji valgo makaronus be mėsos ir ragauja blyną su uogiene. Vaikas valgo košę, pyragą ir ledus. Gėrimai: stiklinė limonado, mineralinis vanduo, alus, vynas ir šilta kakava. Į sveikatą! Salotos rūgščios, padažas sūrus ir aštrus, kava karti, bet čia skanu. Čia šaukštas, peilis ir servetėlė. Ką rekomenduojate? Norėčiau sąskaitos. Mokame grynaisiais, čia arbatpinigiai.**
+
+EX 1 3 {После su||After su}: **draugas, medus, žuvis, sūris, grietinė**
+
+EX 2 3 {После be||After be}: **cukrus, pienas, uogienė, druska, vanduo**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Что ты делал в субботу?||Dialogue 1. What did you do on Saturday?}__
+
+- **Labas, Lukai! Ką darei šeštadienį?**
+- **Buvau teatre, žiūrėjau spektaklį. Aktoriai buvo puikūs! O tu?**
+- **Aš tvarkiau kambarį ir rašiau laišką. Buvo nuobodu.**
+- **Kodėl nuobodu?**
+- **Laiškas mažas, bet rašiau ilgai. O vakare žiūrėjau televizorių.**
+
+__{Диалог 2. Хобби||Dialogue 2. Hobbies}__
+
+- **Koks tavo pomėgis?**
+- **Mėgstu muziką. Groju gitara ir dainuoju.**
+- **Aš taip pat norėjau groti gitara, bet nemoku. Moku tik dainuoti.**
+- **Puiku! Tada aš groju, o tu dainuoji.**
+- **Smagu! Kokios dainos tau patinka?**
+
+__{Диалог 3. Спорт||Dialogue 3. Sport}__
+
+- **Ar mėgsti futbolą?**
+- **Ne, futbolo nemėgstu. Mėgstu krepšinį. Vakar žaidžiau krepšinį.**
+- **Ar ilgai žaidei?**
+- **Dvi valandas. Dabar esu labai pavargęs.**
+- **O aš užvakar bėgiojau miške, o vakar plaukiau. Taip pat esu pavargusi!**
+
+__{Диалог 4. Почему ты грустный?||Dialogue 4. Why are you sad?}__
+
+- **Kodėl tu liūdnas?**
+- **Norėjau eiti į koncertą, bet neturiu bilieto.**
+- **O kokia dainininkė dainuoja?**
+- **Mano mama! Ji puiki dainininkė.**
+- **Tada kodėl neturi bilieto?**
+- **Bilietas kainuoja penkiasdešimt eurų!**
+
+__{Диалог 5. Поездка||Dialogue 5. The trip}__
+
+- **Kur buvote savaitgalį?**
+- **Keliavome. Buvome prie jūros, Klaipėdoje.**
+- **Ką ten darėte?**
+- **Plaukėme, fotografavome, lankėme parodą. O vaikai piešė jūrą.**
+- **Ar kelionė buvo smagi?**
+- **Kelionė buvo puiki! Dabar esame laimingi, bet pavargę.**
+
+__{Диалог 6. Гости||Dialogue 6. Guests}__
+
+- **Ar mėgsti svečius?**
+- **Taip! Sekmadienį buvo svečiai: dvi viešnios iš Latvijos ir vienas svečias iš Kauno.**
+- **Ką darėte?**
+- **Klausėme muzikos, šokome ir dainavome. Viena viešnia yra aktorė, ji mėgsta šokti.**
+- **O aš niekada nešoku. Nemoku!**
+
+__{Текст. Выходные Эгле||Text. Eglė's weekend}__
+
+**Mano laisvalaikis yra savaitgalis. Penktadienį vakare susitikau su drauge. Mes ėjome į parodą, paskui sėdėjome kavinėje ir ilgai kalbėjome. Šeštadienį rytą tvarkiau butą, o vakare buvau koncerte. Dainininkas buvo jaunas, dainavo ir grojo gitara. Koncertas buvo puikus, o bilietas pigus. Sekmadienį lankiau senelius. Seneliai gyvena kaime, prie ežero. Senelis mėgsta mišką, jis moka fotografuoti medžius ir paukščius. Senelė skaitė žurnalą. Mes valgėme pyragą ir gėrėme arbatą. Paskui aš plaukiau ežere, o brolis žaidė futbolą. Televizoriaus nežiūrėjome. Namo grįžau vėlai, pavargusi, bet laiminga. Kaime niekada nebuvo nuobodu!**
+
+__{Читаем вслух: сейчас и вчера||Read aloud: now and yesterday}__
+
+| {Обычно||Usually} | {Вчера||Yesterday} |
+|---|---|
+| **Mama dainuoja dainas.** | **Vakar mama dainavo dvi dainas.** |
+| **Vaikai piešia miškus ir jūras.** | **Vakar vaikai piešė ežerą.** |
+| **Aš rašau laiškus.** | **Vakar rašiau du laiškus.** |
+| **Brolis bėgioja parke.** | **Vakar brolis bėgiojo miške.** |
+| **Mes klausome muzikos.** | **Vakar klausėme koncerto.** |
+| **Seserys šoka.** | **Užvakar seserys šoko teatre.** |
+| **Tėvas tvarko virtuvę.** | **Užvakar tėvas tvarkė kambarį.** |
+| **Jie žaidžia krepšinį.** | **Užvakar jie žaidė futbolą.** |
+| **Mes susitinkame kavinėje.** | **Užvakar susitikome parodoje.** |
+| **Draugai keliauja.** | **Tada draugai keliavo prie jūros.** |
+| **Aš lankau senelę.** | **Tada lankiau tetą.** |
+
+__{Читаем вслух: вопросы и ответы||Read aloud: questions and answers}__
+
+- **Ar dažnai skaitai žurnalus? – Ne, retai. Žurnalai nuobodūs.**
+- **Ar dažnai žiūri televizorių? – Retai. Televizorius senas.**
+- **Ar dažnai buvai teatre? – Retai, bet spektakliai man patinka. Spektaklis visada smagu!**
+- **Kodėl aktorė liūdna? – Ji pavargusi. Spektaklis buvo vėlai.**
+- **Kodėl dainininkė laiminga? – Žmonės klausė ir dainavo kartu.**
+- **Koks jūsų pomėgis? – Mano pomėgis yra kelionės. Ir fotografuoju.**
+- **O jūsų pomėgiai? – Mūsų pomėgiai yra krepšinis ir gitara.**
+- **Ar turi laisvalaikio? – Mažai, laisvalaikis tik sekmadienį.**
+- **Koks tavo laisvalaikis? – Nuobodus! Tvarkau, gaminu… – Tada einame į parodą!**
+- **Ar filmas nuobodus? – Ne, puikus, bet liūdnas.**
+- **Ar turi bilietus? – Taip, du bilietus. Vienas bilietas tau.**
+- **Ar svečias laimingas? – Taip! Jis retai keliauja, o kelionė buvo smagi.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Kodėl vaikas liūdnas? – Jis nori piešti, bet neturi pieštuko.**
+- **Ar ilgai bėgiojai? – Ne, tik valandą. Ilgai bėgioti nemoku.**
+- **Kokia daina tau patinka? – Man patinka Lietuvos dainos.**
+- **Kada susitinkame? – Rytoj. Norime lankyti senelę ir fotografuoti kaimą.**
+- **Mano laisvalaikis: kava, žurnalas ir muzika. Vakare koncertas!**
+
+EX 3 1 {Послушайте. Где он был и что делал?||Listen. Where was he and what did he do?} {Пять деталей||Five details}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **miškas · ežeras · jūra · gitara**
+2. **aktorius · dainininkas · svečias · žurnalas**
+3. **vakar · užvakar · retai · aktorė**
+4. **groti · dainuoti · šokti · tvarkyti**
+5. **liūdnas · pavargęs · laimingas · bilietas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Lukas buvo teatre.** ({диалог 1||dialogue 1})
+2. **Jis vakar žaidė futbolą.** ({диалог 3||dialogue 3})
+3. **Bilietas kainuoja penkiasdešimt eurų.** ({диалог 4||dialogue 4})
+4. **Vaikai piešė mišką.** ({диалог 5||dialogue 5})
+5. **Eglė grįžo namo vėlai.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Прошедшее время: два типа||The past tense: two types}
+
+| | **dirbti** | **norėti** | **skaityti** | **rašyti** | **būti** |
+|---|---|---|---|---|---|
+| **aš** | **dirbau** | **norėjau** | **skaičiau** | **rašiau** | **buvau** |
+| **tu** | **dirbai** | **norėjai** | **skaitei** | **rašei** | **buvai** |
+| **jis, ji, jie, jos** | **dirbo** | **norėjo** | **skaitė** | **rašė** | **buvo** |
+| **mes** | **dirbome** | **norėjome** | **skaitėme** | **rašėme** | **buvome** |
+| **jūs** | **dirbote** | **norėjote** | **skaitėte** | **rašėte** | **buvote** |
+
+{Запоминайте форму «он»: она заканчивается на **-o** или на **-ė**, и по ней строятся остальные. В типе -ė перед -iau **t** меняется на **č**, **d** на **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Отрицание: **nebuvau, nedirbau**.||Learn the "he" form: it ends in **-o** or in **-ė**, and the rest is built from it. In the -ė type, before -iau **t** turns into **č** and **d** into **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Not: **nebuvau, nedirbau**.}
+
+### {Знакомые глаголы в прошедшем||Verbs you know, in the past}
+
+| {Тип -o||Type -o} | {Тип -ė||Type -ė} |
+|---|---|
+| **gyveno, kalbėjo, turėjo, mylėjo** | **valgė, gėrė, matė, darė** |
+| **ėjo, važiavo, grįžo, miegojo** | **skaitė, laukė, baigė** |
+| **pirko, mokėjo, kainavo, ieškojo** | **užsakė, ėmė, atnešė** |
+| **studijavo, sportavo, ragavo, pietavo** | **kėlėsi, mokėsi** |
+| **žiūrėjo, sėdėjo, gamino, žinojo, pradėjo** | |
+
+{Глаголы на -uoti и -auti в прошедшем имеют **-avo**: **studijuoja – studijavo, keliauja – keliavo**.||Verbs in -uoti and -auti have **-avo** in the past: **studijuoja – studijavo, keliauja – keliavo**.}
+
+### {Хочу, умею, люблю||I want, I can, I like}
+
+| | **norėti** | **mokėti** | **mėgti** |
+|---|---|---|---|
+| **aš** | **noriu** | **moku** | **mėgstu** |
+| **tu** | **nori** | **moki** | **mėgsti** |
+| **jis, ji** | **nori** | **moka** | **mėgsta** |
+| **mes** | **norime** | **mokame** | **mėgstame** |
+| **jūs** | **norite** | **mokate** | **mėgstate** |
+
+{После них стоит начальная форма глагола: **Noriu miegoti. Moku plaukti. Mėgstu keliauti.** С предметом: **noriu kavos** (родительный), **mėgstu muziką** (винительный).||They are followed by the basic form of a verb: **Noriu miegoti. Moku plaukti. Mėgstu keliauti.** With a thing: **noriu kavos** (genitive), **mėgstu muziką** (accusative).}
+
+### {Играю на чём, во что; слушаю||Playing and listening}
+
+**groju gitara · žaidžiu futbolą · klausau muzikos · susitinku su draugu · niekada nežaidžiu futbolo**
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Vakar dirbu / dirbau.**
+2. **Užvakar jis skaitė / skaito knygą.**
+3. **Noriu žaisti / žaidžiu futbolą.**
+4. **Vakar ji buvo / yra kine.**
+5. **Moku plaukti / plaukiu.**
+6. **Niekada geriu / negeriu alaus.**
+
+EX 7 3 {Вчера я…||Yesterday I…} **Vakar aš…**: **dirbti, skaityti, eiti, matyti, būti**
+
+EX 8 3 {Сейчас и вчера||Now and yesterday}. {Образец||Example}: **Jis dirba. → Jis dirbo.**
+
+1. **Ji rašo laišką.**
+2. **Mes žaidžiame krepšinį.**
+3. **Jie grįžta namo.**
+4. **Tu perki bilietą.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Поставьте глагол в прошедшее время||Put the verb into the past}
+
+1. **Vakar aš … filmą.** (žiūrėti)
+2. **Jie … prie jūros.** (būti)
+3. **Mes … vėlai.** (grįžti)
+4. **Ką tu … šeštadienį?** (daryti)
+5. **Ji … gitara.** (groti)
+6. **Ar jūs … spektaklį?** (matyti)
+
+EX 10 3 {Поставьте глагол в настоящее время||Put the verb into the present}
+
+1. **Aš … šokti.** (norėti)
+2. **Ar tu … plaukti?** (mokėti)
+3. **Ji … muziką.** (mėgti)
+4. **Mes … keliauti.** (mėgti)
+5. **Jie … dainuoti.** (mokėti)
+6. **Ar jūs … kavos?** (norėti)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **vakar / spektaklį / žiūrėjome / teatre**
+2. **nori / groti / gitara / mano / sūnus**
+3. **kelionė / buvo / nuobodi / labai**
+4. **ar / mėgsti / keliauti / tu**
+5. **niekada / nežaidžia / Lukas / futbolo**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Вчера я был дома.||Yesterday I was at home.}
+2. {Я хочу спать.||I want to sleep.}
+3. {Она умеет танцевать.||She can dance.}
+4. {Мы читали и писали.||We read and wrote (yesterday).}
+5. {Он любит музыку.||He likes music.}
+6. {Что ты делал на выходных?||What did you do at the weekend?}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Vakar aš skaitiau knygą.
+2. Noriu miegu.
+3. Vakar jis buvau kine.
+4. Niekada žiūriu televizorių.
+5. Brolis groja gitarą.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Мои выходные||My weekend}. {Спросите партнёра о субботе и воскресенье: где был, что делал, с кем, понравилось ли. Потом узнайте три его увлечения: **Ką darei…? Kur buvai? Ar mėgsti…? Ar moki…?**||Ask your partner about Saturday and Sunday: where they were, what they did, with whom, and what it was like. Then find out three hobbies: **Ką darei…? Kur buvai? Ar mėgsti…? Ar moki…?**}
+
+EX 16 5 {Напишите о прошлых выходных||Write about last weekend}. {Восемь предложений: где вы были, что делали утром, днём и вечером, какими были выходные, чего вы хотели, но не сделали.||Eight sentences: where you were, what you did in the morning, during the day and in the evening, what the weekend was like, and what you wanted to do but did not.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Шесть глаголов в прошедшем времени||Six verbs are in the past}
+- {Есть глаголы обоих типов, -o и -ė||Verbs of both types, -o and -ė, are used}
+- {Есть **noriu**, **moku** или **mėgstu** с начальной формой||**Noriu**, **moku** or **mėgstu** is used with a basic form}
+- {Назван день или часть дня||A day or a part of the day is given}
+- {Сказано, какими были выходные: **puiku, smagu, nuobodu**||It says what the weekend was like: **puiku, smagu, nuobodu**}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 12.** Задания 15–20 повторяют уроки 1–10.||20 items, one point each. **16 points open unit 12.** Items 15 to 20 repeat units 1 to 10.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Где она была вчера?||Where was she yesterday?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что он умеет?||What can he do?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pavargęs**?||What does **pavargęs** mean?} | 1 | {Слова||Words} |
+| 4 | {Найдите противоположное слово||Give the opposite}: **dažnai** | 1 | {Слова||Words} |
+| 5 | **Vakar mes žaidžiame / žaidėme krepšinį.** | 2 | {Прошедшее||Past} |
+| 6 | **Noriu keliauti / keliauju.** | 2 | noriu, moku |
+| 7 | **Groju gitara / gitarą.** | 2 | {Слова||Words} |
+| 8 | **Vakar aš … laišką.** (rašyti) | 3 | {Прошедшее||Past} |
+| 9 | **Vakar jie … koncerte.** (būti) | 3 | {Прошедшее||Past} |
+| 10 | **Vakar tu … pyragą.** (valgyti) | 3 | {Прошедшее||Past} |
+| 11 | **Mes … šokti.** (mokėti) | 3 | noriu, moku |
+| 12 | **aš** + eiti ({вчера||yesterday}) → … | 3 | {Слова-исключения||Special words} |
+| 13 | {Составьте||Put in order}: **buvo / puiki / kelionė** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Я не умею плавать».||In Lithuanian: *I cannot swim.*} | 4 | {Фразы||Phrases} |
+| 15 | **kava be** + pienas → … | 3 | {Урок 10||Unit 10} |
+| 16 | **Čia labai skanus / skanu.** | 2 | {Урок 10||Unit 10} |
+| 17 | **kilogramas** + slyvos → … | 3 | {Урок 9||Unit 9} |
+| 18 | **nevalgau** + vištiena → … | 3 | {Урок 8||Unit 8} |
+| 19 | {Много||Many}: **kėdė** → … | 3 | {Урок 7||Unit 7} |
+| 20 | **turiu** + brolis → … | 3 | {Урок 5||Unit 5} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **В прошедшем времени есть лица, но нет рода:** «я был» и «я была» одинаково **buvau**.
+- **Одна форма на два вида:** **skaičiau** значит и «читал», и «прочитал». Вид придёт позже.
+- **Любить** бывает разным: людей **myliu**, занятия и вещи **mėgstu**, а «мне понравилось» **man patiko**.
+- **Играть** тоже два слова: на гитаре **groju gitara**, в футбол **žaidžiu futbolą**.
+- **Слушать** требует родительного: **klausau muzikos**.
+- **Moku** это «умею» и «плачу»; что имеется в виду, видно по следующему слову.
+@en
+- **One past tense covers several English ones:** **skaičiau** is "I read", "I was reading" and "I have read".
+- **No "did":** **Ar buvai kine?** is "Were you at the cinema?", and **Ką darei?** is "What did you do?"
+- **To love and to like:** people **myliu**, activities and things **mėgstu**.
+- **To play has two verbs:** **groju gitara** for music, **žaidžiu futbolą** for games.
+- **Never needs a negative verb:** **niekada nešoku**.
+- **Moku** means both "I can" and "I pay"; the next word shows which.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Šeštadienį buvau prie ežero. Plaukiau, fotografavau ir žaidžiau futbolą. Vakare žiūrėjau televizorių.** |
+| 11 | 1 **Ką darei vakar vakare?** · 2 **Mes klausėme muzikos.** · 3 **Mano pomėgis yra krepšinis.** · 4 **Paroda buvo nuobodi.** · 5 **Aš niekada nešoku.** |
+| {Тест||Test} 1 | **Vakar buvau parodoje. Buvo smagu!** |
+| {Тест||Test} 2 | **Aš nemoku dainuoti, bet moku groti gitara.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **su draugu, medumi, žuvimi, sūriu, grietine** |
+| 2 | **be cukraus, pieno, uogienės, druskos, vandens** |
+| 3 | {был у озера, плавал, фотографировал, играл в футбол, смотрел телевизор||was by the lake, swam, took photos, played football, watched television} |
+| 4 | 1 **gitara** · 2 **žurnalas** · 3 **aktorė** · 4 **tvarkyti** · 5 **bilietas** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 true · 2 false · 3 true · 4 false · 5 true} |
+| 6 | 1 **dirbau** · 2 **skaitė** · 3 **žaisti** · 4 **buvo** · 5 **plaukti** · 6 **negeriu** |
+| 7 | **dirbau, skaičiau, ėjau, mačiau, buvau** |
+| 8 | 1 **Ji rašė laišką.** · 2 **Mes žaidėme krepšinį.** · 3 **Jie grįžo namo.** · 4 **Tu pirkai bilietą.** |
+| 9 | 1 **žiūrėjau** · 2 **buvo** · 3 **grįžome** · 4 **darei** · 5 **grojo** · 6 **matėte** |
+| 10 | 1 **noriu** · 2 **moki** · 3 **mėgsta** · 4 **mėgstame** · 5 **moka** · 6 **norite** |
+| 12 | 1 **Vakar žiūrėjome spektaklį teatre.** · 2 **Mano sūnus nori groti gitara.** · 3 **Kelionė buvo labai nuobodi.** · 4 **Ar tu mėgsti keliauti?** · 5 **Lukas niekada nežaidžia futbolo.** |
+| 13 | 1 **Vakar buvau namie.** · 2 **Noriu miegoti.** · 3 **Ji moka šokti.** · 4 **Mes skaitėme ir rašėme.** · 5 **Jis mėgsta muziką.** · 6 **Ką darei savaitgalį?** |
+| 14 | 1 **Vakar aš skaičiau knygą.** · 2 **Noriu miegoti.** · 3 **Vakar jis buvo kine.** · 4 **Niekada nežiūriu televizoriaus.** · 5 **Brolis groja gitara.** |
+| {Тест||Test} | 1) {на выставке||at an exhibition} · 2) {играть на гитаре||play the guitar} · 3) {уставший||tired} · 4) **retai** · 5) **žaidėme** · 6) **keliauti** · 7) **gitara** · 8) **rašiau** · 9) **buvo** · 10) **valgei** · 11) **mokame** · 12) **ėjau** · 13) **Kelionė buvo puiki.** · 14) **Nemoku plaukti.** · 15) **pieno** · 16) **skanu** · 17) **slyvų** · 18) **vištienos** · 19) **kėdės** · 20) **brolį** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

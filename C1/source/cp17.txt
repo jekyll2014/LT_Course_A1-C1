@@ -1,0 +1,162 @@
+# {C1, контрольная 17: уроки 65–68||C1 checkpoint 17: units 65 to 68}
+
+{Контрольная проверяет уроки 65–68. Новых слов и правил здесь нет. Время: 50 минут, без словаря и таблиц.||This checkpoint covers units 65 to 68. It has no new words or rules. Time: 50 minutes, without a dictionary or tables.}
+
+## {Как считать баллы||How it is marked}
+
+{Всего 60 баллов в семи частях. Урок 69 открыт, если выполнены оба условия:||There are 60 points in seven parts. Unit 69 is open when both conditions are met:}
+
+1. {всего не меньше 45 баллов (75%)||at least 45 points in total (75%)}
+2. {в каждой части не меньше 60%||at least 60% in every part}
+
+| {Часть||Part} | {Тема||Topic} | {Баллы||Points} | {Минимум||Minimum} | {Если меньше, повторите||If below, repeat} |
+|---|---|---|---|---|
+| A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 65–68||dialogues of units 65 to 68} |
+| B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 65–68||word lists of units 65 to 68} |
+| C | {Видел, как; цепочки; прерванное действие||Saw someone doing; chains; interrupted action} | 10 | 6 | {шаг 3 уроков 65 и 68||step 3 of units 65 and 68} |
+| D | {Сильное «да» и «нет», оттенки **iš**||Strong yes and no, shades of **iš**} | 10 | 6 | {шаг 3 уроков 66 и 67||step 3 of units 66 and 67} |
+| E | {Признаки, пары, слова-исключения||Features, pairs, special words} | 10 | 6 | {шаг 3 уроков 67 и 68 и таблицы слов-исключений||step 3 of units 67 and 68 and the tables of special words} |
+| F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 65–68||step 5 of units 65 to 68} |
+| G | {Разговор||Speaking} | 6 | 4 | {диалоги и шаг 5 уроков 65–68||dialogues and step 5 of units 65 to 68} |
+
+## {Часть A. Слушаем (8)||Part A. Listening (8)}
+
+{Каждый текст звучит два раза.||Each text is played twice.}
+
+__{Текст 1. Заполните карточку||Text 1. Fill in the card}__ (5)
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| {Что открывают?||What is being opened?} | 1. … |
+| {Где это было раньше?||What was the building before?} | 2. … |
+| {Кто автор проекта?||Who designed it?} | 3. … |
+| {Что оставили нетронутым?||What was left untouched?} | 4. … |
+| {Когда первый концерт?||When is the first concert?} | 5. … |
+
+__{Текст 2. Верно или неверно?||Text 2. True or false?}__ (3)
+
+6. **Rašytoja rankraštį rado archyve.**
+7. **Dienoraštį rašė du žmonės.**
+8. **Knygos pabaiga jai aiški nuo pradžios.**
+
+## {Часть B. Читаем (10)||Part B. Reading (10)}
+
+**Miestelio kino teatras „Aušra“ sudegė 1987 metų vasarą, per patį seansą. Niekas nenukentėjo: žiūrovų buvo septyni. Išliko fasadas balkšvomis kolonomis ir pokreivė afiša su filmo, kurio pabaigos niekas nepamatė, pavadinimu. Pernai režisierė Goda, viena iš tų septynių, tada dešimtmetė, sumanė keistą dalyką: surasti likusius šešis ir kartu tą filmą pažiūrėti iki galo. Du jau buvo mirę, vienas gyveno Argentinoje, viena atsisakė, nes, kaip parašė laiške, „pabaigą seniai sugalvojau pati, ir ji geresnė“. Taigi susirinko trise, salėje be stogo, tiesiai po dangumi. Prožektorius užgeso, filmas prasidėjo nuo tos vietos, kur anuomet nutrūko. Kaip vėliau rašė recenzentai, ne tiek svarbus pats filmas, kiek veidai: mačiau juos žiūrint, ir to pakako. Paskutiniame kadre herojė išeina pro duris. „Ir viskas?“ – sukuždėjo Goda. Kiti du tylėjo. Pradėjo švisti.**
+
+{Слова к тексту: **seansas (seansą)** сеанс; **pamatyti (nepamatė)** увидеть; **dešimtmetė** десятилетняя; **sumanyti, sumanė** задумать; **surasti** разыскать; **likęs (likusius)** оставшийся; **pažiūrėti** посмотреть; **sugalvoti (sugalvojau)** придумать; **dangus (dangumi)** небо; **užgesti, užgeso** погаснуть; **nutrūkti, nutrūko** оборваться; **sukuždėti, sukuždėjo** шепнуть; **Argentina (Argentinoje)** Аргентина; **Goda** Года; **afiša** афиша.||Words for the text: **seansas (seansą)** showing; **pamatyti (nepamatė)** to see; **dešimtmetė** ten-year-old; **sumanyti, sumanė** to conceive; **surasti** to find; **likęs (likusius)** remaining; **pažiūrėti** to watch; **sugalvoti (sugalvojau)** to make up; **dangus (dangumi)** sky; **užgesti, užgeso** to go out; **nutrūkti, nutrūko** to break off; **sukuždėti, sukuždėjo** to whisper; **Argentina (Argentinoje)** Argentina; **Goda** Goda; **afiša** poster.}
+
+__{Верно, неверно или не сказано?||True, false or not said?}__ (5)
+
+1. **Per gaisrą žuvo žiūrovas.**
+2. **Goda pati buvo tame seanse.**
+3. **Viena moteris atsisakė, nes susigalvojo savo pabaigą.**
+4. **Filmą žiūrėjo atstatytoje salėje.**
+5. **Recenzentams labiausiai patiko filmo muzika.**
+
+{Слова к тексту: **seansas (seanse)** сеанс; **susigalvoti, susigalvojo** придумать себе; **atstatytas (atstatytoje)** восстановленный; **Goda** Года.||Words for the text: **seansas (seanse)** showing; **susigalvoti, susigalvojo** to make up for oneself; **atstatytas (atstatytoje)** rebuilt; **Goda** Goda.}
+
+__{Найдите лишнее слово||Find the odd one out}__ (5)
+
+6. **gotika · barokas · renesansas · melancholija**
+7. **smuikas · vargonai · kanklės · langinė**
+8. **skundikas · informatorius · agentas · skaitovas**
+9. **sonetas · baladė · posmas · betonas**
+10. **bene · kone · bemaž · šalin**
+
+## {Часть C. Причастия и цепочки (10)||Part C. Participles and chains (10)}
+
+{Поставьте в нужную форму||Put into the right form}
+
+1. **Mačiau … einant.** (jis)
+2. **Girdėjome kaimynus …** (ginčytis)
+3. **… mirus, dukra rado laišką.** (tėvas)
+4. **… bylą, ji ilgai tylėjo.** (perskaityti)
+5. **… išėjus, pasidarė tylu.** (svečiai)
+6. **Ji buvo …, kai prasidėjo pūga.** (išeiti)
+7. **Jis buvo … laišką, kai dingo elektra.** (rašyti)
+8. **Jaučiau rankas …** (virpėti)
+9. **Šnibždėdamas / Šnibždant maldą, jis užmigo.**
+10. **… ar jis ateis.** ({вряд ли||hardly})
+
+{Слова к тексту: **dukra** дочь; **pasidaryti, pasidarė** стать; **šnibždėti (šnibždėdamas, šnibždant)** шептать.||Words for the text: **dukra** daughter; **pasidaryti, pasidarė** to become; **šnibždėti (šnibždėdamas, šnibždant)** to whisper.}
+
+## {Часть D. Сильное «да» и сильное «нет» (10)||Part D. Strong yes and strong no (10)}
+
+{Одно слово||One word}
+
+1. **Nebuvo nė vieno, kuris … verkęs.** ({плакали все||everybody cried})
+2. **Negalėjau … juoktis.** → {слитно с глаголом: приставка||a prefix joined to the verb}
+3. **Ne tiek liūdna, … banalu.**
+4. **Kad ir … jis grotų, salė pilna.**
+5. **Aikštėje nėra nė gyvos …**
+6. **Statinys … gražus, … patogus.** ({одно и то же слово||the same word twice})
+7. **Nieku … nesutiksiu!**
+8. **Ji verkė … džiaugsmo.**
+9. **Pažinau jį iš …** (eisena)
+10. **Kas … nemėgsta muzikos?** ({же||particle})
+
+
+## {Часть E. Признаки, пары, слова-исключения (10)||Part E. Features, pairs, special words (10)}
+
+1. **troba …** (šiaudinis stogas)
+2. **vila …** (žalios langinės)
+3. **… taisyklės** (naudojimasis)
+4. **senas → …** ({слегка||slightly})
+5. **… su broliu grįžome.** ({мы вдвоём||the two of us})
+6. **Tai … paslaptis.** (juodu)
+7. **Eik …!** ({внутрь||inside})
+8. **Groja bažnyčios …** (vargonai)
+9. **Bijau …** (aukštis)
+10. **užmaršties, pusnies** → {им. пад.||nominative}: **…, …**
+
+## {Часть F. Пишем (6)||Part F. Writing (6)}
+
+{Напишите рецензию на 160–180 слов о книге, фильме или здании. Начните со сцены: кто что видел или слышал. Затем оценка, один недостаток, вывод.||Write a review of 160 to 180 words about a book, a film or a building. Open with a scene: who saw or heard what. Then your judgement, one flaw, a conclusion.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {сцена с **mačiau** или **girdėjau** и формой на **-ant, -int**||a scene with **mačiau** or **girdėjau** and a form in **-ant, -int**}
+- {**ne tiek…, kiek…**||**ne tiek…, kiek…**}
+- {два признака в творительном без предлога||two features in the bare instrumental}
+- {сильное «да» или сильное «нет»||a strong yes or a strong no}
+- {пунктуация: тире, двоеточие, литовские кавычки||punctuation: dash, colon, Lithuanian quotation marks}
+- {литовские буквы на месте, не больше трёх ошибок||Lithuanian letters are in place, with at most three mistakes}
+
+## {Часть G. Говорим (6)||Part G. Speaking (6)}
+
+{Шесть минут, вдвоём. Город получил старый кинотеатр: снести, восстановить или оставить как памятник? Сначала каждый две минуты рассказывает историю, связанную с этим местом, потом вы спорите и приходите к решению.||Six minutes, in pairs. The town has been given an old cinema: demolish it, restore it or keep it as a monument? First each of you tells a two-minute story connected with the place, then you argue and reach a decision.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {история с прерванным действием||a story with an interrupted action}
+- {описание здания с признаками||a description of the building with its features}
+- {частица точности: **bene, kone, vargu ar**||a particle of precision: **bene, kone, vargu ar**}
+- {ответ на довод собеседника||a reply to your partner's argument}
+- {общее решение||a joint decision}
+- {вас понимают без перевода||you are understood without translation}
+
+## {Мой результат||My result}
+
+| {Часть||Part} | A | B | C | D | E | F | G | {Всего||Total} |
+|---|---|---|---|---|---|---|---|---|
+| {Баллы||Points} | … /8 | … /10 | … /10 | … /10 | … /10 | … /6 | … /6 | … /60 |
+| {Минимум||Minimum} | 5 | 6 | 6 | 6 | 6 | 4 | 4 | 45 |
+
+{Если одна часть ниже минимума, повторите указанный шаг и через два-три дня пройдите только эту часть. Если всего меньше 45, повторите шаги 4 и 6 самого слабого урока и напишите контрольную ещё раз.||If one part is below its minimum, repeat the step shown and take only that part again after two or three days. If the total is below 45, repeat steps 4 and 6 of your weakest unit and take the checkpoint again.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+- {Текст 1||Text 1}: **Šeštadienį duris atveria nauja koncertų salė. Kadaise čia veikė plytų fabrikas. Projekto autorė – architektė Ieva Skliautaitė. Pastatas rekonstruotas, tačiau senasis kaminas paliktas toks, koks buvo. Pirmasis koncertas – lapkričio dvyliktąją: gros styginių kvartetas.**
+- {Текст 2||Text 2}: **Dienoraštį radau ne archyve, o palėpėje, po čerpėmis. Rašė juodu: vyras – kairėje, žmona – dešinėje. Dešimt metų ginčijosi paraštėse. Kai pradėjau knygą, nežinojau, kuo ji baigsis. Atvirai kalbant, nežinau ir dabar.**
+
+{Слова к тексту: **styginiai (styginių)** струнные; **Ieva Skliautaitė** Ева Склиаутайте; **paliktas** оставленный.||Words for the text: **styginiai (styginių)** strings; **Ieva Skliautaitė** Ieva Skliautaitė; **paliktas** left.}
+
+## {Ответы||Answers}
+
+| {Часть||Part} | {Ответы||Answers} |
+|---|---|
+| A | 1 {концертный зал||a concert hall} · 2 {кирпичная фабрика||a brick factory} · 3 {архитектор Ева Склиаутайте||the architect Ieva Skliautaitė} · 4 {старую трубу||the old chimney} · 5 {двенадцатого ноября||on 12 November} · {6 неверно · 7 верно · 8 неверно||6 false · 7 true · 8 false} |
+| B | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 неверно||1 false · 2 true · 3 true · 4 false · 5 false} · 6 **melancholija** · 7 **langinė** · 8 **skaitovas** · 9 **betonas** · 10 **šalin** |
+| C | 1 **jį** · 2 **ginčijantis** · 3 **Tėvui** · 4 **Perskaičiusi** · 5 **Svečiams** · 6 **beišeinanti** · 7 **berašąs** · 8 **virpant** · 9 **Šnibždėdamas** · 10 **Vargu** |
+| D | 1 **nebūtų** · 2 **nesijuokti** · 3 **kiek** · 4 **ką** · 5 **dvasios** · 6 **nei, nei** · 7 **gyvu** · 8 **iš** · 9 **eisenos** · 10 **gi** |
+| E | 1 **šiaudiniu stogu** · 2 **žaliomis langinėmis** · 3 **naudojimosi** · 4 **posenis** · 5 **Mudu** · 6 **juodviejų** · 7 **vidun** · 8 **vargonais** · 9 **aukščio** · 10 **užmarštis, pusnis** |

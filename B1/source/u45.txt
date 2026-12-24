@@ -1,0 +1,517 @@
+# {B1, урок 45: Литовская кухня||B1 unit 45: Lithuanian cuisine}
+
+{После этого урока вы сможете прочитать настоящий рецепт, рассказать, как готовят цепелины и холодный борщ, и принять гостей. В уроке 95 новых слов и выбор между двумя формами: **verdu dainuodama** (одно лицо) и **bulvėms verdant, supjaustykite svogūną** (разные). Ещё два суффикса: **saldus → saldokas** «сладковатый», **mažas → mažutis** «малюсенький».||After this unit you can read a real recipe, explain how potato dumplings and cold beetroot soup are made, and look after guests. The unit has 95 new words and the choice between two forms: **verdu dainuodama** (same person) and **bulvėms verdant, supjaustykite svogūną** (different). Plus two suffixes: **saldus → saldokas** "rather sweet", **mažas → mažutis** "tiny".}
+
+## {95 новых слов||95 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы кухни||Kitchen verbs} (25)
+troškìnti, troškìna, troškìno|тушить|to stew|
+tarkúoti, tarkúoja, tarkãvo|тереть на тёрке|to grate|
+mìnkyti, mìnko, mìnkė|месить|to knead|
+kočióti, kočiója, kočiójo|раскатывать|to roll out|
+lùpti, lùpa, lùpo|чистить (снимать кожуру)|to peel|
+užpìlti, ùžpila, užpýlė|залить|to pour over|
+įpìlti, į̃pila, įpýlė|налить|to pour in|
+atvėsìnti, atvėsìna, atvėsìno|остудить|to cool|
+pašìldyti, pašìldo, pašìldė|подогреть|to warm up|
+pabarstýti, pabar̃sto, pabar̃stė|посыпать|to sprinkle|
+įbérti, į̃beria, į̃bėrė|насыпать|to add (something dry)|
+patiẽkti, patiẽkia, pàtiekė|подать (на стол)|to serve|
+raugìnti, raugìna, raugìno|квасить|to pickle, to ferment|
+marinúoti, marinúoja, marinãvo|мариновать|to marinate|
+sū́dyti, sū́do, sū́dė|солить|to salt|
+kapóti, kapója, kapójo|рубить, шинковать|to chop|
+plàkti, plãka, plãkė|взбивать|to whisk|
+vaišìnti, vaišìna, vaišìno|угощать|to treat|
+padeñgti, padeñgia, pàdengė|накрыть|to cover, to lay (a table)|
+nupláuti, nupláuna, nuplóvė|помыть|to wash|
+prisvìlti, prisvỹla, prisvìlo|пригореть|to burn (food)|
+garúoti, garúoja, garãvo|дымиться паром|to steam|
+sutrìnti, sùtrina, sutrýnė|растереть|to mash|
+nukóšti, nukóšia, nukóšė|процедить, слить воду|to strain, to drain|
+apkèpti, àpkepa, àpkepė|обжарить|to fry lightly|
+G {Блюда и напитки||Dishes and drinks} (16)
+cepelìnai (E4)|цепелины|potato dumplings (cepelinai)|
+kùgelis|кугелис, картофельная запеканка|potato pudding (kugelis)|
+vėdaraĩ (E4)|ведарай, картофельные колбаски|potato sausages (vėdarai)|
+bulvìniai blỹnai (E4)|картофельные оладьи|potato pancakes|bulvinių blynų bulvinius blynus
+koldū̃nai (E4)|пельмени|small meat dumplings|
+kibinaĩ (E4)|кибины, караимские пирожки|kibinai, Karaite pasties|
+keptà dúona|жареный хлеб с чесноком|fried bread with garlic|keptos duonos keptą duoną
+šakõtis (E5)|шакотис, торт-дерево|tree cake (šakotis)|šakočio šakotį šakočiai
+skilándis (E5)|скиландис, копчёная колбаса|smoked meat (skilandis)|skilandžio skilandį
+varškė̃tis (E5)|сырник|curd pancake|varškėčio varškėtį varškėčiai varškėčių varškėčius
+lašiniaĩ (E4)|сало|cured pork fat|
+sil̃kė|селёдка|herring|
+sultinỹs|бульон|broth|
+girà|квас|kvass|
+midùs|мёд, медовый напиток|mead|
+trauktìnė|настойка|herbal liqueur|
+G {Продукты||Ingredients} (22)
+burõkas|свёкла|beetroot|
+petrãžolės (E4)|петрушка|parsley|
+pupẽlės (E4)|фасоль|beans|
+žìrniai (E4)|горох|peas|
+grìkiai (E4)|гречка|buckwheat|
+kruõpos (E4)|крупа|groats|
+miẽlės (E4)|дрожжи|yeast|
+į́daras|начинка|filling|
+fáršas|фарш|minced meat|
+baravỹkas|белый гриб|porcini mushroom|
+spirgùčiai (E4)|шкварки|bacon bits|
+garstýčios (E4)|горчица|mustard|
+krienaĩ (E4)|хрен|horseradish|
+ãctas|уксус|vinegar|
+dešrẽlė|сосиска, колбаска|small sausage|
+trynỹs|желток|yolk|
+spañguolė|клюква|cranberry|
+brùknė|брусника|lingonberry|
+mėlỹnė|черника|blueberry|
+arbãtžolės (E4)|заварка|tea leaves|
+skiltẽlė|долька|clove, slice|
+prodùktas|продукт|product, foodstuff|
+G {На кухне||In the kitchen} (11)
+trintùvė|блендер|blender|
+tárka|тёрка|grater|
+kočė̃las|скалка|rolling pin|
+sámtis (E5)|половник|ladle|samčio samtį samčiu
+žiupsnẽlis|щепотка|pinch|
+gabalė̃lis|кусочек|small piece|
+ką́snis|кусок (на укус)|bite|
+kvãpas|запах|smell|
+ugnìs (E3)|огонь|fire|ugnies ugnį
+plutẽlė|корочка|crust|
+valgiãraštis (E5)|меню|menu|valgiaraščio valgiaraštį valgiaraštyje
+G {Какой? Какая?||What kind?} (15)
+traškùs, traškì|хрустящий|crunchy|
+mìnkštas, minkštà|мягкий|soft|
+kíetas, kietà|твёрдый|hard|
+rūkýtas, rūkýta|копчёный|smoked|
+raugìntas, raugìnta|квашеный|pickled, fermented|
+kvapnùs, kvapnì|ароматный|fragrant|
+tir̃štas, tirštà|густой|thick (of liquids)|
+skýstas, skystà|жидкий|liquid, thin|
+smùlkus, smùlki|мелкий|fine, small|
+stambùs, stambì|крупный|large, coarse|
+rūgštókas, rūgštóka|кисловатый|rather sour|
+saldókas, saldóka|сладковатый|rather sweet|
+mažùtis, mažùtė|малюсенький|tiny|mažučio mažutį mažučiai mažučių mažučius mažutės mažutę
+tradìcinis, tradìcinė|традиционный|traditional|
+namìnis, namìnė|домашний|home-made|
+G {Коротко||Short words} (6)
+pagal̃ skõnį|по вкусу|to taste|
+ant silpnõs ugniẽs|на медленном огне|over a low heat|
+rẽtkarčiais|время от времени|from time to time|
+atskiraĩ|отдельно|separately|
+ikì pùsės|до половины|halfway, half full|
+gẽro apetìto|приятного аппетита|enjoy your meal|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {женский род на -is||feminine in -is} | **ugnis** | **ugnies, ugnį** |
+| E4 | {только множественное||plural only} | **cepelinai, lašiniai, grikiai, mielės, garstyčios** | **cepelinų, lašinių, grikių, mielių, garstyčių** |
+| E5 | {-tis, -dis с родительным -čio, -džio||-tis, -dis with the genitive -čio, -džio} | **šakotis, varškėtis, samtis, skilandis** | **šakočio, varškėčio, samčio, skilandžio** |
+
+{**Berti** и **įberti** говорят о сухом (соль, крупа), **pilti** и **įpilti** о жидком.||**Įberti** is for dry things (salt, groats), **įpilti** for liquids.}
+
+## {Шаг 1. Разминка: урок 44 и раньше||Step 1. Warm-up: unit 44 and earlier}
+
+__{Читаем вслух: слова урока 44||Read aloud: words of unit 44}__
+
+**Žurnalistas, rašantis apie knygas, gavo keistą laišką. Kažkas atsiuntė romaną be viršelio, be autoriaus, tik turinys ir pirma ištrauka. Siužetas įtemptas: herojus, jaunas poetas, kuria poeziją, bet leidykla nori prozos. „Šiuolaikinis skaitytojas skaito detektyvus, fantastiką, memuarus“, – įtikina redaktorius. Žurnalistas parašė recenziją, ją publikavo redakcija, pasidalijo socialiniai tinklai. Kritikas citavo, gerbėjai komentavo, televizija transliavo tiesiogiai. Gandas keitėsi kasdien: gal tai garsi įžymybė? Gal melagiena? Kažkada, kažkur, kažkoks žmogus matė autorių… Antraštė skelbė: „Kas nors žino tiesą?“ Kažkaip niekas nežinojo. Dokumentinis filmas, serialas pagal kūrinį, scenarijus, tinklaraštis, kiekvienas kanalas filmavo, kiekvienas komentaras skleidė naujienas. Bet kas galėjo sakyti bet ką, bet kur, bet koks veikėjas davė interviu. Žiniasklaida laukė. Sekėjas po sekėjo prenumeravo žurnalą. Tada redakcijai paskambino klausytojas: „Atmintinai moku tą apsakymą! Jį redagavo mano senelis, klasika! Paspauskite nuorodą, įkėliau nuotrauką.“ Ir sudomino visus. Skaitmeninis leidinys aprašė istoriją: grožinis tekstas, išgalvotas vardas, juokinga ir prieštaringa pabaiga. Žurnalistas nesitikėjo, kad originalus eilėraštis pirmame puslapyje jį sujaudins ir nustebins. Jis vaizdavo jo paties kaimą. Kada nors sukurs filmą, koks nors kritikas kritikuos: „Klasikinis siužetas, neįtikinamas!“ Sekite naujienas.**
+
+{Слова к тексту: **atsiųsti, atsiunčia, atsiuntė** прислать; **tekstas** текст.||Words for the text: **atsiųsti, atsiunčia, atsiuntė** to send; **tekstas** text.}
+
+EX 1 3 {Скажите причастием||Say it with a participle} 1 **vaikas, kuris miega** 2 **moteris, kuri kepa duoną** 3 **žmonės, kurie laukia** 4 **su vyru, kuris skaito** 5 **matau merginą, kuri šoka**
+
+EX 2 3 {Вставьте **kažkas, kas nors, bet kas**||Put in **kažkas, kas nors, bet kas**} 1 **… suvalgė mano pyragą!** 2 **Ar … moka kepti?** 3 **Tai lengva, … iškeps.** 4 **Nupirk … skanaus.**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Цепелины||Dialogue 1. Potato dumplings}__
+
+- **Močiute, išmokyk mane virti cepelinus!**
+- **Pirma nulupk bulves. Dvi virsime, kitas tarkuosime.**
+- **O kas toliau?**
+- **Tarkius nuspausk, sumaišyk, įdėk faršo.**
+- **Ir kiek verda?**
+- **Pusvalandį ant silpnos ugnies. Cepelinams verdant, pakepink spirgučius.**
+
+__{Диалог 2. В деревенском кафе||Dialogue 2. In a village café}__
+
+- **Ką siūlytumėte iš tradicinių patiekalų?**
+- **Kugelį su grietine arba vėdarus.**
+- **O kas tas skilandis valgiaraštyje?**
+- **Rūkyta mėsa, kieta ir kvapni. Prie alaus.**
+- **Aš vegetarė…**
+- **Tada bulviniai blynai su bruknėmis. Gero apetito!**
+
+__{Диалог 3. Пригорело||Dialogue 3. It burned}__
+
+- **Kas čia per kvapas?**
+- **Oi! Kalbėdama telefonu pamiršau grikius.**
+- **Prisvilo?**
+- **Truputį. Traški plutelė, sakykime.**
+- **Juoda plutelė. Gal užsakykime koldūnų?**
+- **Tu užsakyk, o aš nuplausiu puodą.**
+
+__{Диалог 4. Холодный борщ||Dialogue 4. Cold beetroot soup}__
+
+- **Kodėl ši sriuba rožinė?**
+- **Nuo burokų. Tai šaltibarščiai.**
+- **Ji… šalta!**
+- **Žinoma. Įpylėme kefyro, įbėrėme krapų.**
+- **Rūgštoka, bet skani. O bulvės atskirai?**
+- **Taip, karštos. Šaltis ir karštis viename kąsnyje.**
+
+__{Диалог 5. Тесто||Dialogue 5. The dough}__
+
+- **Ar tešla jau pakilo?**
+- **Dar ne. Mielėms reikia šilumos.**
+- **O kol laukiame?**
+- **Tešlai kylant, paruošime įdarą: varškę su mėlynėmis.**
+- **Ar galiu minkyti?**
+- **Gali. Tik nuplauk rankas, dailininke!**
+
+__{Диалог 6. Гости||Dialogue 6. Guests}__
+
+- **Sėskite, sėskite! Stalas padengtas.**
+- **Oi, kiek visko! Silkė, lašiniai, raugintos kopūstų galvos…**
+- **Ragaukite šakočio, midaus!**
+- **Mes tik penkioms minutėms.**
+- **Penkios minutės lietuviškai yra trys valandos.**
+- **Tada įpilkite ir giros.**
+
+{Слова к тексту: **močiutė** бабушка; **išmokyti, išmoko, išmokė** научить; **tarkiai (tarkius)** тёртый картофель; **nuspausti, nuspaudžia, nuspaudė** отжать; **pusvalandis** полчаса; **kefyras** кефир; **rožinis** розовый; **karštis (karščio)** жар; **šiluma** тепло; **paruošti, paruošia, paruošė** приготовить; **dailininkas, dailininkė** художник; **pakepinti, pakepina, pakepino** поджарить; **sėskite** садитесь.||Words for the text: **močiutė** grandma; **išmokyti, išmoko, išmokė** to teach; **tarkiai (tarkius)** grated potato; **nuspausti, nuspaudžia, nuspaudė** to squeeze out; **pusvalandis** half an hour; **kefyras** kefir; **rožinis** pink; **karštis (karščio)** heat; **šiluma** warmth; **paruošti, paruošia, paruošė** to prepare; **dailininkas, dailininkė** artist; **pakepinti, pakepina, pakepino** to fry a little; **sėskite** sit down.}
+
+__{Текст. Рецепт бабушки||Text. Grandmother's recipe}__
+
+**Šaltibarščiai keturiems. Reikės: keturių virtų burokų, litro kefyro, trijų šviežių agurkų, dviejų kietai virtų kiaušinių, krapų, svogūnų laiškų, žiupsnelio druskos. Burokus sutarkuokite stambia tarka, agurkus supjaustykite smulkiais gabalėliais. Kiaušinio baltymą sukapokite, o trynį sutrinkite su druska. Viską sudėkite į didelį dubenį ir užpilkite šaltu kefyru. Jeigu per tiršta, įpilkite truputį vandens. Pasūdykite pagal skonį. Sriubai vėstant šaldytuve, išvirkite bulvių. Nukoškite jas, pabarstykite krapais ir patiekite atskirai, garuojančias. Taip parašyta knygoje. O mano močiutė, niekada neskaičiusi receptų, virė kitaip. Dainuodama lupdavo, dainuodama kapodavo, o druską berdavo iš rankos: „Kiek reikia, tiek ir užtenka.“ Jai verdant, visa gatvė žinojo, kad vasara prasidėjo. Kartą paprašiau: „Pasakyk tiksliai, kiek krapų?“ Ji nusijuokė ir parodė saują. Mano sauja mažutė, todėl krapų beriu dvi.**
+
+{Слова к тексту: **svogūnų laiškai** зелёный лук; **kefyras** кефир; **vėsti, vėsta, vėso** остывать; **kitaip** иначе; **berti, beria, bėrė** сыпать; **sauja** горсть; **nusijuokti, nusijuokia, nusijuokė** засмеяться; **garuojantis (garuojančias)** дымящийся; **močiutė** бабушка.||Words for the text: **svogūnų laiškai** spring onions; **kefyras** kefir; **vėsti, vėsta, vėso** to cool down; **kitaip** differently; **berti, beria, bėrė** to pour (dry things); **sauja** handful; **nusijuokti, nusijuokia, nusijuokė** to laugh; **garuojantis (garuojančias)** steaming; **močiutė** grandma.}
+
+__{Читаем вслух: один или двое?||Read aloud: one or two?}__
+
+| {Один делает оба дела||One person does both} | {Действуют разные||Two different subjects} |
+|---|---|
+| **Kepdama blynus, dainuoju.** | **Man kepant blynus, vyras dainuoja.** |
+| **Lupdamas bulves, įsipjovė.** | **Jam lupant bulves, verda vanduo.** |
+| **Laukdami svečių, dengiame stalą.** | **Svečiams valgant, verdame kavą.** |
+| **Virdami koldūnus, maišykite.** | **Koldūnams verdant, sutarkuokite sūrį.** |
+
+{Слова к тексту: **dengti, dengia, dengė** накрывать; **įsipjauti, įsipjauna, įsipjovė** порезаться.||Words for the text: **dengti, dengia, dengė** to lay, to cover; **įsipjauti, įsipjauna, įsipjovė** to cut oneself.}
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Troškinu kopūstus. Mėsą troškino tris valandas. Troškink ant silpnos ugnies!**
+- **Tarkuoju bulves. Sūrį tarkavo sūnus. Tarkuok smulkiai!**
+- **Minkau tešlą. Minkyk ilgiau! Tešlą minkė močiutė. Minkyti sunku.**
+- **Kočiok plonai! Kočioju tešlą kočėlu. Kočiojo butelį vietoj kočėlo.**
+- **Lupu obuolį. Lupk plonai. Svogūną lupo verkdamas. Kas lups bulves?**
+- **Užpilk vandeniu! Užpyliau arbatžoles. Užpilame aliejumi. Kopūstus užpylė actu.**
+- **Įpilk man sriubos. Įpylė per daug. Įpilu pieno. Samčiu įpila sultinio.**
+- **Atvėsink sriubą! Atvėsinta gira. Atvėsiname pieną. Tešlą atvėsino šaldytuve.**
+- **Pašildyk pieną! Pašildžiau vakarienę. Pašildo koldūnus. Pašildyta sriuba skanesnė.**
+- **Pabarstyk cukrumi. Pabarsčiau sūriu. Pabarsto petražolėmis. Pabarstyta druska.**
+- **Įberk druskos! Įbėriau cukraus. Įberia žiupsnelį pipirų. Kruopas įbėrė į vandenį.**
+- **Patiekite karštą. Patiekiame su garstyčiomis. Kas patiekia? Desertą patiekė vėlai.**
+- **Rudenį rauginame kopūstus. Agurkus raugina tėvas. Raugino dvi savaites. Rauginti kopūstai rūgštūs.**
+- **Marinuoju grybus. Mėsą marinavo per naktį. Marinuok žuvį citrina!**
+- **Sūdau žuvį. Lašinius sūdo žiemą. Nesūdyk tiek! Kas sūdė sriubą?**
+- **Kapok smulkiau! Kapoju petražoles. Kapojo malkas. Kapoja ir verkia.**
+- **Plaku kiaušinius. Trynius plakė su cukrumi. Plak greičiau! Grietinėlė plakama.**
+- **Vaišinuosi. Vaišinu kaimynus. Vaišino midumi. Vaišinkite svečius! Kuo vaišinsi?**
+- **Padenk stalą! Padengiau baltą staltiesę. Kas padengs? Sniegas padengė laukus.**
+- **Nuplauk uogas! Nuploviau lėkštes. Nuplautos rankos. Kas nuplaus puodą?**
+- **Košė prisvilo. Pienas prisvyla greitai. Neprisvilk! Kad neprisviltų, maišyk.**
+- **Sriuba garuoja. Garavo karšta kava. Garuoja puodas. Bulvės garuoja.**
+- **Sutrink bulves! Sutryniau uogas. Sutrinta su medumi. Sutrinkite česnaką.**
+- **Nukošk makaronus! Nukošiau sultinį. Nukošia per anksti. Nukoštas sultinys.**
+- **Apkepk svogūną! Apkepiau iš abiejų pusių. Apkepta duona. Mėsą apkepa svieste.**
+- **Valgome cepelinus. Cepelinų nedaug! Cepelinai su faršu ar su varške?**
+- **Kugelis su spirgučiais. Kugelio gabalas. Kepu kugelį. Skaniausias kugelis Dzūkijoje.**
+- **Vėdarai riebūs. Vėdarų neragavau. Ar mėgsti vėdarus?**
+- **Bulviniai blynai karšti. Kepame bulvinius blynus. Bulvinių blynų kvapas. Bulviniai blynai su grietine.**
+- **Koldūnai su grybais. Koldūnų dešimt. Verdu koldūnus. Naminiai koldūnai.**
+- **Trakuose valgėme kibinus. Kibinai su aviena. Kibinų įdaras. Karšti kibinai.**
+- **Kepta duona su česnaku. Užsisakėme keptos duonos. Kepta duona prie alaus. Kepta duona traški.**
+- **Vestuvinis šakotis. Šakočio gabalėlis. Pjaustome šakotį. Šakočiai aukšti.**
+- **Naminis skilandis. Skilandžio kvapas. Rūkome skilandį. Storas skilandis.**
+- **Varškėčiai pusryčiams. Vaikas valgo varškėtį. Varškėčių receptas. Skanus varškėtis.**
+- **Lašiniai su svogūnu. Lašinių gabalėlis. Juoda duona ir lašiniai. Rūkyti lašiniai.**
+- **Silkė su burokais. Kūčių silkė. Silkės neragauju. Silkę marinuoju. Silkė aliejuje.**
+- **Vištienos sultinys. Sultinio puodelis. Tirštas sultinys. Sultinys stiprina.**
+- **Šalta gira. Giros stiklinė. Naminė gira. Geriu girą.**
+- **Senovinis midus. Midaus taurė. Midus saldokas. Vaišina midumi.**
+- **Žolelių trauktinė. Trauktinės lašas. Trauktinė karti. Trauktinę geria vaistams.**
+- **Virtas burokas. Burokų sriuba. Raudonas kaip burokas. Burokai saldoki.**
+- **Petražolės ir krapai. Pabarstyk petražolių. Petražolėse daug vitaminų. Kapotos petražolės.**
+- **Pupelės kietos. Pupelių sriuba. Kavos pupelės. Mirkytos pupelės.**
+- **Žirniai su spirgučiais. Žirnių košė. Žirnius verdame ilgai. Žali žirniai.**
+- **Grikiai su pienu. Grikių košė. Grikius užpilk vandeniu.**
+- **Kruopos verda. Kruopų sriuba. Miežinės kruopos. Kruopas nuplauk.**
+- **Mielių reikia mažai. Mielės kyla. Šviežios mielės. Mieles užpilk pienu.**
+- **Grybų įdaras. Įdaro neliko. Skystas įdaras. Įdarą sūdyk.**
+- **Vištienos faršas. Faršo kilogramas. Faršą apkepk. Faršas su svogūnais.**
+- **Radau baravyką! Baravykų sriuba. Baravykas karalius. Džiovinti baravykai.**
+- **Spirgučiai traškūs. Spirgučių padažas. Kepu spirgučius. Daugiau spirgučių!**
+- **Aštrios garstyčios. Garstyčių šaukštelis. Garstyčias padėk ant stalo.**
+- **Krienai aštrūs. Krienų padažas. Tarkuoju krienus. Verkiu nuo krienų. Burokai su krienais.**
+- **Obuolių actas. Šaukštas acto. Actas stiprus. Įpilk acto.**
+- **Dešrelės ant laužo. Dešrelė su garstyčiomis. Kepame dešreles. Vaikiškos dešrelės.**
+- **Kiaušinio trynys. Trynio spalva. Trynį atskirk. Du tryniai.**
+- **Spanguolės rūgščios. Spanguolių gėrimas. Pelkėje auga spanguolės. Perku spanguoles.**
+- **Bruknės kartokos. Bruknių uogienė. Kepta antis su bruknėmis. Bruknė raudona.**
+- **Mėlynės dažo dantis. Mėlynių pyragas. Mėlynė mažutė. Mėlynes valgome su pienu.**
+- **Arbatžolės baigėsi. Arbatžolių dėžutė. Džiovintos arbatžolės. Žolelių arbatžolės.**
+- **Česnako skiltelė. Citrinos skiltelė. Dvi skiltelės. Obuolio skiltelę suvalgė.**
+- **Pieno produktai. Švieži produktai. Produktų kaina. Vietinis produktas.**
+- **Trintuvė ūžia. Sutrink trintuve. Trintuvės nereikia. Nauja trintuvė.**
+- **Kur tarka? Tarkuoju tarka. Tarkos aštrios. Sena tarka.**
+- **Medinis kočėlas. Kočėlo neturiu. Ieškau kočėlo. Kočėlas nukrito.**
+- **Sriubos samtis. Samčio reikia. Paduok samtį! Du samčiai.**
+- **Žiupsnelis cukraus. Žiupsnelis cinamono. Dar žiupsnelį! Žiupsnelio užteks.**
+- **Gabalėlis sūrio. Du gabalėliai pyrago. Mažais gabalėliais. Gabalėlio nebeliko.**
+- **Paskutinis kąsnis. Kąsnį nurijo. Du kąsniai. Kąsnis duonos.**
+- **Duonos kvapas. Kvapo nejaučiu. Koks kvapas! Kvapas iš virtuvės.**
+- **Ugnis dega. Prie ugnies šilta. Nežaisk su ugnimi! Užgesink ugnį. Kepk ant silpnos ugnies. Ant silpnos ugnies neprisvils. Virk ant silpnos ugnies.**
+- **Duonos plutelė. Traški plutelė. Plutelę mėgstu. Pyrago plutelė.**
+- **Restorano valgiaraštis. Atneškite valgiaraštį. Valgiaraščio nėra. Vaikiškas valgiaraštis.**
+- **Traškus agurkas. Traški žuvis. Traškios morkos. Sniegas traškus.**
+- **Minkšta duona. Minkštas sūris. Minkšta lova. Minkštai išvirtos bulvės.**
+- **Kietas riešutas. Kieta mėsa. Kietai virtas kiaušinis. Kietas sūris.**
+- **Rūkyta žuvis. Rūkytas sūris. Rūkyta dešra. Rūkyti šonkauliukai.**
+- **Raugintas agurkas. Raugintų kopūstų sriuba. Rauginti burokai. Rauginta morka.**
+- **Kvapnus medus. Kvapni duona. Kvapnios žolelės. Kvapnūs obuoliai.**
+- **Tiršta sriuba. Tirštas rūkas. Tiršta grietinė. Per tirštas padažas.**
+- **Skystas medus. Skysta košė. Skystas muilas. Per skysta tešla.**
+- **Smulki druska. Smulkiai supjaustyk. Smulkus lietus. Smulkūs pinigai.**
+- **Stambi druska. Stambus vyras. Stambūs gabalai. Stambiai kapok.**
+- **Rūgštokas obuolys. Rūgštoka duona. Rūgštokos uogos. Rūgštokas vynas.**
+- **Saldokas padažas. Saldoka morka. Saldokos bulvės. Saldokas kvapas.**
+- **Mažutis kačiukas. Mažutė bulvė. Mažučiai koldūnai. Mažutis gabalėlis.**
+- **Tradicinis receptas. Tradicinė šventė. Tradiciniai patiekalai. Tradicinė virtuvė.**
+- **Naminis alus. Naminė duona. Naminiai makaronai. Naminis sūris.**
+- **Druska pagal skonį. Pipirai pagal skonį. Cukraus pagal skonį. Sūdyk pagal skonį.**
+- **Retkarčiais pamaišyk. Retkarčiais valgau žuvį. Retkarčiais užeina. Retkarčiais susitinkame.**
+- **Padažas atskirai. Mokame atskirai. Miega atskirai. Virk atskirai.**
+- **Įpilk iki pusės. Puodas pilnas iki pusės. Stiklinė iki pusės. Suvalgė iki pusės.**
+- **Gero apetito! Gero apetito visiems! Ačiū, ir jums gero apetito. Skanaus ir gero apetito!**
+
+{Слова к тексту: **malkos** дрова; **grietinėlė** сливки; **vaišintis, vaišinasi, vaišinosi** угощаться; **aviena** баранина; **užsisakyti, užsisako, užsisakė** заказать; **vestuvinis** свадебный; **lašas** капля; **mirkyti, mirko, mirkė** замачивать; **miežinis (miežinės)** ячменный; **džiovinti, džiovina, džiovino** сушить; **vaikiškas** детский; **antis (antys)** утка; **cinamonas** корица; **nuryti, nuryja, nurijo** проглотить; **ūžti, ūžia, ūžė** гудеть; **degti, dega, degė** гореть; **užgesinti, užgesina, užgesino** погасить; **šonkauliukai** рёбрышки; **kačiukas** котёнок; **atskirti, atskiria, atskyrė** отделить; **žolelės** травы; **kartokas** горьковатый.||Words for the text: **malkos** firewood; **grietinėlė** cream; **vaišintis, vaišinasi, vaišinosi** to help oneself; **aviena** lamb; **užsisakyti, užsisako, užsisakė** to order; **vestuvinis** wedding (adj.); **lašas** drop; **mirkyti, mirko, mirkė** to soak; **miežinis (miežinės)** barley (adj.); **džiovinti, džiovina, džiovino** to dry; **vaikiškas** children's; **antis (antys)** duck; **cinamonas** cinnamon; **nuryti, nuryja, nurijo** to swallow; **ūžti, ūžia, ūžė** to hum; **degti, dega, degė** to burn; **užgesinti, užgesina, užgesino** to put out; **šonkauliukai** ribs; **kačiukas** kitten; **atskirti, atskiria, atskyrė** to separate; **žolelės** herbs; **kartokas** rather bitter.}
+
+EX 3 1 {Послушайте рецепт. Запишите||Listen to the recipe. Write down}: {что готовят, четыре продукта, сколько времени варить, с чем подавать||the dish, four ingredients, the cooking time, what to serve it with}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **cepelinai · kugelis · vėdarai · tarka**
+2. **gira · midus · trauktinė · faršas**
+3. **spanguolė · bruknė · mėlynė · silkė**
+4. **kapoti · lupti · tarkuoti · vaišinti**
+5. **traškus · tirštas · skystas · atskirai**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Cepelinus verda pusvalandį.** ({диалог 1||dialogue 1})
+2. **Moteris užsako skilandį.** ({диалог 2||dialogue 2})
+3. **Bulvės prie šaltibarščių yra karštos.** ({диалог 4||dialogue 4})
+4. **Tešlai reikia šalčio.** ({диалог 5||dialogue 5})
+5. **Močiutė tiksliai matavo druską.** ({текст||text})
+
+{Слова к тексту: **matuoti, matuoja, matavo** мерить; **pusvalandis** полчаса.||Words for the text: **matuoti, matuoja, matavo** to measure; **pusvalandis** half an hour.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Verdu dainuodama или man verdant?||Verdu dainuodama or man verdant?}
+
+{Спросите: кто делает первое действие и кто второе? Один и тот же: **-damas**. Разные: **-ant, -int**, а первое лицо или предмет в дательном.||Ask who does the first action and who does the second. The same: **-damas**. Different: **-ant, -int**, and the first doer goes into the dative.}
+
+| {Кто варит? Кто режет?||Who boils? Who cuts?} | {Форма||Form} |
+|---|---|
+| {я и я||I and I} | **Virdama sriubą, pjaustau duoną.** |
+| {картошка и вы||the potatoes and you} | **Bulvėms verdant, supjaustykite svogūną.** |
+| {я и муж||I and my husband} | **Man verdant sriubą, vyras pjausto duoną.** |
+
+{В рецептах чаще всего второе: варится одно, вы делаете другое. Ошибка **Virdamos bulvės, supjaustykite…** означала бы, что картошка режет лук.||Recipes mostly need the second: one thing cooks while you do another. **Virdamos bulvės…** would mean the potatoes are cutting the onion.}
+
+### {Сладковатый, малюсенький: -okas, -utis||Sweetish, tiny: -okas, -utis}
+
+| {Слово||Word} | {**-okas**: немного||**-okas**: rather} | {**-utis**: совсем маленький, ласково||**-utis**: very small, affectionate} |
+|---|---|---|
+| **saldus** | **saldokas, saldoka** | |
+| **rūgštus** | **rūgštokas, rūgštoka** | |
+| **didelis** | **didokas, didoka** | |
+| **mažas** | **mažokas, mažoka** | **mažutis, mažutė** |
+| **plonas** | **plonokas, plonoka** | **plonutis, plonutė** |
+
+{**Mažokas** значит «маловат», **didokas** «великоват, довольно большой».||**Mažokas** is "a bit small", **didokas** "fairly big".}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Bulvėms verdant / virdamos, kepkite mėsą.**
+2. **Kepant / Kepdamas mėsą, tėvas klausosi radijo.**
+3. **Mums valgant / valgydami, atėjo kaimynas.**
+4. **Įberkite druskos / pieno.**
+5. **Obuolys ne rūgštus, tik rūgštokas / rūgštoka.**
+6. **Virkite ant silpnos ugnies / ugnis.**
+
+EX 7 3 {Одно лицо или разные?||Same or different?} 1 **… (kepti) blynus, Ona dainuoja.** 2 **Onai … (kepti) blynus, vaikai laukia.** 3 **Sriubai … (virti), padenkite stalą.** 4 **… (laukti) pietų, vaikai piešia.**
+
+EX 8 3 {Сделайте «немного» или «совсем маленький»||Make "rather" or "tiny"}: **saldus, kartus, didelis, storas, mažas**
+
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **… bulves ir supjaustykite.** (nulupti, jūs)
+2. **Vakar košė …** (prisvilti)
+3. **Močiutė svečius … šakočiu.** (vaišinti, {прошлое||past})
+4. **… žiupsnelį druskos!** (įberti, tu)
+5. **Kas … stalą?** (padengti, {прошлое||past})
+6. **Kopūstus rudenį …** (rauginti, mes, {сейчас||now})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Valgėme … su grietine.** (cepelinai)
+2. **Atneškite …, prašom.** (valgiaraštis)
+3. **Kepk ant silpnos …** (ugnis)
+4. **Noriu gabalėlio …** (šakotis)
+5. **Mėsa su …** (krienai)
+6. **Mėgstu … duoną.** (naminis)
+
+{Слова к тексту: **nulupti, nulupa, nulupo** почистить.||Words for the text: **nulupti, nulupa, nulupo** to peel.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **supjaustykite / verdant / bulvėms / svogūną**
+2. **skonį / druskos / pagal / įberkite**
+3. **dainuodama / tešlą / minko / močiutė**
+4. **ant / troškinkite / ugnies / silpnos / mėsą**
+5. **grietine / patiekite / su / kugelį**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Пока варится картошка, нарежьте лук.||While the potatoes are boiling, slice the onion.}
+2. {Приятного аппетита!||Enjoy your meal!}
+3. {Соль и перец по вкусу.||Salt and pepper to taste.}
+4. {Каша пригорела.||The porridge has burned.}
+5. {Суп кисловатый, но вкусный.||The soup is rather sour but tasty.}
+6. {Накрой, пожалуйста, на стол.||Please lay the table.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Virdamos bulvės, supjaustykite svogūną.
+2. Įberkite vandens.
+3. Virkite ant silpnos ugnis.
+4. Man valgydamas, skambėjo telefonas.
+5. Norėčiau keptą duonos.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Готовим вместе||Cooking together}. {Один объясняет, как готовить любимое блюдо, другой готовит и всё время переспрашивает: сколько, сколько минут, что пока делать.||One explains how to make a favourite dish, the other cooks and keeps asking: how much, how many minutes, what to do meanwhile.}
+
+EX 16 5 {Рецепт||A recipe}. {Напишите рецепт блюда вашей страны: список продуктов, восемь шагов, два раза «пока варится…», как подавать, когда его едят.||Write a recipe from your country: the ingredients, eight steps, "while it is cooking…" twice, how to serve it, when it is eaten.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Два раза верно **-ant, -int** с дательным||**-ant, -int** with the dative used correctly twice}
+- {Один раз верно **-damas**||**-damas** used correctly once}
+- {Продукты в родительном: **žiupsnelis druskos**||Ingredients in the genitive: **žiupsnelis druskos**}
+- {**Įberti** о сухом, **įpilti** о жидком||**Įberti** for dry things, **įpilti** for liquids}
+- {Есть слово на **-okas** или **-utis**||A word in **-okas** or **-utis** is used}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 46.** Задания 15–20 повторяют уроки 1–44.||20 items, one point each. **16 points open unit 46.** Items 15 to 20 repeat units 1 to 44.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что надо делать, пока варится суп?||What should you do while the soup cooks?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {С чем подают оладьи?||What are the pancakes served with?} | 1 | {Слова||Words} |
+| 3 | {Что значит **įdaras**?||What does **įdaras** mean?} | 1 | {Слова||Words} |
+| 4 | {Напиток из хлеба||A drink made from bread}: **gira / silkė / tarka** | 1 | {Слова||Words} |
+| 5 | **Tešlai kylant / kildama, plakite kiaušinius.** | 2 | {Выбор формы||Choice of form} |
+| 6 | **Laukdamas / Laukiant autobuso, skaitau.** | 2 | {Выбор формы||Choice of form} |
+| 7 | **Citrina rūgšti, o obuolys tik rūgštokas / rūgštus.** | 2 | **-okas** |
+| 8 | **Mėsai …, nulupkite bulves.** (kepti) | 3 | **-ant** |
+| 9 | **… sriubą, mama klausosi radijo.** (virti) | 3 | **-damas** |
+| 10 | {Сделайте||Make} **-okas**: **kartus** → … | 3 | **-okas** |
+| 11 | **ant** + ugnis → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar pienas …** (prisvilti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **skonį / druskos / pagal / dėkite** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Приятного аппетита!»||In Lithuanian: *Enjoy your meal!*} | 4 | {Фразы||Phrases} |
+| 15 | **Matau moterį, … prie durų.** (stovėti) | 3 | {Урок 44||Unit 44} |
+| 16 | **Ar … skambino?** ({кто-нибудь||anyone}) | 3 | {Урок 44||Unit 44} |
+| 17 | **Kuo ilgiau verda, … skaniau.** | 3 | {Урок 43||Unit 43} |
+| 18 | **Namas, … gyvenu, senas.** (kuris) | 3 | {Урок 42||Unit 42} |
+| 19 | **Reikia laiko …** (miegas) | 3 | {Урок 40||Unit 40} |
+| 20 | **Karui …, jie grįžo.** (pasibaigti) | 3 | {Урок 39||Unit 39} |
+
+{Слова к тексту: **kilti, kyla, kilo** подниматься.||Words for the text: **kilti, kyla, kilo** to rise.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Пока варится картошка» **bulvėms verdant**: картошка в дательном, потому что режете лук вы, а не она.
+- По-русски «варя суп, зазвонил телефон» тоже ошибка. По-литовски правильно **man verdant sriubą, suskambo telefonas**.
+- **-okas** это «-оватый»: **saldokas, rūgštokas, didokas**.
+- **Įberti** о сухом, **įpilti** о жидком: русские «насыпать» и «налить».
+- **Lupti** о кожуре (картофель, апельсин), **plauti** о воде.
+@en
+- **While the potatoes are boiling** is **bulvėms verdant**: the potatoes are in the dative because you, not they, slice the onion.
+- **Cooking soup, she sang** has one subject: **virdama sriubą, ji dainavo**.
+- **-okas** is English "-ish" or "rather": **saldokas** (sweetish), **didokas** (biggish).
+- **To pour** is **pilti** for liquids and **berti** for salt, sugar or groats.
+- **Enjoy your meal** is **gero apetito** or **skanaus**.
+@end
+
+{Слова к тексту: **suskambti, suskamba, suskambo** зазвонить.||Words for the text: **suskambti, suskamba, suskambo** to ring.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Šiandien verdame žirnių sriubą. Reikės žirnių, rūkytos mėsos, dviejų morkų ir svogūno. Žirnius užpilkite vandeniu ir virkite pusantros valandos ant silpnos ugnies. Druskos dėkite pagal skonį. Patiekite su kepta duona.** |
+| 11 | 1 **Bulvėms verdant, supjaustykite svogūną.** · 2 **Močiutė minko tešlą dainuodama.** · 3 **Įberkite žiupsnelį druskos.** · 4 **Sriuba rūgštoka, bet kvapni.** · 5 **Troškinkite mėsą ant silpnos ugnies.** |
+| {Тест||Test} 1 | **Sriubai verdant, sukapokite petražoles.** |
+| {Тест||Test} 2 | **Bulvinius blynus patiekiame su grietine.** |
+
+{Слова к тексту: **pusantros** полторы.||Words for the text: **pusantros** one and a half.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **miegantis vaikas** · 2 **duoną kepanti moteris** · 3 **laukiantys žmonės** · 4 **su skaitančiu vyru** · 5 **matau šokančią merginą** |
+| 2 | 1 **Kažkas** · 2 **kas nors** · 3 **bet kas** · 4 **ko nors** |
+| 3 | {гороховый суп · горох, копчёное мясо, две моркови, лук · полтора часа · с жареным хлебом||pea soup · peas, smoked meat, two carrots, an onion · an hour and a half · with fried bread} |
+| 4 | 1 **tarka** · 2 **faršas** · 3 **silkė** · 4 **vaišinti** · 5 **atskirai** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 неверно||1 true · 2 false · 3 true · 4 false · 5 false} |
+| 6 | 1 **verdant** · 2 **Kepdamas** · 3 **valgant** · 4 **druskos** · 5 **rūgštokas** · 6 **ugnies** |
+| 7 | 1 **Kepdama** · 2 **kepant** · 3 **verdant** · 4 **Laukdami** |
+| 8 | **saldokas, kartokas, didokas, storokas, mažutis (mažokas)** |
+| 9 | 1 **Nulupkite** · 2 **prisvilo** · 3 **vaišino** · 4 **Įberk** · 5 **padengė** · 6 **rauginame** |
+| 10 | 1 **cepelinus** · 2 **valgiaraštį** · 3 **ugnies** · 4 **šakočio** · 5 **krienais** · 6 **naminę** |
+| 12 | 1 **Bulvėms verdant, supjaustykite svogūną.** · 2 **Įberkite druskos pagal skonį.** · 3 **Močiutė minko tešlą dainuodama.** · 4 **Troškinkite mėsą ant silpnos ugnies.** · 5 **Kugelį patiekite su grietine.** |
+| 13 | 1 **Bulvėms verdant, supjaustykite svogūną.** · 2 **Gero apetito!** · 3 **Druska ir pipirai pagal skonį.** · 4 **Košė prisvilo.** · 5 **Sriuba rūgštoka, bet skani.** · 6 **Padenk, prašom, stalą.** |
+| 14 | 1 **Bulvėms verdant, supjaustykite svogūną.** · 2 **Įpilkite vandens.** · 3 **Virkite ant silpnos ugnies.** · 4 **Man valgant, skambėjo telefonas.** · 5 **Norėčiau keptos duonos.** |
+| {Тест||Test} | 1) {нарубить петрушку||chop the parsley} · 2) {со сметаной||with sour cream} · 3) {начинка||filling} · 4) **gira** · 5) **kylant** · 6) **Laukdamas** · 7) **rūgštokas** · 8) **kepant** · 9) **Virdama** · 10) **kartokas** · 11) **ugnies** · 12) **prisvilo** · 13) **Druskos dėkite pagal skonį.** · 14) **Gero apetito!** · 15) **stovinčią** · 16) **kas nors** · 17) **tuo** · 18) **kuriame** · 19) **miegui** · 20) **pasibaigus** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

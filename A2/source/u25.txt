@@ -1,0 +1,434 @@
+# {A2, урок 25: У врача||A2 unit 25: At the doctor}
+
+{После этого урока вы сможете записаться к врачу, рассказать о симптомах и аллергии, понять назначения и вызвать скорую по номеру 112. В уроке 55 новых слов, дательный множественного у существительных (**alergiška riešutams**), **sirgti** с творительным (**sergu gripu**), приставка **nebe-**, «больше не», и сравнение наречий: **geriau, dažniau**.||After this unit you can make a doctor's appointment, describe symptoms and allergies, follow a treatment plan and call an ambulance on 112. The unit has 55 new words, the dative plural of nouns (**alergiška riešutams**), **sirgti** with the instrumental (**sergu gripu**), the prefix **nebe-**, "no longer", and comparing adverbs: **geriau, dažniau**.}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (14)
+susir̃gti, sùserga, susir̃go|заболеть|to fall ill|
+gýdyti, gýdo, gýdė|лечить|to treat|
+gýdytis, gýdosi, gýdėsi|лечиться|to have treatment|
+pasveĩkti, pasveĩksta, pasveĩko|выздороветь|to get well|
+karščiúoti, karščiúoja, karščiãvo|температурить|to have a fever|
+čiáudėti, čiáudi, čiáudėjo|чихать|to sneeze|
+kvėpúoti, kvėpúoja, kvėpãvo|дышать|to breathe|
+nukrìsti, nukriñta, nukrìto|упасть|to fall down|
+susižeĩsti, susìžeidžia, susìžeidė|пораниться|to hurt oneself|
+išrašýti, išrãšo, išrãšė|выписать|to prescribe, to write out|
+vartóti, vartója, vartójo|принимать, употреблять|to take, to use|
+įvỹkti, įvỹksta, įvỹko|произойти|to happen|
+rūpė́ti, rū̃pi, rūpė́jo|волновать, быть важным|to matter, to concern|
+mèsti, mẽta, mẽtė|бросить|to quit, to throw|
+G {Болезни и симптомы||Illnesses and symptoms} (12)
+aler̃gija|аллергия|allergy|
+simptòmas|симптом|symptom|
+anginà|ангина|tonsillitis|
+plaũčių uždegìmas|воспаление лёгких|pneumonia|
+žaizdà|рана|wound|
+kraũjas|кровь|blood|
+kraujóspūdis|давление (кровяное)|blood pressure|
+lū̃žis|перелом|fracture|
+tráuma|травма|injury|
+núovargis|усталость|tiredness|
+strèsas|стресс|stress|
+nẽmiga|бессонница|insomnia|
+G {Тело||The body} (8)
+kū́nas|тело|body|
+kãklas|шея|neck|
+petỹs|плечо|shoulder|peties petį petyje pečiai pečių pečius pečiams
+kẽlis|колено|knee|kelio kelį kelyje keliai kelių kelius keliams
+pėdà|стопа|foot|
+skrañdis|желудок|stomach|
+plaũčiai (E4)|лёгкие|lungs|plaučių plaučius plaučiams
+nãgas|ноготь|nail (finger, toe)|
+G {Врачи и лечение||Doctors and treatment} (14)
+šeĩmos gýdytojas, šeĩmos gýdytoja|семейный врач|family doctor|
+slaugýtojas, slaugýtoja|медбрат, медсестра|nurse|
+poliklìnika|поликлиника|clinic, health centre|
+registratūrà|регистратура|reception desk|
+greitóji pagálba|скорая помощь|ambulance|greitąją greitosios greitajai pagalbą
+tyrìmas|анализ, исследование|test, examination|
+gýdymas|лечение|treatment|
+operãcija|операция|operation|
+skiẽpas|прививка|vaccination|
+tẽpalas|мазь|ointment|
+tvar̃stis|бинт, повязка|bandage|
+pléistras|пластырь|plaster|
+antibiòtikas|антибиотик|antibiotic|
+draudìmas|страховка|insurance|
+G {Какой? Какая?||What kind?} (3)
+aler̃giškas, alèrgiška|страдающий аллергией|allergic|
+stiprùs, stiprì|сильный|strong|
+bū́tinas, būtinà|необходимый|necessary|
+G {Коротко||Short words} (4)
+nebe-|больше не|no longer|nebe
+dãžniau|чаще|more often|
+rečiaũ|реже|less often|
+galbū́t|может быть|perhaps|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {обычно во множественном||usually plural} | **plaučiai** | **sveiki plaučiai, daug antibiotikų plaučiams** |
+| — | {согласная меняется, **t → č**||the consonant changes, **t → č**} | **petys** | **peties, petį; pečiai, pečių** |
+
+{**Kelis** это «колено», а **kelias** «дорога». Во множественном они похожи: **keliai**.||**Kelis** is a knee and **kelias** is a road. In the plural both are **keliai**.}
+
+## {Шаг 1. Разминка: урок 24 и раньше||Step 1. Warm-up: unit 24 and earlier}
+
+__{Читаем вслух: слова урока 24||Read aloud: words of unit 24}__
+
+**Išpardavimas! Lukas ilgai renkasi kostiumą. Matavimosi kabinoje jis matuojasi pilką švarką: rankovės per trumpos. Tada tą patį švarką, bet kitą dydį. Medžiaga plona, lengva, vilna ir šilkas, labai kokybiška prekė. Kaklaraištis dryžuotas, diržas odos, madingi sportbačiai: ypač patogūs! Vietoj džinsų jis pasiima storas kojines. Žmonai Lukas perka lino palaidinę arba medvilnės suknelę. Tokią pačią ji dėvėjo vasarą. Iš viso jis išleido šimtą eurų, piniginė tuščia. Namie Lukas mato: trūksta sagos, kišenėje skylė, užtrauktukas neveikia, o ant rankinės dėmė. Toks brangus kostiumas! Internetinė parduotuvė sutinka pakeisti prekes arba grąžinti pinigus. Pristatymas šiek tiek vėluoja, užsakymas sunkus, bet kurjeris pristato viską. Lukas viską išsirinko!**
+
+EX 1 3 {Много. Поставьте в винительный||Many. Use the accusative plural}: **matau…** (geras draugas), (graži rankinė), (šis namas), (sunkus lagaminas), (ta pati mergina)
+
+EX 2 3 {Слишком…||Too…} {Закончите||Finish}: **batai per … (mažas), suknelė per … (ilgas), kaina per … (didelis), kavos per … (daug), kojinės per … (storas)**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Регистратура||Dialogue 1. At the reception desk}__
+
+- **Poliklinikos registratūra, klausau.**
+- **Laba diena. Norėčiau užsirašyti pas šeimos gydytoją.**
+- **Kokie simptomai?**
+- **Karščiuoju, kosėju ir čiaudžiu. Labai skauda gerklę.**
+- **Ar galėtumėte ateiti šiandien be ketvirčio trys?**
+- **Taip, ačiū. Ar reikia draudimo kortelės?**
+
+__{Диалог 2. У семейного врача||Dialogue 2. At the family doctor's}__
+
+- **Kokie simptomai?**
+- **Stiprus kosulys, temperatūra, sunku kvėpuoti.**
+- **Klausau plaučių. Kvėpuokite. Dar, dar!**
+- **Ar aš sergu plaučių uždegimu?**
+- **Ne, jūs sergate angina. Išrašysiu antibiotikų.**
+- **Aš alergiška antibiotikams!**
+
+__{Диалог 3. Звонок 112||Dialogue 3. Calling 112}__
+
+- **Greitoji pagalba, 112. Kas įvyko?**
+- **Vyras nukrito nuo laiptų. Jis nebekalba!**
+- **Ar jis kvėpuoja?**
+- **Taip, bet ant galvos žaizda, daug kraujo.**
+- **Jau važiuojame! Koks adresas?**
+- **Liepų gatvė dvylika. Skubėkite!**
+
+__{Диалог 4. Колено||Dialogue 4. The knee}__
+
+- **Kur susižeidėte?**
+- **Stadione. Žaidžiau futbolą ir nukritau. Skauda kelį ir pėdą.**
+- **Galbūt lūžis. Reikia tyrimo.**
+- **Ar būtina operacija?**
+- **Ne, lūžio nėra. Slaugytoja duos tvarstį ir tepalo.**
+- **Ar galiu bėgioti? – Kol kas nebebėgiokite!**
+
+__{Диалог 5. Бессонница||Dialogue 5. Insomnia}__
+
+- **Kaip jaučiatės?**
+- **Blogai. Nemiga ir nuovargis. Darbe stresas.**
+- **Kiek kavos geriate?**
+- **Penkis puodelius. Anksčiau gėriau rečiau.**
+- **Meskite kavą, dažniau vaikščiokite ir anksčiau gulkitės.**
+- **O vaistai? – Vaistų nereikia. Jūsų kraujospūdis geras.**
+
+__{Диалог 6. Уже лучше||Dialogue 6. Feeling better}__
+
+- **Kaip sveikata? Ar pasveikai?**
+- **Taip, nebekosėju ir nebekarščiuoju.**
+- **O vaikai?**
+- **Vaikams taip pat geriau. Vaistus jie jau baigė vartoti.**
+- **Puiku! Man rūpėjo, kaip jūs gydotės.**
+- **Ačiū. Kitą rudenį vaikams reikės skiepų!**
+
+__{Текст. Больная семья||Text. A sick family}__
+
+**Šią savaitę Petraičių šeima serga. Pirmas susirgo Jonas: jis čiaudėjo ir karščiavo. Paskui susirgo sesuo Eglė: ji serga angina, jai skauda gerklę ir kaklą. Priežastis? „Vėjas!“ – sako mama. „Ne vėjas, o ledai!“ – sako tėvas. Šeimos gydytoja apžiūrėjo vaikus, išrašė vaikams vaistų ir sirupo. Eglė alergiška antibiotikams, todėl gydymas paprastas: arbata su medumi, daug vaisių ir lova. Penktadienį vaikai pasveiko, bet susirgo tėvas. O tėvai serga sunkiau negu vaikai! Tėvas guli ir skundžiasi: „Man skauda kūną: petį, kelį, skrandį ir nagus!“ Jo temperatūra trisdešimt septyni. „Galbūt kviesti greitąją pagalbą?“ – klausia mama ir juokiasi. Vaikai rūpinasi tėvu: neša arbatą ir knygą. Po dviejų dienų tėvas nebekosėja, simptomų nebėra. Šeima vėl sveika, bet mama… čiaudi!**
+
+__{Читаем вслух: кому? многим||Read aloud: to whom? to many}__
+
+| {Одному||To one} | {Многим||To many} |
+|---|---|
+| **padedu vaikui** | **padedu vaikams** |
+| **dėkoju gydytojui** | **dėkoju gydytojams** |
+| **skambinu slaugytojai** | **skambinu slaugytojoms** |
+| **alergija riešutui** | **alergija riešutams** |
+| **alergija katei** | **alergija katėms** |
+| **rašau broliui** | **rašau broliams** |
+| **padedu seseriai** | **padedu seserims** |
+| **patariu žmogui** | **patariu žmonėms** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Aš sergu gripu, brolis serga angina, dėdė serga plaučių uždegimu.**
+- **Angina ar gripas? Simptomai tie patys, tik angina sunki.**
+- **Esu alergiškas katėms, o žmona alergiška braškėms ir žuvims.**
+- **Alergija šunims? Alergija gėlėms? Reikia tyrimo!**
+- **Kraujo tyrimas rytoj aštuntą. Prieš tyrimą nevalgykite.**
+- **Kraujospūdis per didelis. Kraujospūdį matuokite dažniau, druskos valgykite rečiau.**
+- **Stresas darbe, stresas namie, todėl nemiga ir nuovargis.**
+- **Nemiga? Vakare nebegerkite kavos! Galbūt padės dušas.**
+- **Nuovargis nebe toks stiprus. Aš jau geriau miegu.**
+- **Tepalas peties skausmui, tvarstis žaizdai, pleistras pirštui.**
+- **Žaizda maža, reikia tik pleistro. Pleistrai vaistinėje, pleistras kainuoja mažai.**
+- **Sūnus nukrito nuo dviračio ir susižeidė pėdą. Pėdos trauma, bet ne lūžis.**
+- **Lūžis rimtas, reikia operacijos. Po operacijos ilgas gydymas.**
+- **Operacija ligoninėje, tyrimai poliklinikoje, vaistai vaistinėje.**
+- **Poliklinika dirba nuo septynių, registratūra taip pat.**
+- **Slaugytojas registratūroje, slaugytoja prie ligonio.**
+- **Gydymas ilgas: gydysitės du mėnesius. Vartokite vaistus kasdien!**
+- **Gydytojai gydo, vaistininkai pataria, o aš gydausi arbata.**
+- **Petys, kelis, kaklas, skrandis: kūnas pavargęs!**
+- **Kelis skauda, nagas lūžo, pečius taip pat skauda.**
+- **Skrandis tuščias, kvėpuoju lengvai: ruošiuosi tyrimui.**
+- **Stiprūs plaučiai, stipri širdis, sveikas kūnas. Metei rūkyti? – Mečiau!**
+- **Mano sveikata man rūpi. O tau ar rūpi?**
+- **Įvyko avarija! Ar yra traumų? Kas susižeidė?**
+- **Greitoji pagalba atvažiavo greičiau negu taksi. Greitąją pagalbą kvieskite tik skubiai!**
+- **Draudimas būtinas. Be draudimo gydymas brangus.**
+- **Antibiotikas nuo gripo nepadeda. Antibiotikus vartokite tik su receptu.**
+- **Skiepas nuo gripo būtinas? Taip, skiepai būtini seneliams ir vaikams.**
+- **Vartojau tepalą savaitę. Gydytoja išrašė ir kitą tepalą.**
+- **Susirgau penktadienį, pasveikau trečiadienį. Greitai pasveiksi ir tu!**
+- **Čiaudžiu ir karščiuoju. Karščiuoji? Matuok temperatūrą!**
+- **Vakar įvyko svarbus susitikimas. Galbūt kvėpuosime ramiau.**
+- **Nagai trumpi, švarūs. Slaugytojai būtini trumpi nagai.**
+- **Būtina gerti daug vandens, būtina ir sportuoti.**
+- **Rečiau sergu, dažniau sportuoju. Stresas nebe mano problema!**
+- **Simptomas nebe tas pats: nebečiaudžiu, bet skauda petį.**
+- **Vaikas susirgo, gydyti reikia tuoj. Kas gydo vaikus? Vaikus gydė sena gydytoja.**
+- **Gydausi namie: guliu, geriu arbatą. Senelis gydėsi ligoninėje.**
+- **Nukritau nuo laiptų ir susižeidžiau. Trauma maža, gydyti nereikia. Atsargiai, nenukriskite!**
+- **Kraujas ant grindų! Kas įvyko? Ar tu susižeidei? – Ne, tai pomidorų sultys!**
+- **Vaikas čiaudi, tėvas čiaudi, šuo čiaudi: galbūt alergija gėlėms?**
+- **Mesk kavą, mesk stresą! Tau rūpi darbas, o man rūpi tavo sveikata.**
+- **Simptomai: kaklo skausmas, pėdų skausmas, nuovargis. Kūnui reikia ramių dienų.**
+- **Žaizda ant pėdos. Poliklinikoje žaizdą plovė ir davė tvarstį.**
+- **Kraujospūdis geras, kraujo tyrimas geras. Gydytoja išrašė tik tepalą.**
+- **Registratūroje klausia: „Ar turite draudimą? Draudimas būtinas!“ Turiu!**
+- **Po traumos kelis stiprus, bet nemiga ir stresas kasdien. Gydymas: jūra!**
+- **Skrandis tuščias, o nagai ilgi: laikas valgyti ir kirpti nagus!**
+- **Poliklinikoje kraujo tyrimas, o ligoninėje kaklo operacija. Kas įvyko? Įvyko trauma darbe.**
+- **Kūnas sveikas, kaklas nebeskauda.**
+- **Tvarstis per plonas, tvarstį keiskite kasdien.**
+
+EX 3 1 {Послушайте. Запишите для врача||Listen. Write down for the doctor}: {две жалобы, аллергия, какие лекарства принимает||two complaints, an allergy, what medicine they take}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **kelis · petys · kaklas · tvarstis**
+2. **angina · gripas · nemiga · registratūra**
+3. **tepalas · pleistras · tabletė · lūžis**
+4. **slaugytoja · vaistininkas · gydytojas · skiepas**
+5. **čiaudėti · kosėti · karščiuoti · pasveikti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Moteris eis pas gydytoją šiandien.** ({диалог 1||dialogue 1})
+2. **Moteris serga plaučių uždegimu.** ({диалог 2||dialogue 2})
+3. **Vyras nekvėpuoja.** ({диалог 3||dialogue 3})
+4. **Vyrui reikia operacijos.** ({диалог 4||dialogue 4})
+5. **Eglė alergiška antibiotikams.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Кому? Дательный множественного||To whom? The dative plural}
+
+| {Кто?||Nominative} | {Кому?||Dative} | {Окончание||Ending} |
+|---|---|---|
+| **draugai, vaikai** | **draugams, vaikams** | **-ams** |
+| **broliai, svečiai** | **broliams, svečiams** | **-iams** |
+| **mamos, slaugytojos** | **mamoms, slaugytojoms** | **-oms** |
+| **katės, braškės** | **katėms, braškėms** | **-ėms** |
+| **žuvys, seserys, šunys** | **žuvims, seserims, šunims** | **-ims** |
+| **turgūs** | **turgums** | **-ums** |
+
+{Где нужен: **padėti, dėkoti, patarti, alergiškas, alergija, reikia, skaudėti (galvą)**. **Vaikams skauda gerklę.**||Where you need it: **padėti, dėkoti, patarti, alergiškas, alergija, reikia, skaudėti (galvą)**. **Vaikams skauda gerklę.**}
+
+### {Sirgti + чем||Sirgti + instrumental}
+
+{**Sergu gripu, sergi angina, serga plaučių uždegimu.** Предлога нет, как и в русском.||**Sergu gripu, sergi angina, serga plaučių uždegimu.** There is no preposition: "I am ill with flu".}
+
+### {Больше не: nebe-||No longer: nebe-}
+
+| {Раньше||Before} | {Теперь||Now} |
+|---|---|
+| **kosėju** | **nebekosėju** |
+| **rūko** | **neberūko** |
+| **yra laiko** | **nebėra laiko** |
+
+### {Лучше, чаще, раньше||Better, more often, earlier}
+
+| {Как?||How?} | {Как ещё?||Comparative} |
+|---|---|
+| **gerai, blogai** | **geriau, blogiau** |
+| **dažnai, retai** | **dažniau, rečiau** |
+| **greitai, lėtai** | **greičiau, lėčiau** |
+| **anksti, vėlai** | **anksčiau, vėliau** |
+| **daug, mažai** | **daugiau, mažiau** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Jis serga gripas / gripu.**
+2. **Ona alergiška riešutai / riešutams.**
+3. **Dėkoju slaugytojoms / slaugytojas.**
+4. **Vakar karščiavau, šiandien nebekarščiuoju / nekarščiavau.**
+5. **Dabar jaučiuosi gerai / geriau negu vakar.**
+6. **Jeigu sirgčiau, eisiu / eičiau pas gydytoją.**
+
+EX 7 3 {Аллергия на что?||Allergic to what?} **Esu alergiškas…**: **katės, riešutai, braškės, vaistai, šunys**
+
+EX 8 3 {Больше не. Образец||No longer. Example}: **Rūkau. → Neberūkau.**
+
+1. **Čiaudžiu.**
+2. **Skauda.**
+3. **Karščiuojame.**
+4. **Geriu kavą.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar vaikas … nuo kėdės.** (nukristi)
+2. **Gydytojas … man tabletes, turiu receptą.** (išrašyti)
+3. **… vaistus tris kartus per dieną!** (vartoti, jūs)
+4. **Jonas … rytoj arba poryt.** (pasveikti)
+5. **Kas čia vakar …?** (įvykti)
+6. **Jeigu …, nesėdėčiau darbe.** (karščiuoti, aš)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Mama padeda …** (vaikai)
+2. **Tėvas serga …** (angina)
+3. **Skiepai … nemokami.** (seneliai)
+4. **Patariu …** (draugės)
+5. **Tepalas nuo … skausmo.** (petys)
+6. **Reikia dviejų …** (pleistras)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **alergiška / esu / antibiotikams**
+2. **šeimos / užsirašyti / pas / norėčiau / gydytoją**
+3. **serga / vaikai / gripu**
+4. **pagalbą / greitąją / kvieskite**
+5. **geriau / negu / jaučiuosi / vakar**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я болею ангиной.||I have tonsillitis.}
+2. {У меня аллергия на кошек.||I am allergic to cats.}
+3. {Что случилось?||What happened?}
+4. {Я больше не курю.||I no longer smoke.}
+5. {Детям нужны прививки.||The children need vaccinations.}
+6. {Мне уже лучше.||I am already better.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Aš sergu gripą.
+2. Esu alergiškas riešutus.
+3. Padedu mano draugai.
+4. Šiandien jaučiuosi daugiau gerai.
+5. Aš jau ne nekosėju.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {На приёме||At the doctor's}. {Больной рассказывает, что болит, когда началось и на что у него аллергия. Врач спрашивает, советует и выписывает лекарство. Во второй сценке позвоните 112 и ответьте на вопросы.||The patient says what hurts, when it started and what they are allergic to. The doctor asks, advises and prescribes. In a second scene, call 112 and answer the questions.}
+
+EX 16 5 {Письмо учителю или начальнику||A letter to a teacher or manager}. {Восемь-десять предложений: чем вы болеете, какие симптомы, что сказал врач, какие лекарства принимаете, чего больше не делаете и когда вернётесь.||Eight to ten sentences: what illness you have, the symptoms, what the doctor said, what medicine you take, what you no longer do and when you will be back.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**Sergu** стоит с творительным||**Sergu** is used with the instrumental}
+- {Есть дательный множественного (**alergiškas riešutams**)||There is a dative plural (**alergiškas riešutams**)}
+- {Есть глагол с **nebe-**||There is a verb with **nebe-**}
+- {Есть **geriau**, **dažniau** или **rečiau**||**geriau**, **dažniau** or **rečiau** is used}
+- {Названы лечение и срок||The treatment and how long it takes are named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 26.** Задания 15–20 повторяют уроки 1–24.||20 items, one point each. **16 points open unit 26.** Items 15 to 20 repeat units 1 to 24.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что болит?||What hurts?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {На что у ребёнка аллергия?||What is the child allergic to?} | 1 | {Слова||Words} |
+| 3 | {Что значит **žaizda**?||What does **žaizda** mean?} | 1 | {Слова||Words} |
+| 4 | {Врач назначает его при ангине||The doctor prescribes it for tonsillitis}: **antibiotikas / tvarstis / skiepas** | 1 | {Слова||Words} |
+| 5 | **Padedu kaimynams / kaimynai.** | 2 | {Дательный||Dative} |
+| 6 | **Sergu angina / anginą.** | 2 | **sirgti** |
+| 7 | **Šiandien jaučiuosi blogai / blogiau negu vakar.** | 2 | {Сравнение||Comparison} |
+| 8 | **dėkoju** + gydytojos → … | 3 | {Дательный||Dative} |
+| 9 | **patariu** + svečiai → … | 3 | {Дательный||Dative} |
+| 10 | **Dirbu.** {«больше не»||no longer} → … | 3 | **nebe-** |
+| 11 | **anksti** {сравнительная||comparative} → … | 3 | {Сравнение||Comparison} |
+| 12 | **Vakar Tomas … ranką.** (susižeisti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **katėms / sūnus / alergiškas** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Вызовите скорую!»||In Lithuanian: *Call an ambulance!*} | 4 | {Фразы||Phrases} |
+| 15 | **Perku** + šie balti batai → … | 3 | {Урок 24||Unit 24} |
+| 16 | **Kaina** {слишком||too} **… (didelis)** | 3 | {Урок 24||Unit 24} |
+| 17 | **Ar tu … man padėti?** (galėti, {«бы»||conditional}) | 3 | {Урок 23||Unit 23} |
+| 18 | **be** + medinė tvora → … | 3 | {Урок 22||Unit 22} |
+| 19 | **Rytoj aš … anksti.** (gultis) | 3 | {Урок 21||Unit 21} |
+| 20 | **Senamiesčio … daug turistų.** (kavinė, {много||plural}) | 3 | {Урок 18||Unit 18} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Sirgti** как русское «болеть чем»: **sergu gripu**.
+- **Alergiškas** требует дательного: **alergiškas riešutams**, а по-русски «аллергия на орехи».
+- **Nebe-** это «больше не»: **nebekosėju**. Просто **nekosėju** значит «не кашляю».
+- **Man skauda galvą**: голова в винительном. **Vaikams skauda gerklę**.
+- В сравнении наречие кончается на **-iau**: **geriau, dažniau, greičiau**; **t** перед ним меняется в **č**.
+- **Vartoti vaistus** «принимать лекарства»; про таблетки говорят и **gerti**.
+@en
+- **I have flu** is **sergu gripu**: "I am ill" plus the instrumental, with no "have".
+- **Allergic to** needs the dative: **alergiška katėms, alergiškas riešutams**.
+- **Nebe-** means "no longer": **neberūkau**, "I no longer smoke". It replaces **ne-**.
+- **Adverbs compare with -iau:** **geriau** (better), **dažniau** (more often), **greičiau** (faster).
+- **To take medicine** is **vartoti** or, for tablets and syrup, **gerti vaistus**.
+- **112** is the one number for ambulance, police and fire brigade.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, gydytojau. Man skauda skrandį, labai didelis nuovargis. Esu alergiška pienui. Vartoju vaistus nuo kraujospūdžio.** |
+| 11 | 1 **Sergu gripu ir karščiuoju.** · 2 **Esu alergiška riešutams.** · 3 **Gydytojas išrašė antibiotikų.** · 4 **Jaučiuosi geriau, nebekosėju.** · 5 **Kvieskite greitąją pagalbą!** |
+| {Тест||Test} 1 | **Vakar nukritau, dabar labai skauda petį.** |
+| {Тест||Test} 2 | **Mano sūnus alergiškas šunims ir braškėms.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **gerus draugus, gražias rankines, šiuos namus, sunkius lagaminus, tas pačias merginas** |
+| 2 | **per maži, per ilga, per didelė, per daug, per storos** |
+| 3 | {болит желудок, устала · молоко · от давления||stomach ache, tiredness · milk · blood pressure medicine} |
+| 4 | 1 **tvarstis** · 2 **registratūra** · 3 **lūžis** · 4 **skiepas** · 5 **pasveikti** |
+| 5 | {1 верно · 2 неверно · 3 неверно · 4 неверно · 5 верно||1 true · 2 false · 3 false · 4 false · 5 true} |
+| 6 | 1 **gripu** · 2 **riešutams** · 3 **slaugytojoms** · 4 **nebekarščiuoju** · 5 **geriau** · 6 **eičiau** |
+| 7 | **katėms, riešutams, braškėms, vaistams, šunims** |
+| 8 | 1 **Nebečiaudžiu.** · 2 **Nebeskauda.** · 3 **Nebekarščiuojame.** · 4 **Nebegeriu kavos.** |
+| 9 | 1 **nukrito** · 2 **išrašė** · 3 **Vartokite** · 4 **pasveiks** · 5 **įvyko** · 6 **karščiuočiau** |
+| 10 | 1 **vaikams** · 2 **angina** · 3 **seneliams** · 4 **draugėms** · 5 **peties** · 6 **pleistrų** |
+| 12 | 1 **Esu alergiška antibiotikams.** · 2 **Norėčiau užsirašyti pas šeimos gydytoją.** · 3 **Vaikai serga gripu.** · 4 **Kvieskite greitąją pagalbą!** · 5 **Jaučiuosi geriau negu vakar.** |
+| 13 | 1 **Sergu angina.** · 2 **Esu alergiškas (alergiška) katėms.** · 3 **Kas įvyko?** · 4 **Neberūkau.** · 5 **Vaikams reikia skiepų.** · 6 **Man jau geriau.** |
+| 14 | 1 **Aš sergu gripu.** · 2 **Esu alergiškas riešutams.** · 3 **Padedu savo draugams.** · 4 **Šiandien jaučiuosi geriau.** · 5 **Aš jau nebekosėju.** |
+| {Тест||Test} | 1) {плечо||the shoulder} · 2) {на собак и клубнику||dogs and strawberries} · 3) {рана||wound} · 4) **antibiotikas** · 5) **kaimynams** · 6) **angina** · 7) **blogiau** · 8) **gydytojoms** · 9) **svečiams** · 10) **Nebedirbu.** · 11) **anksčiau** · 12) **susižeidė** · 13) **Sūnus alergiškas katėms.** · 14) **Kvieskite greitąją pagalbą!** · 15) **šiuos baltus batus** · 16) **per didelė** · 17) **galėtum** · 18) **medinės tvoros** · 19) **gulsiuosi** · 20) **kavinėse** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

@@ -1,0 +1,410 @@
+# {A1, урок 13: Мой дом||A1 unit 13: My home}
+
+{После этого урока вы сможете описать квартиру или дом, сказать, где что стоит и чего нет, и сравнить два жилья. В уроке 50 новых слов, **nėra** с родительным падежом и сравнение: больше, самый большой.||After this unit you can describe a flat or a house, say where things are and what is missing, and compare two homes. The unit has 50 new words, **nėra** with the genitive, and comparison: bigger, the biggest.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Дом и комнаты||House and rooms} (14)
+nãmas, namaĩ (E5)|дом; namaĩ: дома или свой дом|house; namaĩ: houses or home|name namo namą namų namus namu
+svetaĩnė|гостиная|living room|
+miegamàsis|спальня|bedroom|miegamojo miegamąjį miegamajame miegamieji
+vonià|ванная; ванна|bathroom; bath|
+korìdorius|коридор|corridor|
+balkònas|балкон|balcony|
+síena|стена|wall|
+griñdys (E4)|пол|floor|
+lùbos (E4)|потолок|ceiling|lubų lubas
+dùrys (E4)|дверь|door|
+stógas|крыша|roof|
+kiẽmas|двор|yard|
+sõdas|сад|garden|
+garãžas|гараж|garage|
+G {Мебель и вещи||Furniture and things} (8)
+bal̃dai (E4)|мебель|furniture|baldų baldus
+fòtelis|кресло|armchair|
+lentýna|полка|shelf|
+kìlimas|ковёр|carpet|
+véidrodis|зеркало|mirror|
+užúolaida|занавеска, штора|curtain|
+pagálvė|подушка|pillow|
+añtklodė|одеяло|blanket|
+G {Техника||Appliances} (5)
+virỹklė|плита|cooker|
+skalbỹklė|стиральная машина|washing machine|
+dùlkių siurblỹs|пылесос|vacuum cleaner|dulkių
+lygintùvas|утюг|iron|
+rãdijas|радио|radio|
+G {Где?||Where?} (3)
+añt|на (на чём)|on|
+vir̃š|над|above|
+vidurỹ|посреди|in the middle of|
+G {Какой? Какая?||What kind?} (8)
+šviesùs, šviesì|светлый, светлая|light, bright|
+tamsùs, tamsì|тёмный, тёмная|dark|
+patogùs, patogì|удобный, удобная|comfortable|
+platùs, platì|широкий, широкая|wide|
+siaũras, siaurà|узкий, узкая|narrow|
+švarùs, švarì|чистый, чистая|clean|
+jaukùs, jaukì|уютный, уютная|cosy|
+tùščias, tuščià|пустой, пустая|empty|tušti tuščios
+G {Сравниваем||Comparing} (6)
+gerèsnis, gerèsnė|лучше (лучший, лучшая)|better|geresni geresnės
+geriáusias, geriáusia|самый хороший, самая хорошая|best|geriausi geriausios
+didèsnis, didèsnė (E9)|больше (о размере)|bigger|didesni didesnės
+didžiáusias, didžiáusia (E9)|самый большой, самая большая|biggest|didžiausi didžiausios
+daugiaũ (E9)|больше (о количестве)|more|
+negù|чем (в сравнении)|than|
+G {Глаголы||Verbs} (6)
+kabė́ti, kãba, kabė́jo|висеть|to hang|
+núomoti, núomoja, núomojo|сдавать; снимать (жильё)|to rent, to let|
+skal̃bti, skal̃bia, skal̃bė|стирать|to wash clothes|
+pláuti, pláuna, plóvė|мыть|to wash (dishes, floor)|
+atidarýti, atidãro, atidãrė|открывать|to open|
+uždarýti, uždãro, uždãrė|закрывать|to close|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E5 | {множественное меняет смысл||the plural changes the meaning} | **namas, namai** | {**namas** здание; **mano namai** мой дом, где я живу||**namas** a building; **mano namai** my home} |
+| E4 | {только множественное||plural only} | **durys, grindys** | **prie durų, ant grindų; atidarau duris, plaunu grindis** |
+| E4 | {только множественное||plural only} | **lubos, baldai** | **daug baldų; matau lubas** |
+| E9 | {особое сравнение||irregular comparison} | **didelis, daug** | **didelis, didesnis, didžiausias; daug, daugiau** |
+| | {склоняется по-своему||has its own endings} | **miegamasis** | **miegamojo, miegamąjį, miegamajame, du miegamieji** |
+
+## {Шаг 1. Разминка: урок 12 и раньше||Step 1. Warm-up: unit 12 and earlier}
+
+__{Читаем вслух: слова урока 12||Read aloud: words of unit 12}__
+
+**Dėmesio! Lėktuvas vėluoja, traukinys taip pat vėluoja. Iš oro uosto važiuojame autobusu iki stoties, o iš stoties taksi. Antras autobusas ir trečias troleibusas sustoja prie sankryžos. Išlipkite ten ir eikite pėsčiomis: tiesiai iki šviesoforo, per tiltą, tada sukite į kairę. Dešinėje yra bankomatas, kairėje paštas. Pirma gatvė siaura, ketvirta gatvė plati, penkta gatvė graži. Klauskite žmonių, jie parodo kelią. Čia žemėlapis. Kampe yra tualetas: įėjimas čia, išėjimas ten. Paštas atidarytas, kasa uždaryta. Siunčiu siuntinį, voką ir atviruką, duokite, prašom, pašto ženklą. Rūkyti draudžiama! Dešimtas laivas plaukia lėtai, o atgal greitai. Padėkite man, prašom!**
+
+EX 1 3 {Скажите вежливо||Say it politely} (**jūs**): **parodyti, sukti, laukti, klausti, padėti**
+
+EX 2 3 {После iki||After iki}: **stotis, tiltas, sankryža, viešbutis, aikštė**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Новая квартира||Dialogue 1. A new flat}__
+
+- **Labas, Emma! Koks tavo naujas butas?**
+- **Labai jaukus! Svetainė šviesi, o miegamasis mažas, bet patogus.**
+- **Ar yra balkonas?**
+- **Ne, balkono nėra. Bet yra kiemas ir sodas.**
+- **O baldai? Ar jau turi baldus?**
+- **Turiu lovą ir fotelį. Stalo dar nėra, valgau ant grindų!**
+
+__{Диалог 2. Где что?||Dialogue 2. Where is it?}__
+
+- **Kur mano telefonas?**
+- **Ant lentynos, šalia radijo.**
+- **Ant lentynos telefono nėra.**
+- **Tada žiūrėk ant fotelio. Arba ant lovos.**
+- **Ant lovos tik pagalvė ir antklodė.**
+- **O kas ten, vidury kilimo? Tavo telefonas!**
+
+__{Диалог 3. Снимаем квартиру||Dialogue 3. Renting a flat}__
+
+- **Laba diena! Ar jūs nuomojate butą?**
+- **Taip, nuomoju du butus. Pirmas butas didesnis, antras pigesnis.**
+- **Koks antras butas?**
+- **Šviesus ir švarus. Virtuvėje yra viryklė ir šaldytuvas, vonioje skalbyklė.**
+- **O garažas?**
+- **Garažo nėra, bet kiemas platus.**
+
+__{Диалог 4. Уборка||Dialogue 4. Cleaning}__
+
+- **Šeštadienis! Tvarkome namus. Kas plauna grindis?**
+- **Aš plaunu grindis, o tu skalbk užuolaidas.**
+- **Gerai, skalbiu. O kur dulkių siurblys?**
+- **Koridoriuje, prie durų. Šalia lygintuvo.**
+- **Atidaryk langą, prašom. Ir uždaryk duris!**
+- **Kilimas jau švarus, veidrodis taip pat.**
+
+__{Диалог 5. Чей дом лучше?||Dialogue 5. Whose home is better?}__
+
+- **Mano namas didesnis negu tavo!**
+- **Taip, bet mano namas jaukesnis. Ir sodas gražesnis.**
+- **O mano garažas didžiausias kaime!**
+- **Bet tavo garažas tuščias. Automobilio nėra!**
+- **Na gerai. Koks namas geriausias?**
+- **Geriausias namas yra senelės. Ten daugiau pyrago!**
+
+{**Na** это «ну», **arba** это «или», **jų** это «их».||**Na** is "well", **arba** is "or", **jų** is "their".}
+
+__{Диалог 6. Лампа||Dialogue 6. The lamp}__
+
+- **Kur kaba nauja lempa? Virš stalo?**
+- **Ne, virš fotelio. Virš stalo kaba senas paveikslas.**
+- **Bet koridorius tamsus, ten lempos nėra.**
+- **Tada perkame dar vieną lempą. Lubos koridoriuje baltos, sienos taip pat.**
+- **Gerai. Koridorius siauras, didelė lempa čia nepatogi.**
+
+__{Текст. Дом семьи Петрайтисов||Text. The Petraitis family home}__
+
+**Petraitis ir Petraitienė gyvena kaime. Jų namas senas, bet jaukus. Stogas raudonas, durys žalios. Vidury kiemo stovi medis, už namo yra sodas ir garažas. Name yra svetainė, virtuvė, vonia ir du miegamieji. Svetainė yra didžiausia ir šviesiausia. Ant grindų guli kilimas, prie lango stovi fotelis, ant sienos kaba laikrodis ir veidrodis. Virš sofos yra lentyna, ant lentynos knygos ir radijas. Miegamasis mažesnis, bet labai patogus: plati lova, balta pagalvė ir šilta antklodė. Užuolaidos mėlynos. Virtuvėje yra nauja viryklė, bet nėra skalbyklės: skalbyklė stovi vonioje. Sūnus Jonas nuomoja butą Vilniuje. Butas brangesnis negu namas kaime, o kambarys tamsus ir tuščias: baldų mažai. Savaitgalį Jonas visada važiuoja namo. Namai yra geriausia vieta!**
+
+__{Читаем вслух: есть и нет||Read aloud: there is and there is not}__
+
+| {Есть||There is} | {Нет||There is not} |
+|---|---|
+| **Kieme yra garažas.** | **Kieme nėra garažo.** |
+| **Vonioje yra veidrodis.** | **Vonioje nėra veidrodžio.** |
+| **Koridoriuje yra dulkių siurblys.** | **Koridoriuje nėra dulkių siurblio.** |
+| **Ant lovos yra antklodė.** | **Ant lovos nėra antklodės.** |
+| **Miegamajame yra užuolaidos.** | **Miegamajame nėra užuolaidų.** |
+| **Virtuvėje yra viryklė.** | **Virtuvėje nėra viryklės.** |
+| **Name yra skalbyklė.** | **Name nėra skalbyklės.** |
+| **Ant lentynos yra lygintuvas.** | **Ant lentynos nėra lygintuvo.** |
+| **Svetainėje yra radijas.** | **Svetainėje nėra radijo.** |
+| **Čia yra balkonas ir sodas.** | **Čia nėra balkono ir sodo.** |
+| **Kambaryje yra baldai.** | **Kambaryje nėra baldų.** |
+
+__{Читаем вслух: сравниваем||Read aloud: comparing}__
+
+- **Svetainė didesnė negu miegamasis. Virtuvė didžiausia.**
+- **Fotelis patogus, sofa patogesnė, o lova patogiausia.**
+- **Gatvė plati, aikštė platesnė. Koridorius siauras, balkonas siauresnis.**
+- **Vonia švari, o virtuvė švaresnė: vakar ploviau grindis.**
+- **Mūsų sodas gražus, bet kaimyno sodas gražesnis. Jo garažas taip pat didesnis.**
+- **Kaina geresnė, bet butas blogesnis. Geresni butai brangūs.**
+
+__{Читаем вслух: вопросы и ответы||Read aloud: questions and answers}__
+
+- **Ką daro mama? – Mama skalbia. Vakar ji skalbė užuolaidas, o tėvas plovė langus.**
+- **Kas atidarė duris? – Aš atidariau. Buvo karšta. – Uždaryk, prašom! – Gerai, uždarau.**
+- **Kada atidaro parduotuvę? – Devintą valandą. O uždaro vakare.**
+- **Kur kabėjo laikrodis? – Virš durų. Dabar ten kaba veidrodis.**
+- **Kiek kainuoja nuomoti butą? – Du šimtus eurų. Kaimynas nuomojo kambarį, kambarys pigesnis.**
+- **Ar tuščias stiklainis ant stalo tavo? – Ne. O tuščia dėžutė mano.**
+- **Kas ant stogo? – Katė! Ji dažnai sėdi ant stogo arba ant garažo.**
+- **Kokios lubos? – Baltos. Ant lubų kaba lempa, ant sienų paveikslai.**
+- **Ar turi daugiau pinigų? – Ne, bet turiu daugiau laisvalaikio.**
+- **Ko dar nėra? – Nėra lygintuvo ir dulkių siurblio. Radijo taip pat nėra.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Mūsų stogas raudonas, kaimyno stogas juodas.**
+- **Miegamajame yra dvi pagalvės: viena didelė, viena maža. Pagalvė balta.**
+- **Koridorius tamsus ir siauras, o svetainė plati ir šviesi.**
+- **Šiandien gatvė tamsi ir tuščia, namai tušti. Balkonas taip pat siauras. Vakare čia labai tamsu.**
+- **Virtuvė švari, vonia taip pat švari.**
+- **Mano telefonas geras, tavo geresnis. Tavo kava geresnė negu mano.**
+
+EX 3 1 {Послушайте. Какая у него квартира?||Listen. What is his flat like?} {Пять деталей||Five details}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **siena · lubos · grindys · antklodė**
+2. **viryklė · skalbyklė · lygintuvas · pagalvė**
+3. **svetainė · miegamasis · vonia · radijas**
+4. **šviesus · jaukus · patogus · stogas**
+5. **skalbti · plauti · tvarkyti · kabėti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Emma turi balkoną.** ({диалог 1||dialogue 1})
+2. **Telefonas yra vidury kilimo.** ({диалог 2||dialogue 2})
+3. **Antras butas pigesnis.** ({диалог 3||dialogue 3})
+4. **Dulkių siurblys yra koridoriuje.** ({диалог 4||dialogue 4})
+5. **Jonas gyvena kaime.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Есть и нет||There is and there is not}
+
+| {Есть: кто? что?||There is: who? what?} | {Нет: кого? чего?||There is not: genitive} |
+|---|---|
+| **Yra stalas.** | **Nėra stalo.** |
+| **Yra lempa.** | **Nėra lempos.** |
+| **Yra baldai.** | **Nėra baldų.** |
+| **Tėvas yra namie.** | **Tėvo nėra namie.** |
+
+{Вчера: **buvo stalas, nebuvo stalo**.||Yesterday: **buvo stalas, nebuvo stalo**.}
+
+### {На, над, посреди||On, above, in the middle of}
+
+{Все три слова требуют родительного падежа.||All three words take the genitive.}
+
+| {Слово||Word} | {Пример||Example} |
+|---|---|
+| **ant** | **ant stalo, ant sienos, ant grindų** |
+| **virš** | **virš lovos, virš durų** |
+| **vidury** | **vidury kambario, vidury kiemo** |
+
+### {Больше и самый большой||Bigger and the biggest}
+
+| {Какой?||What kind?} | {Более||More} | {Самый||Most} |
+|---|---|---|
+| **senas, sena** | **senesnis, senesnė** | **seniausias, seniausia** |
+| **gražus, graži** | **gražesnis, gražesnė** | **gražiausias, gražiausia** |
+| **platus, plati** | **platesnis, platesnė** | **plačiausias, plačiausia** |
+| **geras, gera** | **geresnis, geresnė** | **geriausias, geriausia** |
+| **didelis, didelė** | **didesnis, didesnė** | **didžiausias, didžiausia** |
+
+{Уберите **-as** или **-us** и добавьте **-esnis, -esnė** или **-iausias, -iausia**. Перед -iausias **t** меняется на **č**, **d** на **dž**: **saldus → saldžiausias**. «Чем» это **negu**, дальше именительный: **Sofa senesnė negu lova.** Много: **senesni namai, senesnės gatvės**.||Take away **-as** or **-us** and add **-esnis, -esnė** or **-iausias, -iausia**. Before -iausias **t** turns into **č** and **d** into **dž**: **saldus → saldžiausias**. "Than" is **negu**, followed by the nominative: **Sofa senesnė negu lova.** Plural: **senesni namai, senesnės gatvės**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Kambaryje nėra stalas / stalo.**
+2. **Ant sienos / siena kaba paveikslas.**
+3. **Mano butas mažesnis / mažiausias negu tavo.**
+4. **Svetainė yra didesnis / didesnė.**
+5. **Atidaryk durys / duris!**
+6. **Vidury kambarį / kambario stovi sofa.**
+
+EX 7 3 {Чего нет?||What is missing?} **Nėra…**: **balkonas, lempa, veidrodis, viryklė, baldai**
+
+EX 8 3 {Более и самый||More and most}. {Образец||Example}: **senas → senesnis, seniausias**
+
+1. **jaukus**
+2. **naujas**
+3. **platus**
+4. **didelis**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Lempa … virš stalo.** (kabėti)
+2. **Mes … butą Kaune.** (nuomoti)
+3. **Vakar aš … grindis.** (plauti)
+4. **Mama … užuolaidas.** (skalbti)
+5. **Tomai, … langą!** (atidaryti)
+6. **Vakar jis … duris.** (uždaryti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Knyga guli ant …** (lentyna)
+2. **Virš … kaba lempa.** (fotelis)
+3. **Vidury … yra medis.** (kiemas)
+4. **Čia nėra …** (garažas)
+5. **Kilimas guli ant …** (grindys)
+6. **Miegamajame nėra …** (užuolaidos)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **nėra / virtuvėje / skalbyklės**
+2. **negu / didesnis / namas / butas**
+3. **kaba / veidrodis / sienos / ant**
+4. **šviesiausia / svetainė / yra**
+5. **grindis / plovėme / vakar / virtuvėje**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {В ванной нет зеркала.||There is no mirror in the bathroom.}
+2. {Ковёр лежит на полу.||The carpet is on the floor.}
+3. {Мой дом старше, чем твой.||My house is older than yours.}
+4. {Гостиная самая большая.||The living room is the biggest.}
+5. {Закрой дверь, пожалуйста.||Close the door, please (to a friend).}
+6. {Мы снимаем квартиру.||We rent a flat.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Kieme nėra garažas.
+2. Laikrodis kaba ant siena.
+3. Mano namas yra didelesnis.
+4. Uždaryk durys!
+5. Sofa yra patogesnis negu fotelis.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Две квартиры||Two flats}. {Каждый рисует план своей квартиры и описывает его. Партнёр рисует по описанию. Потом сравните: **Mano virtuvė didesnė negu tavo.** Не забудьте сказать, чего у вас нет.||Each of you draws a plan of your flat and describes it. Your partner draws what they hear. Then compare: **Mano virtuvė didesnė negu tavo.** Say what is missing, too.}
+
+EX 16 5 {Напишите объявление||Write an advert}. {Вы сдаёте квартиру. Восемь предложений: какие есть комнаты, мебель и техника, чего нет, какая квартира, сколько она стоит.||You are letting a flat. Eight sentences: which rooms, furniture and appliances there are, what is missing, what the flat is like and how much it costs.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы четыре комнаты||Four rooms are named}
+- {Два раза есть **nėra** с родительным падежом||**Nėra** with the genitive is used twice}
+- {Есть **ant**, **virš** или **vidury** с верной формой||**Ant**, **virš** or **vidury** is used with the right form}
+- {Есть два сравнения||There are two comparisons}
+- {Прилагательные согласованы со словом||Adjectives agree with their nouns}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 14.** Задания 15–20 повторяют уроки 1–12.||20 items, one point each. **16 points open unit 14.** Items 15 to 20 repeat units 1 to 12.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Где лежит книга?||Where is the book?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Чего нет в квартире?||What is missing in the flat?} | 1 | {Слова||Words} |
+| 3 | {Что значит **antklodė**?||What does **antklodė** mean?} | 1 | {Слова||Words} |
+| 4 | {Найдите противоположное слово||Give the opposite}: **platus** | 1 | {Слова||Words} |
+| 5 | **Čia nėra lempa / lempos.** | 2 | nėra |
+| 6 | **Virš stalo / stalą kaba lempa.** | 2 | ant, virš |
+| 7 | **Sofa didesnis / didesnė negu lova.** | 2 | {Сравнение||Comparison} |
+| 8 | **ant** + stogas → … | 3 | ant, virš |
+| 9 | **nėra** + pagalvė → … | 3 | nėra |
+| 10 | **gražus** ({самый||most}) → … | 3 | {Сравнение||Comparison} |
+| 11 | **prie** + durys → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar mes … kilimą.** (plauti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **nėra / name / balkono** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Квартира больше, чем дом».||In Lithuanian: *The flat is bigger than the house.*} | 4 | {Фразы||Phrases} |
+| 15 | **Važiuoju autobusas / autobusu.** | 2 | {Урок 12||Unit 12} |
+| 16 | **iki** + stotis → … | 3 | {Урок 12||Unit 12} |
+| 17 | **Vakar aš … knygą.** (skaityti) | 3 | {Урок 11||Unit 11} |
+| 18 | **arbata su** + medus → … | 3 | {Урок 10||Unit 10} |
+| 19 | **daug** + bulvė → … | 3 | {Урок 9||Unit 9} |
+| 20 | {Когда?||When?} **pirmadienis** → … | 3 | {Урок 6||Unit 6} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Nėra** работает как русское «нет»: **nėra stalo** (нет стола).
+- **Ant** требует родительного, а не предложного: **ant stalo**.
+- **Над** в русском с творительным, **virš** с родительным: **virš lovos**.
+- **Больше** бывает двух видов: **didesnis** о размере, **daugiau** о количестве.
+- **«Дома» и «домой»:** **namie** и **namo**. **Namai** это и «дома» (много), и «мой дом».
+- **Не путайте:** **siena** (стена) и **sena** (старая), **plati** (широкая) и **platūs** (широкие).
+@en
+- **There is no** needs **nėra** and the genitive: **nėra stalo**.
+- **One set of endings:** Lithuanian has no separate "more" and "most" pattern for long words: **įdomesnis, įdomiausias**.
+- **"Than" is negu**, and the next word stays in its basic form.
+- **Home and house:** **namas** is a building, **namai** is your home, **namie** is "at home" and **namo** is "to home".
+- **To wash has two verbs:** **skalbiu** for clothes, **plaunu** for floors and dishes.
+- **Durys, grindys, lubos** are plural for one door, floor and ceiling.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Mano butas mažas, bet šviesus. Yra svetainė, miegamasis ir virtuvė. Balkono nėra. Svetainėje stovi nauja sofa.** |
+| 11 | 1 **Ant sienos kaba veidrodis.** · 2 **Kambaryje nėra baldų.** · 3 **Mūsų kiemas didžiausias.** · 4 **Uždaryk duris, prašom!** · 5 **Miegamasis jaukesnis negu svetainė.** |
+| {Тест||Test} 1 | **Tavo knyga guli ant fotelio, prie lango.** |
+| {Тест||Test} 2 | **Butas geras ir pigus, bet nėra skalbyklės.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **parodykite, sukite, laukite, klauskite, padėkite** |
+| 2 | **iki stoties, tilto, sankryžos, viešbučio, aikštės** |
+| 3 | {маленькая, светлая, три комнаты с кухней, нет балкона, новый диван||small, bright, living room, bedroom and kitchen, no balcony, a new sofa} |
+| 4 | 1 **antklodė** · 2 **pagalvė** · 3 **radijas** · 4 **stogas** · 5 **kabėti** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 верно · 5 неверно||1 false · 2 true · 3 true · 4 true · 5 false} |
+| 6 | 1 **stalo** · 2 **sienos** · 3 **mažesnis** · 4 **didesnė** · 5 **duris** · 6 **kambario** |
+| 7 | **nėra balkono, lempos, veidrodžio, viryklės, baldų** |
+| 8 | 1 **jaukesnis, jaukiausias** · 2 **naujesnis, naujausias** · 3 **platesnis, plačiausias** · 4 **didesnis, didžiausias** |
+| 9 | 1 **kaba** · 2 **nuomojame** · 3 **ploviau** · 4 **skalbia** · 5 **atidaryk** · 6 **uždarė** |
+| 10 | 1 **lentynos** · 2 **fotelio** · 3 **kiemo** · 4 **garažo** · 5 **grindų** · 6 **užuolaidų** |
+| 12 | 1 **Virtuvėje nėra skalbyklės.** · 2 **Namas didesnis negu butas.** · 3 **Ant sienos kaba veidrodis.** · 4 **Svetainė yra šviesiausia.** · 5 **Vakar virtuvėje plovėme grindis.** |
+| 13 | 1 **Vonioje nėra veidrodžio.** · 2 **Kilimas guli ant grindų.** · 3 **Mano namas senesnis negu tavo.** · 4 **Svetainė yra didžiausia.** · 5 **Uždaryk duris, prašom.** · 6 **Mes nuomojame butą.** |
+| 14 | 1 **Kieme nėra garažo.** · 2 **Laikrodis kaba ant sienos.** · 3 **Mano namas yra didesnis.** · 4 **Uždaryk duris!** · 5 **Sofa yra patogesnė negu fotelis.** |
+| {Тест||Test} | 1) {на кресле у окна||on the armchair, by the window} · 2) {стиральной машины||a washing machine} · 3) {одеяло||blanket} · 4) **siauras** · 5) **lempos** · 6) **stalo** · 7) **didesnė** · 8) **stogo** · 9) **pagalvės** · 10) **gražiausias** · 11) **durų** · 12) **plovėme** · 13) **Name nėra balkono.** · 14) **Butas didesnis negu namas.** · 15) **autobusu** · 16) **stoties** · 17) **skaičiau** · 18) **medumi** · 19) **bulvių** · 20) **pirmadienį** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

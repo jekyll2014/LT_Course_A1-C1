@@ -1,0 +1,170 @@
+# {B1, контрольная 11: уроки 41–44||B1 checkpoint 11: units 41 to 44}
+
+{Контрольная проверяет уроки 41–44. Новых слов и правил здесь нет. Время: 50 минут, без словаря и таблиц.||This checkpoint covers units 41 to 44. It has no new words or rules. Time: 50 minutes, without a dictionary or tables.}
+
+## {Как считать баллы||How it is marked}
+
+{Всего 60 баллов в семи частях. Урок 45 открыт, если выполнены оба условия:||There are 60 points in seven parts. Unit 45 is open when both conditions are met:}
+
+1. {всего не меньше 45 баллов (75%)||at least 45 points in total (75%)}
+2. {в каждой части не меньше 60%||at least 60% in every part}
+
+| {Часть||Part} | {Тема||Topic} | {Баллы||Points} | {Минимум||Minimum} | {Если меньше, повторите||If below, repeat} |
+|---|---|---|---|---|
+| A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 41–44||dialogues of units 41 to 44} |
+| B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 41–44||word lists of units 41 to 44} |
+| C | {**Kuris** во всех падежах, причастия **-antis**||**Kuris** in every case, participles in **-antis**} | 10 | 6 | {шаг 3 уроков 42 и 44||step 3 of units 42 and 44} |
+| D | {**Užuot, pagal**, дроби, **kuo … tuo, tiek … kiek**||**Užuot, pagal**, fractions, **kuo … tuo, tiek … kiek**} | 10 | 6 | {шаг 3 уроков 41 и 43||step 3 of units 41 and 43} |
+| E | {**Kažkas, kas nors, bet kas**, существительные на **-imas**, слова-исключения||**Kažkas, kas nors, bet kas**, nouns in **-imas**, special words} | 10 | 6 | {шаг 3 уроков 41 и 44 и таблицы слов-исключений||step 3 of units 41 and 44 and the tables of special words} |
+| F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 41–44||step 5 of units 41 to 44} |
+| G | {Разговор||Speaking} | 6 | 4 | {диалоги и шаг 5 уроков 41–44||dialogues and step 5 of units 41 to 44} |
+
+## {Часть A. Слушаем (8)||Part A. Listening (8)}
+
+{Каждый текст звучит два раза.||Each text is played twice.}
+
+__{Текст 1. Заполните карточку||Text 1. Fill in the card}__ (5)
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| {Кого ищут?||Whom are they looking for?} | 1. … |
+| {Полная ставка или половина?||Full-time or part-time?} | 2. … |
+| {Сколько платят на руки?||Net pay?} | 3. … |
+| {Сколько длится испытательный срок?||How long is the probation period?} | 4. … |
+| {До какого дня присылать документы?||Deadline for the documents?} | 5. … |
+
+__{Текст 2. Верно или неверно?||Text 2. True or false?}__ (3)
+
+6. **Daugiau negu pusė mokinių skaito kasdien.**
+7. **Skaitomiausios knygos yra detektyvai.**
+8. **Bibliotekų skaitytojų skaičius mažėja.**
+
+## {Часть B. Читаем (10)||Part B. Reading (10)}
+
+**Kaip aš radau darbą? Ilgai siunčiau paraiškas, bet niekas neatsakydavo. Kartą kursiokė, dirbanti leidykloje, pasakė: „Užuot siuntęs šimtą vienodų laiškų, parašyk vieną, kuris nustebintų.“ Pagal jos patarimą sukūriau trumpą tinklaraštį: kasdien aprašydavau po vieną knygą. Po mėnesio paskambino redaktorius, kuriam kažkas buvo parodęs mano recenziją apie detektyvą. Į pokalbį atėjau susijaudinęs, išėjau laimingas. Dabar redaguoju grožinius tekstus. Atlyginimas vidutinis, trečdalį skiriu butui, bet kuo daugiau dirbu, tuo labiau man patinka. Vienas trūkumas: namie knygų tiek, kiek bibliotekoje. Mantas**
+
+{Слова к тексту: **vienodas** одинаковый; **susijaudinęs, susijaudinusi** взволнованный; **tekstas** текст; **tuo labiau** тем больше; **Mantas** Мантас.||Words for the text: **vienodas** identical; **susijaudinęs, susijaudinusi** nervous; **tekstas** text; **tuo labiau** all the more; **Mantas** Mantas.}
+
+__{Верно, неверно или не сказано?||True, false or not said?}__ (5)
+
+1. **Mantas išsiuntė daug paraiškų.**
+2. **Kursiokė dirba bibliotekoje.**
+3. **Mantas rašė apie knygas.**
+4. **Pusę atlyginimo jis moka už butą.**
+5. **Redaktorius yra Manto kaimynas.**
+
+__{Найдите лишнее слово||Find the odd one out}__ (5)
+
+6. **konspektas · seminaras · semestras · premija**
+7. **pelnas · santaupos · turtas · skola**
+8. **eilėraštis · apsakymas · romanas · grafikas**
+9. **valytojas · mechanikas · apsauginis · viršelis**
+10. **trečdalis · penktadalis · dešimtadalis · trejetas**
+
+## {Часть C. Который и читающий (10)||Part C. Who, which and reading (10)}
+
+{1–5: **kuris** в нужной форме||1 to 5: the right form of **kuris**}
+
+1. **Darbas, … ieškau, turi būti įdomus.**
+2. **Kolega, su … dirbu, patikimas.**
+3. **Įmonė, … dirba brolis, didelė.**
+4. **Moteris, … padėjau, padėkojo.**
+5. **Žmonės, … nepažįstu, rašo komentarus.**
+
+{6–10: причастие на **-antis, -intis**||6 to 10: a participle in **-antis, -intis**}
+
+6. **Vyras, … laikraštį, mano mokytojas.** (skaityti)
+7. **Kalbėjau su mergina, … knygyne.** (dirbti)
+8. **Ar matai vaiką, … prie durų?** (stovėti)
+9. **Skaitau knygą, … apie karą.** (pasakoti)
+10. **… šuns nežadink!** (miegoti)
+
+{Слова к тексту: **pažinti, pažįsta, pažino** знать (кого-то); **padėkoti, padėkoja, padėkojo** поблагодарить; **žadinti, žadina, žadino** будить.||Words for the text: **pažinti, pažįsta, pažino** to know (someone); **padėkoti, padėkoja, padėkojo** to thank; **žadinti, žadina, žadino** to wake.}
+
+## {Часть D. Вместо, по, доли и пары (10)||Part D. Instead of, according to, shares and pairs (10)}
+
+1. **Užuot …, Tomas žaidžia.** (mokytis)
+2. **Užuot …, Rūta paskambino.** (laukti)
+3. **Viskas vyksta pagal …** (planas)
+4. **Du … žmonių taupo.** (trečdalis)
+5. **Kainos padidėjo dešimt …** (procentas)
+6. **Kuo … ateisi, tuo geriau.** (anksti)
+7. **Kuo daugiau skaitau, … daugiau žinau.**
+8. **Imk tiek, … reikia.**
+9. **Pusė … dirba.** (studentas)
+10. **Palyginti su …, šilta.** (vakar → **vakarykštė diena**)
+
+{Слова к тексту: **vakarykštis, vakarykštė** вчерашний; **padidėti, padidėja, padidėjo** увеличиться.||Words for the text: **vakarykštis, vakarykštė** yesterday's; **padidėti, padidėja, padidėjo** to increase.}
+
+## {Часть E. Кто-то, действия, слова-исключения (10)||Part E. Someone, actions, special words (10)}
+
+{1–4: **kažkas, kas nors, bet kas** в нужной форме||1 to 4: the right form of **kažkas, kas nors, bet kas**}
+
+1. **Ar … skambino, kol manęs nebuvo?**
+2. **… paliko skėtį. Kieno jis?**
+3. **Tai labai lengva, … gali tai padaryti.**
+4. **Duok … atsigerti.**
+
+{5–7: существительное от глагола||5 to 7: a noun from the verb}
+
+5. **Knygų … lavina mąstymą.** (skaityti)
+6. **Ačiū už …** (suprasti)
+7. **Trūksta tikro …** (bendrauti)
+
+{8–10: слова-исключения||8 to 10: special words}
+
+8. **penki** + eilėraštis → …
+9. **be** + išlaidos → …
+10. **daug** + kliūtis → …
+
+{Слова к тексту: **atsigerti, atsigeria, atsigėrė** попить.||Words for the text: **atsigerti, atsigeria, atsigėrė** to have a drink.}
+
+## {Часть F. Пишем (6)||Part F. Writing (6)}
+
+{Напишите письмо другу, десять-одиннадцать предложений: вы учитесь или ищете работу. Что читаете и смотрите, на что уходят деньги, кто вам помогает, что планируете.||Write to a friend, ten or eleven sentences: you are studying or looking for a job. What you read and watch, where the money goes, who helps you, what you plan.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {две фразы с **kuris** в разных падежах||two sentences with **kuris** in different cases}
+- {одно причастие на **-antis** или состояние: **grįžau pavargęs**||one participle in **-antis** or a state: **grįžau pavargęs**}
+- {доля или процент||a fraction or a percentage}
+- {**užuot** или **kuo … tuo**||**užuot** or **kuo … tuo**}
+- {**kažkas** или **kas nors** по смыслу||**kažkas** or **kas nors** used correctly}
+- {литовские буквы на месте, не больше трёх ошибок||Lithuanian letters are in place, with at most three mistakes}
+
+## {Часть G. Говорим (6)||Part G. Speaking (6)}
+
+{Две сценки, пять минут. Сначала собеседование: опыт, сильные стороны, условия. Потом разговор с другом о книге или новости: о чём она, кто автор, можно ли верить.||Two short scenes, five minutes. First a job interview: experience, strengths, conditions. Then talk to a friend about a book or a piece of news: what it is about, who wrote it, whether it can be trusted.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {представились и назвали сильную сторону||introduced yourself and named a strength}
+- {обсудили зарплату или график||discussed the pay or the schedule}
+- {пересказали сюжет или новость||retold a plot or a piece of news}
+- {задали вопрос с **kas nors** или **kada nors**||asked a question with **kas nors** or **kada nors**}
+- {высказали мнение и причину||gave an opinion and a reason}
+- {вас понимают без перевода||you are understood without translation}
+
+## {Мой результат||My result}
+
+| {Часть||Part} | A | B | C | D | E | F | G | {Всего||Total} |
+|---|---|---|---|---|---|---|---|---|
+| {Баллы||Points} | … /8 | … /10 | … /10 | … /10 | … /10 | … /6 | … /6 | … /60 |
+| {Минимум||Minimum} | 5 | 6 | 6 | 6 | 6 | 4 | 4 | 45 |
+
+{Если одна часть ниже минимума, повторите указанный шаг и через два-три дня пройдите только эту часть. Если всего меньше 45, повторите шаги 4 и 6 самого слабого урока и напишите контрольную ещё раз.||If one part is below its minimum, repeat the step shown and take only that part again after two or three days. If the total is below 45, repeat steps 4 and 6 of your weakest unit and take the checkpoint again.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+- {Текст 1||Text 1}: **Mūsų leidykla ieško redaktoriaus asistento. Darbas puse etato, galima dirbti nuotoliniu būdu. Mokame devynis šimtus eurų į rankas. Bandomasis laikotarpis trunka du mėnesius. Gyvenimo aprašymą siųskite iki penktadienio.**
+- {Текст 2||Text 2}: **Apklausėme šešis šimtus mokinių. Tik trečdalis jų skaito kasdien. Skaitomiausia yra fantastika, po jos detektyvai. Tačiau bibliotekų skaitytojų skaičius didėja: palyginti su pernai, penkiais procentais.**
+
+## {Ответы||Answers}
+
+| {Часть||Part} | {Ответы||Answers} |
+|---|---|
+| A | 1 {ассистента редактора||an editor's assistant} · 2 {полставки||part-time} · 3 {900 евро||900 euros} · 4 {два месяца||two months} · 5 {до пятницы||by Friday} · {6 неверно · 7 неверно · 8 неверно||6 false · 7 false · 8 false} |
+| B | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 не сказано||1 true · 2 false · 3 true · 4 false · 5 not said} · 6 **premija** · 7 **skola** · 8 **grafikas** · 9 **viršelis** · 10 **trejetas** |
+| C | 1 **kurio** · 2 **kuriuo** · 3 **kurioje** · 4 **kuriai** · 5 **kurių** · 6 **skaitantis** · 7 **dirbančia** · 8 **stovintį** · 9 **pasakojančią** · 10 **Miegančio** |
+| D | 1 **mokęsis** · 2 **laukusi** · 3 **planą** · 4 **trečdaliai** · 5 **procentų** · 6 **anksčiau** · 7 **tuo** · 8 **kiek** · 9 **studentų** · 10 **vakarykšte diena** |
+| E | 1 **kas nors** · 2 **Kažkas** · 3 **bet kas** · 4 **ko nors** · 5 **skaitymas** · 6 **supratimą** · 7 **bendravimo** · 8 **eilėraščiai** · 9 **išlaidų** · 10 **kliūčių** |

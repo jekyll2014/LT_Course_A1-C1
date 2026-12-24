@@ -1,0 +1,411 @@
+# {A2, урок 20: Готовим для гостей||A2 unit 20: Cooking for guests}
+
+{После этого урока вы сможете понять и объяснить рецепт, накрыть на стол, угостить гостей и сказать, что уже готово, а что вы ещё делаете. В уроке 50 новых слов, творительный падеж множественного числа (**su uogomis, su draugais**) и первые пары глаголов: **valgyti и suvalgyti**, «есть и съесть». После урока вас ждёт контрольная 5.||After this unit you can follow and explain a recipe, lay the table, look after your guests and say what is ready and what you are still doing. The unit has 50 new words, the instrumental plural (**su uogomis, su draugais**) and the first verb pairs: **valgyti and suvalgyti**, "to be eating and to eat up". Checkpoint 5 comes after this unit.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы: приготовить||Verbs: cooking} (11)
+vìrti, vérda, vìrė|варить|to boil, to cook|
+išvìrti, išvérda, ìšvirė|сварить|to boil, to cook (finish)|
+kèpti, kẽpa, kẽpė|печь, жарить|to bake, to fry|
+iškèpti, ìškepa, ìškepė|испечь, пожарить|to bake, to fry (finish)|
+pjáustyti, pjáusto, pjáustė|резать|to cut, to slice|
+supjáustyti, supjáusto, supjáustė|нарезать|to cut up|
+maišýti, maĩšo, maĩšė|мешать, размешивать|to stir, to mix|
+sumaišýti, sumaĩšo, sumaĩšė|смешать|to mix together|
+dė́ti, dẽda, dė́jo|класть|to put|
+įdė́ti, į̃deda, įdė́jo|положить внутрь|to put in|
+pìlti, pìla, pýlė|лить, наливать|to pour|
+G {Глаголы: уже сделано||Verbs: already done} (7)
+suválgyti, suválgo, suválgė|съесть|to eat up|
+išgérti, ìšgeria, išgė́rė|выпить|to drink up|
+padarýti, pãdaro, padãrė|сделать|to do, to make (finish)|
+pagamìnti, pagamìna, pagamìno|приготовить|to cook, to prepare (finish)|
+nupir̃kti, nùperka, nupir̃ko|купить|to buy (finish)|
+išpláuti, išpláuna, išplóvė|вымыть|to wash (finish)|
+paragáuti, paragáuja, paragãvo|попробовать|to taste, to have a taste|
+G {Посуда и техника||Kitchen things} (11)
+púodas|кастрюля|pot|
+keptùvė|сковорода|frying pan|
+dubuõ (E1)|миска|bowl|dubens dubenį dubenyje dubeniu dubenys dubenis
+órkaitė|духовка|oven|
+virdulỹs|чайник|kettle|
+iñdas, iñdai|посуда|dish, dishes|
+indãplovė|посудомоечная машина|dishwasher|
+stáltiesė|скатерть|tablecloth|
+taurė̃|бокал|wine glass|
+šaukštẽlis|чайная ложка|teaspoon|
+pjáustymo lentà|разделочная доска|chopping board|
+G {Продукты||Food} (13)
+mìltai (E4)|мука|flour|miltų miltus
+aliẽjus|растительное масло|cooking oil|
+česnãkas|чеснок|garlic|
+pipìrai (E4)|перец|pepper|pipirų pipirus
+príeskoniai (E4)|приправы, специи|spices|prieskonių prieskonius
+krãpai (E4)|укроп|dill|krapų krapus
+tešlà|тесто|dough, batter|
+kum̃pis|ветчина|ham|
+dešrà|колбаса|sausage|
+ríešutas|орех|nut|
+úoga|ягода|berry|
+aviẽtė|малина|raspberry|
+burokė̃lis|свёкла|beetroot|
+G {За столом||At the table} (4)
+ùžkandis|закуска|snack, starter|
+skõnis|вкус|taste|
+váišės (E4)|угощение|treats, party food|vaišių vaišes
+pirmiáusia|прежде всего, сначала|first of all|
+G {Какой? Какая?||What kind?} (4)
+gardùs, gardì|вкусный, аппетитный|delicious|
+riebùs, riebì|жирный|fatty, rich|
+sótus, sóti|сытый; сытный|full; filling|
+sultìngas, sultìnga|сочный|juicy|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E1 | {основа растёт, как в **vanduo**||the stem grows, as in **vanduo**} | **dubuo** | **dubens, dubenį, dubenyje; dubenys** |
+| E4 | {только множественное||plural only} | **miltai, vaišės** | **balti miltai, daug miltų; gardžios vaišės** |
+| E4 | {обычно во множественном||usually plural} | **pipirai, prieskoniai, krapai** | **be pipirų, su krapais** |
+
+## {Шаг 1. Разминка: урок 19 и раньше||Step 1. Warm-up: unit 19 and earlier}
+
+__{Читаем вслух: слова урока 19||Read aloud: words of unit 19}__
+
+**Šeštadienį atvažiuoja svečiai. Teta atvyksta traukiniu: tiesioginis traukinys, antras vagonas, bagažas didelis. Jos reisas iš Anglijos buvo vakar, muitinėje buvo eilė. Persėdimas? Ne, persėsti nereikia. Tvarkaraštis sako, kad traukinys išvyksta prieš pietus ir atvyks laiku. Keleivė laukia perone, kontrolierius žiūri bilietus. Pusbrolis vairuoja motociklą: greitas ir pavojingas! Jo greitis labai didelis, bet vairuotojo pažymėjimą jis turi. Dėdės mašina lėta: jis išvažiavo iš namų, pervažiavo tiltą, įvažiavo į greitkelį, o ten kamštis. Eismas lėtas, nes buvo avarija: sunkvežimis be rato. Kelio ženklas, dėdė stabdo. Pakeliui degalinė, reikia benzino. Jis nuvažiuos į miestą, privažiuos prie namo, o mašina stovės stovėjimo aikštelėje. Mes išeiname iš namų, einame taku pro parką, pereiname gatvę, nueiname į stotį. Teta prieina prie mūsų. Po valandos visi įeina į namus. Vakare svečiai išeis ir parvažiuos namo, o brolis pareis vėlai.**
+
+EX 1 3 {Вставьте приставку||Put in the prefix}: **iš-, į-, par-, per-**: **…einu iš namų, …einu gatvę, …einu į banką, …einu namo**
+
+EX 2 3 {Поставьте слово в нужную форму||Put the word into the right form}: **po** (darbas), **prieš** (pietūs), **per** (tiltas), **pro** (stotis), **važiuoju** (greitkelis)
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Что приготовим?||Dialogue 1. What shall we cook?}__
+
+- **Vakare ateina svečiai. Ką gaminsime?**
+- **Pirmiausia užkandžius: kumpį, sūrį ir dešrą.**
+- **O paskui?**
+- **Vištieną su bulvėmis. Vištiena bus sultinga!**
+- **Ar jau nupirkai daržovių?**
+- **Taip, nupirkau. Nupirkau ir vyno.**
+
+__{Диалог 2. Блины||Dialogue 2. Pancakes}__
+
+- **Mama, ką darai?**
+- **Darau tešlą. Kepsiu blynus.**
+- **Ar galiu padėti?**
+- **Žinoma. Įdėk į dubenį miltų, o aš pilsiu pieną.**
+- **Ar maišyti šaukštu?**
+- **Taip, maišyk. Puiku, sumaišei! Dabar reikia aliejaus. Keptuvė jau karšta.**
+
+__{Диалог 3. Уже готово?||Dialogue 3. Is it ready?}__
+
+- **Ar jau išvirei sriubą?**
+- **Dar ne, dar verda. Puodas didelis.**
+- **Paragauk! Koks skonis?**
+- **Gardi, bet reikia druskos ir pipirų.**
+- **O prieskonių?**
+- **Prieskonių jau įdėjau. Dabar supjaustysiu krapus.**
+
+__{Диалог 4. Накрываем на стол||Dialogue 4. Laying the table}__
+
+- **Kur staltiesė?**
+- **Spintoje. O taurės yra lentynoje.**
+- **Indai švarūs?**
+- **Taip, išploviau. Indaplovė sena, bet dar plauna.**
+- **Kiek šaukštelių dėti?**
+- **Dėk šešis. Ir virdulį, prašau!**
+
+__{Диалог 5. За столом||Dialogue 5. At the table}__
+
+- **Prašom, vaišės ant stalo! Skanaus!**
+- **Kokia gardi vištiena! Koks receptas?**
+- **Su česnakais ir grybais. Kepiau orkaitėje.**
+- **Ar burokėliai su riešutais?**
+- **Taip. Imkite dar!**
+- **Ačiū, aš jau sotus. Suvalgiau viską!**
+
+__{Диалог 6. После гостей||Dialogue 6. After the guests}__
+
+- **Svečiai išėjo. Kiek indų!**
+- **Dėk lėkštes į indaplovę, o aš plausiu puodus.**
+- **Ar vyną jau išgėrėme?**
+- **Išgėrėme. Bet tortas dar yra.**
+- **Tortas su avietėmis? Suvalgysiu!**
+- **Pirmiausia padaryk darbą!**
+
+__{Текст. Блины с ягодами||Text. Pancakes with berries}__
+
+**Šiandien Eglė kepa blynus su uogomis. Jos receptas geriausias! Pirmiausia ji nupirko miltų, pieno, kiaušinių ir uogų: braškių ir aviečių. Tada į dubenį įdėjo miltų, cukraus ir druskos, tada pylė pieną ir ilgai maišė tešlą šaukštu. Keptuvėje jau karštas aliejus. Eglė pila tešlą šaukštu ir kepa. Pirmas blynas blogas, bet šuo sako, kad blynas gardus. Pirmą blyną suvalgė šuo. Visi kiti blynai puikūs. Per valandą Eglė iškepė dvidešimt blynų. Ji išvirė kavos ir arbatos, padarė užkandžių su kumpiu. Atėjo draugai. „Paragaukite!“ – sako Eglė. Draugai valgo blynus su uogomis, su uogiene ir su riešutais. Po valandos visi sotūs: blynus jie suvalgė, kavą išgėrė. O kas plovė indus? Indus išplovė indaplovė!**
+
+__{Читаем вслух: с чем?||Read aloud: with what?}__
+
+| {Один||One} | {Много||Many} |
+|---|---|
+| **pyragas su obuoliu** | **pyragas su obuoliais** |
+| **sriuba su grybu** | **sriuba su grybais** |
+| **košė su uoga** | **košė su uogomis** |
+| **ledai su braške** | **ledai su braškėmis** |
+| **mėsa su bulve** | **mėsa su bulvėmis** |
+| **einu su draugu** | **einu su draugais** |
+| **kalbu su kaimyne** | **kalbu su kaimynėmis** |
+| **šoku su seserimi** | **šoku su seserimis** |
+
+__{Читаем вслух: делаю и сделал||Read aloud: doing and done}__
+
+- **Valgau sriubą. Jau suvalgiau sriubą.**
+- **Geriu sultis. Jau išgėriau sultis.**
+- **Darau salotas. Jau padariau salotas.**
+- **Gaminu vakarienę. Jau pagaminau vakarienę.**
+- **Perku riešutus. Jau nupirkau riešutus.**
+- **Plaunu taures. Jau išploviau taures.**
+- **Verdu burokėlius. Jau išviriau burokėlius.**
+- **Kepu dešrą. Jau iškepiau dešrą.**
+- **Pjaustau česnaką. Jau supjausčiau česnaką.**
+- **Maišau tešlą. Jau sumaišiau tešlą.**
+- **Dedu krapus. Jau įdėjau krapus.**
+
+__{Читаем вслух: на кухне||Read aloud: in the kitchen}__
+
+- **Puodas ir keptuvė yra ant viryklės. Pyragas kepa orkaitėje.**
+- **Česnaką ir kumpį pjaustau ant pjaustymo lentos. Kur pjaustymo lenta?**
+- **Virdulys karštas: pilk vandenį į puodelį!**
+- **Staltiesė balta, taurės švarios, šaukšteliai nauji.**
+- **Dešra riebi, kumpis taip pat riebus. O obuolys sultingas!**
+- **Koks užkandis tau patinka? – Man patinka kumpis su agurkais.**
+- **Aliejus ir pipirai yra lentynoje, prieskoniai taip pat.**
+- **Avietė saldi, uoga sultinga, riešutas kartus.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Koks skonis? – Skonis puikus! Paragavau ir dar paragausiu.**
+- **Aliejaus skonis kartus, o burokėlio skonis saldus.**
+- **Sumaišyk aliejų su prieskoniais. Sumaišei? Pilk ant salotų!**
+- **Paragaukite: vaišės riebios, bet gardžios. Aš jau soti, o vyras dar ne sotus.**
+- **Kur dėjai šaukštelį? – Dėjau ant staltiesės. Staltiesė šalia virdulio.**
+- **Orkaitė karšta, indaplovė nauja, virdulys geras. Virtuvė puiki!**
+- **Užkandis su burokėliais ir užkandis su česnakais. Koks tavo skonis?**
+- **Ar padarei salotas? – Padariau. Supjausčiau burokėlį, įdėjau riešutų, pyliau aliejaus.**
+- **Pagaminsiu sultingą mėsą. Mėsa bus orkaitėje, sriuba puode, blynai keptuvėje.**
+- **Kur šaukštelis ir pjaustymo lenta? – Indaplovėje. O virdulys ant viryklės.**
+- **Man reikia šaukštelio: noriu paragauti.**
+- **Riebus kumpis, sultinga avietė, gardus užkandis: visi sotūs!**
+
+EX 3 1 {Послушайте рецепт. Что нужно?||Listen to the recipe. What do you need?} {Пять продуктов||Five products}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **puodas · keptuvė · dubuo · avietė**
+2. **kumpis · dešra · mėsa · riešutas**
+3. **kepti · virti · pjaustyti · išgerti**
+4. **česnakas · pipirai · taurė · krapai**
+5. **gardus · sultingas · riebus · staltiesė**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Vakare jie gamins vištieną su bulvėmis.** ({диалог 1||dialogue 1})
+2. **Mama verda sriubą.** ({диалог 2||dialogue 2})
+3. **Indai jau švarūs.** ({диалог 4||dialogue 4})
+4. **Tortas yra su riešutais.** ({диалог 6||dialogue 6})
+5. **Eglė iškepė dvidešimt blynų.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {С чем? С кем? Много||With what? With whom? Many}
+
+| {Один||One} | {Много||Many} | {Окончание||Ending} |
+|---|---|---|
+| **su grybu** | **su grybais** | **-ais** |
+| **su obuoliu, su svečiu** | **su obuoliais, su svečiais** | **-iais** |
+| **su uoga** | **su uogomis** | **-omis** |
+| **su braške** | **su braškėmis** | **-ėmis** |
+| **su žuvimi** | **su žuvimis** | **-imis** |
+
+{Инструмент и транспорт тоже без предлога: **pjaustau peiliais, važiuojame dviračiais**.||Tools and transport need no preposition here, either: **pjaustau peiliais, važiuojame dviračiais**.}
+
+### {Делать и сделать: пары глаголов||Doing and done: verb pairs}
+
+| {Процесс, привычка||Process, habit} | {Результат, один раз до конца||Result, once and finished} |
+|---|---|
+| **valgyti** | **suvalgyti** |
+| **gerti** | **išgerti** |
+| **daryti** | **padaryti** |
+| **gaminti** | **pagaminti** |
+| **pirkti** | **nupirkti** |
+| **plauti** | **išplauti** |
+| **virti** | **išvirti** |
+| **kepti** | **iškepti** |
+| **pjaustyti** | **supjaustyti** |
+| **maišyti** | **sumaišyti** |
+| **dėti** | **įdėti** |
+
+{**Vakar gaminau vakarienę** (я был занят этим). **Vakar pagaminau vakarienę** (ужин готов). Приставку нужно учить вместе с глаголом.||**Vakar gaminau vakarienę** (I was busy with it). **Vakar pagaminau vakarienę** (dinner is ready). Learn the prefix together with the verb.}
+
+{В настоящем времени о том, что происходит сейчас, говорят без приставки: **Dabar kepu blynus**.||For what is going on right now use the verb without the prefix: **Dabar kepu blynus**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Valgau blynus su uogomis / uogos.**
+2. **Dabar aš kepu / iškepu pyragą.**
+3. **Jau pagaminau / gaminau vakarienę, prašom prie stalo!**
+4. **Einu į koncertą su draugai / draugais.**
+5. **Vakar jis ilgai plovė / išplovė indus.**
+6. **Kas suvalgė / valgė mano tortą? Torto nėra!**
+
+EX 7 3 {С чем?||With what?} **Sriuba su…**: **grybai, bulvės, daržovės, krapai, morkos**
+
+EX 8 3 {Уже сделано||Already done}. {Образец||Example}: **Kepu pyragą. → Jau iškepiau pyragą.**
+
+1. **Perku miltus.**
+2. **Plaunu indus.**
+3. **Geriu arbatą.**
+4. **Verdu kiaušinius.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Dabar mama … sriubą.** (virti)
+2. **Vakar vaikai … tortą, torto jau nėra.** (suvalgyti)
+3. **Prašau, … česnaką!** (supjaustyti, tu)
+4. **Rytoj aš … vaišes.** (pagaminti)
+5. **Eglė … į dubenį miltų.** (įdėti, vakar)
+6. **Ar jūs jau … mano pyrago?** (paragauti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Arbata su …** (avietės)
+2. **Kalbu su …** (svečiai)
+3. **Salotos su …** (burokėliai)
+4. **Žaidžiu su …** (vaikai)
+5. **Tešla yra …** (dubuo)
+6. **Reikia druskos ir …** (pipirai)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **uogomis / blynus / su / suvalgiau / jau**
+2. **dubenį / miltų / į / įdėk**
+3. **vakarienę / pagaminome / svečiai / ir / atėjo**
+4. **su / kalba / kaimynais / tėvas**
+5. **indus / kas / išplovė**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я уже съел суп.||I have already eaten up my soup.}
+2. {Мама печёт блины.||Mum is making pancakes.}
+3. {Мы ужинаем с друзьями.||We are having dinner with friends.}
+4. {Попробуйте! Это очень вкусно.||Have a taste! It is very tasty.}
+5. {Нарежь, пожалуйста, ветчину.||Cut up the ham, please.}
+6. {Спасибо, я сыт (сыта).||Thank you, I am full.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Pyragas su obuolių.
+2. Dabar iškepu blynus.
+3. Einu su draugus į kiną.
+4. Vakar suvalgau visus blynus.
+5. Įdėk miltų į dubuo.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {На кухне||In the kitchen}. {Один готовит и даёт указания (нарежь, положи, налей, размешай), другой спрашивает и говорит, что уже сделал. Потом пригласите гостей к столу и предложите угощение.||One of you cooks and gives instructions (cut, put in, pour, stir), the other asks questions and says what is done. Then call your guests to the table and offer them the food.}
+
+EX 16 5 {Мой рецепт||My recipe}. {Восемь-десять предложений: что купить, что делать сначала и потом, с чем это едят, кто уже попробовал и что сказал.||Eight to ten sentences: what to buy, what to do first and next, what it is eaten with, who has already tasted it and what they said.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы пять продуктов||Five products are named}
+- {Есть три указания (**supjaustyk, įdėk, maišyk**)||There are three instructions (**supjaustyk, įdėk, maišyk**)}
+- {Два раза верно стоит творительный множественного||The instrumental plural is used correctly twice}
+- {Есть пара «делал и сделал»||There is a pair of "doing" and "done"}
+- {Есть порядок: **pirmiausia, tada, paskui**||The order is clear: **pirmiausia, tada, paskui**}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 5.** Задания 15–20 повторяют уроки 1–19.||20 items, one point each. **16 points open checkpoint 5.** Items 15 to 20 repeat units 1 to 19.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {С чем пирог?||What is in the cake?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что уже сделано?||What is already done?} | 1 | {Слова||Words} |
+| 3 | {Что значит **keptuvė**?||What does **keptuvė** mean?} | 1 | {Слова||Words} |
+| 4 | {Из этого делают тесто||You make dough from this}: **krapai / miltai / pipirai** | 1 | {Слова||Words} |
+| 5 | **Košė su avietėmis / avietės.** | 2 | {С чем?||Instrumental} |
+| 6 | **Dabar pjaustau / supjaustau dešrą.** | 2 | {Пары||Pairs} |
+| 7 | **Jau gėriau / išgėriau kavą, kavos nėra.** | 2 | {Пары||Pairs} |
+| 8 | **su** + riešutai → … | 3 | {С чем?||Instrumental} |
+| 9 | **su** + draugės → … | 3 | {С кем?||Instrumental} |
+| 10 | **su** + pusbroliai → … | 3 | {С кем?||Instrumental} |
+| 11 | **į** + dubuo → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar Tomas … vakarienę.** (pagaminti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **orkaitėje / kepa / pyragas** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Кто вымыл посуду?»||In Lithuanian: *Who washed the dishes?*} | 4 | {Фразы||Phrases} |
+| 15 | **po** + vakarienė → … | 3 | {Урок 19||Unit 19} |
+| 16 | **Traukinys jau …** (išvykti) | 3 | {Урок 19||Unit 19} |
+| 17 | **gatvė** → {где? много||where? many} … | 3 | {Урок 18||Unit 18} |
+| 18 | **Skambinu** + duktė → … | 3 | {Урок 17||Unit 17} |
+| 19 | **Vakar mes … gimtadienį.** (švęsti) | 3 | {Урок 16||Unit 16} |
+| 20 | **Man reikia** + daug + dovana → … | 3 | {Урок 9||Unit 9} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Su** требует творительного, как «с»: **su draugais, su uogomis**.
+- **Пары глаголов** работают почти как по-русски: **valgyti / suvalgyti**, «есть / съесть». Приставки другие, их нужно запоминать.
+- **Kepti** значит и «печь», и «жарить»: **kepu pyragą, kepu mėsą**.
+- **Настоящее время с приставкой** не означает будущее: «я съем» это **suvalgysiu**, а не suvalgau.
+- **Miltai, krapai, pipirai** во множественном числе, хотя по-русски «мука, укроп, перец» в единственном.
+- **Sotus** говорят о человеке (сытый) и о еде (сытный).
+@en
+- **"With" is su plus the instrumental:** **su draugais, su uogomis**.
+- **Verb pairs:** **valgiau** is "I was eating" or "I ate", **suvalgiau** is "I ate it all up". The prefix shows a finished result.
+- **Kepti** covers baking, frying and roasting; **virti** covers boiling and making coffee or soup.
+- **Miltai, krapai, pipirai** are plural, although flour, dill and pepper are singular in English.
+- **I am full** is **aš sotus** (a man) or **aš soti** (a woman).
+- **For right now** use the verb without the prefix: **Dabar kepu**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Kepame pyragą su obuoliais. Pirmiausia nupirkite miltų, kiaušinių, cukraus, obuolių ir riešutų. Tada maišykite tešlą.** |
+| 11 | 1 **Jau suvalgiau blynus su uogomis.** · 2 **Pirmiausia supjaustyk česnaką.** · 3 **Įdėk į dubenį miltų.** · 4 **Pyragas kepa orkaitėje.** · 5 **Vakarieniaujame su kaimynais.** |
+| {Тест||Test} 1 | **Iškepiau pyragą su riešutais ir avietėmis.** |
+| {Тест||Test} 2 | **Sriubą išviriau, bet mėsos dar neiškepiau.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **išeinu, pereinu, įeinu, pareinu** |
+| 2 | **po darbo, prieš pietus, per tiltą, pro stotį, važiuoju greitkeliu** |
+| 3 | {мука, яйца, сахар, яблоки, орехи||flour, eggs, sugar, apples, nuts} |
+| 4 | 1 **avietė** · 2 **riešutas** · 3 **išgerti** · 4 **taurė** · 5 **staltiesė** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 true · 2 false · 3 true · 4 false · 5 true} |
+| 6 | 1 **uogomis** · 2 **kepu** · 3 **pagaminau** · 4 **draugais** · 5 **plovė** · 6 **suvalgė** |
+| 7 | **su grybais, bulvėmis, daržovėmis, krapais, morkomis** |
+| 8 | 1 **Jau nupirkau miltus.** · 2 **Jau išploviau indus.** · 3 **Jau išgėriau arbatą.** · 4 **Jau išviriau kiaušinius.** |
+| 9 | 1 **verda** · 2 **suvalgė** · 3 **supjaustyk** · 4 **pagaminsiu** · 5 **įdėjo** · 6 **paragavote** |
+| 10 | 1 **avietėmis** · 2 **svečiais** · 3 **burokėliais** · 4 **vaikais** · 5 **dubenyje** · 6 **pipirų** |
+| 12 | 1 **Jau suvalgiau blynus su uogomis.** · 2 **Įdėk miltų į dubenį.** · 3 **Pagaminome vakarienę, ir atėjo svečiai.** · 4 **Tėvas kalba su kaimynais.** · 5 **Kas išplovė indus?** |
+| 13 | 1 **Jau suvalgiau sriubą.** · 2 **Mama kepa blynus.** · 3 **Vakarieniaujame su draugais.** · 4 **Paragaukite! Labai skanu.** · 5 **Supjaustyk kumpį, prašau.** · 6 **Ačiū, aš sotus (soti).** |
+| 14 | 1 **Pyragas su obuoliais.** · 2 **Dabar kepu blynus.** · 3 **Einu su draugais į kiną.** · 4 **Vakar suvalgiau visus blynus.** · 5 **Įdėk miltų į dubenį.** |
+| {Тест||Test} | 1) {с орехами и малиной||nuts and raspberries} · 2) {сварен суп||the soup} · 3) {сковорода||frying pan} · 4) **miltai** · 5) **avietėmis** · 6) **pjaustau** · 7) **išgėriau** · 8) **riešutais** · 9) **draugėmis** · 10) **pusbroliais** · 11) **dubenį** · 12) **pagamino** · 13) **Pyragas kepa orkaitėje.** · 14) **Kas išplovė indus?** · 15) **vakarienės** · 16) **išvyko** · 17) **gatvėse** · 18) **dukteriai** · 19) **šventėme** · 20) **daug dovanų** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

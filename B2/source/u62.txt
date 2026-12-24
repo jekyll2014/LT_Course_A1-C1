@@ -1,0 +1,476 @@
+# {B2, урок 62: Миграция и идентичность||B2 unit 62: Migration and identity}
+
+{После этого урока вы сможете рассказать, откуда ваша семья, обсудить отъезд и возвращение и назвать народы, живущие в Литве. В уроке 115 новых слов, приложение: **su prosenele, kaimo mokytoja**, трудное согласование: **dauguma grįžo**, и длинные числа в падежах: **su dviem šimtais dvidešimt penkiais tautiečiais**.||After this unit you can say where your family comes from, discuss leaving and returning and name the peoples who live in Lithuania. The unit has 115 new words, apposition: **su prosenele, kaimo mokytoja**, tricky agreement: **dauguma grįžo**, and long numbers in the cases: **su dviem šimtais dvidešimt penkiais tautiečiais**.}
+
+## {115 новых слов||115 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (33)
+pérsikraustyti, pérsikrausto, pérsikraustė|переехать|to move house|
+kráustytis, kráustosi, kráustėsi|переезжать|to be moving|
+apsigyvénti, apsigyvẽna, apsigyvẽno|поселиться|to settle|
+įsikùrti, įsìkuria, įsikū́rė|обосноваться|to settle in, to be founded|
+imigrúoti, imigrúoja, imigrãvo|иммигрировать|to immigrate|
+vertėjáuti, vertėjáuja, vertėjãvo|переводить (устно)|to interpret|
+išver̃sti, išver̃čia, ìšvertė|перевести|to translate|
+pramókti, pramóksta, pramóko|немного выучиться|to pick up (a language)|
+púoselėti, púoselėja, púoselėjo|беречь, лелеять|to cherish, to foster|
+prigýti, prigỹja, prigìjo|прижиться|to take root|
+pritàpti, pritam̃pa, pritãpo|вписаться, стать своим|to fit in|
+integrúotis, integrúojasi, integrãvosi|интегрироваться|to integrate|
+asimiliúotis, asimiliúojasi, asimiliãvosi|ассимилироваться|to assimilate|
+užsiregistrúoti, užsiregistrúoja, užsiregistrãvo|зарегистрироваться|to register|
+uždarbiáuti, uždarbiáuja, uždarbiãvo|быть на заработках|to work for wages (away)|
+užsidìrbti, užsidìrba, užsidìrbo|заработать|to earn|
+daugė́ti, daugė́ja, daugė́jo|становиться больше|to grow in number|
+padaugė́ti, padaugė́ja, padaugė́jo|увеличиться в числе|to have grown in number|
+išsiváikščioti, išsiváikščioja, išsiváikščiojo|разойтись|to scatter, to drift away|
+išsibarstýti, išsibar̃sto, išsibar̃stė|рассеяться|to be dispersed|
+pasklìsti, paskliñda, pasklìdo|распространиться|to spread|
+susibùrti, susìburia, susibū́rė|сплотиться, собраться|to band together|
+pasitìkti, pasitiñka, pasitìko|встретить|to meet, to welcome|
+išlydė́ti, ìšlydi, išlydė́jo|проводить|to see off|
+apsikabìnti, apsikabìna, apsikabìno|обняться|to hug each other|
+pravìrkti, pravìrksta, pravìrko|заплакать|to burst into tears|
+pasirýžti, pasirýžta, pasirýžo|решиться|to resolve, to dare|
+apsisprę́sti, apsispréndžia, apsispréndė|определиться, решить|to make up one's mind|
+dvejóti, dvejója, dvejójo|сомневаться, колебаться|to hesitate|
+vilióti, viliója, viliójo|манить|to lure, to attract|
+išsipìldyti, išsipìldo, išsipìldė|сбыться|to come true|
+pasitéisinti, pasitéisina, pasitéisino|оправдать себя|to pay off; to excuse oneself|
+priglaũsti, priglaũdžia, priglaũdė|приютить|to give shelter to|
+G {Люди||People} (23)
+migrántas, migrántė|мигрант|migrant|
+imigrántas, imigrántė|иммигрант|immigrant|
+išeĩvis, išeĩvė (E1)|эмигрант|emigrant, expatriate|išeivio išeivį išeiviai išeivių išeiviams išeivius
+pabė́gėlis, pabė́gėlė (E1)|беженец|refugee|pabėgėlio pabėgėlį pabėgėliai pabėgėlių pabėgėliams pabėgėlius
+palikuõnis, palikuõnė (E1)|потомок|descendant|palikuonio palikuonį palikuonys palikuonių palikuoniams palikuonims
+tautiẽtis, tautiẽtė (E5)|соотечественник|compatriot|tautiečio tautietį tautiečiai tautiečių tautiečiams tautiečius tautiečiais
+bendrapiliẽtis, bendrapiliẽtė (E5)|согражданин|fellow citizen|bendrapiliečio bendrapiliečiai bendrapiliečių bendrapiliečiams
+kraštiẽtis, kraštiẽtė (E5)|земляк|person from the same region|kraštiečio kraštietį kraštiečiai kraštiečių kraštiečiams kraštiečius
+svetimšãlis, svetimšãlė (E1)|чужеземец|foreigner, stranger|svetimšalio svetimšalį svetimšaliai svetimšalių svetimšaliui
+naujakurỹs, naùjakurė (E1)|новосёл|new settler|naujakurio naujakurį naujakuriai naujakurių naujakuriams
+atvỹkėlis, atvỹkėlė (E1)|приезжий|newcomer|atvykėlio atvykėlį atvykėliai atvykėlių atvykėliui
+prósenelis, prósenelė (E1)|прадед, прабабушка|great-grandfather, great-grandmother|prosenelio prosenelį proseneliai prosenelių proseneliui
+muĩtininkas, muĩtininkė|таможенник|customs officer|
+rãbinas|раввин|rabbi|
+aĩris, aĩrė (E1)|ирландец|Irish person|airio airį airiai airių airiais
+norvègas, norvègė|норвежец|Norwegian|
+ispãnas, ispãnė|испанец|Spaniard|
+baltarùsis, baltarùsė (E1)|белорус|Belarusian|baltarusio baltarusį baltarusiai baltarusių baltarusiais
+rùsas, rùsė|русский|Russian|
+žỹdas, žỹdė|еврей|Jew|
+totõrius, totõrė|татарин|Tatar|
+karaìmas, karaìmė|караим|Karaite|
+ròmas, ròmė|цыган, рома|Roma person|
+G {Страны||Countries} (6)
+Amèrika|Америка|America|
+Aĩrija|Ирландия|Ireland|
+Norvègija|Норвегия|Norway|
+Ispãnija|Испания|Spain|
+Èstija|Эстония|Estonia|
+Baltarùsija|Беларусь|Belarus|
+G {Существительные||Nouns} (39)
+migrãcija|миграция|migration|
+imigrãcija|иммиграция|immigration|
+išeivijà|эмиграция (люди)|émigré community|
+diãspora|диаспора|diaspora|
+príeglobstis (E5)|убежище|asylum, shelter|prieglobsčio prieglobstį prieglobstyje
+sugrįžìmas|возвращение|return|
+gimtìnė|родина, родные места|birthplace, homeland|
+tė́viškė|отчий край, отчий дом|native place, parental home|
+gentìs (E3)|племя|tribe|genties gentį gentys genčių
+giminỹstė|родство|kinship|
+savìmonė|самосознание|self-awareness, identity|
+bendrijà|сообщество|community, association|
+dvikalbỹstė|двуязычие|bilingualism|
+stereotìpas|стереотип|stereotype|
+rasìzmas|расизм|racism|
+toleráncija|терпимость|tolerance|
+priešiškùmas|враждебность|hostility|
+svetingùmas|гостеприимство|hospitality|
+nostálgija|ностальгия|nostalgia|
+vertýbė|ценность|value|
+savìgarba|самоуважение|self-respect|
+ùždarbis (E1)|заработок|earnings|uždarbio uždarbį uždarbiai uždarbiu
+pérlaida|денежный перевод|remittance, money transfer|
+pasíenis (E1)|приграничье|border area|pasienio pasienį pasienyje
+sinagogà|синагога|synagogue|
+mečètė|мечеть|mosque|
+kenesà|кенасса|kenesa, Karaite temple|
+cer̃kvė|православная церковь|Orthodox church|
+surãšymas|перепись|census|
+mirtingùmas|смертность|death rate|
+senė́jimas|старение|ageing|
+albùmas|альбом|album|
+relìkvija|реликвия|heirloom, relic|
+atsisvéikinimas|прощание|farewell|
+lemtìs (E3)|судьба, участь|fate|lemties lemtį
+rỹžtas|решимость|determination|
+paskatà|стимул|incentive|
+traukà|притяжение, тяга|pull, attraction|
+apsisprendìmas|решение, выбор|decision, choice|
+G {Какой? Как? Где?||What kind? How? Where?} (14)
+gimtàsis, gimtóji|родной|native|gimtojo gimtąjį gimtajame gimtosios gimtąją gimtojoje gimtuosius gimtieji
+kìlęs, kìlusi|родом, происходящий|originating, coming from|
+kultū̃rinis, kultū̃rinė|культурный|cultural|
+ètninis, ètninė|этнический|ethnic|
+relìginis, relìginė|религиозный|religious|
+príešiškas, príešiška|враждебный|hostile|
+svetìngas, svetìnga|гостеприимный|hospitable|
+tolerántiškas, tolerántiška|терпимый|tolerant|
+ilgesìngas, ilgesìnga|тоскливый|wistful|
+sãvas, savà|свой|one's own|
+priverstìnis, priverstìnė|вынужденный|forced|
+savanõriškas, savanõriška|добровольный|voluntary|
+svetur̃|на чужбине|abroad, away from home|
+pusañtro, pusantrõs|полтора|one and a half|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {женский род на -is||feminine in -is} | **gentis, lemtis** | **genties, lemties; genčių** |
+| E5 | {-tis с -čio||-tis with -čio} | **tautietis, kraštietis, prieglobstis** | **tautiečio, kraštiečio, prieglobsčio** |
+| E1 | {-is, -ys с -io||-is, -ys with -io} | **išeivis, pabėgėlis, naujakurys, airis** | **išeivio, pabėgėlio, naujakurio, airio** |
+| {число||number} | {с родительным единственного||with the genitive singular} | **pusantro, pusantros** | **pusantro mėnesio, pusantros valandos** |
+
+## {Шаг 1. Разминка: урок 61 и раньше||Step 1. Warm-up: unit 61 and earlier}
+
+__{Читаем вслух: слова урока 61||Read aloud: words of unit 61}__
+
+**Mūsų namo valdymas – tai visa valstybė. Pirmininkas Vytas viešpatauja jau trečią kadenciją, pirmininkauja kiekvienam susirinkimui. Kas ketverius metus jį renka, svarsto kandidatus, skelbia balsavimą. „Demokratija!“ – sako jis. „Monarchija“, – ginčija oponentas iš penkto aukšto. Praeitis sudėtinga. Kadaise name buvo du aukštų aljansai, kaimyninė laiptinė norėjo išstoti, užėmė rūsį, prijungė sandėliuką. Vyko tikras karas: vienas vadas nuvertė kitą, sąmokslas po sąmokslo, perversmas, žlugimas. Pagarsėjo toks Zenius, diktatorius ir komunistas, kuris kankino visus trimitu. Jo režimas, jo ideologija, jo santvarka! Diktatūra truko dešimtmetį. Sukilėlis Petras sutelkė kaimynus, pasipriešino, pasipriešinimas išlaisvino kiemą, namas išsilaisvino, atgavo tylą. „Revoliucija!“ – rašė jis savo metraštyje. Paskui skilo pats: koalicija, frakcija, debatai. Diplomatas iš antro aukšto, buvęs ambasadorius, nutraukė ginčus: „Reikia referendumo!“ Įtakinga karalienė Bronė, sosto įpėdinė, vetavo. Dviprasmiška pataisa neįsigaliojo. Komisija ją apsvarstė, komitetas padalijo į dvi dalis, taryba įteisino pusę. Tai lėmė namo raidą. Dabartis ramesnė. Santykiai geri, biurokratija maža, savivalda stipri, politika nuosekli, vakarietiška. Vytas reformavo šiukšles, paskyrė atsakingą už lemputes, iškovojo naują stogą. Anaiptol ne visi jo šalininkai, netgi žmona balsuoja prieš. Sukaktis, namo šimtmetis, minėjimas kieme! Signataras – seniausias gyventojas – pasirašė sveikinimą, „kilmingas dvarininkas“ su karūna iš popieriaus sėdėjo soste, kažkas vaidino carą, imperatorių, baudžiauninką, karūnavo katę. Išdavikas šuo suėdė tortą. „Kas mus suvienys? – klausė Vytas. – Ne luomas, ne privilegija, ne dinastija. Mus jungia, mus suvienijo stogas! Kaimynai vienijasi, kai lyja!“ Tiktai vienas klausimas liko ginčytinas: kas turi galią, kas įtaką, kieno valia nulemia lemiamą balsą? Ar pažadas – jau mandatas? Kaip tik apie tai bus ateities susirinkimas. Parlamentas ilsisi. Narystė privaloma. Diplomatija nemokama, diplomatinė tyla – irgi. Niekas nieko neužkariavo, nekalino. Namas – mūsų tvirtovė. Ir sąjungininkas – šuo. Baudžiava baigėsi, baudžiauninkas laisvas.**
+
+{Слова к тексту: **irgi** тоже; **trimitas (trimitu)** труба; **tyla (tylą)** тишина; **buvęs** бывший; **suėsti, suėda, suėdė** съесть; **Vytas** Витас; **Zenius** Зенюс; **Bronė** Броне; **kieno** чей.||Words for the text: **irgi** also; **trimitas (trimitu)** trumpet; **tyla (tylą)** silence; **buvęs** former; **suėsti, suėda, suėdė** to eat up; **Vytas** Vytas; **Zenius** Zenius; **Bronė** Bronė; **kieno** whose.}
+
+EX 1 3 {Ответьте, новое в конце||Answer, the news last}. **Seimą 2024 metais išrinko piliečiai.** 1 **Kas išrinko Seimą?** 2 **Kada piliečiai išrinko Seimą?** 3 **Ką piliečiai išrinko 2024 metais?**
+
+EX 2 3 {Назовите три исторических события вашей страны и скажите, что они изменили||Name three historical events in your country and say what they changed}.
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Возвращение||Dialogue 1. The return}__
+
+- **Dvylika metų Airijoje, ir grįžti?**
+- **Pasiilgau sniego.**
+- **Jo pas mus jau beveik nebėra.**
+- **Tada močiutės.**
+- **Ji pramoko airiškai, kad galėtų su tavo vaikais kalbėti.**
+- **O vaikai pramoko lietuviškai. Dabar visi kalba angliškai.**
+
+{Слова к тексту: **nebebūti, nebėra** больше нет; **močiutė (močiutės)** бабушка; **airiškai** по-ирландски.||Words for the text: **nebebūti, nebėra** is no more; **močiutė (močiutės)** grandma; **airiškai** in Irish.}
+
+__{Диалог 2. На таможне||Dialogue 2. At customs}__
+
+- **Ką vežate?**
+- **Dešimt kilogramų ruginės duonos.**
+- **Kam tiek?**
+- **Norvegijos tautiečiams. Jie serga nostalgija.**
+- **O šis maišas?**
+- **Čia mano paties nostalgija. Lašiniai.**
+
+{Слова к тексту: **ruginis (ruginės)** ржаной; **tiek** столько; **maišas** мешок.||Words for the text: **ruginis (ruginės)** rye; **tiek** so much; **maišas** bag.}
+
+__{Диалог 3. Перепись||Dialogue 3. The census}__
+
+- **Jūsų tautybė?**
+- **Prosenelis – karaimas iš Trakų, prosenelė – totorė, kitas prosenelis – žydas, rabinas.**
+- **O jūs?**
+- **O aš iš Šiaulių.**
+- **Ką rašyti?**
+- **Rašykite: „Labai svetinga šeima.“**
+
+__{Диалог 4. Сборы||Dialogue 4. Packing}__
+
+- **Kraustomės ar ne?**
+- **Dar dvejoju.**
+- **Pusantro mėnesio dvejoji!**
+- **Toks apsisprendimas – visam gyvenimui.**
+- **Persikraustome į kitą gatvės pusę!**
+- **Vis tiek svetur.**
+
+
+__{Диалог 5. Двуязычный ребёнок||Dialogue 5. A bilingual child}__
+
+- **Kokia tavo gimtoji kalba?**
+- **Kuri iš jų?**
+- **Ta, kuria sapnuoji.**
+- **Sapnuoju be garso.**
+- **O kuria skaičiuoji pinigus?**
+- **Norvegiškai. Ten jų daugiau.**
+
+{Слова к тексту: **sapnuoti, sapnuoja** видеть во сне; **norvegiškai** по-норвежски.||Words for the text: **sapnuoti, sapnuoja** to dream; **norvegiškai** in Norwegian.}
+
+__{Диалог 6. Новосёл в деревне||Dialogue 6. A newcomer in the village}__
+
+- **Kaip čia pritampa svetimšaliai?**
+- **Ispanas Pablas pritapo per savaitę.**
+- **Kaip?**
+- **Atėjo į talką su kastuvu.**
+- **O kalbos nemokėjo?**
+- **Mokėjo du žodžius: „dar“ ir „skanu“.**
+
+{Слова к тексту: **kastuvas (kastuvu)** лопата; **Pablas** Пабло.||Words for the text: **kastuvas (kastuvu)** spade; **Pablas** Pablo.}
+
+__{Текст. Чемодан прадеда||Text. Great-grandfather's suitcase}__
+
+**Emilija gimė Čikagoje ir lietuviškai mokėjo tris dainas ir vieną keiksmažodį. Lietuva jai buvo prosenelio, uosto darbininko Adomo, pasakojimas: gimtasis kaimas, liepa prie šulinio, atsisveikinimas pasienyje. Jis išvyko uždarbiauti pusantrų metų, o pasiliko visam laikui. Kas mėnesį siuntė perlaidą, puoselėjo viltį grįžti, bet pirma karas, paskui sienos. Po jo mirties liko lagaminas: albumas, rožinis ir voras džiovintas tarp dviejų liepos lapų.**
+
+**Pasiryžti kelionei Emilija negalėjo dešimt metų. Kas ją ten pasitiks? Apsisprendė, kai suskaičiavo giminę: iš šimto dvidešimt keturių palikuonių, išsibarsčiusių po penkias šalis, kaime nebuvo nuvykęs nė vienas. Kaimo jau nebuvo. Dauguma gyventojų išsivaikščiojo dar prosenelės laikais, trobas nugriovė. Bet šulinys stovėjo, o šalia, virš tuščio lauko, ūžė liepa.**
+
+**Iš gretimo ūkio atėjo senutė, Adomo sesers anūkė. Moterys neturėjo bendros kalbos, todėl Emilija uždainavo. Senutė pravirko, paskui pritarė antru balsu; žodžiai skyrėsi, melodija ne. „Šaknys, – vėliau rašė Emilija bendrijos laikraštyje „Draugas“, – nėra tai, kas tave laiko. Tai tai, kas tave atpažįsta.“ Lagaminą ji paliko trobos muziejui. Vorą pasiėmė.**
+
+{Слова к тексту: **atpažinti, atpažįsta** узнавать; **keiksmažodis (keiksmažodį)** ругательство; **pasakojimas** рассказ; **pasilikti, pasilieka, pasiliko** остаться; **rožinis** чётки; **voras (vorą)** паук; **džiovintas** засушенный; **suskaičiuoti, suskaičiuoja, suskaičiavo** подсчитать; **troba (trobas)** изба; **nugriauti, nugriauna, nugriovė** снести; **ūžti, ūžia, ūžė** шуметь; **senutė** старушка; **uždainuoti, uždainuoja, uždainavo** запеть; **melodija** мелодия; **skirtis, skiriasi, skyrėsi** различаться; **Emilija** Эмилия; **Adomas (Adomo)** Адомас; **Čikaga (Čikagoje)** Чикаго; **gretimas (gretimo)** соседний; **nuvykęs** съездивший.||Words for the text: **atpažinti, atpažįsta** to recognise; **keiksmažodis (keiksmažodį)** swear word; **pasakojimas** story; **pasilikti, pasilieka, pasiliko** to stay on; **rožinis** rosary; **voras (vorą)** spider; **džiovintas** dried; **suskaičiuoti, suskaičiuoja, suskaičiavo** to count up; **troba (trobas)** cottage; **nugriauti, nugriauna, nugriovė** to pull down; **ūžti, ūžia, ūžė** to rustle; **senutė** old lady; **uždainuoti, uždainuoja, uždainavo** to start singing; **melodija** tune; **skirtis, skiriasi, skyrėsi** to differ; **Emilija** Emilija; **Adomas (Adomo)** Adomas; **Čikaga (Čikagoje)** Chicago; **gretimas (gretimo)** adjacent; **nuvykęs** having travelled there.}
+
+__{Читаем вслух: числа в падежах||Read aloud: numbers in the cases}__
+
+| {Падеж||Case} | **225** | **1 001** |
+|---|---|---|
+| {кто?||who?} | **du šimtai dvidešimt penki tautiečiai** | **tūkstantis vienas tautietis** |
+| {кого? нет||of whom?} | **dviejų šimtų dvidešimt penkių tautiečių** | **tūkstančio vieno tautiečio** |
+| {кому?||to whom?} | **dviem šimtams dvidešimt penkiems tautiečiams** | **tūkstančiui vienam tautiečiui** |
+| {с кем?||with whom?} | **su dviem šimtais dvidešimt penkiais tautiečiais** | **su tūkstančiu vienu tautiečiu** |
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Persikraustė į Kauną. Persikraustysime rudenį. Persikrausto su kate. Kaimynai kraustosi. Kraustėsi tris kartus. Laikas kraustytis. Apsigyveno kaime. Apsigyvensiu prie jūros. Apsigyvena bute. Įsikūrė Norvegijoje. Miestas įsikūrė prie upės. Kur įsikursi? Įsikuria nauji žmonės. Imigravo į Ameriką. Imigruoja jauni. Imigruoti sunku.**
+- **Vertėjauja ligoninėje. Vertėjavo prezidentui. Kas vertėjaus? Išvertė eilėraštį. Išversk man! Kas išverčia laiškus? Pramoko ispaniškai. Greitai pramoksta. Pramokau kelis žodžius. Puoselėja tradicijas. Puoselėjo kalbą. Puoselėkime draugystę! Obelis prigijo. Naujas žodis prigyja. Ar prigis?**
+- **Klasėje pritapo. Sunkiai pritampa. Kaip pritapti? Integruojasi per darbą. Integravosi greitai. Padeda integruotis. Vaikai asimiliavosi. Nenori asimiliuotis. Trečioji karta asimiliuojasi. Užsiregistravo savivaldybėje. Užsiregistruokite internetu! Kas užsiregistruoja, gauna numerį. Uždarbiavo Airijoje. Uždarbiauja užsienyje. Išvyko uždarbiauti. Užsidirbo namui. Kiek užsidirbi? Užsidirba pats.**
+- **Daugėja grįžtančių. Daugėjo pabėgėlių. Problemų nedaugėja. Turistų padaugėjo. Darbo padaugėja vasarą. Ar padaugės vaikų? Kaimas išsivaikščiojo. Visi išsivaikščioja kas sau. Svečiai išsivaikščiojo. Giminė išsibarstė. Šeimos išsibarsto po pasaulį. Lapai išsibarstė. Pasklido gandas. Žinia greitai pasklinda. Pasklido po Europą. Susibūrė į chorą. Išeiviai susiburia šventei. Susiburkime!**
+- **Pasitiko oro uoste. Kas mane pasitiks? Pasitinka su gėlėmis. Išlydėjo svečius. Išlydi traukinį. Išlydėsiu iki stoties. Apsikabino ir tylėjo. Apsikabinkime! Seserys apsikabina. Mama pravirko. Vaikas vos nepravirko. Kūdikis pravirksta naktį. Pasiryžo grįžti. Kas pasiryžta? Nepasiryžau paklausti.**
+- **Pagaliau apsisprendė. Apsispręsk iki ryto! Kiekvienas apsisprendžia pats. Dvejoja dėl darbo. Dvejojo ilgai. Nedvejok! Vilioja geras uždarbis. Viliojo jūra. Neviliok manęs pyragu! Svajonė išsipildė. Gal išsipildys? Ne viskas išsipildo. Rizika pasiteisino. Planas nepasiteisino. Metodas pasiteisina. Priglaudė pabėgėlius. Priglaudžia katinus. Kas mus priglaus?**
+- **Jaunas migrantas. Migrantų stovykla. Migrantė iš pietų. Imigrantas iš Azijos. Imigrantų vaikai. Imigrantė atidarė kavinę. Senas išeivis. Išeivių dainos. Išeivė iš Čikagos. Karo pabėgėlis. Pabėgėlių vaikai. Padeda pabėgėliams. Pabėgėlė su sūnumi. Bajorų palikuonis. Tremtinių palikuonys. Vienintelė palikuonė. Sutiko tautietį. Tautiečių bendrija. Tautietė iš Šilutės. Mano bendrapilietis. Bendrapiliečių teisės. Gerbk bendrapiliečius.**
+- **Mano kraštietis. Kraštiečių klubas. Kraštietė rašytoja. Paslaptingas svetimšalis. Svetimšalių nebijo. Svetimšalė išmoko kalbą. Jauni naujakuriai. Naujakurių šventė. Naujakurys sodina medį. Atvykėlis iš miesto. Atvykėlių daug. Tylus atvykėlis. Prosenelio laiškai. Prosenelis buvo kalvis. Prosenelės juosta. Griežtas muitininkas. Muitininkų darbas. Muitininkė šypsosi. Vilniaus rabinas. Rabino knygos. Protingas rabinas.**
+- **Linksmas airis. Airių muzika. Airė dainuoja. Aukštas norvegas. Norvegų žuvis. Norvegė slidinėja. Karštas ispanas. Ispanų muzika. Ispanė moko mus. Baltarusis iš Gardino. Baltarusių gimnazija. Baltarusė studentė. Vilniaus rusai. Rusų mokykla. Rusas kaimynas. Lietuvos žydai. Žydų gatvė. Žydė rašytoja.**
+- **Totorius ant arklio. Totorių kaimas. Totorė kepa. Trakų karaimai. Karaimų virtuvė. Karaimė pasakoja. Romų muzika. Romai šoka. Romė mokytoja. Laiškas iš Amerikos. Skrenda į Ameriką. Amerika toli. Žalia Airija. Dirba Airijoje. Iš Airijos grįžo. Šalta Norvegija. Norvegijos kalnai. Gyvena Norvegijoje. Saulėta Ispanija. Ispanijos vynas. Atostogos Ispanijoje.**
+- **Kaimynė Estija. Estijos sostinė. Dirba Estijoje. Baltarusijos siena. Baltarusija ir Lietuva. Iš Baltarusijos. Darbo migracija. Migracijos priežastys. Migracija didėja. Imigracijos politika. Imigracija mažėja. Imigracijos tarnyba. Lietuvių išeivija. Išeivijos spauda. Rašė išeivijoje. Žydų diaspora. Diasporos mokykla. Gausi diaspora. Prašo prieglobsčio. Rado prieglobstį. Politinis prieglobstis.**
+- **Laimingas sugrįžimas. Sugrįžimo programa. Sugrįžimo diena. Gražioji gimtinė. Gimtinės ilgesys. Toli nuo gimtinės. Medžio šaknys. Žodžio šaknis. Šeimos šaknų ieško. Grįžo į tėviškę. Tėviškės laukai. Toli mano tėviškė. Baltų gentys. Genties vadas. Lietuvių gentis. Kalbų giminystė. Giminystės ryšiai. Tolima giminystė. Tautinė savimonė. Savimonės raida. Stipri savimonė. Lietuvių bendrija. Bendrijos nariai. Bendrijoje šimtas šeimų.**
+- **Dvikalbystė šeimoje. Dvikalbystės nauda. Ankstyva dvikalbystė. Senas stereotipas. Stereotipų galia. Tai tik stereotipas. Rasizmo auka. Kova su rasizmu. Rasizmas mokykloje. Tolerancijos diena. Mokosi tolerancijos. Tolerancija ne silpnybė. Jautė priešiškumą. Priešiškumo priežastys. Be priešiškumo. Garsus svetingumas. Svetingumo taisyklės. Dėkoju už svetingumą.**
+- **Vaikystės nostalgija. Nostalgijos banga. Saldi nostalgija. Šeimos vertybė. Vertybių skalė. Tikros vertybės. Savigarbos jausmas. Prarado savigarbą. Savigarba svarbiau. Geras uždarbis. Uždarbio užtenka. Ieško uždarbio. Mamos perlaida. Perlaidų suma. Gavo perlaidą. Gyvena pasienyje. Pasienio kaimas. Pasienis saugomas.**
+- **Medinė sinagoga. Sinagogos durys. Sena sinagoga. Kauno mečetė. Mečetės bokštas. Totorių mečetė. Trakų kenesa. Kenesos langai. Meldžiasi kenesoje. Vilniaus cerkvė. Cerkvės varpai. Balta cerkvė. Gyventojų surašymas. Surašymo duomenys. Po surašymo. Mirtingumas mažėja. Didelis mirtingumas. Mirtingumo priežastys. Visuomenės senėjimas. Senėjimo problema. Tautos senėjimas.**
+- **Šeimos albumas. Albumo nuotraukos. Du albumai. Šeimos relikvija. Brangi relikvija. Relikvijų saugotojas. Ilgas atsisveikinimas. Atsisveikinimo daina. Be atsisveikinimo. Tautos lemtis. Lemties posūkis. Tokia lemtis. Trūksta ryžto. Ryžtas nugalėjo. Pilna ryžto. Gera paskata. Paskata mokytis. Finansinės paskatos. Žemės trauka. Jūros trauka. Traukos centras. Laisvas apsisprendimas. Apsisprendimo teisė. Sunkus apsisprendimas.**
+- **Gimtasis miestas. Gimtoji kalba. Gimtojo krašto dainos. Iš kur esate kilęs? Kilusi iš Žemaitijos. Žodis, kilęs iš lotynų kalbos. Kultūrinis gyvenimas. Kultūrinė programa. Kultūriniai skirtumai. Etninė muzika. Etninis kaimas. Etninės mažumos. Religinė šventė. Religinis ginčas. Religinės bendruomenės. Priešiškas žvilgsnis. Priešiška minia. Priešiški kaimynai.**
+- **Svetinga šeima. Svetingas kaimas. Svetingi žmonės. Tolerantiškas mokytojas. Tolerantiška visuomenė. Būkime tolerantiški. Ilgesinga daina. Ilgesingas balsas. Ilgesingi laiškai. Savas žmogus. Sava žemė. Čia visi savi. Priverstinė emigracija. Priverstinis darbas. Priverstinės atostogos. Savanoriškas darbas. Savanoriška pagalba. Savanoriški mokesčiai. Gyvena svetur. Svetur gerai, namie geriau. Mirė svetur. Pusantro mėnesio. Pusantros valandos. Pusantro kilometro.**
+
+{Слова к тексту: **ispaniškai** по-испански; **grįžtantis (grįžtančių)** возвращающийся; **katinas (katinus)** кот; **Azija (Azijos)** Азия; **kalvis** кузнец; **saulėtas (saulėta)** солнечный; **didėti, didėja** расти; **baltai (baltų)** балты; **skalė** шкала; **saugomas** охраняемый; **saugotojas** хранитель; **lotynas (lotynų)** латинский; **žvilgsnis** взгляд; **minia** толпа; **kas sau** кто куда; **Gardinas (Gardino)** Гродно; **Šilutė (Šilutės)** Шилуте; **ankstyvas (ankstyva)** ранний.||Words for the text: **ispaniškai** in Spanish; **grįžtantis (grįžtančių)** returning; **katinas (katinus)** tomcat; **Azija (Azijos)** Asia; **kalvis** blacksmith; **saulėtas (saulėta)** sunny; **didėti, didėja** to increase; **baltai (baltų)** the Balts; **skalė** scale; **saugomas** guarded; **saugotojas** keeper; **lotynas (lotynų)** Latin; **žvilgsnis** look; **minia** crowd; **kas sau** each their own way; **Gardinas (Gardino)** Grodno; **Šilutė (Šilutės)** Šilutė; **ankstyvas (ankstyva)** early.}
+
+EX 3 1 {Послушайте рассказ эмигрантки. Запишите||Listen to the emigrant. Write down}: {где жила, сколько лет, кем работала, почему вернулась, чего ей теперь не хватает||where she lived, for how many years, what she worked as, why she returned, what she misses now}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **airis · norvegas · ispanas · rabinas**
+2. **sinagoga · mečetė · perlaida · cerkvė**
+3. **pabėgėlis · migrantas · atvykėlis · albumas**
+4. **pritapti · prigyti · integruotis · dvejoti**
+5. **svetingas · tolerantiškas · priešiškas · savanoriškas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Šeima keliasi į kitą šalį.** ({диалог 4||dialogue 4})
+2. **Vaikas pinigus skaičiuoja norvegiškai.** ({диалог 5||dialogue 5})
+3. **Prosenelis planavo likti visam laikui.** ({текст||text})
+4. **Kaimas, iš kurio kilęs Adomas, išnyko.** ({текст||text})
+5. **Senutė mokėjo angliškai.** ({текст||text})
+
+{Слова к тексту: **keltis, keliasi** переезжать; **norvegiškai** по-норвежски; **senutė** старушка; **Adomas** Адомас.||Words for the text: **keltis, keliasi** to move; **norvegiškai** in Norwegian; **senutė** old lady; **Adomas** Adomas.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Приложение: тот же падеж||Apposition: the same case}
+
+| {Что||What} | {Пример||Example} |
+|---|---|
+| {Пояснение согласуется||The explanation agrees} | **Gyvenau su prosenele, kaimo mokytoja.** |
+| {Профессия перед именем||Profession before the name} | **pas rabiną Mozę, laiškas gydytojai Onai** |
+| {Название в кавычках не меняется||A quoted title does not change} | **laikraštyje „Draugas“, iš knygos „Metai“** |
+| {Название без кавычек в родительном||A name in the genitive, no quotation marks} | **Vilniaus miestas, Nemuno upė** |
+
+### {Трудное согласование||Tricky agreement}
+
+| {Подлежащее||Subject} | {Сказуемое||Verb or participle} | {Пример||Example} |
+|---|---|---|
+| **dauguma, pusė, dalis** + {род.||gen.} | {одна форма 3-го лица||the one third-person form} | **Dauguma emigrantų grįžo.** |
+| {мужчина и женщина||a man and a woman} | {мужской, множественное||masculine plural} | **Jonas ir Ona išvykę.** |
+| {числа на 1: 21, 101||numbers ending in 1: 21, 101} | {единственное||singular} | **Dvidešimt vienas tautietis pasiryžęs grįžti.** |
+| **Jūs** {(одна женщина)||(one woman)} | {женский, единственное||feminine singular} | **Ar jūs kilusi iš Kauno?** |
+
+### {Числа и полтора||Numbers and one and a half}
+
+{**Šimtas, tūkstantis, milijonas** склоняются; **dvidešimt, trisdešimt** обычно не меняются; последняя цифра согласуется с существительным: **su šimtu trisdešimt dviem pabėgėliais**. **Pusantro, pusantros** + родительный единственного: **pusantro mėnesio, pusantros valandos**.||**Šimtas, tūkstantis, milijonas** decline; **dvidešimt, trisdešimt** usually stay as they are; the last digit agrees with the noun: **su šimtu trisdešimt dviem pabėgėliais**. **Pusantro, pusantros** + genitive singular: **pusantro mėnesio, pusantros valandos**.}
+
+### {Определённая форма: известное всем||The definite form: known to all}
+
+**senoji karta, jaunoji karta, gimtasis kraštas, Naujasis Pasaulis, didžioji dalis**
+
+{Слова к тексту: **Mozė (Mozę)** Мозе.||Words for the text: **Mozė (Mozę)** Mozė.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Kalbėjau su proseneliu, buvęs / buvusiu muitininku.**
+2. **Dauguma tautiečių grįžo / grįžę namo pernai.**
+3. **Atvyko dvidešimt vienas pabėgėlis / vieni pabėgėliai.**
+4. **Ponia Rūta, ar jūs kilęs / kilusi iš Trakų?**
+5. **Laukėme pusantros valandos / pusantro valandos.**
+6. **Skaičiau laikraštyje „Drauge“ / „Draugas“.**
+
+{Слова к тексту: **buvęs (buvusiu)** бывший.||Words for the text: **buvęs (buvusiu)** former.}
+
+EX 7 3 {Поставьте приложение в нужный падеж||Put the apposition into the right case} 1 **Rašau Emilijai, … iš Čikagos.** (rašytoja) 2 **Gyvenome pas Petrą, tėvo …** (pusbrolis) 3 **Rašau apie prosenelę, garsią …** (vertėja) 4 **Susitikome su Pablu, naujuoju …** (kaimynas)
+
+EX 8 3 {Запишите число словами||Write the number in words} 1 **su 42 pabėgėliais** 2 **apie 121 išeivį** 3 **po 1,5 mėnesio** 4 **iš 200 šeimų**
+
+{Слова к тексту: **Emilija (Emilijai)** Эмилия; **Čikaga (Čikagos)** Чикаго; **Pablas (Pablu)** Пабло.||Words for the text: **Emilija (Emilijai)** Emilija; **Čikaga (Čikagos)** Chicago; **Pablas (Pablu)** Pablo.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Šeima pernai … į Kauną.** (persikraustyti)
+2. **Oro uoste mus … giminės.** (pasitikti, {прошлое||past})
+3. **Naujas žodis greitai …** (prigyti, {прошлое||past})
+4. **Jo svajonė pagaliau …** (išsipildyti, {прошлое||past})
+5. **Dabar vis … grįžtančių.** (daugėti)
+6. **Kaimynai … pabėgėlių šeimą.** (priglausti, {прошлое||past})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Prašo politinio …** (prieglobstis)
+2. **Ieškau savo …** (šaknys)
+3. **Parodoje daug …** (tautiečiai)
+4. **Baltų … vadai** (gentis, {много||plural})
+5. **… muzika** (airiai)
+6. **Gyvena …** (pasienis, {где||where})
+
+{Слова к тексту: **baltai (baltų)** балты; **grįžtantis (grįžtančių)** возвращающийся.||Words for the text: **baltai (baltų)** the Balts; **grįžtantis (grįžtančių)** returning.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **grįžo / dauguma / namo / emigrantų**
+2. **buvusiu / proseneliu / muitininku / su / kalbėjau**
+3. **pusantro / dvejojome / mėnesio**
+4. **jūs / kilusi / iš / kur / esate**
+5. **išsibarstė / po / giminė / pasaulį / visą**
+
+{Слова к тексту: **buvęs (buvusiu)** бывший.||Words for the text: **buvęs (buvusiu)** former.}
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Откуда вы родом? (к женщине)||Where do you come from? (to a woman)}
+2. {Большинство эмигрантов вернулось.||Most of the emigrants have returned.}
+3. {Мы ждали полтора часа.||We waited an hour and a half.}
+4. {Мечта сбылась.||The dream came true.}
+5. {Я жил у прабабушки, сельской учительницы.||I lived with my great-grandmother, a village teacher.}
+6. {Сделай выбор до утра!||Make up your mind by morning!}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Laukėme pusantro valandos.
+2. Kalbėjau su proseneliu, muitininkas.
+3. Atvyko trisdešimt vieni studentai.
+4. Ieškau savo šaknių.
+5. Dauguma grįžę pernai.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Семейный совет||A family council}. {Втроём. Вам предложили хорошую работу в Норвегии на полтора года. Один за, другой против, третий сомневается. Обсудите заработок, школу, язык, стариков, возвращение. Решите.||In threes. You have been offered a good job in Norway for a year and a half. One is for, one against, one hesitates. Discuss earnings, school, language, the grandparents, coming back. Decide.}
+
+EX 16 5 {Моя семья: откуда мы||My family: where we come from}. {Напишите 140–170 слов: откуда родом ваши предки, кто и почему уехал, как прижились, что сохранили, кем вы себя считаете. Два приложения, одно число больше ста, **pusantro** или **dauguma**.||Write 140 to 170 words: where your ancestors come from, who left and why, how they settled, what they kept, who you feel you are. Use two appositions, one number above a hundred, and **pusantro** or **dauguma**.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Приложение в том же падеже||The apposition is in the same case}
+- {Последняя цифра согласована||The last digit agrees}
+- {**Pusantro** муж., **pusantros** жен.||**Pusantro** masculine, **pusantros** feminine}
+- {**Šaknis** женского рода: **mano šaknys**||**Šaknis** is feminine: **mano šaknys**}
+- {Есть причина отъезда и итог||The reason for leaving and the outcome are given}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 63.** Задания 15–20 повторяют уроки 1–61.||20 items, one point each. **16 points open unit 63.** Items 15 to 20 repeat units 1 to 61.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Где поселилась семья?||Where did the family settle?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Сколько они сомневались?||How long did they hesitate?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pabėgėlis**?||What does **pabėgėlis** mean?} | 1 | {Слова||Words} |
+| 4 | {Прижиться, стать своим||To fit in}: **pritapti / pravirkti / pasklisti** | 1 | {Слова||Words} |
+| 5 | **Dauguma jaunų žmonių grįžo / grįžę.** | 2 | {Согласование||Agreement} |
+| 6 | **Rašau Onai, garsiai rašytojai / garsi rašytoja.** | 2 | {Приложение||Apposition} |
+| 7 | **pusantro / pusantros mėnesio** | 2 | {Числа||Numbers} |
+| 8 | **su … pabėgėliais** (32) | 3 | {Числа||Numbers} |
+| 9 | **Gyvenau pas dėdę, …** (kunigas) | 3 | {Приложение||Apposition} |
+| 10 | **… kalba** ({родной||native}) | 3 | {Определённая форма||The definite form} |
+| 11 | **Medžio … gilios.** (šaknis, {много||plural}) | 3 | {Слова-исключения||Special words} |
+| 12 | **Svajonė …** (išsipildyti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **kilęs / esate / kur / iš** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Мы вернулись на родину».||In Lithuanian: *We returned to our homeland.*} | 4 | {Фразы||Phrases} |
+| 15 | **Tai … ne pabaiga.** ({отнюдь||by no means}) | 3 | {Урок 61||Unit 61} |
+| 16 | **… klaidos** (praeitis) | 3 | {Урок 61||Unit 61} |
+| 17 | **… pro langą!** (žvilgtelėti, tu, {приказ||imperative}) | 3 | {Урок 60||Unit 60} |
+| 18 | **pjesę … aktorius** (režisuoti, {прошлое||past}) | 3 | {Урок 59||Unit 59} |
+| 19 | **… rezultatai** (tyrimas) | 3 | {Урок 58||Unit 58} |
+| 20 | **Prisivalgiau …** (uogos) | 3 | {Урок 55||Unit 55} |
+
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- Приложение согласуется, как и в русском: **su prosenele, mokytoja**. Но название в кавычках не меняется: **laikraštyje „Draugas“**.
+- «Большинство вернулось» без трудностей: в 3-м лице одна форма, **dauguma grįžo**.
+- К одной женщине на «вы»: **Ar jūs kilusi…**, единственное число.
+- **Pusantro** мужского рода, **pusantros** женского, как «полтора, полторы».
+- **Gimtasis** только в определённой форме: **gimtoji kalba, gimtasis kraštas**.
+@en
+- An apposition takes the case of its noun: **su prosenele, mokytoja**, *with my great-grandmother, a teacher*.
+- *Most have returned*: the third person has a single form, so **dauguma grįžo** needs no choice of number.
+- Polite **jūs** to one woman takes a feminine singular: **Ar jūs kilusi…**
+- *An hour and a half* is one word plus a genitive singular: **pusantros valandos**.
+- *Native* is always definite: **gimtoji kalba**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Bergene gyvenau dešimt metų, dirbau slaugytoja. Uždarbis buvo puikus, kaimynai malonūs. Grįžau, nes sūnus pradėjo sapnuoti norvegiškai. Dabar gyvename gimtajame Utenos krašte. Ko trūksta? Kalnų ir, prisipažinsiu, norvegiškos ramybės eilėje.** |
+| 11 | 1 **Dauguma emigrantų grįžo namo.** · 2 **Kalbėjau su proseneliu, buvusiu muitininku.** · 3 **Iš kur jūs esate kilusi?** · 4 **Laukėme pusantros valandos.** · 5 **Giminė išsibarstė po visą pasaulį.** |
+| {Тест||Test} 1 | **Mūsų giminės persikraustė į Ispaniją ir apsigyveno prie jūros.** |
+| {Тест||Test} 2 | **Pusantrų metų jie dvejojo, paskui apsisprendė.** |
+
+{Слова к тексту: **sapnuoti** видеть во сне; **norvegiškai, norvegiškas (norvegiškos)** по-норвежски, норвежский; **Bergenas (Bergene)** Берген; **Utena (Utenos)** Утена; **buvęs (buvusiu)** бывший.||Words for the text: **sapnuoti** to dream; **norvegiškai, norvegiškas (norvegiškos)** in Norwegian, Norwegian; **Bergenas (Bergene)** Bergen; **Utena (Utenos)** Utena; **buvęs (buvusiu)** former.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Seimą 2024 metais išrinko piliečiai.** · 2 **Piliečiai Seimą išrinko 2024 metais.** · 3 **2024 metais piliečiai išrinko Seimą.** |
+| 2 | {возможный ответ||a possible answer}: **1945 metais baigėsi karas: šalis pradėjo gyventi iš naujo. 1990 metais atgavome laisvę. 2004 metais įstojome į Europos Sąjungą, atsidarė sienos.** |
+| 3 | {в Бергене · десять лет · медсестрой · сын начал видеть сны на норвежском · гор и норвежского спокойствия в очереди||in Bergen · ten years · a nurse · her son began to dream in Norwegian · the mountains and Norwegian calm in a queue} |
+| 4 | 1 **rabinas** · 2 **perlaida** · 3 **albumas** · 4 **dvejoti** · 5 **savanoriškas** |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 верно · 5 неверно||1 false · 2 true · 3 false · 4 true · 5 false} |
+| 6 | 1 **buvusiu** · 2 **grįžo** · 3 **vienas pabėgėlis** · 4 **kilusi** · 5 **pusantros valandos** · 6 **„Draugas“** |
+| 7 | 1 **rašytojai** · 2 **pusbrolį** · 3 **vertėją** · 4 **kaimynu** |
+| 8 | 1 **su keturiasdešimt dviem pabėgėliais** · 2 **apie šimtą dvidešimt vieną išeivį** · 3 **po pusantro mėnesio** · 4 **iš dviejų šimtų šeimų** |
+| 9 | 1 **persikraustė** · 2 **pasitiko** · 3 **prigijo** · 4 **išsipildė** · 5 **daugėja** · 6 **priglaudė** |
+| 10 | 1 **prieglobsčio** · 2 **šaknų** · 3 **tautiečių** · 4 **genčių** · 5 **airių** · 6 **pasienyje** |
+| 12 | 1 **Dauguma emigrantų grįžo namo.** · 2 **Kalbėjau su proseneliu, buvusiu muitininku.** · 3 **Pusantro mėnesio dvejojome.** · 4 **Iš kur jūs esate kilusi?** · 5 **Giminė išsibarstė po visą pasaulį.** |
+| 13 | 1 **Iš kur jūs esate kilusi?** · 2 **Dauguma emigrantų grįžo.** · 3 **Laukėme pusantros valandos.** · 4 **Svajonė išsipildė.** · 5 **Gyvenau pas prosenelę, kaimo mokytoją.** · 6 **Apsispręsk iki ryto!** |
+| 14 | 1 **Laukėme pusantros valandos.** · 2 **Kalbėjau su proseneliu, muitininku.** · 3 **Atvyko trisdešimt vienas studentas.** · 4 **Ieškau savo šaknų.** · 5 **Dauguma grįžo pernai.** |
+| {Тест||Test} | 1) {в Испании у моря||in Spain by the sea} · 2) {полтора года||a year and a half} · 3) {беженец||refugee} · 4) **pritapti** · 5) **grįžo** · 6) **garsiai rašytojai** · 7) **pusantro** · 8) **trisdešimt dviem** · 9) **kunigą** · 10) **gimtoji** · 11) **šaknys** · 12) **išsipildė** · 13) **Iš kur esate kilęs?** · 14) **Grįžome į gimtinę (tėvynę).** · 15) **anaiptol** · 16) **praeities** · 17) **Žvilgtelėk** · 18) **režisavęs** · 19) **tyrimo** · 20) **uogų** |
+
+{Слова к тексту: **atsidaryti, atsidaro, atsidarė** открыться.||Words for the text: **atsidaryti, atsidaro, atsidarė** to open.}
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

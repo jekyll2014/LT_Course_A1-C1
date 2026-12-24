@@ -1,0 +1,412 @@
+# {A1, урок 12: По городу||A1 unit 12: Getting around}
+
+{После этого урока вы сможете спросить и показать дорогу, рассказать, на чём вы едете, отправить посылку и понять надписи в городе. В уроке 50 новых слов, просьбы и команды (eikite, sukite) и творительный падеж для транспорта.||After this unit you can ask and show the way, say how you travel, send a parcel and understand signs in town. The unit has 50 new words, requests and commands (eikite, sukite) and the instrumental for transport.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Транспорт||Transport} (9)
+autobùsas|автобус|bus|
+troleibùsas|троллейбус|trolleybus|
+traukinỹs|поезд|train|
+lėktùvas|самолёт|plane|
+laĩvas|корабль|ship|
+taksì (E7)|такси|taxi|
+stotìs (E3)|вокзал, станция|station|stoties stotį stotyje
+óro úostas|аэропорт|airport|oro
+pėsčiomìs|пешком|on foot|
+G {Дорога||The way} (11)
+kairėjè, į̃ kaĩrę|слева, налево|on the left, to the left|kairę kairėje į
+dešinėjè, į̃ dẽšinę|справа, направо|on the right, to the right|dešinę dešinėje į
+tiẽsiai|прямо|straight on|
+atgal̃|назад, обратно|back|
+ikì|до|to, as far as|
+per̃|через|across|
+kam̃pas|угол|corner|
+sánkryža|перекрёсток|crossroads|
+šviesofòras|светофор|traffic lights|
+žemė́lapis|карта (местности)|map|
+kẽlias|дорога, путь|road, way|
+G {Какой по счёту? Какая?||Which one in order?} (6)
+pìrmas, pirmà|первый, первая|first|pirmu
+añtras, antrà|второй, вторая|second|antru
+trẽčias, trečià|третий, третья|third|trečiu
+ketvir̃tas, ketvirtà|четвёртый, четвёртая|fourth|ketvirtu
+peñktas, penktà|пятый, пятая|fifth|penktu
+dešim̃tas, dešimtà|десятый, десятая|tenth|dešimtu
+G {Глаголы||Verbs} (10)
+dúoti, dúoda, dãvė (E8)|давать|to give|
+sùkti, sùka, sùko|поворачивать|to turn|
+sustóti, sustója, sustójo|останавливаться|to stop|
+paródyti, paródo, paródė|показать|to show|
+kláusti, kláusia, kláusė|спрашивать|to ask|
+sių̃sti, siuñčia, siuñtė|отправлять|to send|
+išlìpti, išlìpa, išlìpo|выходить (из транспорта)|to get off|
+rūkýti, rū̃ko, rū̃kė|курить|to smoke|
+vėlúoti, vėlúoja, vėlãvo|опаздывать|to be late|
+padė́ti, pàdeda, padė́jo|помогать|to help|
+G {Почта и банк||Post office and bank} (5)
+siuntinỹs|посылка|parcel|
+vókas|конверт|envelope|
+atvirùkas|открытка|postcard|
+pãšto žénklas|почтовая марка|stamp|pašto
+bankomãtas|банкомат|cash machine|
+G {Надписи||Signs} (7)
+įėjìmas|вход|entrance|
+išėjìmas|выход|exit|
+atidarýta|открыто|open|atidarytas
+uždarýta|закрыто|closed|uždarytas
+draũdžiama|запрещено|forbidden|
+dė̃mesio!|внимание!|attention!|
+tualètas|туалет|toilet|
+G {Как?||How?} (2)
+greĩtai|быстро; скоро|quickly; soon|
+lėtaĩ|медленно|slowly|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {на -is, но женский род||ends in -is but is feminine} | **stotis** | **iki stoties, į stotį, stotyje** |
+| E7 | {не меняется||never changes} | **taksi** | **važiuoju taksi, laukiu taksi** |
+| E8 | {**duoda**, но **davė**||**duoda**, but **davė**} | **duoti** | **duodu, daviau, duok!** |
+
+## {Шаг 1. Разминка: урок 11 и раньше||Step 1. Warm-up: unit 11 and earlier}
+
+__{Читаем вслух: слова урока 11||Read aloud: words of unit 11}__
+
+**Mano laisvalaikis: groju gitara, dainuoju dainas ir klausau muzikos. Brolis mėgsta futbolą ir krepšinį, o sesuo šoka ir piešia. Vakar buvau koncerte, dainininkas buvo puikus. Užvakar žiūrėjau spektaklį, aktorius buvo liūdnas, o spektaklis nuobodus. Kodėl neskaitai žurnalo? Aš retai skaitau, bet dažnai rašau laiškus. Televizoriaus niekada nežiūriu. Šeštadienį keliavome prie jūros, tada prie ežero. Kelionė buvo smagi: vaikai žaidė, plaukė, bėgiojo miške ir fotografavo. Sekmadienį tvarkiau butą, paskui susitikau su viešnia iš Vilniaus. Ji norėjo lankyti parodą, turėjo du bilietus. Koks tavo pomėgis? Ar ilgai miegojai? Esu pavargęs, bet laimingas. Smagu!**
+
+EX 1 3 {Вчера я…||Yesterday I…} **Vakar aš…**: **rašyti, žaisti, keliauti, šokti, piešti**
+
+EX 2 3 {После noriu||After noriu} {Образец||Example}: **groju → noriu groti**: **plaukiu, dainuoju, žaidžiu, lankau, bėgioju**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Где вокзал?||Dialogue 1. Where is the station?}__
+
+- **Atsiprašau, kur yra stotis?**
+- **Eikite tiesiai iki šviesoforo, paskui sukite į kairę.**
+- **Ar toli?**
+- **Ne, stotis yra už kampo, dešinėje.**
+- **Ačiū! Mano traukinys jau greitai!**
+- **Tada eikite greitai! Važiuokite taksi!**
+
+__{Диалог 2. В автобусе||Dialogue 2. On the bus}__
+
+- **Atsiprašau, ar autobusas važiuoja į oro uostą?**
+- **Ne. Į oro uostą važiuoja trečias autobusas. Išlipkite, prašom, prie muziejaus.**
+- **O kur sustoja trečias autobusas?**
+- **Eikite per gatvę, stotelė yra kairėje.**
+- **Ačiū. Labai vėluoju, o lėktuvas nelaukia!**
+
+__{Диалог 3. На почте||Dialogue 3. At the post office}__
+
+- **Laba diena! Noriu siųsti siuntinį į Vokietiją.**
+- **Prašom, duokite siuntinį. Rašykite adresą čia.**
+- **Ir duokite, prašom, voką, atviruką ir du pašto ženklus.**
+- **Prašom. Iš viso keturiolika eurų.**
+- **Ar čia yra bankomatas?**
+- **Taip, bankomatas yra dešinėje, prie įėjimo.**
+
+__{Диалог 4. Карта||Dialogue 4. The map}__
+
+- **Tomai, padėk man! Kur mes esame?**
+- **Žiūrėk, čia žemėlapis. Mes esame prie sankryžos.**
+- **O kur mūsų viešbutis? Parodyk!**
+- **Čia, už tilto. Sukame į dešinę, einame per tiltą, tada tiesiai.**
+- **Klausk žmonių! Žemėlapis senas.**
+
+__{Диалог 5. Надписи||Dialogue 5. Signs}__
+
+- **Kodėl čia žmonės laukia? Ar muziejus uždarytas?**
+- **Ne, žiūrėk: atidaryta. Bet įėjimas yra už kampo, o čia tik išėjimas.**
+- **Dėmesio! Čia rūkyti draudžiama.**
+- **Aš nerūkau! O kur yra tualetas?**
+- **Tualetas yra kairėje. Eik lėtai, aš laukiu čia.**
+
+__{Диалог 6. Я опаздываю||Dialogue 6. I am late}__
+
+- **Labas, Marta! Kur tu? Filmas jau greitai!**
+- **Aš troleibuse, vėluoju. Troleibusas važiuoja labai lėtai.**
+- **Kur tu dabar?**
+- **Prie tilto. Kelias blogas, daug automobilių.**
+- **Tada išlipk ir eik pėsčiomis! Aš turiu bilietus.**
+- **Gerai! Lauk prie įėjimo!**
+
+__{Текст. Дорога на работу||Text. The way to work}__
+
+**Aš gyvenu Klaipėdoje, o dirbu oro uoste. Kasdien važiuoju į darbą autobusu, kartais dviračiu. Pirmas autobusas yra šeštą valandą. Autobusas sustoja prie sankryžos, penkta stotelė yra stotis. Ten išlipu ir einu pėsčiomis iki kampo. Kairėje yra bankas ir bankomatas, dešinėje paštas. Mano kolega visada vėluoja: jis važiuoja taksi, bet kelias blogas, daug šviesoforų. Vakar jis vėlavo dvi valandas! Mano brolis dirba laive. Jis keliauja laivu ir siunčia man atvirukus. Dėdė gyvena Kanadoje, jam siunčiame siuntinius lėktuvu. O savaitgalį važiuojame traukiniu į Vilnių ir atgal. Vilniuje mėgstu troleibusus: jie važiuoja lėtai, ir aš matau miestą.**
+
+__{Читаем вслух: просьба и ответ||Read aloud: request and answer}__
+
+| {Просьба||Request} | {Ответ||Answer} |
+|---|---|
+| **Parodykite kelią, prašom!** | **Mielai parodau. Čia žemėlapis.** |
+| **Padėkite man, prašom!** | **Žinoma, mielai padedu.** |
+| **Duokite voką ir pašto ženklą!** | **Prašom, čia vokas ir ženklas.** |
+| **Siųskite siuntinį šiandien!** | **Gerai, siunčiu.** |
+| **Sustokite prie kampo!** | **Čia sustoti draudžiama.** |
+| **Nerūkykite čia!** | **Atsiprašau, nerūkau.** |
+| **Sukite į dešinę!** | **Suku.** |
+| **Grįžkite atgal!** | **Kelias uždarytas? Gerai, grįžtu atgal.** |
+| **Klauskite kasoje!** | **Klausiau, bet kasa uždaryta.** |
+| **Išlipkite prie stoties!** | **Išlipu. Ačiū!** |
+| **Eikite per sankryžą lėtai!** | **Gerai, einu lėtai.** |
+| **Vėluojate, eikite greitai!** | **Jau einu!** |
+
+__{Читаем вслух: на чём и куда||Read aloud: how and where}__
+
+- **Kaip keliaujate į Angliją? – Lėktuvu. O atgal laivu ir traukiniu.**
+- **Kaip važiuoji į mokyklą? – Troleibusu, dešimtu troleibusu.**
+- **Kaip grįžti namo vakare? – Taksi. Autobusai vakare nevažiuoja.**
+- **Pirma gatvė yra maža, antra gatvė didelė, trečia gatvė graži.**
+- **Ketvirta stotelė yra prie turgaus, penkta prie banko, dešimta prie oro uosto.**
+- **Šeštadienį važiuojame pirmu autobusu, sekmadienį antru autobusu.**
+- **Ketvirtas laivas didelis, penktas laivas mažas, dešimtas laivas labai senas.**
+- **Dėmesio! Traukinys sustoja! – Dėmesio! Lėktuvas vėluoja!**
+- **Parduotuvė atidaryta, bankas atidarytas, o kavinė uždaryta.**
+- **Atidaryta! Įėjimas čia, išėjimas ten, tualetas prie išėjimo.**
+- **Rūkyti draudžiama. Fotografuoti draudžiama. Sustoti draudžiama!**
+- **Iki stoties einu pėsčiomis, paskui važiuoju traukiniu iki Kauno.**
+- **Kas čia? – Du atvirukai ir vokas. Vienas atvirukas tau, vienas man.**
+- **Ar bankomatas dirba? – Ne. Eikite tiesiai, bankomatas yra už šviesoforo, prie tualeto.**
+- **Dėmesio! Šviesoforas nedirba, važiuokite per sankryžą lėtai.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Ketvirtas autobusas yra mėlynas, dešimtas raudonas. O antras ir trečias? – Antras žalias, trečias baltas.**
+- **Į darbą važiuoju ketvirtu troleibusu, o atgal dešimtu.**
+- **Ketvirta gatvė yra kairėje, dešimta gatvė toli.**
+- **Ko klausi? – Klausiu, kur yra bankas. – Čia žemėlapis. Aš mielai padedu, vakar taip pat padėjau.**
+- **Dėmesio! Kelias uždarytas.**
+
+EX 3 1 {Послушайте. Как пройти к банку?||Listen. How do you get to the bank?} {Пять шагов||Five steps}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **autobusas · traukinys · lėktuvas · vokas**
+2. **sankryža · šviesoforas · kampas · atvirukas**
+3. **tiesiai · atgal · dešinėje · siuntinys**
+4. **pirmas · antras · greitai · penktas**
+5. **įėjimas · išėjimas · laivas · uždaryta**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Stotis yra dešinėje.** ({диалог 1||dialogue 1})
+2. **Į oro uostą važiuoja penktas autobusas.** ({диалог 2||dialogue 2})
+3. **Bankomatas yra prie įėjimo.** ({диалог 3||dialogue 3})
+4. **Muziejus yra uždarytas.** ({диалог 5||dialogue 5})
+5. **Brolis siunčia atvirukus.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Сделай! Сделайте!||Do it!}
+
+{Уберите **-ti** и добавьте **-k** для одного друга, **-kite** для нескольких людей или вежливо.||Take away **-ti** and add **-k** for one friend, **-kite** for several people or politely.}
+
+| | {tu||tu} | {jūs||jūs} | {не надо||do not} |
+|---|---|---|---|
+| **eiti** | **eik!** | **eikite!** | **neik! neikite!** |
+| **važiuoti** | **važiuok!** | **važiuokite!** | **nevažiuok!** |
+| **parodyti** | **parodyk!** | **parodykite!** | |
+| **duoti** | **duok!** | **duokite!** | **neduok!** |
+| **rūkyti** | **rūkyk!** | **rūkykite!** | **nerūkykite!** |
+| **sukti** | **suk!** | **sukite!** | **nesuk!** |
+| **laukti** | **lauk!** | **laukite!** | **nelauk!** |
+
+{Если перед -ti уже стоит **k** или **g**, второе k не добавляем: **sukti → suk, baigti → baik**. Слово **prašom** делает просьбу вежливой.||If there is already a **k** or **g** before -ti, do not add a second k: **sukti → suk, baigti → baik**. The word **prašom** makes the request polite.}
+
+### {На чём? Творительный без su||How? The instrumental without su}
+
+| {Что?||What?} | {На чём?||How?} |
+|---|---|
+| **autobusas, troleibusas, lėktuvas, laivas** | **važiuoju autobusu, troleibusu; keliauju lėktuvu, laivu** |
+| **traukinys, dviratis** | **važiuoju traukiniu, dviračiu** |
+| **taksi** | **važiuoju taksi** |
+| {номер автобуса||bus number} | **pirmu, antru, trečiu, penktu autobusu** |
+
+{Пешком: **einu pėsčiomis**.||On foot: **einu pėsčiomis**.}
+
+### {Слева или налево?||On the left or to the left?}
+
+| {Где?||Where?} | {Куда?||Where to?} |
+|---|---|
+| **kairėje** | **į kairę** |
+| **dešinėje** | **į dešinę** |
+| **čia, ten** | **tiesiai, atgal** |
+
+### {До, за, через||As far as, behind, across}
+
+| {Слово||Word} | {Падеж||Case} | {Пример||Example} |
+|---|---|---|
+| **iki** | {родительный||genitive} | **iki tilto, iki sankryžos, iki stoties** |
+| **už** ({за, позади||behind}) | {родительный||genitive} | **už kampo, už parko** |
+| **per** | {винительный||accusative} | **per tiltą, per gatvę** |
+
+{В уроке 9 **už** с винительным значило «за» о цене: **už kilogramą**.||In unit 9 **už** with the accusative meant "for" about a price: **už kilogramą**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Važiuoju autobusas / autobusu.**
+2. **Eikite iki stoties / stotį.**
+3. **Eikite per tilto / tiltą.**
+4. **Sukite į kairę / kairėje.**
+5. **Bankas yra į dešinę / dešinėje.**
+6. **Tomai, eik / eikite greitai!**
+
+EX 7 3 {Скажите вежливо||Say it politely} (**jūs**): **eiti, laukti, skaityti, sukti, žiūrėti**
+
+EX 8 3 {На чём?||How?} {Образец||Example}: **autobusas → Važiuoju autobusu.**
+
+1. **traukinys**
+2. **taksi**
+3. **dviratis**
+4. **troleibusas**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Скажите, что делать||Say what to do}
+
+1. **…, prašom, kur yra paštas.** (parodyti, jūs)
+2. **Lukai, … man!** (padėti, tu)
+3. **… bilietus kasoje.** (pirkti, jūs)
+4. **… namo anksti!** (grįžti, tu)
+5. **Čia …!** (nerūkyti, jūs)
+6. **… į dešinę!** (sukti, tu)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Eikite iki …** (šviesoforas)
+2. **Eikite per …** (aikštė)
+3. **Važiuokite iki …** (stotis)
+4. **Keliaujame …** (lėktuvas)
+5. **Paštas yra už …** (kampas)
+6. **Siunčiu …** (siuntinys)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **iki / eikite / sankryžos / tiesiai**
+2. **autobusu / darbą / į / važiuoju / penktu**
+3. **rūkyti / draudžiama / čia**
+4. **man / parodykite / žemėlapyje / stotį**
+5. **kairėje / yra / tualetas**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Идите прямо.||Go straight on (politely).}
+2. {Поверните налево.||Turn left (politely).}
+3. {Я езжу на работу на автобусе.||I go to work by bus.}
+4. {Где выход?||Where is the exit?}
+5. {Помогите мне, пожалуйста.||Help me, please (politely).}
+6. {Поезд опаздывает.||The train is late.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Važiuoju su autobusu į darbą.
+2. Eikite tiesiai iki stotis.
+3. Tomai, suk į kairėje!
+4. Laukiu autobusą.
+5. Eikite per gatvės.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Как пройти?||How do I get there?} {Нарисуйте простую карту: вокзал, банк, почта, кафе, мост. Партнёр спрашивает дорогу к двум местам, вы объясняете. Потом поменяйтесь: **Kur yra…? Eikite… Sukite…**||Draw a simple map: station, bank, post office, café, bridge. Your partner asks the way to two places and you explain. Then change roles: **Kur yra…? Eikite… Sukite…**}
+
+EX 16 5 {Напишите другу, как к вам доехать||Write to a friend how to get to your place}. {Восемь предложений: на чём ехать, где выйти, куда идти, что слева и справа, что рядом с домом.||Eight sentences: what to travel by, where to get off, where to walk, what is on the left and right, and what is near your place.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Пять просьб с **-k** или **-kite**||Five requests with **-k** or **-kite**}
+- {Транспорт назван в творительном без **su**||Transport is in the instrumental without **su**}
+- {Есть **iki**, **per** или **už** с верным падежом||**Iki**, **per** or **už** is used with the right case}
+- {**Kairėje** и **į kairę** (или справа, направо) не перепутаны||**Kairėje** and **į kairę** (or the right-hand pair) are not mixed up}
+- {По вашему описанию можно дойти||Someone could follow your directions}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 3.** Задания 15–20 повторяют уроки 1–11.||20 items, one point each. **16 points open checkpoint 3.** Items 15 to 20 repeat units 1 to 11.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {На чём она едет?||How does she travel?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Где туалет?||Where is the toilet?} | 1 | {Слова||Words} |
+| 3 | {Что значит **draudžiama**?||What does **draudžiama** mean?} | 1 | {Слова||Words} |
+| 4 | {Найдите противоположное слово||Give the opposite}: **įėjimas** | 1 | {Слова||Words} |
+| 5 | **Keliauju traukinys / traukiniu.** | 2 | {На чём?||How?} |
+| 6 | **Sukite į dešinę / dešinėje.** | 2 | {Где, куда||Where, where to} |
+| 7 | **Eikite per aikštę / aikštės.** | 2 | iki, per, už |
+| 8 | **laukti, jūs** → … | 3 | {Просьба||Request} |
+| 9 | **važiuoti, tu** → … | 3 | {Просьба||Request} |
+| 10 | **iki** + stotis → … | 3 | {Слова-исключения||Special words} |
+| 11 | **už** + tiltas → … | 3 | iki, per, už |
+| 12 | **Važiuoju …** (dviratis) | 3 | {На чём?||How?} |
+| 13 | {Составьте||Put in order}: **kelią / parodykite / prašom / man** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Автобус опаздывает».||In Lithuanian: *The bus is late.*} | 4 | {Фразы||Phrases} |
+| 15 | **Vakar aš … gitara.** (groti) | 3 | {Урок 11||Unit 11} |
+| 16 | **Noriu miegoti / miegu.** | 2 | {Урок 11||Unit 11} |
+| 17 | **blynai su** + uogienė → … | 3 | {Урок 10||Unit 10} |
+| 18 | **dvidešimt** + euras → … | 3 | {Урок 9||Unit 9} |
+| 19 | **perku** + daržovės → … | 3 | {Урок 8||Unit 8} |
+| 20 | {Где?||Where?} **bankas** → … | 3 | {Урок 3||Unit 3} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **На автобусе** без предлога: **važiuoju autobusu**. **Su autobusu** здесь ошибка, хотя так говорят.
+- **Ждать автобус** в литовском всегда с родительным: **laukiu autobuso**.
+- **Eikite** и **eik** различаются как «идите» и «иди». С незнакомыми говорите **-kite**.
+- **Запрет:** глагол с **ne-** и дополнение в родительном: **nelauk autobuso, neskaityk laiško**.
+- **Надписи** обычно в форме без рода: **atidaryta, uždaryta**. О месте говорят с родом: **bankas uždarytas, kasa uždaryta**.
+- **Не путайте:** **iki** (до) и **Iki!** (пока!), **kelias** (дорога) и **kelias slyvas** (несколько слив).
+@en
+- **By bus is one word:** **autobusu**. Do not add **su**.
+- **To wait for** takes the genitive without a "for": **laukiu autobuso**.
+- **One friend or a stranger:** say **eik** to a friend and **eikite** to a stranger or to several people.
+- **Do not:** put **ne-** in front, and the object goes into the genitive: **nelauk autobuso**.
+- **On the left and to the left** are different words: **kairėje** and **į kairę**.
+- **Iki** means "as far as", and **Iki!** on its own means "Bye!"
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Eikite tiesiai iki šviesoforo. Tada sukite į kairę ir eikite per tiltą. Bankas yra dešinėje, šalia pašto.** |
+| 11 | 1 **Sukite į dešinę.** · 2 **Autobusas vėluoja.** · 3 **Duokite, prašom, du bilietus.** · 4 **Čia rūkyti draudžiama.** · 5 **Važiuojame traukiniu į Kauną.** |
+| {Тест||Test} 1 | **Į darbą važiuoju troleibusu, o atgal einu pėsčiomis.** |
+| {Тест||Test} 2 | **Tualetas yra kairėje, prie išėjimo.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **rašiau, žaidžiau, keliavau, šokau, piešiau** |
+| 2 | **noriu plaukti, dainuoti, žaisti, lankyti, bėgioti** |
+| 3 | {прямо до светофора, налево, через мост, справа, рядом с почтой||straight on to the lights, left, across the bridge, on the right, next to the post office} |
+| 4 | 1 **vokas** · 2 **atvirukas** · 3 **siuntinys** · 4 **greitai** · 5 **laivas** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 true · 2 false · 3 true · 4 false · 5 true} |
+| 6 | 1 **autobusu** · 2 **stoties** · 3 **tiltą** · 4 **į kairę** · 5 **dešinėje** · 6 **eik** |
+| 7 | **eikite, laukite, skaitykite, sukite, žiūrėkite** |
+| 8 | 1 **Važiuoju traukiniu.** · 2 **Važiuoju taksi.** · 3 **Važiuoju dviračiu.** · 4 **Važiuoju troleibusu.** |
+| 9 | 1 **Parodykite** · 2 **padėk** · 3 **Pirkite** · 4 **Grįžk** · 5 **nerūkykite** · 6 **Suk** |
+| 10 | 1 **šviesoforo** · 2 **aikštę** · 3 **stoties** · 4 **lėktuvu** · 5 **kampo** · 6 **siuntinį** |
+| 12 | 1 **Eikite tiesiai iki sankryžos.** · 2 **Į darbą važiuoju penktu autobusu.** · 3 **Čia rūkyti draudžiama.** · 4 **Parodykite man stotį žemėlapyje.** · 5 **Tualetas yra kairėje.** |
+| 13 | 1 **Eikite tiesiai.** · 2 **Sukite į kairę.** · 3 **Į darbą važiuoju autobusu.** · 4 **Kur yra išėjimas?** · 5 **Padėkite man, prašom.** · 6 **Traukinys vėluoja.** |
+| 14 | 1 **Važiuoju autobusu į darbą.** · 2 **Eikite tiesiai iki stoties.** · 3 **Tomai, suk į kairę!** · 4 **Laukiu autobuso.** · 5 **Eikite per gatvę.** |
+| {Тест||Test} | 1) {на троллейбусе||by trolleybus} · 2) {слева, у выхода||on the left, by the exit} · 3) {запрещено||forbidden} · 4) **išėjimas** · 5) **traukiniu** · 6) **dešinę** · 7) **aikštę** · 8) **laukite** · 9) **važiuok** · 10) **stoties** · 11) **tilto** · 12) **dviračiu** · 13) **Parodykite man kelią, prašom.** · 14) **Autobusas vėluoja.** · 15) **grojau** · 16) **miegoti** · 17) **uogiene** · 18) **eurų** · 19) **daržoves** · 20) **banke** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

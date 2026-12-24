@@ -1,0 +1,502 @@
+# {C1, урок 70: Путешествия||C1 unit 70: Journeys}
+
+{После этого урока вы сможете написать путевой очерк: показать дорогу, людей и усталость, а не список мест. В уроке 140 новых слов, непрерывность: **diena po dienos**, слова **nešinas** и **vedinas**: **ėjome nešini kuprinėmis**, «мы шли, неся рюкзаки», догадки **ar tik ne**, пожелания с **tegu** и **te-**, предложения с **vos**.||After this unit you can write a travel piece that shows the road, the people and the tiredness, not a list of places. The unit has 140 new words, continuity: **diena po dienos**, the words **nešinas** and **vedinas**: **ėjome nešini kuprinėmis**, "we walked carrying rucksacks", guesses with **ar tik ne**, wishes with **tegu** and **te-**, and clauses with **vos**.}
+
+## {140 новых слов||140 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (34)
+klajóti, klajója, klajójo|странствовать|to roam|
+palydė́ti, palỹdi, palydė́jo|проводить|to see off, to accompany|
+lydė́ti, lỹdi, lydė́jo|сопровождать|to accompany|
+tranzúoti, tranzúoja, tranzãvo|ездить автостопом|to hitchhike|
+pérmirkti, pérmirksta, pérmirko|промокнуть насквозь|to get soaked through|
+nujaũsti, nujaũčia, nùjautė|предчувствовать|to have a feeling, to sense|
+numanýti, numãno, numãnė|догадываться|to surmise|
+atspė́ti, atspė́ja, atspė́jo|угадать|to guess right|
+nusigáuti, nusigáuna, nusigãvo|добраться|to make one's way to|
+apkeliáuti, apkeliáuja, apkeliãvo|объездить|to travel all over|
+pérplaukti, pérplaukia, pérplaukė|переплыть|to swim or sail across|
+įkópti, įkõpia, į̃kopė|взобраться|to climb to the top|
+sliñkti, sleñka, sliñko|медленно двигаться|to creep along|
+vil̃ktis, vel̃kasi, vil̃kosi|тащиться|to trudge, to drag oneself|
+tólti, tõlsta, tõlo|удаляться|to recede, to move away|
+artė́ti, artė́ja, artė́jo|приближаться|to approach|
+priartė́ti, priartė́ja, priartė́jo|приблизиться|to come near|
+dairýtis, daĩrosi, daĩrėsi|озираться|to look around|
+apsidairýti, apsidaĩro, apsidaĩrė|оглядеться|to have a look round|
+paklýsti, paklýsta, paklýdo|заблудиться|to lose one's way|
+kláidžioti, kláidžioja, kláidžiojo|блуждать|to wander lost|
+išsirẽngti, išsireñgia, išsìrengė|отправиться; раздеться|to set out; to undress|
+pasireñgti, pasireñgia, pasìrengė|подготовиться|to get ready|
+prisė́sti, prisė́da, prisė́do|присесть|to sit down for a while|
+atsigrę̃žti, atsigrę̃žia, atsìgręžė|обернуться|to turn round|
+atsisùkti, atsìsuka, atsisùko|повернуться|to turn towards|
+aprìmti, aprìmsta, aprìmo|утихнуть|to calm down|
+išálkti, išálksta, išálko|проголодаться|to get hungry|
+pajudė́ti, pàjuda, pajudė́jo|сдвинуться, тронуться|to start moving|
+brìsti, breñda, brìdo|идти вброд, брести|to wade|
+pasivýti, pasìveja, pasivìjo|догнать|to catch up with|
+pū̃sti, pùčia, pū̃tė|дуть|to blow|
+kaĩtinti, kaĩtina, kaĩtino|припекать, греть|to heat, to beat down|
+nuklýsti, nuklýsta, nuklýdo|забрести, отклониться|to stray|
+G {Люди||People} (13)
+keliáutojas, keliáutoja|путешественник|traveller|
+piligrìmas, piligrìmė|паломник|pilgrim|
+klajõklis, klajõklė (E1)|кочевник|nomad|klajoklio klajoklį klajokliai klajoklių
+bastū̃nas, bastū̃nė|скиталец, бродяга|rover|
+válkata (E9)|бродяга|tramp|
+pakeleĩvis, pakeleĩvė (E1)|попутчик|fellow passenger|pakeleivio pakeleivį pakeleiviai pakeleivių pakeleiviui
+bendrakeleĩvis, bendrakeleĩvė (E1)|спутник|travelling companion|bendrakeleivio bendrakeleivį bendrakeleiviai bendrakeleivių
+čiãbuvis, čiãbuvė (E1)|местный житель, коренной|native, local|čiabuvio čiabuvį čiabuviai čiabuvių
+jūreĩvis, jūreĩvė (E1)|моряк|sailor|jūreivio jūreivį jūreiviai jūreivių
+kapitõnas, kapitõnė|капитан|captain|
+prekeĩvis, prekeĩvė (E1)|торговец|trader, vendor|prekeivio prekeivį prekeiviai prekeivių
+korespondeñtas, korespondeñtė|корреспондент|correspondent|
+žygeĩvis, žygeĩvė (E1)|турист-походник|hiker|žygeivio žygeivį žygeiviai žygeivių
+G {Дорога и снаряжение||Road and gear} (26)
+klajõnė|странствие|wandering|
+pūslė̃|волдырь; пузырь|blister; bladder|
+kul̃nas|пятка; каблук|heel|
+miẽgmaišis (E1)|спальный мешок|sleeping bag|miegmaišio miegmaišį miegmaišiai miegmaišių miegmaišyje
+kilimė̃lis (E1)|коврик|mat|kilimėlio kilimėlį kilimėliai kilimėlių
+gertùvė|фляга|water bottle|
+žibintuvė̃lis (E1)|фонарик|torch|žibintuvėlio žibintuvėlį žibintuvėliai žibintuvėlių žibintuvėliu
+kòmpasas|компас|compass|
+viẽškelis (E1)|грунтовая дорога, большак|country road|vieškelio vieškelį vieškeliai vieškelių vieškeliu
+pléntas|шоссе|highway|
+vìngis (E1)|изгиб, поворот|bend|vingio vingį vingiai vingių
+rodỹklė|указатель, стрелка|signpost, arrow|
+núotolis (E1)|расстояние|distance|nuotolio nuotolį nuotoliai
+kupė̃|купе|compartment|
+ùžeiga|трактир, постоялый двор|inn|
+žarìjos (E4)|угли|embers|žarijų žarijas žarijomis žarijose
+pastógė|кров|roof over one's head, shelter|
+pusiáukelė|полпути|halfway point|
+atkarpà|отрезок|stretch, section|
+bùrė|парус|sail|
+bùrlaivis (E1)|парусник|sailing ship|burlaivio burlaivį burlaiviai burlaivių
+príeplauka|пристань|quay|
+kajùtė|каюта|cabin|
+dẽnis (E1)|палуба|deck|denio denį denyje
+ìrklas|весло|oar|
+grįžìmas|возвращение|return|
+G {Земля и вода||Land and water} (17)
+horizòntas|горизонт|horizon|
+akìratis (E5)|кругозор; горизонт|field of vision, horizon|akiračio akiratį akiratyje
+tarpẽklis (E1)|ущелье|gorge|tarpeklio tarpeklį tarpekliai tarpeklių tarpeklyje
+viršùkalnė|горная вершина|mountain top|
+šlaĩtas|склон|slope|
+oãzė|оазис|oasis|
+krioklỹs (E1)|водопад|waterfall|krioklio krioklį kriokliai krioklių
+uolà|скала|rock, cliff|
+stèpė|степь|steppe|
+brastà|брод|ford|
+pusiãsalis (E1)|полуостров|peninsula|pusiasalio pusiasalį pusiasaliai pusiasalyje
+atóslūgis (E1)|отлив|low tide|atoslūgio atoslūgį
+smėlýnas|пески|sands|
+džiùnglės (E4)|джунгли|jungle|džiunglių džiungles džiunglėse
+apýlinkė|окрестность|surroundings|
+vietóvardis (E1)|географическое название|place name|vietovardžio vietovardį vietovardžiai vietovardžių
+egzòtika|экзотика|the exotic|
+G {Тело и наблюдения||Body and observation} (9)
+kaitrà|зной|scorching heat|
+tvankà|духота|stuffy heat|
+drebulỹs (E1)|дрожь|shivering|drebulio drebulį
+troškulỹs (E1)|жажда|thirst|troškulio troškulį
+al̃kis (E1)|голод|hunger|alkio alkį
+núojauta|предчувствие|hunch|
+spėliõnė|догадка|speculation|
+stebė́jimas|наблюдение|observation|
+pãsakojimas|рассказ|story, account|
+G {Какой? Какая?||What kind?} (22)
+nẽšinas, nešinà|несущий (в руках)|carrying|
+vẽdinas, vedinà|ведущий за собой|leading, together with|
+pakeleivìngas, pakeleivìnga|попутный|going the same way|
+vingiúotas, vingiúota|извилистый|winding|
+uolė́tas, uolė́ta|скалистый|rocky|
+akmenúotas, akmenúota|каменистый|stony|
+žvyrúotas, žvyrúota|гравийный|gravel|
+egzòtiškas, egzòtiška|экзотический|exotic|
+neapgyvéndintas, neapgyvéndinta|необитаемый|uninhabited|
+nepažį́stamas, nepažįstamà|незнакомый|unfamiliar|
+nežìnomas, nežìnoma|неизвестный|unknown|
+atokùs, atokì|отдалённый|remote|
+nuošalùs, nuošalì|уединённый, в стороне|secluded|
+kaitrùs, kaitrì|знойный|scorching|
+tvankùs, tvankì|душный|stuffy, close|
+vėjúotas, vėjúota|ветреный|windy|
+pérmirkęs, pérmirkusi|промокший|soaked|
+ištróškęs, ištróškusi|мучимый жаждой|thirsty|
+nusikãlęs, nusikãlusi|измотанный|worn out|
+sẽkinantis, sẽkinanti|изнурительный|exhausting|sekinančio sekinantį sekinančią sekinančios sekinantys sekinančių
+bekrãštis, bekrãštė|бескрайний|boundless|
+ìštisas, ištisà|целый, сплошной|whole, entire|
+G {Как долго, как трудно||How long, how hard} (19)
+dienà po diẽnos|день за днём|day after day|
+dienà iš diẽnos|изо дня в день|day in, day out|
+mẽtai iš mẽtų|из года в год|year in, year out|
+kàs žiñgsnis|на каждом шагу|at every step|
+be pérstojo|без остановки|without stopping|
+kiauraĩ|насквозь|right through|
+nenuil̃stamai|неустанно|tirelessly|
+atokiaĩ|поодаль|at a distance|
+võs võs|едва-едва|only just|
+šiaĩp ne taĩp|кое-как, с трудом|with great difficulty|
+veĩkiai|вскоре|before long|
+tolėliaũ|чуть дальше, поодаль|a little farther on|
+tolumojè|вдали|in the distance|
+kur̃ ne kur̃|кое-где|here and there|
+namõlio|домой, восвояси|homewards|
+laimìngai|благополучно, счастливо|safely, happily|
+spė́ju|полагаю, думаю|I guess|
+kažiñ|вряд ли; интересно|I wonder; I doubt|
+tebūniẽ|да будет так, пусть|so be it|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E9 | {общий род||common gender} | **valkata** | **tas valkata, ta valkata** |
+| E1 | {-ys, -is с -io||-ys, -is with -io} | **krioklys, denis, alkis** | **krioklio, denio, alkio** |
+| E5 | {-tis с -čio||-tis with -čio} | **akiratis** | **akiračio** |
+| {твор.||instr.} | {прилагательное + творительный||adjective + instrumental} | **nešinas, vedinas** | **nešina krepšiu, vedini vaikais** |
+
+## {Шаг 1. Разминка: урок 69 и раньше||Step 1. Warm-up: unit 69 and earlier}
+
+__{Читаем вслух: слова урока 69||Read aloud: words of unit 69}__
+
+**Mūsiškis savaitgalis pas dėdę Praną prasidėjo ramiai. Dėdė – atsiskyrėlis, asketas ir truputį moralistas: „Mieste jūs aklai geidžiate nereikalingų daiktų! Vartotojiška, paviršutiniška, perteklinė kasdienybė, tuštybė, mada, godumas!“ Pats pasitenkina mažu: lopo, mezga, siuva, viskas savadarbis, lopas ant lopo, padėvėtas vilnonis megztinis, lininiai marškiniai. Vandenį tausoja: laša lašas, stovi puodas. Saulės baterija ir vėjo jėgainė, energijos sąnaudos – nulis, tvarumas, ekologija, taupumas. Mainai su kaimynais: maišas bulvių už popierinį kalendorių. „Taviškis buitį supaprastino, – šnabžda žmona, – o maniškis?“ Maniškis – tai aš, švaistūnas, darboholikas, gurmanas. Privalau sulėtinti tempą, privalu ilsėtis. Aišku, pagunda didelė: telefonas gundo. Nenoriai atidaviau. Dėdė medituoja iš lėto, kruopščiai, sąžiningai; tyla, susikaupimas, meditacija, paprastumas. Pravartu pamėginti. Sėdžiu, nekantriai blaškausi. Noras valgyti – ne įgeidis, o būtinybė! Tenka virti. Sūnus veganas noriai talkina, kaipmat užsiaugino ridikėlių; dalijamės saikingai, nors troškimas valgyti be saiko. Dukra trokšta praturtėti ir sukaupti pinigų: rengia sendaikčių turgų. Dėdės ištekliai: reikmenys, taisykla, patvarus dviratis, ilgaamžis radijas; jokio šiukšlyno, švara, gausus derlius, gausa obuolių, perteklius uogienės. „Pasiskolink, iškeisk, atiduok, bet nepirk; pakuoti nevalia, šiukšlinti – juolab.“ Visuomenininkas, minimalistas, bendramintis! Teršėjus boikotuoja; gobšus, godus, dorovės stoka – jo žodžiai; doras, darnus, pakantus, praktiškas – jo principas. Atjauta šuniui, rūpestingas, dėmesingas. Savotiškas žmogus, bet moralinis pavyzdys. Atidžiai klausomės: „Vertėtų gyventi sąmoningai, savaip, be skubėjimo. Laikas – prabanga; savasis laikas.“ Manasis atprato nuo miesto, tavasis – įprato. Ar apsieisiu be kavos? Išsiversiu, bet nestokočiau patogumo. Namie vaikai mainė, sunaudojo, ką mainyti ir ko ne, vartojimas sumažėjo; rytinis ritualas liko įprastas. Susilaikiau nuo moralų. Išbandymas be galo naudingas, veltui nieko nebūna. Saviškiai, savaime suprantama, juokiasi: asketiškas pusryčių stalas, sąmoninga kava.**
+
+{Слова к тексту: **dorovė (dorovės)** нравственность; **nulis** ноль; **pamėginti** попробовать; **ridikėlis (ridikėlių)** редиска; **rengti, rengia** устраивать; **joks (jokio)** никакой; **moralas (moralų)** мораль; **dukra** дочь; **Pranas (Praną)** Пранас; **kalendorius (kalendorių)** календарь; **rytinis** утренний.||Words for the text: **dorovė (dorovės)** morals; **nulis** zero; **pamėginti** to try; **ridikėlis (ridikėlių)** radish; **rengti, rengia** to organise; **joks (jokio)** no; **moralas (moralų)** moral; **dukra** daughter; **Pranas (Praną)** Pranas; **kalendorius (kalendorių)** calendar; **rytinis** morning.}
+
+EX 1 3 {Скажите мягче или короче||Say it more gently or briefly} 1 **Pailsėk! → Tau …** 2 **mano daiktas → čia …** 3 **labai lėtai → iš …** 4 **Čia šiukšlinti negalima. → Čia …**
+
+EX 2 3 {Самая трудная дорога в вашей жизни: куда, с кем, что вы несли в руках?||The hardest road of your life: where to, with whom, what were you carrying?}
+
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Компас||Dialogue 1. The compass}__
+
+- **Ar tik nepaklydome?**
+- **Ne. Kompasas rodo šiaurę.**
+- **O kur mums reikia?**
+- **Spėju, į pietus.**
+- **Kiek laiko einame į šiaurę?**
+- **Vos tris valandas.**
+
+__{Диалог 2. Купе||Dialogue 2. The compartment}__
+
+- **Laisva? Aš su vaikais.**
+- **Kiek jų?**
+- **Vedina trimis. Ir šuniuku.**
+- **Prašom. Aš kaip tik ėjau į restoraną.**
+- **Kupė be restorano.**
+- **Tada stovėsiu koridoriuje. Iki Klaipėdos.**
+
+{Слова к тексту: **šuniukas (šuniuku)** щенок.||Words for the text: **šuniukas (šuniuku)** puppy.}
+
+__{Диалог 3. Автостоп||Dialogue 3. Hitchhiking}__
+
+- **Kur keliaujate?**
+- **Kur vėjas pučia.**
+- **O konkrečiai?**
+- **Į Alytų, pas mamą.**
+- **Ji žino, kad tranzuojate?**
+- **Ji mane ir išsiuntė: benzinas brangus.**
+
+{Слова к тексту: **išsiųsti, išsiuntė** отправить.||Words for the text: **išsiųsti, išsiuntė** to send off.}
+
+__{Диалог 4. Капитан||Dialogue 4. The captain}__
+
+- **Kapitone, tolumoje sala!**
+- **Neapgyvendinta?**
+- **Kur ne kur dega žarijos ir kažkas moja.**
+- **Čiabuviai?**
+- **Ne. Vakarykštė ekskursija.**
+- **Tegu apsidairo dar valandėlę. Grįšime.**
+
+{Слова к тексту: **moti, moja** махать; **valandėlė (valandėlę)** часок; **degti, dega** гореть, тлеть.||Words for the text: **moti, moja** to wave; **valandėlė (valandėlę)** a little while; **degti, dega** to burn.}
+
+__{Диалог 5. Вершина||Dialogue 5. The summit}__
+
+- **Įkopėme! Pagaliau viršukalnė!**
+- **O kodėl čia kavinė?**
+- **Ir automobilių aikštelė.**
+- **Ar tik nebuvo kito kelio?**
+- **Buvo. Žvyruotas, keturios minutės.**
+- **Tebūnie. Dvi kavas ir pleistrą.**
+
+__{Диалог 6. Возвращение||Dialogue 6. The return}__
+
+- **Na, papasakok! Apkeliavai pusę pasaulio!**
+- **Diena po dienos: uostai, stepės, kriokliai.**
+- **O kas įsiminė labiausiai?**
+- **Viena moteris užeigoje. Ji paklausė, ar aš ne išalkęs.**
+- **Ir viskas?**
+- **Po keturių mėnesių kelio tai labai daug.**
+
+{Слова к тексту: **na** ну.||Words for the text: **na** well.}
+
+__{Репортаж. Человек с часами||A reportage. The man with the clock}__
+
+**Vos išsirengiau pėsčiomis iki jūros, trečią dieną, vieškelio vingyje, pasivijau senuką, nešiną sieniniu laikrodžiu. Ne rankiniu: dideliu, ąžuoliniu, su švytuokle, suvyniotu į antklodę. Lijo be perstojo, mano batai buvo permirkę kiaurai, o jis ėjo sau, vos vos šlubuodamas. „Ar tik ne į turgų?“ – paspėjau. „Pas brolį, – atsakė. – Į Kintus.“ Iki Kintų buvo ne mažiau kaip šimtas septyniasdešimt kilometrų.**
+
+**Ėjome drauge. Vardas – Juozapas, aštuoniasdešimt vieneri. Laikrodis – tėvo; pagal testamentą jį brolis ir jis turi saugoti pakaitomis, po metus. „Tai kodėl ne autobusu?“ – „Bandžiau. Sustoja. Traukinyje irgi sustoja. Tik nešamas eina.“ Diena po dienos slinkome pro nuošalius kaimus. Kur ne kur mus vaišino barščiais, kur ne kur šunys lydėjo iki plento. Mano telefone nuotolis ilgėjo, kulnuose augo pūslės, o antklodėje be perstojo tiksėjo. Vakarais, prie žarijų, jis atsargiai jį prisukdavo. Miegojau miegmaišyje ir, prisipažinsiu, pirmą kartą per daug metų žinojau, kiek valandų.**
+
+**Vienuoliktą dieną tolumoje sublizgo marios. Brolis stovėjo prie vartų, tarsi būtų ten stovėjęs visus metus. Jokių apkabinimų. Laikrodį priėmė, pakabino ant vinies, kuri, matyt, laukė, palygino su savuoju ir burbtelėjo: „Vėluoja keturias minutes.“ – „Kelias“, – atsakė Juozapas. Paskui juodu ilgai sėdėjo ant suolo ir tylėjo, o viduje tiksėjo. Iki jūros man buvo likusi viena atkarpa, vos dvidešimt kilometrų. Nenuėjau. Grįžau autobusu ir visą kelią žiūrėjau į rankinį: ar tik nesustos.**
+
+{Слова к тексту: **senukas (senuką)** старичок; **sieninis (sieniniu)** настенный; **rankinis (rankinį)** наручный; **ąžuolinis (ąžuoliniu)** дубовый; **švytuoklė (švytuokle)** маятник; **suvyniotas (suvyniotu)** завёрнутый; **sau** себе; **šlubuoti (šlubuodamas)** хромать; **paspėti (paspėjau)** высказать догадку; **testamentas (testamentą)** завещание; **pakaitomis** по очереди; **irgi** тоже; **nešamas** когда несут; **ilgėti, ilgėjo** удлиняться; **tiksėti, tiksėjo** тикать; **prisukti (prisukdavo)** заводить; **sublizgėti, sublizgo** блеснуть; **marios** залив; **apkabinimas (apkabinimų)** объятие; **joks (jokių)** никакой; **burbtelėti, burbtelėjo** буркнуть; **viduje** внутри; **Juozapas** Юозапас; **Kintai (Kintus, Kintų)** Кинтай; **barščiai (barščiais)** борщ.||Words for the text: **senukas (senuką)** old man; **sieninis (sieniniu)** wall; **rankinis (rankinį)** wrist; **ąžuolinis (ąžuoliniu)** oak; **švytuoklė (švytuokle)** pendulum; **suvyniotas (suvyniotu)** wrapped; **sau** to oneself; **šlubuoti (šlubuodamas)** to limp; **paspėti (paspėjau)** to venture a guess; **testamentas (testamentą)** will; **pakaitomis** in turns; **irgi** too; **nešamas** when carried; **ilgėti, ilgėjo** to grow longer; **tiksėti, tiksėjo** to tick; **prisukti (prisukdavo)** to wind up; **sublizgėti, sublizgo** to glint; **marios** lagoon; **apkabinimas (apkabinimų)** hug; **joks (jokių)** no; **burbtelėti, burbtelėjo** to grunt; **viduje** inside; **Juozapas** Juozapas; **Kintai (Kintus, Kintų)** Kintai; **barščiai (barščiais)** beetroot soup.}
+
+__{Читаем вслух: ход времени||Read aloud: the passing of time}__
+
+| {Шаг за шагом||Step by step} | {Не меняясь||Unchanging} | {Едва||Hardly} |
+|---|---|---|
+| **diena po dienos** | **diena iš dienos** | **vos įžengė** |
+| **žingsnis po žingsnio** | **metai iš metų** | **vos ne vos įkopė** |
+| **kilometras po kilometro** | **be perstojo** | **vos vos girdėti** |
+
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Klajoja po pasaulį. Klajojo ištisus metus. Mėgsta klajoti. Palydėjo iki durų. Palydi svečius. Palydėk mane! Lydi šuo. Lydėjo sėkmė. Ją lydi gandai. Tranzuoja į pajūrį. Tranzavo per Europą. Bijo tranzuoti. Permirko batai. Permirksta kiaurai. Vaikai permirko. Nujautė bėdą. Nujaučia lietų. Nieko nenujautė. Numano atsakymą. Numanė, kas laukia. Galite numanyti.**
+- **Atspėjo amžių. Neatspėjai! Atspėk, kas čia. Nusigavo iki uosto. Kaip nusigauti? Nusigauna pėsčiomis. Apkeliavo Aziją. Apkeliauja salas. Nori apkeliauti pasaulį. Perplaukė ežerą. Perplaukia sąsiaurį. Kas perplauks? Įkopė į uolą. Įkopia be virvės. Svajoja įkopti. Slenka debesys. Slinko valandos. Laikas slenka lėtai. Velkasi traukinys. Vilkosi namolio. Nustok vilktis!**
+- **Krantas tolsta. Laivas tolo. Tolsta balsai. Artėja audra. Artėjo šventės. Vakaras artėja. Priartėjo prie kranto. Priartėja lėtai. Nepriartėk! Dairosi taksi. Dairėsi pakeleivių. Ko dairaisi? Apsidairė ir nuėjo. Apsidairyk! Apsidairo atsargiai. Paklydo miške. Paklysta mieste. Lengva paklysti. Klaidžioja gatvėmis. Klaidžiojo rūke. Klaidžioti smagu. Išsirengė į žygį. Išsirengia auštant. Kada išsirengsime?**
+- **Pasirengė kelionei. Pasirengia iš anksto. Esame pasirengę. Prisėdo ant akmens. Prisėskite! Prisėda pailsėti. Atsigręžė ir pamojo. Neatsigręžk! Atsigręžia į krantą. Atsisuko į mane. Atsisuka lėtai. Atsisuk! Vėjas aprimo. Aprimsta jūra. Vaikai aprimo. Išalko po žygio. Vaikai išalksta. Aš išalkau! Traukinys pajudėjo. Eilė nepajuda. Pajudėkime! Brido per upę. Brenda per sniegą. Teko bristi.**
+- **Pasivijo autobusą. Pasiveja draugus. Nepasivysi! Pučia vėjas. Pūtė iš šiaurės. Pūsti į žarijas. Kaitina saulė. Kaitino visą dieną. Kaitink vandenį. Nuklydo nuo tako. Mintys nuklysta. Nenuklysk! Senas keliautojas. Keliautojų klubas. Keliautoja iš Japonijos. Pavargęs piligrimas. Piligrimų kelias. Piligrimė meldžiasi. Stepių klajoklis. Klajoklių palapinės. Klajoklė atsisveikino. Tikras bastūnas. Bastūnų dainos. Bastūnė iš prigimties. Senas valkata. Valkatos šuo. Tapo valkata.**
+- **Tylus pakeleivis. Pakeleivių pokalbiai. Pakeleivė užmigo. Mano bendrakeleivis. Bendrakeleivių ginčas. Bendrakeleivė dainuoja. Paklausk čiabuvio. Čiabuvių papročiai. Čiabuvė parodė kelią. Jaunas jūreivis. Jūreivių dainos. Jūreivė iš Klaipėdos. Laivo kapitonas. Kapitono tiltelis. Kapitonė įsakė. Prieskonių prekeivis. Prekeivių šauksmai. Prekeivė šypsosi. Karo korespondentas. Korespondento užrašai. Korespondentė praneša. Patyręs žygeivis. Žygeivių stovykla. Žygeivė įkopė pirma.**
+- **Ilga klajonė. Klajonių dienoraštis. Klajonės baigėsi. Pūslė ant kulno. Didelės pūslės. Pūslių pilna. Skauda kulną. Kulno pūslė. Batai be kulnų. Šiltas miegmaišis. Miegmaišio užtrauktukas. Įlindo į miegmaišį. Jogos kilimėlis. Kilimėlio kampas. Patiesė kilimėlį. Tuščia gertuvė. Gertuvės dangtelis. Pripildė gertuvę. Dingo žibintuvėlis. Žibintuvėlio šviesa. Švietė žibintuvėliu. Senas kompasas. Kompaso rodyklė. Be kompaso.**
+- **Smėlėtas vieškelis. Vieškelio dulkės. Eina vieškeliu. Platus plentas. Plento triukšmas. Išėjo į plentą. Upės vingis. Kelio vingiai. Už vingio. Rodyklė į kairę. Rodyklių nebuvo. Seka rodykles. Didelis nuotolis. Nuotolio nejaučia. Matuoja nuotolį. Keturvietė kupė. Kupės durys. Miega kupėje. Pakelės užeiga. Užeigos šeimininkas. Naktis užeigoje. Karštos žarijos. Kepa žarijose. Žarijų šviesa.**
+- **Prašo pastogės. Be pastogės. Rado pastogę. Jau pusiaukelė. Pusiaukelėje sustojo. Pusiaukelės kavinė. Sunki atkarpa. Paskutinė atkarpa. Kelio atkarpos. Balta burė. Burių audinys. Iškėlė bures. Senas burlaivis. Burlaivių paradas. Burlaivio kapitonas. Tuščia prieplauka. Prieplaukos žibintas. Laukia prieplaukoje. Ankšta kajutė. Kajutės langas. Serga kajutėje. Šlapias denis. Denio lentos. Stovi denyje. Sunkus irklas. Irklų garsas. Pametė irklą. Laimingas grįžimas. Grįžimo diena. Kelias be grįžimo.**
+- **Už horizonto. Horizonto linija. Tuščias horizontas. Platus akiratis. Akiračio žmogus. Dingo iš akiračio. Gilus tarpeklis. Tarpeklio dugnas. Tiltas per tarpeklį. Snieguota viršukalnė. Viršukalnės kryžius. Dvi viršukalnės. Status šlaitas. Šlaito papėdė. Leidosi šlaitu. Žalia oazė. Oazės vanduo. Rado oazę. Aukštas krioklys. Krioklio triukšmas. Prie krioklio. Pilka uola. Uolų viršūnės. Lipa į uolą.**
+- **Plati stepė. Stepių vėjas. Kazachstano stepės. Sekli brasta. Brastos ieško. Perėjo brastą. Žalias pusiasalis. Pusiasalio gale. Gyvena pusiasalyje. Prasidėjo atoslūgis. Atoslūgio metu. Potvynis ir atoslūgis. Karštas smėlynas. Smėlynų kaimas. Eina smėlynais. Tankios džiunglės. Džiunglių garsai. Asfalto džiunglės. Miesto apylinkės. Apylinkės žemėlapis. Graži apylinkė. Keistas vietovardis. Vietovardžių žodynas. Vietovardžio kilmė. Rytų egzotika. Egzotikos ieško. Jokios egzotikos.**
+- **Liepos kaitra. Kaitros banga. Bėga nuo kaitros. Vasaros tvanka. Tvankos nemėgsta. Tvanka prieš audrą. Nesuvaldė drebulio. Šalčio drebulys. Krečia drebulys. Didelis troškulys. Troškulio kankinami. Malšina troškulį. Vilko alkis. Alkio jausmas. Kenčia alkį. Bloga nuojauta. Nuojauta neapgavo. Klausė nuojautos. Tuščios spėlionės. Tik spėlionė. Spėlionių gausa. Paukščių stebėjimas. Stebėjimo bokštas. Žvaigždžių stebėjimas. Kelionės pasakojimas. Pasakojimo pradžia. Senelio pasakojimai.**
+- **Nešinas krepšiu. Nešina gėlėmis. Nešini kuprinėmis. Vedinas sūnumi. Vedina šunimi. Vedini vaikais. Pakeleivinga mašina. Pakeleivingas vėjas. Pakeleivingos valtys. Vingiuotas kelias. Vingiuota upė. Vingiuoti takai. Uolėtas krantas. Uolėta sala. Uolėti kalnai. Akmenuotas takas. Akmenuota žemė. Akmenuoti laukai. Žvyruotas kelias. Žvyruota gatvė. Žvyruoti keliai. Egzotiškas vaisius. Egzotiška šalis. Egzotiški paukščiai.**
+- **Neapgyvendinta sala. Neapgyvendintas krantas. Neapgyvendinti namai. Nepažįstamas miestas. Nepažįstama kalba. Nepažįstami veidai. Nežinomas autorius. Nežinoma kryptis. Nežinomi keliai. Atokus kaimas. Atoki sodyba. Atokūs miesteliai. Nuošalus takas. Nuošali vieta. Nuošalūs kaimai. Kaitri saulė. Kaitrus vidurdienis. Kaitrios dienos. Tvankus vagonas. Tvanki naktis. Tvanku kupėje. Vėjuotas krantas. Vėjuota diena. Vėjuoti vakarai.**
+- **Permirkęs paltas. Permirkusi palapinė. Permirkę batai. Ištroškęs arklys. Ištroškusi žemė. Ištroškę žygeiviai. Nusikalęs piligrimas. Nusikalusi, bet laiminga. Nusikalę grįžome. Sekinantis žygis. Sekinanti kaitra. Sekinančios dienos. Bekraštis dangus. Bekraštė stepė. Bekraščiai laukai. Ištisas mėnuo. Ištisą naktį. Ištisos savaitės.**
+- **Diena po dienos kopėme. Lijo diena po dienos. Diena iš dienos tas pat. Dirba diena iš dienos. Metai iš metų grįžta. Metai iš metų žada. Kas žingsnis paminklai. Kas žingsnis stebina. Lyja be perstojo. Kalba be perstojo. Kiaurai šlapias. Žinau kiaurai. Nenuilstamai eina. Nenuilstamai kartoja. Nenuilstamai dirba. Stovi atokiai. Laikosi atokiai. Gyvena atokiai nuo miesto.**
+- **Vos vos matyti. Vos vos spėjo. Vos vos šypsosi. Šiaip ne taip įkopė. Šiaip ne taip atrakino. Šiaip ne taip užmigo. Veikiai sutemo. Veikiai grįšiu. Veikiai pamiršo. Tolėliau stovi namas. Tolėliau jau miškas. Atsisėskime tolėliau. Tolumoje griaudėjo. Tolumoje švyturys. Tolumoje dainuoja. Kur ne kur medis. Kur ne kur šviesa. Metas namolio. Traukia namolio. Pasuko namolio.**
+- **Laimingai grįžo. Laimingai! Laimingai nukeliauk. Spėju, vėluos. Tai, spėju, tiesa. Spėju, kad lis. Kažin ar ateis. Kažin kur jis? Kažin ar verta. Tebūnie! Tebūnie taip. Tebūnie tavo valia.**
+
+{Слова к тексту: **Azija (Aziją)** Азия; **sąsiauris (sąsiaurį)** пролив; **virvė (virvės)** верёвка; **pamoti, pamojo** помахать; **auštant, aušti** на рассвете; **Japonija (Japonijos)** Япония; **prigimtis (prigimties)** натура; **tiltelis** мостик; **šauksmas (šauksmai)** крик; **įlįsti, įlindo** влезть; **patiesti, patiesė** постелить; **pripildyti, pripildė** наполнить; **dangtelis** крышечка; **šviesti, švietė** светить; **keturvietis (keturvietė)** четырёхместный; **audinys** ткань; **iškelti, iškėlė** поднять; **paradas** парад; **papėdė** подножие; **seklus (sekli)** мелкий; **Kazachstanas (Kazachstano)** Казахстан; **joks (jokios)** никакой; **krėsti, krečia** трясти; **kankinamas (kankinami)** мучимый; **malšinti, malšina** утолять; **dangus** небо; **matyti** видно; **griaudėti, griaudėjo** греметь; **stebinti, stebina** удивлять; **snieguotas (snieguota)** снежный.||Words for the text: **Azija (Aziją)** Asia; **sąsiauris (sąsiaurį)** strait; **virvė (virvės)** rope; **pamoti, pamojo** to wave; **auštant, aušti** at dawn; **Japonija (Japonijos)** Japan; **prigimtis (prigimties)** nature; **tiltelis** bridge (of a ship); **šauksmas (šauksmai)** shout; **įlįsti, įlindo** to crawl into; **patiesti, patiesė** to spread; **pripildyti, pripildė** to fill; **dangtelis** cap; **šviesti, švietė** to shine; **keturvietis (keturvietė)** four-berth; **audinys** cloth; **iškelti, iškėlė** to raise; **paradas** parade; **papėdė** foot (of a hill); **seklus (sekli)** shallow; **Kazachstanas (Kazachstano)** Kazakhstan; **joks (jokios)** no; **krėsti, krečia** to shake; **kankinamas (kankinami)** tormented; **malšinti, malšina** to quench; **dangus** sky; **matyti** one can see; **griaudėti, griaudėjo** to thunder; **stebinti, stebina** to surprise; **snieguotas (snieguota)** snowy.}
+
+EX 3 1 {Послушайте голосовое сообщение путешественницы. Запишите||Listen to the traveller's voice message. Write down}: {где она, как добралась, что случилось в пути, что она просит||where she is, how she got there, what happened on the way, what she asks for}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **miegmaišis · gertuvė · kompasas · vietovardis**
+2. **tarpeklis · šlaitas · uola · kupė**
+3. **piligrimas · žygeivis · klajoklis · prieplauka**
+4. **artėti · tolti · slinkti · išalkti**
+5. **kaitra · tvanka · troškulys · burlaivis**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Kompasas buvo sugedęs.** ({диалог 1||dialogue 1})
+2. **Mama žino, kad vaikas tranzuoja.** ({диалог 3||dialogue 3})
+3. **Į viršukalnę buvo ir kitas kelias.** ({диалог 5||dialogue 5})
+4. **Laikrodis sustoja, kai važiuoja autobusu.** ({текст||text})
+5. **Korespondentas pasiekė jūrą pėsčiomis.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {**Diena po dienos** и **diena iš dienos**||**Diena po dienos** and **diena iš dienos**}
+
+| {Модель||Pattern} | {Смысл||Meaning} | {Пример||Example} |
+|---|---|---|
+| {им. + **po** + род.||nom. + **po** + gen.} | {одно за другим, движение вперёд||one after another, moving on} | **Diena po dienos artėjome prie jūros.** |
+| {им. + **iš** + род.||nom. + **iš** + gen.} | {всё то же, без перемен||always the same} | **Metai iš metų ta pati daina.** |
+
+### {**nešinas, vedinas** + творительный||**nešinas, vedinas** + instrumental}
+
+| {Кто||Who} | {Несёт||Carrying} | {Ведёт за собой||With someone in tow} |
+|---|---|---|
+| {он||he} | **nešinas laikrodžiu** | **vedinas sūnumi** |
+| {она||she} | **nešina gėlėmis** | **vedina šunimi** |
+| {они||they} | **nešini kuprinėmis** | **vedini vaikais** |
+
+### {Догадка||Guessing}
+
+**Ar tik ne čia?** {«Уж не здесь ли?»||"Isn't it here, by any chance?"} · **Ar tik nepaklydome?** · **Spėju, kad…** · **Kažin ar ateis.** {«Вряд ли придёт»||"I doubt he will come"} · **Matyt, vėluoja.**
+
+### {Пусть: **tegu, tegul, te-**||Let it be: **tegu, tegul, te-**}
+
+| {Обычно||Usual} | {Торжественно||Solemn} |
+|---|---|
+| **Tegu (tegul) eina!** | **Teeina!** |
+| **Tegu tave lydi sėkmė!** | **Telydi tave sėkmė!** |
+| **Tegu būna taip.** | **Tebūnie.** |
+
+### {**Vos**: «едва»||**Vos**: "hardly, as soon as"}
+
+**Vos įžengė, telefonas suskambo.** · **Vos tik aušo, išsirengėme.** · **Vos ne vos įkopė.** · **Liko vos dvidešimt kilometrų.**
+
+{Слова к тексту: **suskambėti, suskambo** зазвонить; **aušti, aušo** светать.||Words for the text: **suskambėti, suskambo** to ring; **aušti, aušo** to dawn.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Žingsnis po žingsnio / po žingsnis kopėme aukštyn.**
+2. **Ji grįžo nešina krepšiu / krepšį.**
+3. **Jie atėjo vedini / vedinas vaikais.**
+4. **Ar tik / Vos nepaklydome?**
+5. **Ar tik / Vos įžengė, visi nutilo.**
+6. **Tegu / Kažin tave lydi sėkmė!**
+
+EX 7 3 {Скажите с **nešinas** или **vedinas**||Say it with **nešinas** or **vedinas**}. **Ji atėjo ir nešė gėles. → Ji atėjo nešina gėlėmis.** 1 **Jis grįžo ir nešė kuprinę.** 2 **Ji atvyko su dviem vaikais.** 3 **Jie ėjo ir nešė žibintuvėlius.** 4 **Mergaitė atbėgo su šunimi.**
+
+EX 8 3 {Соедините с **vos**||Join with **vos**}. **Įžengėme. Prasidėjo lietus. → Vos įžengėme, prasidėjo lietus.** 1 **Atsisėdo. Užmigo.** 2 **Traukinys pajudėjo. Vaikai išalko.** 3 **Pasiekėme krantą. Audra aprimo.**
+
+{Слова к тексту: **atbėgti, atbėgo** прибежать; **atsisėsti, atsisėdo** сесть.||Words for the text: **atbėgti, atbėgo** to come running; **atsisėsti, atsisėdo** to sit down.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Prie salos … burlaivis.** (artėti, {сейчас||now})
+2. **Vakar mes … miške.** (paklysti, {прошлое||past})
+3. **Per audrą visi … kiaurai.** (permirkti, {прошлое||past})
+4. **Kaip mums … iki uosto?** (nusigauti)
+5. **Per upę teko …** (bristi)
+6. **Iš jūros … šaltas vėjas.** (pūsti, {сейчас||now})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Kepame bulves …** (žarijos, {где||where})
+2. **Girdėti … triukšmas.** (krioklys)
+3. **Miegojo …** (miegmaišis, {где||where})
+4. **Dingo iš …** (akiratis)
+5. **Ištisą naktį stovėjo …** (denis, {где||where})
+6. **Jie grįžo … kuprinėmis.** (nešinas)
+
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **po / ėjome / diena / nešini / dienos / kuprinėmis**
+2. **tik / nepaklydome / ar**
+3. **įžengėme / lietus / vos / prasidėjo**
+4. **lydi / tegu / sėkmė / jus**
+5. **vaikais / vedina / trimis / atvyko / ji**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {День за днём мы шли, неся рюкзаки.||Day after day we walked carrying rucksacks.}
+2. {Уж не заблудились ли мы?||We are not lost, by any chance?}
+3. {Едва мы вошли, начался дождь.||We had hardly stepped in when it began to rain.}
+4. {Пусть вам сопутствует удача!||May luck go with you!}
+5. {Вряд ли он придёт.||I doubt he will come.}
+6. {Осталось всего двадцать километров.||Only twenty kilometres are left.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Ji grįžo nešinas krepšiu.
+2. Jie ėjo nešini kuprines.
+3. Diena po diena artėjome prie jūros.
+4. Tegu tave lydėti sėkmė!
+5. Vos įžengėme kad prasidėjo lietus.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Застряли||Stranded}. {Втроём: паром не пришёл, вы на пристани, темнеет. Один строит догадки (**ar tik ne, kažin, spėju**), второй хочет идти пешком, третий ведёт за собой двоих детей. Решите, что делать, и расскажите об этом утром местному жителю.||In threes: the ferry has not come, you are on the quay and it is getting dark. One makes guesses (**ar tik ne, kažin, spėju**), one wants to walk, one has two children in tow. Decide what to do and tell a local about it in the morning.}
+
+EX 16 5 {Путевой очерк||A travel piece}. {Напишите 200–220 слов об одной дороге и одном встреченном человеке. Начните в пути, не с билетов. Обязательны **nešinas** или **vedinas**, **… po …**, два предложения с **vos**, одна догадка, звук и запах. Закончите не прибытием.||Write 200 to 220 words about one road and one person you met. Begin on the road, not with the tickets. You must use **nešinas** or **vedinas**, **… po …**, two sentences with **vos**, one guess, a sound and a smell. Do not end with the arrival.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**nešina** согласовано с человеком, предмет в творительном||**nešina** agrees with the person, the object is in the instrumental}
+- {**po** движение, **iš** одно и то же||**po** for moving on, **iš** for the same again}
+- {После **tegu** настоящее время||**tegu** takes the present}
+- {Человек показан через вещь и жест||The person is shown through an object and a gesture}
+- {Нет списка достопримечательностей||No list of sights}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 71.** Задания 15–20 повторяют уроки 1–69.||20 items, one point each. **16 points open unit 71.** Items 15 to 20 repeat units 1 to 69.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что случилось с туристами?||What happened to the hikers?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Кто пришёл и с кем?||Who came and with whom?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pastogė**?||What does **pastogė** mean?} | 1 | {Слова||Words} |
+| 4 | {Местный житель||A local person}: **čiabuvis / bastūnas / jūreivis** | 1 | {Слова||Words} |
+| 5 | **Ji atėjo nešina gėlės / gėlėmis.** | 2 | {Несущий||Carrying} |
+| 6 | **Žingsnis po žingsnį / žingsnio** | 2 | {Непрерывность||Continuity} |
+| 7 | **Jie grįžo … vaikais.** (vedinas) | 3 | {Ведущий||In tow} |
+| 8 | **… įžengėme, prasidėjo lietus.** ({едва||hardly}) | 3 | **Vos** |
+| 9 | **Ar … ne čia?** ({уж не||by any chance}) | 3 | {Догадка||Guessing} |
+| 10 | **Tegu jus … sėkmė!** (lydėti) | 3 | {Пожелание||Wish} |
+| 11 | **Dingo iš …** (akiratis) | 3 | {Слова-исключения||Special words} |
+| 12 | **Vakar mes …** (paklysti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **įkopėme / ne / šiaip / taip** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Вряд ли он придёт» (с **kažin**)||In Lithuanian: *I doubt he will come* (with **kažin**)} | 4 | {Фразы||Phrases} |
+| 15 | **… vertėtų palaukti.** (tu) | 3 | {Урок 69||Unit 69} |
+| 16 | **Dirba be …** (noras) | 3 | {Урок 69||Unit 69} |
+| 17 | **… su broliu grįžome vidun.** ({мы вдвоём||the two of us}) | 3 | {Урок 68||Unit 68} |
+| 18 | **Nėra … gyvos dvasios.** | 3 | {Урок 67||Unit 67} |
+| 19 | **Kad ir … jis vaidintų, užburia.** | 3 | {Урок 66||Unit 66} |
+| 20 | **Mačiau … renkantis.** (minia) | 3 | {Урок 65||Unit 65} |
+
+{Слова к тексту: **rinktis (renkantis)** собираться.||Words for the text: **rinktis (renkantis)** to gather.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «С рюкзаками на плечах»: **nešini kuprinėmis**. «С детьми»: **vedini vaikais**. Одним словом с предлогом **su** картинка бледнее.
+- «День за днём»: **diena po dienos**; «изо дня в день» (всё одно и то же): **diena iš dienos**.
+- «Уж не… ли»: **ar tik ne…**.
+- **Namolio** живое и тёплое слово вместо **namo**.
+- **Valkata** общего рода, как русское «бродяга».
+@en
+- *Carrying rucksacks* → **nešini kuprinėmis**; *with children in tow* → **vedini vaikais**.
+- *Day after day* → **diena po dienos**; *day in, day out* → **diena iš dienos**.
+- *Isn't it…, by any chance?* → **ar tik ne…**.
+- *May luck go with you* → **tegu jus lydi sėkmė**, a wish for toasts and letters.
+- **Vos** covers both *hardly* and *as soon as*: **vos įžengė, …**
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Labas, čia Austėja. Esu mažoje užeigoje pusiasalio gale. Autobusas sugedo pusiaukelėje, tad paskutinę atkarpą ėjau pėsčiomis, nešina kuprine ir svetimu smuiku: bendrakeleiviui skaudėjo koją. Permirkau kiaurai, bet vos įžengiau, šeimininkė padavė sriubos. Prašau, paskambink mamai ir pasakyk, kad viskas gerai. Apie smuiką papasakosiu vėliau.** |
+| 11 | 1 **Diena po dienos ėjome nešini kuprinėmis.** · 2 **Ar tik nepaklydome?** · 3 **Vos įžengėme, prasidėjo lietus.** · 4 **Tegu jus lydi sėkmė!** · 5 **Ji atvyko vedina trimis vaikais.** |
+| {Тест||Test} 1 | **Žygeiviai permirko kiaurai.** |
+| {Тест||Test} 2 | **Keliautoja atėjo vedina šunimi.** |
+
+{Слова к тексту: **paduoti, padavė** подать; **Austėja** Аустея.||Words for the text: **paduoti, padavė** to hand; **Austėja** Austėja.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Tau vertėtų pailsėti.** · 2 **čia maniškis** · 3 **iš lėto** · 4 **Čia nevalia šiukšlinti.** |
+| 2 | {возможный ответ||a possible answer}: **Kartą naktį ėjome dvylika kilometrų per sniegą, nešini kaimynės siuvimo mašina. Kas žingsnis ji sunkėjo.** |
+| 3 | {трактир на конце полуострова · автобус сломался на полпути, дальше пешком · промокла, несла чужую скрипку · позвонить маме||an inn at the end of the peninsula · the bus broke down halfway, then on foot · she got soaked carrying someone's violin · to call her mum} |
+| 4 | 1 **vietovardis** · 2 **kupė** · 3 **prieplauka** · 4 **išalkti** · 5 **burlaivis** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 верно · 5 неверно||1 false · 2 true · 3 true · 4 true · 5 false} |
+| 6 | 1 **po žingsnio** · 2 **krepšiu** · 3 **vedini** · 4 **Ar tik** · 5 **Vos** · 6 **Tegu** |
+| 7 | 1 **Jis grįžo nešinas kuprine.** · 2 **Ji atvyko vedina dviem vaikais.** · 3 **Jie ėjo nešini žibintuvėliais.** · 4 **Mergaitė atbėgo vedina šunimi.** |
+| 8 | 1 **Vos atsisėdo, užmigo.** · 2 **Vos traukinys pajudėjo, vaikai išalko.** · 3 **Vos pasiekėme krantą, audra aprimo.** |
+| 9 | 1 **artėja** · 2 **paklydome** · 3 **permirko** · 4 **nusigauti** · 5 **bristi** · 6 **pučia** |
+| 10 | 1 **žarijose** · 2 **krioklio** · 3 **miegmaišyje** · 4 **akiračio** · 5 **denyje** · 6 **nešini** |
+| 12 | 1 **Diena po dienos ėjome nešini kuprinėmis.** · 2 **Ar tik nepaklydome?** · 3 **Vos įžengėme, prasidėjo lietus.** · 4 **Tegu jus lydi sėkmė!** · 5 **Ji atvyko vedina trimis vaikais.** |
+| 13 | 1 **Diena po dienos ėjome nešini kuprinėmis.** · 2 **Ar tik nepaklydome?** · 3 **Vos įžengėme, prasidėjo lietus.** · 4 **Tegu jus lydi sėkmė!** · 5 **Kažin ar jis ateis.** · 6 **Liko vos dvidešimt kilometrų.** |
+| 14 | 1 **Ji grįžo nešina krepšiu.** · 2 **Jie ėjo nešini kuprinėmis.** · 3 **Diena po dienos artėjome prie jūros.** · 4 **Tegu tave lydi sėkmė!** · 5 **Vos įžengėme, prasidėjo lietus.** |
+| {Тест||Test} | 1) {промокли насквозь||they got soaked through} · 2) {путешественница с собакой||a woman traveller with a dog} · 3) {кров||shelter} · 4) **čiabuvis** · 5) **gėlėmis** · 6) **žingsnio** · 7) **vedini** · 8) **Vos** · 9) **tik** · 10) **lydi** · 11) **akiračio** · 12) **paklydome** · 13) **Šiaip ne taip įkopėme.** · 14) **Kažin ar jis ateis.** · 15) **Tau** · 16) **noro** · 17) **Mudu** · 18) **nė** · 19) **ką** · 20) **minią** |
+
+{Слова к тексту: **atbėgti, atbėgo** прибежать; **atsisėsti, atsisėdo** сесть; **siuvimo mašina** швейная машина; **sunkėti, sunkėjo** тяжелеть.||Words for the text: **atbėgti, atbėgo** to come running; **atsisėsti, atsisėdo** to sit down; **siuvimo mašina** sewing machine; **sunkėti, sunkėjo** to grow heavier.}
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

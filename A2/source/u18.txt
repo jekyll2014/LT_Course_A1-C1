@@ -1,0 +1,405 @@
+# {A2, урок 18: По городу||A2 unit 18: Around town}
+
+{После этого урока вы сможете рассказать о старом городе и его зданиях, объяснить, что где находится, на каком этаже, и понять короткую экскурсию. В уроке 50 новых слов, местный падеж множественного числа (**gatvėse, parkuose**), порядковые числительные на вопрос «где?» (**antrame aukšte**) и предлоги **tarp, aplink, šalia, netoli, priešais**.||After this unit you can talk about an old town and its buildings, explain where things are and on which floor, and follow a short guided tour. The unit has 50 new words, the locative plural (**gatvėse, parkuose**), ordinals that answer "where?" (**antrame aukšte**) and the prepositions **tarp, aplink, šalia, netoli, priešais**.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Старый город||The old town} (14)
+senãmiestis|старый город|old town|
+pilìs (E3)|замок|castle|pilies pilį pilys pilių pilyje pilimi pilis
+bókštas|башня|tower|
+rõtušė|ратуша|town hall|
+kãtedra|кафедральный собор|cathedral|
+vienuolýnas|монастырь|monastery|
+pamiñklas|памятник|monument|
+fontãnas|фонтан|fountain|
+var̃tai (E4)|ворота|gate|vartų vartus
+rū́mai (E4)|дворец|palace|rūmų rūmus
+skulptūrà|скульптура|sculpture|
+stadiònas|стадион|stadium|
+baseĩnas|бассейн|swimming pool|
+krantìnė|набережная|embankment|
+G {Город и здания||City and buildings} (10)
+sóstinė|столица|capital city|
+rajònas|район|district|
+pãstatas|здание|building|
+aũkštas|этаж|floor, storey|
+lìftas|лифт|lift|
+láiptai (E4)|лестница|stairs|laiptų laiptus
+savivaldýbė|муниципалитет, мэрия|city council|
+polìcija|полиция|police|
+šalìgatvis|тротуар|pavement|
+pérėja|переход|pedestrian crossing|
+G {Туристы||Tourists} (8)
+turìstas, turìstė|турист, туристка|tourist|
+gìdas, gìdė|экскурсовод|guide|
+ekskùrsija|экскурсия|guided tour|
+istòrija|история|history; story|
+ámžius|возраст; век|age; century|
+vaĩzdas|вид|view|
+suvenỹras|сувенир|souvenir|
+grùpė|группа|group|
+G {Где?||Where?} (4)
+tar̃p|между (+ род.)|between (+ genitive)|
+apliñk|вокруг (+ вин.)|around (+ accusative)|
+netolì|недалеко от (+ род.)|not far from (+ genitive)|
+príešais|напротив (+ вин.)|opposite (+ accusative)|
+G {Глаголы||Verbs} (6)
+statýti, stãto, stãtė|строить; ставить|to build; to put|
+apžiūrė́ti, apžiū̃ri, apžiūrė́jo|осматривать, осмотреть|to look round, to view|
+váikščioti, váikščioja, váikščiojo|ходить, гулять|to walk about|
+ràsti, rañda, rãdo|находить, найти|to find|
+lìpti, lìpa, lìpo|подниматься (по лестнице)|to climb|
+atródyti, atródo, atródė|выглядеть|to look, to seem|
+G {Какой? Какая?||What kind?} (8)
+žymùs, žymì|известный, видный|famous, notable|
+nuostabùs, nuostabì|чудесный|wonderful|
+ramùs, ramì|спокойный|calm, quiet|
+nemókamas, nemokamà|бесплатный|free of charge|
+šẽštas, šeštà|шестой|sixth|
+septiñtas, septintà|седьмой|seventh|
+aštuñtas, aštuntà|восьмой|eighth|
+deviñtas, devintà|девятый|ninth|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E3 | {**-is**, но женский род||ends in **-is** but is feminine} | **pilis** | **pilies, pilį, pilyje, pilys; sena pilis** |
+| E4 | {только множественное||plural only} | **vartai, rūmai, laiptai** | **seni vartai, žymūs rūmai; prie rūmų** |
+
+{**Aukštas** значит и «высокий», и «этаж»: **aukštas namas, pirmas aukštas**. Во втором значении ударение **aũkštas**.||**Aukštas** means both "tall" and "floor": **aukštas namas, pirmas aukštas**. In the second meaning the stress is **aũkštas**.}
+
+## {Шаг 1. Разминка: урок 17 и раньше||Step 1. Warm-up: unit 17 and earlier}
+
+__{Читаем вслух: слова урока 17||Read aloud: words of unit 17}__
+
+**Marta pasakoja apie savo šeimą. Visi giminaičiai draugiški. Pusbrolis protingas, pusseserė darbšti. Uošvis tylus ir rimtas, uošvė nuoširdi. Žentas mandagus, o marti labai maloni. Anūkas kartais piktas: jis pyksta, nes brolis trukdo. Marta bendrauja su kita pora: tai pažįstamas gydytojas ir jo žmona. Kiekvienas klausimas turi atsakymą, kiekviena problema taip pat. Kam ji padeda? Beveik visada kaimynui. Bendradarbis prašo pagalbos, o Marta pataria. Ji skolina dviratį, neša siuntinį, aiškina kelią, atsako į žinutę. Už paslaugą žmonės dėkoja. Automobilis priklauso vyrui, bet jis leidžia Martai važiuoti. Marta tiki savo draugei: ji sako tiesą. O paslaptis yra paslaptis! Patarimas? Sveikata yra svarbiausia, tikrai.**
+
+EX 1 3 {Кому?||To whom?} **Skambinu…**: **brolis, sesuo, teta, mokytojas, draugė**
+
+EX 2 3 {**Savo** или **jo / jos**?||**Savo** or **jo / jos**?} **Tomas myli … žmoną. Ona skambina … broliui. Čia Lukas, o čia … tėvas. Eglė skolina draugei … knygą. Čia Marta, o ten … namas.**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Где ратуша?||Dialogue 1. Where is the town hall?}__
+
+- **Atsiprašau, kur yra rotušė?**
+- **Netoli. Eikite tiesiai iki fontano. Rotušė stovi aikštėje, priešais fontaną.**
+- **O kur galime rasti suvenyrų?**
+- **Suvenyrai yra parduotuvėse, aplink aikštę.**
+- **Ar senamiestis didelis?**
+- **Didelis ir labai gražus. Vaikščiokite!**
+
+__{Диалог 2. На каком этаже?||Dialogue 2. On which floor?}__
+
+- **Laba diena! Kur yra gydytojas Petraitis?**
+- **Septintame aukšte.**
+- **Ar yra liftas?**
+- **Yra, bet šiandien nevažiuoja. Laiptai kairėje.**
+- **Septintas aukštas! Lipsiu ilgai…**
+- **Taip, bet vaizdas nuostabus!**
+
+__{Диалог 3. Экскурсия||Dialogue 3. A guided tour}__
+
+- **Ar ekskursija nemokama?**
+- **Taip, nemokama. Grupė jau laukia prie vartų.**
+- **Ką apžiūrėsime?**
+- **Katedrą, pilį, vienuolyną ir seną bokštą.**
+- **Ar lipsime į bokštą?**
+- **Žinoma! Iš bokšto matysite sostinę ir upę.**
+
+__{Диалог 4. Новый район||Dialogue 4. A new district}__
+
+- **Kur tu dabar gyveni?**
+- **Mano rajonas yra netoli stadiono.**
+- **Ar rajonas ramus?**
+- **Taip, labai ramus. Aplink namą yra parkas, o tarp namų vaikai žaidžia.**
+- **Ar tavo butas antrame aukšte?**
+- **Ne, devintame. Žiemą iš balkono matau senamiestį!**
+
+__{Диалог 5. Потерянная сумка||Dialogue 5. A lost backpack}__
+
+- **Policija? Aš turistė, negaliu rasti kuprinės!**
+- **Kur jūs buvote?**
+- **Vaikščiojau krantinėje, apžiūrėjau skulptūras.**
+- **Kaip atrodo kuprinė?**
+- **Raudona, maža. Kuprinėje pasas ir pinigai.**
+- **Rašykite viską čia. Policija ieškos.**
+
+__{Диалог 6. Что здесь строят?||Dialogue 6. What are they building here?}__
+
+- **Ką čia stato?**
+- **Savivaldybė stato baseiną.**
+- **Puiku! O kas tas aukštas pastatas?**
+- **Čia savivaldybė. Ji dirba aštuntame ir devintame aukšte.**
+- **Pastatas atrodo naujas.**
+- **Taip, jo amžius tik šeši metai.**
+
+__{Текст. Экскурсия по столице||Text. A tour of the capital}__
+
+**Vilnius yra Lietuvos sostinė. Šiandien turistai apžiūri miestą. Jų gidė yra Eglė. Grupėje yra turistų iš Vokietijos, Lenkijos ir Latvijos. Grupė stovi prie katedros. Katedra balta ir didelė, o šalia katedros stovi aukštas bokštas. Netoli yra rūmai, ten dabar muziejus. Tada grupė lipa į pilies bokštą. Laiptai siauri, bet vaizdas nuostabus: senamiestis, upė, tiltai, krantinė. Senamiesčio gatvėse daug kavinių, o bažnyčiose visada ramu. Gidė pasakoja miesto istoriją. Ji žino, koks yra pastatų amžius. „Kas statė šį vienuolyną?“ – klausia turistas. „Labai geras klausimas!“ – sako gidė ir ilgai aiškina. Paskui grupė apžiūri rotušę, vartus ir žymų paminklą. Tarp rotušės ir vartų yra maža gatvė, čia turistai perka suvenyrus. Vakare visi pavargę, bet laimingi. „Vilniuje kiekviena gatvė turi savo istoriją“, – sako gidė.**
+
+__{Читаем вслух: где? один и много||Read aloud: where? one and many}__
+
+| {Один||One} | {Много||Many} |
+|---|---|
+| **Vaikščioju parke.** | **Vaikščioju parkuose.** |
+| **Turistai kavinėje.** | **Turistai kavinėse.** |
+| **Senamiesčio gatvėje ramu.** | **Senamiesčio gatvėse ramu.** |
+| **Paveikslas yra muziejuje.** | **Paveikslai yra muziejuose.** |
+| **Bažnyčioje šalta.** | **Bažnyčiose šalta.** |
+| **Pilyje yra paroda.** | **Pilyse yra muziejai.** |
+| **Rajone statome namą.** | **Rajonuose stato namus.** |
+| **Liftas yra pastate.** | **Liftai yra pastatuose.** |
+| **Grupėje yra gidas.** | **Grupėse yra gidai.** |
+
+__{Читаем вслух: этажи и места||Read aloud: floors and places}__
+
+- **Pirmame aukšte yra kasa, antrame aukšte paroda, trečiame aukšte kavinė.**
+- **Šeštame aukšte gyvena turistas, septintame gyvena gidė, aštuntame biuras.**
+- **Baseinas yra devintame aukšte. Liftas laukia!**
+- **Stovime prie perėjos: šviesoforas raudonas. Kaimynas stovi ant šaligatvio ir laukia.**
+- **Policija yra tarp savivaldybės ir banko.**
+- **Skulptūra stovi priešais rūmus, o fontanas yra šalia skulptūros.**
+- **Aplink stadioną stovi medžiai.**
+- **Vienuolynas yra netoli senamiesčio. Ten labai ramu.**
+
+__{Читаем вслух: вопросы и ответы||Read aloud: questions and answers}__
+
+- **Ar radai perėją? – Taip, perėja yra netoli mokyklos.**
+- **Kaip atrodo rūmai? – Rūmai atrodo žymūs ir nuostabūs!**
+- **Koks žymus paminklas stovi aikštėje? – Čia paminklas gydytojui.**
+- **Ar muziejus nemokamas? – Šiandien nemokamas, nes sekmadienis.**
+- **Kas stovi ant šaligatvio? – Dviratis. Jis trukdo turistui.**
+- **Ar pilis sena? – Labai sena. Pilies amžius beveik šeši šimtai metų.**
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Sostinėje dar ramu: šeštą valandą krantinėje vaikščioja tik turistai.**
+- **Kur yra baseinas? – Baseinas yra šalia stadiono. Stadionas naujas, o baseinas senas.**
+- **Lipame į šeštą aukštą. Vaizdas žymus: matome sostinę ir krantinę!**
+- **Vienuolynas stovi priešais parką. Aplink vienuolyną ramu, o turistai lipa į vienuolyno bokštą.**
+- **Radau suvenyrą ant šaligatvio, netoli policijos. Sostinė graži!**
+- **Policija dirba šeštame aukšte, savivaldybė septintame, o biblioteka aštuntame.**
+- **Mūsų rajonas žymus: čia yra skulptūra, paminklas ir stadionas.**
+- **Ekskursija bus devintą valandą. Istorija įdomi, vaizdas nuostabus.**
+- **Koks tavo amžius? – Mano amžius yra paslaptis!**
+- **Ar radote krantinę? – Radome! Vaikščiojome ir apžiūrėjome paminklą.**
+- **Šaligatvis siauras, bet perėja plati.**
+- **Kieno istorija įdomi? – Gidės istorija. Ekskursija man patiko.**
+
+EX 3 1 {Послушайте экскурсовода. Что на каком этаже? Где ждёт группа?||Listen to the guide. What is on each floor? Where will the group wait?} {Пять деталей||Five details}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **pilis · katedra · rotušė · grupė**
+2. **turistas · gidas · fontanas · turistė**
+3. **šeštas · devintas · nemokamas · aštuntas**
+4. **liftas · laiptai · aukštas · istorija**
+5. **šaligatvis · perėja · gatvė · amžius**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Rotušė stovi priešais fontaną.** ({диалог 1||dialogue 1})
+2. **Ekskursija brangi.** ({диалог 3||dialogue 3})
+3. **Butas yra devintame aukšte.** ({диалог 4||dialogue 4})
+4. **Savivaldybė stato stadioną.** ({диалог 6||dialogue 6})
+5. **Turistai perka suvenyrus tarp rotušės ir vartų.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Где? Много мест||Where? Many places}
+
+| {Где? один||Where? one} | {Где? много||Where? many} | {Окончание||Ending} |
+|---|---|---|
+| **parke** | **parkuose** | **-uose** |
+| **viešbutyje** | **viešbučiuose** | **-iuose** |
+| **bibliotekoje** | **bibliotekose** | **-ose** |
+| **gatvėje** | **gatvėse** | **-ėse** |
+| **pilyje, stotyje** | **pilyse, stotyse** | **-yse** |
+
+{В единственном числе вы видите **j**, во множественном **s**: **kavinėje → kavinėse**.||The singular has **j**, the plural has **s**: **kavinėje → kavinėse**.}
+
+### {На каком этаже?||On which floor?}
+
+| {Какой?||Which?} | {Где? (он)||Where? (masculine)} | {Где? (она)||Where? (feminine)} |
+|---|---|---|
+| **pirmas, pirma** | **pirmame aukšte** | **pirmoje gatvėje** |
+| **antras, antra** | **antrame aukšte** | **antroje klasėje** |
+| **trečias, trečia** | **trečiame aukšte** | **trečioje stotelėje** |
+| **devintas, devinta** | **devintame aukšte** | **devintoje grupėje** |
+
+### {Предлоги места||Prepositions of place}
+
+| {С родительным||With the genitive} | {С винительным||With the accusative} |
+|---|---|
+| **šalia rotušės** | **aplink rotušę** |
+| **netoli fontano** | **priešais fontaną** |
+| **tarp katedros ir pilies** | |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Senamiesčio gatvės / gatvėse daug turistų.**
+2. **Gyvename penktas / penktame aukšte.**
+3. **Bankas yra tarp pašto / paštą ir viešbučio.**
+4. **Aplink pilį / pilies yra ežeras.**
+5. **Vaikai žaidžia parkuose / parkai.**
+6. **Ji dirba antrame / antroje klasėje.**
+
+EX 7 3 {Где? Много мест||Where? Many places}: **parke → parkuose; muziejuje, kavinėje, bibliotekoje, mieste, stotyje**
+
+EX 8 3 {На каком этаже? Ответьте словами||On which floor? Answer in words}. {Образец||Example}: **1 → Pirmame aukšte.**
+
+1. **3**
+2. **6**
+3. **8**
+4. **10**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол в прошедшем времени||Put in the verb in the past}
+
+1. **Vakar mes … pilį.** (apžiūrėti)
+2. **Turistai … į bokštą.** (lipti)
+3. **Aš … raktą kieme.** (rasti)
+4. **Kas … rūmus?** (statyti)
+5. **Emma ilgai … krantinėje.** (vaikščioti)
+6. **Miestas … nuostabus.** (atrodyti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Stoviu netoli …** (katedra)
+2. **Fontanas yra priešais …** (rotušė)
+3. **Aplink … stovi medžiai.** (stadionas)
+4. **Kavinė yra tarp … ir banko.** (muziejus)
+5. **Mūsų … daug paminklų.** (miestai)
+6. **Šalia … yra perėja.** (mokykla)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **aukšte / gyvena / aštuntame / gidė**
+2. **priešais / skulptūra / rūmus / stovi**
+3. **gatvėse / kavinių / senamiesčio / daug**
+4. **bokštą / lipa / į / grupė**
+5. **istoriją / pasakoja / miesto / gidas**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Офис на седьмом этаже.||The office is on the seventh floor.}
+2. {Замок недалеко от вокзала.||The castle is not far from the station.}
+3. {Мы гуляем по улицам старого города. (где?)||We are walking in the streets of the old town.}
+4. {Экскурсия бесплатная?||Is the tour free?}
+5. {Вокруг фонтана много туристов.||There are many tourists around the fountain.}
+6. {Банк между почтой и кафе.||The bank is between the post office and the café.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Turistai yra kavinės.
+2. Gyvenu antras aukšte.
+3. Rotušė yra šalia fontaną.
+4. Aplink pilies yra parkas.
+5. Pilis senas.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Экскурсовод и турист||Guide and tourist}. {Один показывает свой город: три места, где они и что рядом. Другой задаёт пять вопросов: какой возраст, бесплатно ли, на каком этаже, далеко ли, где купить сувениры.||One of you shows your town: three places, where they are and what is nearby. The other asks five questions: how old, is it free, on which floor, is it far, where to buy souvenirs.}
+
+EX 16 5 {Мой город||My town}. {Восемь-десять предложений для туриста: что посмотреть, что где находится, куда подняться, где красиво и спокойно.||Eight to ten sentences for a tourist: what to see, where things are, what to climb, where it is beautiful and quiet.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы четыре места||Four places are named}
+- {Два раза верно стоит местный падеж множественного числа||The locative plural is used correctly twice}
+- {Есть этаж или улица с порядковым числительным||A floor or a street with an ordinal is given}
+- {Три предлога места с верной формой||Three prepositions of place are used with the right form}
+- {Есть описание: каким выглядит место||There is a description of how a place looks}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 19.** Задания 15–20 повторяют уроки 1–17.||20 items, one point each. **16 points open unit 19.** Items 15 to 20 repeat units 1 to 17.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {На каком этаже кафе?||Which floor is the café on?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Где ждёт группа?||Where is the group waiting?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pastatas**?||What does **pastatas** mean?} | 1 | {Слова||Words} |
+| 4 | {Главный город страны||The main city of a country}: **rajonas / sostinė / savivaldybė** | 1 | {Слова||Words} |
+| 5 | **Vilniaus muziejuje / muziejuose daug paveikslų.** ({много музеев||many museums}) | 2 | {Где?||Locative} |
+| 6 | **Biuras yra šeštas / šeštame aukšte.** | 2 | {Где?||Locative} |
+| 7 | **Stoviu priešais banką / banko.** | 2 | {Предлоги||Prepositions} |
+| 8 | **parkas** → {где? много||where? many} … | 3 | {Где?||Locative} |
+| 9 | **bažnyčia** → {где? много||where? many} … | 3 | {Где?||Locative} |
+| 10 | **netoli** + pilis → … | 3 | {Слова-исключения||Special words} |
+| 11 | **aplink** + ežeras → … | 3 | {Предлоги||Prepositions} |
+| 12 | **Vakar turistai … perėją.** (rasti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **trečiame / yra / aukšte / liftas** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Экскурсия бесплатная?»||In Lithuanian: *Is the tour free?*} | 4 | {Фразы||Phrases} |
+| 15 | **Padedu** + kaimynė → … | 3 | {Урок 17||Unit 17} |
+| 16 | **Jonas skambina jo / savo tėvui.** | 2 | {Урок 17||Unit 17} |
+| 17 | **Rytoj aš …** (skristi) | 3 | {Урок 16||Unit 16} |
+| 18 | **vilkiu** + ruda striukė → … | 3 | {Урок 15||Unit 15} |
+| 19 | **… skauda nugarą.** (jis) | 3 | {Урок 14||Unit 14} |
+| 20 | **šviesus** → {светлее||lighter} … | 3 | {Урок 13||Unit 13} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Местный падеж без предлога:** «в парках» это **parkuose**, а не «į parkuose».
+- **На этаже** по-литовски без предлога: **antrame aukšte**.
+- **Aplink** и **priešais** требуют винительного, хотя по-русски «вокруг» и «напротив» стоят с родительным: **aplink pilį, priešais banką**.
+- **Tarp, šalia, netoli** требуют родительного: **tarp banko ir pašto**.
+- **Atrodyti** значит «выглядеть»: **Miestas atrodo gražus**. Прилагательное стоит в именительном.
+- **Pilis** женского рода: **sena pilis**, хотя по-русски «замок» он.
+@en
+- **No word for "in":** "in the parks" is one word, **parkuose**.
+- **"On the second floor"** is **antrame aukšte**. Lithuanians call the ground floor **pirmas aukštas**, so British "first floor" is **antras aukštas**.
+- **Aplink** and **priešais** take the accusative; **tarp, šalia, netoli** take the genitive.
+- **Atrodyti** is "to look" in the sense of "to seem": **Miestas atrodo gražus**.
+- **Statyti** is both "to build" and "to put (upright)".
+- **Do not mix up** **aukštas** (tall) and **aukštas** (floor): only the stress is different.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, čia jūsų gidas. Pirmame aukšte yra kasa ir suvenyrai. Antrame aukšte apžiūrėsime parodą. Trečiame aukšte yra kavinė. Grupė lauks prie laiptų. Ekskursija nemokama.** |
+| 11 | 1 **Rūmai stovi netoli katedros.** · 2 **Senamiesčio gatvėse daug turistų.** · 3 **Butas yra devintame aukšte.** · 4 **Aplink pilį yra ežeras.** · 5 **Iš bokšto vaizdas nuostabus.** |
+| {Тест||Test} 1 | **Kavinė yra septintame aukšte, liftas dešinėje.** |
+| {Тест||Test} 2 | **Grupė laukia prie fontano, priešais rotušę.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **skambinu broliui, seseriai, tetai, mokytojui, draugei** |
+| 2 | **savo, savo, jo, savo, jos** |
+| 3 | {1 этаж: касса и сувениры; 2: выставка; 3: кафе; группа ждёт у лестницы; экскурсия бесплатная||floor 1: ticket desk and souvenirs; floor 2: the exhibition; floor 3: the café; the group waits by the stairs; the tour is free} |
+| 4 | 1 **grupė** · 2 **fontanas** · 3 **nemokamas** · 4 **istorija** · 5 **amžius** |
+| 5 | {1 верно · 2 неверно · 3 верно · 4 неверно · 5 верно||1 true · 2 false · 3 true · 4 false · 5 true} |
+| 6 | 1 **gatvėse** · 2 **penktame** · 3 **pašto** · 4 **pilį** · 5 **parkuose** · 6 **antroje** |
+| 7 | **muziejuose, kavinėse, bibliotekose, miestuose, stotyse** |
+| 8 | 1 **Trečiame aukšte.** · 2 **Šeštame aukšte.** · 3 **Aštuntame aukšte.** · 4 **Dešimtame aukšte.** |
+| 9 | 1 **apžiūrėjome** · 2 **lipo** · 3 **radau** · 4 **statė** · 5 **vaikščiojo** · 6 **atrodė** |
+| 10 | 1 **katedros** · 2 **rotušę** · 3 **stadioną** · 4 **muziejaus** · 5 **miestuose** · 6 **mokyklos** |
+| 12 | 1 **Gidė gyvena aštuntame aukšte.** · 2 **Skulptūra stovi priešais rūmus.** · 3 **Senamiesčio gatvėse daug kavinių.** · 4 **Grupė lipa į bokštą.** · 5 **Gidas pasakoja miesto istoriją.** |
+| 13 | 1 **Biuras yra septintame aukšte.** · 2 **Pilis yra netoli stoties.** · 3 **Vaikščiojame senamiesčio gatvėse.** · 4 **Ar ekskursija nemokama?** · 5 **Aplink fontaną daug turistų.** · 6 **Bankas yra tarp pašto ir kavinės.** |
+| 14 | 1 **Turistai yra kavinėse** {или||or} **kavinėje.** · 2 **Gyvenu antrame aukšte.** · 3 **Rotušė yra šalia fontano.** · 4 **Aplink pilį yra parkas.** · 5 **Pilis sena.** |
+| {Тест||Test} | 1) {на седьмом||the seventh} · 2) {у фонтана||by the fountain} · 3) {здание||building} · 4) **sostinė** · 5) **muziejuose** · 6) **šeštame** · 7) **banką** · 8) **parkuose** · 9) **bažnyčiose** · 10) **pilies** · 11) **ežerą** · 12) **rado** · 13) **Liftas yra trečiame aukšte.** · 14) **Ar ekskursija nemokama?** · 15) **kaimynei** · 16) **savo** · 17) **skrisiu** · 18) **rudą striukę** · 19) **Jam** · 20) **šviesesnis** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

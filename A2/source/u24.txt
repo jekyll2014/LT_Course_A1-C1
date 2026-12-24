@@ -1,0 +1,408 @@
+# {A2, урок 24: Покупки и возврат||A2 unit 24: Shopping and returns}
+
+{После этого урока вы сможете выбрать и примерить одежду, сказать о размере и ткани, заказать в интернете и вернуть покупку. В уроке 55 новых слов, винительный множественного у прилагательных (**šiuos juodus batus**), слова **tas pats, toks pats** и **per didelis**, «слишком большой». После урока вас ждёт контрольная 6.||After this unit you can choose and try on clothes, talk about size and material, order online and return what you bought. The unit has 55 new words, the accusative plural of adjectives (**šiuos juodus batus**), the words **tas pats, toks pats** and **per didelis**, "too big". Checkpoint 6 comes after this unit.}
+
+## {55 новых слов||55 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (11)
+riñktis, reñkasi, riñkosi|выбирать|to choose|
+išsiriñkti, išsìrenka, išsiriñko|выбрать|to choose (finish)|
+matúotis, matúojasi, matãvosi|примерять|to try on|
+dėvė́ti, dė̃vi, dėvė́jo|носить (одежду)|to wear|
+pakeĩsti, pakeĩčia, pàkeitė|заменить, обменять|to change, to exchange (finish)|
+grąžìnti, grąžìna, grąžìno|вернуть (вещь, деньги)|to return, to give back|
+pasiĩmti, pasìima, pasìėmė|взять с собой, забрать|to take, to pick up|
+pristatýti, pristãto, pristãtė|доставить|to deliver|
+išléisti, išléidžia, išléido|потратить|to spend (money)|
+sutìkti, sutiñka, sutìko|согласиться|to agree|
+trū́kti, trū́ksta, trū́ko|не хватать|to be missing, to lack|
+G {Одежда и вещи||Clothes and accessories} (14)
+švar̃kas|пиджак|jacket (of a suit)|
+kostiùmas|костюм|suit|
+kaklãraištis|галстук|tie|
+dir̃žas|ремень, пояс|belt|
+kójinė|носок, чулок|sock|
+džìnsai (E4)|джинсы|jeans|džinsų džinsus
+palaidìnė|блузка|blouse|
+spòrtbatis|кроссовка|trainer, sneaker|
+rañkinė|сумка (женская)|handbag|
+pinigìnė|кошелёк|wallet, purse|
+kišẽnė|карман|pocket|
+rankóvė|рукав|sleeve|
+sagà|пуговица|button|
+užtrauktùkas|молния (застёжка)|zip|
+G {Ткани||Materials} (6)
+mẽdžiaga|ткань, материал|material, fabric|
+mẽdvilnė|хлопок|cotton|
+vìlna|шерсть|wool|
+óda|кожа|leather, skin|
+šil̃kas|шёлк|silk|
+lìnas|лён|linen|
+G {В магазине и в интернете||In the shop and online} (9)
+prẽkė|товар|item, goods|
+matãvimosi kabinà|примерочная|fitting room|
+išpardavìmas|распродажа|sale|
+internetìnė parduotùvė|интернет-магазин|online shop|internetinės internetinėje internetinę internetinių internetines
+užsãkymas|заказ|order|
+pristãtymas|доставка|delivery|
+kùrjeris, kùrjerė|курьер|courier|
+skylė̃|дыра|hole|
+dėmė̃|пятно|stain|
+G {Какой? Какая?||What kind?} (7)
+plónas, plonà|тонкий|thin|
+stóras, storà|толстый|thick, fat|
+leñgvas, lengvà|лёгкий|light, easy|
+sunkùs, sunkì|тяжёлый, трудный|heavy, hard|
+madìngas, madìnga|модный|fashionable|
+kokýbiškas, kokýbiška|качественный|of good quality|
+dryžúotas, dryžúota|полосатый|striped|
+G {Коротко||Short words} (8)
+arbà|или|or|
+tóks, tokià|такой|such, like this|tokio tokios tokį tokią tokie tokių tokius tokias
+tàs pàts, tà patì|тот же самый|the same (one)|to paties tos pačios tą patį tą pačią tie patys tuos pačius tas pačias pačių
+tóks pàts, tokià patì|такой же|the same (kind)|tokį patį tokią pačią tokie patys tokios pačios tokius pačius tokias
+viẽtoj|вместо (+ род.)|instead of (+ gen.)|
+iš vìso|всего, итого|in total|
+šíek tíek|немного|a little|
+ýpač|особенно|especially|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {только множественное||plural only} | **džinsai** | **mėlyni džinsai, perku džinsus** |
+| — | {склоняются оба слова||both words change} | **tas pats, ta pati** | **tą patį, tą pačią, tuos pačius, tas pačias** |
+
+{**Per** перед прилагательным значит «слишком»: **per didelis, per brangi**. Прилагательное сохраняет свою форму.||**Per** in front of an adjective means "too": **per didelis, per brangi**. The adjective keeps its form.}
+
+## {Шаг 1. Разминка: урок 23 и раньше||Step 1. Warm-up: unit 23 and earlier}
+
+__{Читаем вслух: слова урока 23||Read aloud: words of unit 23}__
+
+**Staiga viskas sugedo! Laikrodis neveikia, nes baterija sena, lemputė tamsi, laidas lūžo, o telefono ekranas juodas. Tėvas siūlo pataisyti viską namie. Kur įrankiai? Po laiptais: plaktukas, atsuktuvas, žirklės, klijai, vinys, varžtai, siūlas. Tėvas kantrus ir atsargus, bet jis ne meistras. Deja, jis padarė klaidą. Mama užsirašė pas elektriką, kreipėsi į dirbtuves ir servisą dėl padangos ir stabdžio. „Palaukite, – sakė patyrusi meistrė, – tuoj ateis santechnikas.“ Mes palaukėme. Gedimas paprastas, taisyti nereikia: sugedusi tik rozetė. Geriau rašyti skundą? Klientas skundžiasi, meistras rodo garantiją. Viskas veikia! Mama eina pas siuvėją ir į valyklą: reikia atsiimti ilgą sijoną ir trumpą paltą. Paskui vizitas pas kirpėją: kirpti ar dažyti? Šukuosena visai nauja!**
+
+EX 1 3 {Скажите вежливо, с «бы»||Say it politely, in the conditional}: **aš (norėti), tu (galėti), jis (pirkti), mes (palaukti), jūs (padėti)**
+
+EX 2 3 {После или под?||After or under?} **po** (darbas), **po** (stalas), **po** (vakarienė), **po** (lova), **po** (savaitė)
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. В магазине одежды||Dialogue 1. In a clothes shop}__
+
+- **Laba diena, gal galėčiau jums padėti?**
+- **Taip, ieškau švarko. Man patinka šie… ne, tie pilki švarkai.**
+- **Koks jūsų dydis?**
+- **Penkiasdešimt. Ar galėčiau matuotis?**
+- **Žinoma, matavimosi kabina kairėje.**
+- **Rankovės per ilgos! Ar turite tokį patį švarką, tik mažą?**
+
+__{Диалог 2. Возврат||Dialogue 2. A return}__
+
+- **Norėčiau grąžinti šiuos juodus batus.**
+- **Kokia priežastis?**
+- **Jie man per maži, o čia dėmė.**
+- **Ar turite čekį?**
+- **Taip, prašom. Ar galėčiau pakeisti į kitus?**
+- **Deja, tokių pačių nėra. Grąžinsime pinigus.**
+
+__{Диалог 3. Интернет-магазин||Dialogue 3. The online shop}__
+
+- **Internetinėje parduotuvėje išpardavimas! Ką renkiesi?**
+- **Renkuosi baltas palaidines ir mėlynus džinsus.**
+- **Kiek kainuoja pristatymas?**
+- **Nemokamas. Kurjeris pristatys užsakymą trečiadienį.**
+- **Kiek išleidai iš viso?**
+- **Šiek tiek per daug. Tau nepatiks!**
+
+__{Диалог 4. Из чего это?||Dialogue 4. What is it made of?}__
+
+- **Kokia čia medžiaga? Tokia plona!**
+- **Šilkas. O šis megztinis iš vilnos, storas ir šiltas.**
+- **Man geriau medvilnė. Vasarą ypač patogu.**
+- **Tada siūlau lino sukneles. Lengvos ir madingos.**
+- **Gražios! Išsirinkau šias dvi.**
+- **Medžiaga puiki, labai kokybiška prekė.**
+
+__{Диалог 5. Подарок папе||Dialogue 5. A present for Dad}__
+
+- **Ką dovanosime tėvui? Gal kaklaraištį?**
+- **Vėl tą patį? Jis turi dryžuotus kaklaraiščius, penkis!**
+- **Gal odos diržą arba piniginę?**
+- **Piniginę! Jo sena piniginė su skyle.**
+- **Sutinku. Imkime rudą, tokią pačią kaip mano.**
+- **Gerai. Ir kojines! Kojinių visada trūksta.**
+
+__{Диалог 6. Не хватает пуговицы||Dialogue 6. A missing button}__
+
+- **Atsiprašau, čia kostiumas be sagos! Trūksta ir siūlų.**
+- **Tikrai! O užtrauktukas veikia?**
+- **Veikia, bet kišenėje skylė.**
+- **Atsiprašome. Tuoj atnešiu kitą, tos pačios spalvos.**
+- **Ačiū. Beje, ar šis švarkas ne per sunkus vasarai?**
+- **Ne, medžiaga lengva, linas ir medvilnė.**
+
+__{Текст. Покупка Томаса||Text. Tomas's purchase}__
+
+**Tomas nemėgsta parduotuvių, todėl perka internetu. Šią savaitę internetinėje parduotuvėje buvo išpardavimas. Tomas ilgai rinkosi ir išsirinko madingus sportbačius, mėlynus džinsus, storas kojines ir dryžuotą švarką. Iš viso jis išleido devyniasdešimt eurų. Pristatymas buvo greitas: kurjeris pristatė užsakymą antradienį. Tomas viską matavosi prie veidrodžio. Kojinės puikios, sportbačiai lengvi. Bet džinsai per trumpi, o vietoj dryžuoto švarko dėžutėje… palaidinė! Balta šilko palaidinė su sagomis. Tomas juokėsi, paskui rašė laišką: „Norėčiau grąžinti dvi prekes. Džinsai per maži, o palaidinės aš nedėviu.“ Parduotuvė sutiko pakeisti džinsus ir grąžinti pinigus. O palaidinė? Ji labai patiko žmonai Emmai. „Tokios pačios ilgai ieškojau!“ – sakė Emma ir pasiėmė palaidinę.**
+
+__{Читаем вслух: какие? каких?||Read aloud: which ones?}__
+
+| {Это||These are} | {Я беру||I take} |
+|---|---|
+| **šie juodi batai** | **šiuos juodus batus** |
+| **tie mėlyni džinsai** | **tuos mėlynus džinsus** |
+| **dideli maišeliai** | **didelius maišelius** |
+| **sunkūs lagaminai** | **sunkius lagaminus** |
+| **šios baltos palaidinės** | **šias baltas palaidines** |
+| **tos storos kojinės** | **tas storas kojines** |
+| **gražios rankinės** | **gražias rankines** |
+| **mediniai stalai** | **medinius stalus** |
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Matuojuosi suknelę: per ilga. Matavausi sijoną: per trumpas. Ką rinktis?**
+- **Aš renkuosi pigias prekes, o sesuo renkasi kokybiškas.**
+- **Ar jau išsirinkote? – Dar ne. Išsirinksiu tuoj!**
+- **Kostiumas tamsus, kaklaraištis šviesus, diržas rudas. Labai madinga!**
+- **Tėvas dėvi kostiumą, sūnus dėvi džinsus, senelis dėvi tą patį švarką dvidešimt metų.**
+- **Vilna šilta, medvilnė lengva, šilkas brangus, linas vasarą vėsus.**
+- **Oda ar medžiaga? – Rankinė odos, piniginė taip pat odos.**
+- **Medžiaga stora, bet kokybiška. Ypač gera žiemą!**
+- **Pasiimsiu arba šį, arba tą. Pasiėmei kostiumą? Išsirinkai kaklaraištį?**
+- **Linas ar medvilnė? Vilna arba šilkas? Lino drabužiai lengvi, medvilnės drabužiai pigūs, vilnos drabužiai šilti.**
+- **Kišenė, užtrauktukas, saga: viskas kokybiška! Kokybiški drabužiai brangūs, ypač kostiumas.**
+- **Išpardavimas! Madingi drabužiai, plonos palaidinės ir kokybiškos kojinės.**
+- **Pristatymas šiandien arba rytoj. Už pristatymą nemokėsite.**
+- **Dėmė ant šilko: plauti ar pakeisti? Pasiimkite kitą, prašom.**
+- **Trūksta vienos sagos ir vienos kojinės. Kur antra kojinė?**
+- **Raktai kišenėje, telefonas rankinėje, pinigai piniginėje.**
+- **Kišenė su skyle: pinigų trūksta! Skylė didelė.**
+- **Ant rankovės dėmė. Rankovę reikia plauti, dėmė nuo kavos.**
+- **Užtrauktukas sugedo, saga lūžo. Siuvėja pakeis užtrauktuką ir sagas.**
+- **Pakeičiau dydį, bet spalva ta pati.**
+- **Kurjeris jau čia! Kurjerė pristatė ir kitą užsakymą.**
+- **Pristatymas nemokamas, jeigu išleisite penkiasdešimt eurų.**
+- **Kiek išleidai? – Per daug! Išpardavimas pavojingas mano piniginei.**
+- **Dėžutė sunki: iš viso dešimt kilogramų. Dėžutę pristatys kurjeris.**
+- **Pasiimk skėtį ir rankinę. – Jau pasiėmiau.**
+- **Matavimosi kabina užimta. Kabinoje moteris matuojasi tokią pačią palaidinę!**
+- **Vietoj palto perku striukę, vietoj batų perku sportbačius.**
+- **Sportbačiai lengvi, ypač šie balti. Sutinki pirkti arba ne? – Sutinku!**
+- **Internetinė parduotuvė siūlo tas pačias prekes. Tie patys batai, kita kaina!**
+- **Toks oras man patinka: šiek tiek vėsu. Dėviu ploną švarką.**
+- **Plonas siūlas, stora vinis, sunkus darbas, lengvas klausimas.**
+- **Dryžuotos kojinės, dryžuoti marškiniai: ar tai madinga?**
+- **Grąžinu knygą bibliotekai. Grąžink man pinigus rytoj!**
+- **Prekė su dėme: grąžiname arba keičiame. Vietoj čekio tinka ir kortelė.**
+- **Jie sutiko pristatyti lovą vakare. Lova labai sunki!**
+- **Užsakymas šiek tiek brangus. Ypač pigus diržas ir kaklaraištis.**
+
+EX 3 1 {Послушайте. Заполните заказ||Listen. Fill in the order}: {какая вещь, цвет, размер, ткань, когда доставят||what item, colour, size, material, day of delivery}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **medvilnė · vilna · šilkas · saga**
+2. **švarkas · kostiumas · kaklaraištis · kurjeris**
+3. **kišenė · rankovė · užtrauktukas · išpardavimas**
+4. **storas · plonas · sunkus · grąžinti**
+5. **rankinė · piniginė · skylė · diržas**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Švarko rankovės per trumpos.** ({диалог 1||dialogue 1})
+2. **Klientas turi čekį.** ({диалог 2||dialogue 2})
+3. **Kurjeris atvažiuos trečiadienį.** ({диалог 3||dialogue 3})
+4. **Tėvui jie perka kaklaraištį.** ({диалог 5||dialogue 5})
+5. **Tomas grąžino sportbačius.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Винительный множественного у прилагательных||The accusative plural of adjectives}
+
+| | {Какие?||Nominative} | {Вижу, беру||Accusative} |
+|---|---|---|
+| {мужской -as||masculine -as} | **juodi batai** | **juodus batus** |
+| {мужской -us||masculine -us} | **sunkūs lagaminai** | **sunkius lagaminus** |
+| {мужской -is||masculine -is} | **mediniai, dideli stalai** | **medinius, didelius stalus** |
+| {женский -a||feminine -a} | **juodos kojinės** | **juodas kojines** |
+| {женский -i||feminine -i} | **sunkios rankinės** | **sunkias rankines** |
+| {этот||this} | **šie, šios** | **šiuos, šias** |
+| {тот||that} | **tie, tos** | **tuos, tas** |
+
+### {Тот же и такой же||The same and the same kind}
+
+| | {тот самый||the same one} | {такой же||the same kind} |
+|---|---|---|
+| {он, она||nominative} | **tas pats, ta pati** | **toks pats, tokia pati** |
+| {вижу||accusative} | **tą patį, tą pačią** | **tokį patį, tokią pačią** |
+| {вижу много||accusative plural} | **tuos pačius, tas pačias** | **tokius pačius, tokias pačias** |
+
+### {Слишком: per||Too: per}
+
+{**Batai per dideli. Suknelė per brangi. Per daug druskos.** С глаголом говорят **per daug**: **Per daug išleidau**.||**Batai per dideli. Suknelė per brangi. Per daug druskos.** With a verb say **per daug**: **Per daug išleidau**.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Perku šiuos / šie baltus marškinius.**
+2. **Man patinka rudos / rudas rankinės.**
+3. **Noriu grąžinti šias mėlynas / mėlynos kojines.**
+4. **Ji dėvi tą pačią / ta pati suknelę.**
+5. **Šie džinsai man per trumpi / trumpus.**
+6. **Matuojuosi sunkūs / sunkius batus.**
+
+EX 7 3 {Я возьму…||I will take…} **Imsiu…**: **šie balti marškiniai, tos rudos kojinės, šie dideli puodeliai, tos gražios lėkštės, šie patogūs batai**
+
+EX 8 3 {Слишком…||Too…} {Образец||Example}: **Suknelė labai ilga. → Suknelė per ilga.**
+
+1. **Batai labai maži.**
+2. **Švarkas labai storas.**
+3. **Kelnės labai trumpos.**
+4. **Kaina labai didelė.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Vakar aš … šiuos batus.** (grąžinti)
+2. **Kurjeris … prekę rytoj.** (pristatyti)
+3. **Ar galėčiau … šį švarką?** (matuotis)
+4. **Vakar mes … per daug pinigų.** (išleisti)
+5. **Kodėl tu visada … juodus drabužius?** (rinktis)
+6. **Kostiumui … sagos.** (trūkti) 
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Perku … kojines.** (storas)
+2. **Matau … namus.** (gražus)
+3. **Turime … problemas.** (tas pats)
+4. **vietoj …** (švarkas)
+5. **Pakeiskite … batus.** (šis)
+6. **Trūksta …** (piniginė)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **grąžinti / batus / norėčiau / šiuos**
+2. **per / suknelė / man / ilga**
+3. **pristatys / kurjeris / rytoj / užsakymą**
+4. **patį / turiu / tokį / švarką**
+5. **eurų / viso / iš / išleidau / šimtą**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Я хотел бы вернуть эти туфли.||I would like to return these shoes.}
+2. {Где примерочная?||Where is the fitting room?}
+3. {Джинсы слишком короткие.||The jeans are too short.}
+4. {У меня такая же сумка.||I have the same kind of handbag.}
+5. {Здесь пятно и дырка.||There is a stain and a hole here.}
+6. {Сколько всего?||How much in total?}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Perku šie balti marškinius.
+2. Suknelė labai per ilgą.
+3. Turiu ta pati rankinę.
+4. Vietoj švarkas nupirkau megztinį.
+5. Trūksta viena saga.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Обмен и возврат||Exchange and return}. {Покупатель возвращает две вещи: одна не подошла по размеру, на другой пятно. Продавец спрашивает о чеке и причине, предлагает обмен или деньги. Договоритесь.||A customer returns two items: one is the wrong size, the other has a stain. The shop assistant asks for the receipt and the reason, and offers an exchange or a refund. Reach an agreement.}
+
+EX 16 5 {Письмо в интернет-магазин||A letter to an online shop}. {Восемь-десять предложений: что вы заказали, когда доставили, что не так (размер, цвет, ткань, дефект), чего вы хотите и до какого дня.||Eight to ten sentences: what you ordered, when it was delivered, what is wrong (size, colour, material, fault), what you want and by which day.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Два раза верно стоит винительный множественного с прилагательным||The accusative plural with an adjective is used correctly twice}
+- {Есть **per** с прилагательным||**per** is used with an adjective}
+- {Есть **tas pats** или **toks pats**||**tas pats** or **toks pats** is used}
+- {Названы причина и желание (**norėčiau**)||The reason and the wish (**norėčiau**) are stated}
+- {Названы ткань, цвет или размер||The material, colour or size is named}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 6.** Задания 15–20 повторяют уроки 1–23.||20 items, one point each. **16 points open checkpoint 6.** Items 15 to 20 repeat units 1 to 23.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Почему она возвращает юбку?||Why is she returning the skirt?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Сколько всего он потратил?||How much did he spend in total?} | 1 | {Слова||Words} |
+| 3 | {Что значит **pristatymas**?||What does **pristatymas** mean?} | 1 | {Слова||Words} |
+| 4 | {Здесь носят деньги||You keep money in it}: **piniginė / rankovė / skylė** | 1 | {Слова||Words} |
+| 5 | **Matau gražūs / gražius namus.** | 2 | {Винительный||Accusative} |
+| 6 | **Perku šias / šios vynuoges.** | 2 | {Винительный||Accusative} |
+| 7 | **Kaina per didelė / didelę.** | 2 | **per** |
+| 8 | **Turiu …** (naujas batas, {много||plural}) | 3 | {Винительный||Accusative} |
+| 9 | **Valgau …** (saldi slyva, {много||plural}) | 3 | {Винительный||Accusative} |
+| 10 | **Jis dėvi … švarką kasdien.** (tas pats) | 3 | **tas pats** |
+| 11 | **vietoj** + kava → … | 3 | {Слова||Words} |
+| 12 | **Vakar Emma … suknelę.** (išsirinkti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **man / batai / per / šie / maži** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Я хочу вернуть товар»||In Lithuanian: *I want to return the item*} | 4 | {Фразы||Phrases} |
+| 15 | **Ar jūs … palaukti?** (galėti, {«бы»||conditional}) | 3 | {Урок 23||Unit 23} |
+| 16 | **Raktai yra po …** (kėdė) | 3 | {Урок 23||Unit 23} |
+| 17 | **ieškome** + erdvi virtuvė → … | 3 | {Урок 22||Unit 22} |
+| 18 | **nuo** + rytas … **iki** + vakaras … | 3 | {Урок 21||Unit 21} |
+| 19 | **Traukinys … laiku.** (atvykti, {вчера||yesterday}) | 3 | {Урок 19||Unit 19} |
+| 20 | **šis filmas (įdomus)** {самый||the most} → … | 3 | {Урок 13||Unit 13} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **Прилагательное в винительном множественного** кончается на **-us** или **-as**: **juodus batus, juodas kojines**. Живое или неживое, разницы нет: **matau gerus draugus**.
+- **Per** перед прилагательным это «слишком», а **labai** «очень».
+- **Tas pats** тот же самый предмет, **toks pats** такой же, но другой.
+- **Trūkti** требует родительного: **trūksta sagos**, «не хватает пуговицы».
+- **Oda** это и «кожа» человека, и материал.
+- **Džinsai** и **kelnės** во множественном, как в русском.
+@en
+- **The adjective ends in -us or -as in the accusative plural:** **juodus batus, juodas kojines**.
+- **Too is per, very is labai:** **per didelis** (too big), **labai didelis** (very big).
+- **Tas pats** is the very same thing, **toks pats** is another thing of the same kind.
+- **To be missing, to lack** is **trūkti** with the genitive: **trūksta sagos**, "a button is missing".
+- **Wear** is **dėvėti** or **vilkėti** for clothes; you met **vilkėti** in unit 15.
+- **Sunkus** is both heavy and difficult, **lengvas** is both light and easy.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena, norėčiau užsakyti raudoną megztinį. Dydis keturiasdešimt du, medžiaga vilna. – Gerai, pristatysime ketvirtadienį.** |
+| 11 | 1 **Norėčiau grąžinti šiuos batus.** · 2 **Džinsai man per trumpi.** · 3 **Kurjeris pristatys užsakymą rytoj.** · 4 **Trūksta vienos sagos.** · 5 **Turiu tokį patį švarką.** |
+| {Тест||Test} 1 | **Norėčiau grąžinti šį sijoną. Jis man per trumpas.** |
+| {Тест||Test} 2 | **Nupirkau diržą ir kojines. Iš viso išleidau trisdešimt eurų.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **norėčiau, galėtum, pirktų, palauktume, padėtumėte** |
+| 2 | **po darbo, po stalu, po vakarienės, po lova, po savaitės** |
+| 3 | {свитер · красный · 42 · шерсть · четверг||a sweater · red · 42 · wool · Thursday} |
+| 4 | 1 **saga** · 2 **kurjeris** · 3 **išpardavimas** · 4 **grąžinti** · 5 **skylė** |
+| 5 | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 неверно||1 false · 2 true · 3 true · 4 false · 5 false} |
+| 6 | 1 **šiuos** · 2 **rudos** · 3 **mėlynas** · 4 **tą pačią** · 5 **trumpi** · 6 **sunkius** |
+| 7 | **šiuos baltus marškinius, tas rudas kojines, šiuos didelius puodelius, tas gražias lėkštes, šiuos patogius batus** |
+| 8 | 1 **Batai per maži.** · 2 **Švarkas per storas.** · 3 **Kelnės per trumpos.** · 4 **Kaina per didelė.** |
+| 9 | 1 **grąžinau** · 2 **pristatys** · 3 **matuotis** · 4 **išleidome** · 5 **renkiesi** · 6 **trūksta** |
+| 10 | 1 **storas** · 2 **gražius** · 3 **tas pačias** · 4 **švarko** · 5 **šiuos** · 6 **piniginės** |
+| 12 | 1 **Norėčiau grąžinti šiuos batus.** · 2 **Suknelė man per ilga.** · 3 **Kurjeris pristatys užsakymą rytoj.** · 4 **Turiu tokį patį švarką.** · 5 **Iš viso išleidau šimtą eurų.** |
+| 13 | 1 **Norėčiau grąžinti šiuos batus.** · 2 **Kur yra matavimosi kabina?** · 3 **Džinsai per trumpi.** · 4 **Turiu tokią pačią rankinę.** · 5 **Čia dėmė ir skylė.** · 6 **Kiek iš viso?** |
+| 14 | 1 **Perku šiuos baltus marškinius.** · 2 **Suknelė per ilga.** · 3 **Turiu tą pačią rankinę.** · 4 **Vietoj švarko nupirkau megztinį.** · 5 **Trūksta vienos sagos.** |
+| {Тест||Test} | 1) {слишком короткая||it is too short} · 2) {30 евро||30 euros} · 3) {доставка||delivery} · 4) **piniginė** · 5) **gražius** · 6) **šias** · 7) **didelė** · 8) **naujus batus** · 9) **saldžias slyvas** · 10) **tą patį** · 11) **kavos** · 12) **išsirinko** · 13) **Šie batai man per maži.** · 14) **Noriu grąžinti prekę.** · 15) **galėtumėte** · 16) **kėde** · 17) **erdvios virtuvės** · 18) **nuo ryto iki vakaro** · 19) **atvyko** · 20) **įdomiausias** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

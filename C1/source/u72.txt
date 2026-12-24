@@ -1,0 +1,504 @@
+# {C1, урок 72: Научный и деловой стиль||C1 unit 72: Academic and professional style}
+
+{Последний урок курса. После него вы сможете написать аннотацию, выступить на конференции и отредактировать чужой и свой текст. В уроке 140 новых слов, связность, предложения без союзов: **išvada aiški: hipotezė pasitvirtino**, «вывод ясен: гипотеза подтвердилась», выбор между синонимами и редактура стиля. Модель урока: **apibendrinant galima teigti, kad hipotezė pasitvirtino**.||The last unit of the course. After it you can write an abstract, speak at a conference and edit other people's texts and your own. The unit has 140 new words, cohesion, sentences without conjunctions: **išvada aiški: hipotezė pasitvirtino**, "the conclusion is clear: the hypothesis was confirmed", choosing between synonyms and editing for style. The model sentence: **apibendrinant galima teigti, kad hipotezė pasitvirtino**, "to sum up, it can be said that the hypothesis was confirmed".}
+
+## {140 новых слов||140 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (28)
+pasitvìrtinti, pasitvìrtina, pasitvìrtino|подтвердиться|to be confirmed|
+reziumúoti, reziumúoja, reziumãvo|резюмировать|to summarise|
+koreliúoti, koreliúoja, koreliãvo|коррелировать|to correlate|
+įvar̃dyti, įvar̃dija, įvar̃dijo|назвать, обозначить|to name, to identify|
+sugrẽtinti, sugrẽtina, sugrẽtino|сопоставить|to set side by side|
+grẽtinti, grẽtina, grẽtino|сопоставлять|to compare, to juxtapose|
+klasifikúoti, klasifikúoja, klasifikãvo|классифицировать|to classify|
+plagijúoti, plagijúoja, plagijãvo|заниматься плагиатом|to plagiarise|
+apžvel̃gti, apžvel̃gia, apžvel̃gė|сделать обзор|to survey, to review|
+pažymė́ti, pažỹmi, pažymė́jo|отметить|to note, to mark|
+tìkslinti, tìkslina, tìkslino|уточнять|to make more precise|
+protokolúoti, protokolúoja, protokolãvo|вести протокол|to take the minutes|
+pasikartóti, pasikartója, pasikartójo|повторяться|to recur|
+išbraũkti, išbraũkia, išbraũkė|вычеркнуть|to cross out|
+braukýti, braũko, braũkė|вычёркивать, черкать|to strike out, to scribble over|
+aprė́pti, aprė́pia, aprė́pė|охватить|to embrace, to cover|
+apim̃ti, apìma, ãpėmė|охватывать, включать|to comprise|
+moderúoti, moderúoja, moderãvo|вести (дискуссию)|to moderate|
+apsigìnti, apsìgina, apsìgynė|защититься|to defend (oneself, a thesis)|
+padėkóti, padėkója, padėkójo|поблагодарить|to thank|
+stažúotis, stažúojasi, stažãvosi|стажироваться|to do a placement|
+dokumentúoti, dokumentúoja, dokumentãvo|документировать|to document|
+sistèminti, sistèmina, sistèmino|систематизировать|to systematise|
+modeliúoti, modeliúoja, modeliãvo|моделировать|to model|
+išrỹškinti, išrỹškina, išrỹškino|выделить, подчеркнуть|to bring out, to highlight|
+išryškė́ti, išryškė́ja, išryškė́jo|проступить, стать заметным|to stand out, to emerge|
+paaiškė́ti, paaiškė́ja, paaiškė́jo|выясниться|to turn out|
+koregúoti, koregúoja, koregãvo|корректировать|to adjust, to correct|
+G {Люди||People} (9)
+disertántas, disertántė|соискатель, диссертант|PhD candidate|
+doktorántas, doktorántė|докторант, аспирант|doctoral student|
+magistrántas, magistrántė|магистрант|master's student|
+respondeñtas, respondeñtė|респондент|respondent|
+akadèmikas, akadèmikė|академик|academician|
+korèktorius, korèktorė|корректор|proofreader|korektoriaus korektorių korektoriai korektoriui
+stilìstas, stilìstė|стилист|stylist, style editor|
+plagiãtorius, plagiãtorė|плагиатор|plagiarist|plagiatoriaus plagiatorių plagiatoriai
+bendraáutoris, bendraáutorė (E1)|соавтор|co-author|bendraautorio bendraautorį bendraautoriai bendraautorių
+G {Работа и её части||A paper and its parts} (60)
+sántrauka|резюме, краткое изложение|summary|
+anotãcija|аннотация|abstract|
+reziumė̃ (E10)|резюме|résumé, summary|
+referãtas|реферат|paper, essay|
+disertãcija|диссертация|dissertation|
+monogrãfija|монография|monograph|
+simpòziumas|симпозиум|symposium|
+skaidrė̃|слайд|slide|
+klausimýnas|вопросник|questionnaire|
+metòdika|методика|procedure, methods|
+metodològija|методология|methodology|
+siñtezė|синтез|synthesis|
+koreliãcija|корреляция|correlation|
+dėsningùmas|закономерность|regularity, pattern|
+klasifikãcija|классификация|classification|
+kategòrija|категория|category|
+apibrėžtìs (E3)|дефиниция|definition|apibrėžties apibrėžtį apibrėžtys apibrėžčių
+terminijà|терминология|terminology|
+bibliogrãfija|библиография|bibliography|
+plagiãtas|плагиат|plagiarism|
+autorỹstė|авторство|authorship|
+korektūrà|корректура|proofs, proofreading|
+į́vadas|введение|introduction|
+póskyris (E1)|подраздел|subsection|poskyrio poskyrį poskyriai poskyrių poskyryje
+paañtraštė|подзаголовок|subtitle|
+schemà|схема|diagram, scheme|
+iliustrãcija|иллюстрация|illustration|
+uždavinỹs (E1)|задача|task, objective|uždavinio uždavinį uždaviniai uždavinių uždavinius
+objèktas|объект|object, subject matter|
+aktualùmas|актуальность|relevance|
+naujùmas|новизна|novelty|
+problemãtika|проблематика|range of problems|
+aptarìmas|обсуждение|discussion|
+pagrindìmas|обоснование|justification|
+tvìrtinimas|утверждение|assertion|
+patvìrtinimas|подтверждение|confirmation|
+įvértinimas|оценка|assessment, grade|
+objektyvùmas|объективность|objectivity|
+glaustùmas|сжатость|conciseness|
+rišlùmas|связность|cohesion|
+sklandùmas|гладкость, плавность|fluency|
+vientisùmas|цельность|unity|
+pasikartójimas|повтор|repetition|
+švárraštis (E5)|чистовик|fair copy|švarraščio švarraštį švarraščiai
+spragà|пробел|gap|
+ribotùmas|ограниченность|limitation|
+apimtìs (E3)|объём|volume, length|apimties apimtį apimtys apimčių apimtimi
+mãstas|масштаб|scale|
+gynìmas|защита (работы)|defence, viva|
+padėkà|благодарность|acknowledgements, thanks|
+stebė́sena|мониторинг|monitoring|
+matãvimas|измерение|measurement|
+skaičiãvimas|подсчёт, расчёт|calculation|
+sistemà|система|system|
+struktūrà|структура|structure|
+perspektyvà|перспектива|prospect, perspective|
+prìeiga|доступ; подход|access; approach|
+disciplinà|дисциплина|discipline|
+atitikmuõ (E1)|соответствие, эквивалент|equivalent|atitikmens atitikmenį atitikmenys atitikmenų
+sèkcija|секция|section, session|
+G {Какой? Какая?||What kind?} (29)
+akadèminis, akadèminė|академический|academic|
+statìstinis, statìstinė|статистический|statistical|
+reikšmìngas, reikšmìnga|значимый|significant|
+kiekýbinis, kiekýbinė|количественный|quantitative|
+kokýbinis, kokýbinė|качественный (о методе)|qualitative|
+empìrinis, empìrinė|эмпирический|empirical|
+eksperimeñtinis, eksperimeñtinė|экспериментальный|experimental|
+lýginamasis, lyginamóji|сравнительный|comparative|lyginamąją lyginamosios lyginamojo lyginamąjį
+metodològinis, metodològinė|методологический|methodological|
+dėsnìngas, dėsnìnga|закономерный|regular, following a pattern|
+dalỹkinis, dalỹkinė|деловой, предметный|professional, subject-related|
+dalỹkiškas, dalỹkiška|деловитый, по существу|businesslike|
+kanceliãrinis, kanceliãrinė|канцелярский|bureaucratic; office|
+stilìstinis, stilìstinė|стилистический|stylistic|
+tárpinis, tárpinė|промежуточный|intermediate, interim|
+pirmìnis, pirmìnė|первичный|primary, initial|
+preliminarùs, preliminarì|предварительный|preliminary|
+tolèsnis, tolèsnė|дальнейший|further|
+tám tìkras, tám tikrà|определённый, некоторый|certain|
+atitiñkamas, atitiñkama|соответствующий|corresponding, relevant|
+ribótas, ribóta|ограниченный|limited|
+sistemìngas, sistemìnga|систематический|systematic|
+struktū̃rinis, struktū̃rinė|структурный|structural|
+tarpdisciplìninis, tarpdisciplìninė|междисциплинарный|interdisciplinary|
+táikomasis, taikomóji|прикладной|applied|taikomieji taikomosios taikomąjį taikomojo
+profèsinis, profèsinė|профессиональный|vocational, occupational|
+víentisas, vientisà|цельный|seamless, unified|
+netikslùs, netikslì|неточный|inaccurate|
+sãvitas, savità|своеобразный, самобытный|distinctive|
+G {Связки и способ изложения||Linkers and manner} (14)
+apìbendrinant|обобщая, в заключение|to sum up|
+toliaũ|далее, дальше|further, next|
+kaĩp minė́ta|как упоминалось|as mentioned|
+kaĩp matýti|как видно|as can be seen|
+áiškiai|ясно|clearly|
+nuosekliaĩ|последовательно|consistently|
+sklañdžiai|гладко|smoothly, fluently|
+glaustaĩ|сжато|concisely|
+lògiškai|логично|logically|
+krìtiškai|критически|critically|
+objektyviaĩ|объективно|objectively|
+statìstiškai|статистически|statistically|
+teòriškai|теоретически|in theory|
+prãktiškai|практически|in practice; practically|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E10 | {не изменяется||never changes} | **reziumė** | **ši reziumė, be reziumė** |
+| E3 | {женский род на -is||feminine in -is} | **apimtis, apibrėžtis** | **apimties, apibrėžties** |
+| E5 | {-tis с -čio||-tis with -čio} | **švarraštis** | **švarraščio** |
+| E1 | {-uo с -ens; -ys с -io||-uo with -ens; -ys with -io} | **atitikmuo, uždavinys** | **atitikmens, uždavinio** |
+
+## {Шаг 1. Разминка: урок 71 и раньше||Step 1. Warm-up: unit 71 and earlier}
+
+__{Читаем вслух: слова урока 71||Read aloud: words of unit 71}__
+
+**Vasarojome kaime, vakaravome prie laužo: žaliavo pievos, raudonavo vyšnios. Dėdė humoristas, tikras juokdarys, juokavo, pokštavo, mėgdžiojo asilą, parodijavo satyriką ir komiką; mes kvatojome, tetos kikeno, prajuokino net užsispyrėlį kaimyną. Suvalkietis pasakoja anekdotą, dzūkiškas, aukštaitiškas ir žemaitiškas humoras karaliauja. „Pūsti miglą, kabinti makaronus moku, – pajuokavo dėdė, – bet gausite ožio ragą!“ Šnekus plepys plepa, pagyrūnas giriasi, pasipūtėlis ironizuoja, verksnys sutriko, žioplys išsižiojo, žioplinėja, nevykėlis tinginiauja, kvailys kvailioja, apgavikas gudrauja: kokia aibė personažų! Karikatūristas piešia karikatūrą: ožys, liežuvis, žandas, ragas. Jokių patyčių, pokštininkas padorus; nepadorus, šiurkštus juokelis čia bjaurus. Šmaikščiai pasišaipė, šiurkščiai – niekada; kandus, sarkastiškas, pašaipus tonas – labui dėl juoko. Tarmiškai, žemaitiškai pašiepė miestietišką madą, kaimietišką kepurę. Aš suglumęs: slengas, žargonas, skolinys, naujadaras, svetimybė, keiksmažodis, kirčiavimas! Bendrinė kalba ir šnekamoji kalba, dialektas, patarmė, šnekta, regionas, regioninis, suvalkietiškas žodis: kaip susikalbėti? Kirčiuoti mokė išdykęs berniukas. Frazeologizmas, sinonimas, antonimas – pataikiau pirštu į dangų. Štai kur šuo pakastas! „Niekai, – nusijuokė teta, – jis mums devintas vanduo.“ Satyra, parodija, sarkazmas, sąmojis, absurdas; sąmojinga išdaiga, komiškas triukas, anekdotiškas atvejis, absurdiškas, satyrinis, humoristinis vakaras. Pliuptelėjo lietus: krūva malkų permirko, begalė uodų. Irzlus senelis niurzga, bamba, keikiasi: „Velniop! Nesąmonė, kvailystė, plepalai!“ Pasiutusiai, velniškai, siaubingai, nežmoniškai, baisiai lijo; apstulbome. Pašaipa čia nepadės, gudrybė irgi. Močiutė apsimetė mieganti, paskui linksmai uždainavo, juokingai mirksėdama. Taip pralinksmino, kad plyšome iš juoko iki ašarų, ašaros riedėjo, paraudome iki ausų. Kaimynės liežuvavo, mes dykinėjome. Myliu juos be proto.**
+
+{Слова к тексту: **joks (jokių)** никакой; **atvejis** случай; **pliuptelėti, pliuptelėjo** хлынуть; **irgi** тоже; **močiutė** бабушка; **uždainuoti, uždainavo** запеть; **mirksėti (mirksėdama)** подмигивать; **parausti (paraudome)** покраснеть; **pataikyti (pataikiau)** попасть.||Words for the text: **joks (jokių)** no; **atvejis** case; **pliuptelėti, pliuptelėjo** to pour down; **irgi** too; **močiutė** granny; **uždainuoti, uždainavo** to start singing; **mirksėti (mirksėdama)** to wink; **parausti (paraudome)** to blush; **pataikyti (pataikiau)** to hit.}
+
+EX 1 3 {Скажите одним предложением||Say it in one sentence} 1 **Labai juokėmės. Riedėjo ašaros. → Taip …** 2 **Buvo labai tylu. Girdėjome laikrodį. → Buvo tokia …** 3 **Neisiu. Eisiu tik tada, jei paprašysi. → Neisiu, nebent …** 4 **Atėjo tik trys žmonės. → Atėjo … trys žmonės.**
+
+EX 2 3 {Какое слово вы вычеркнули бы из собственной речи? Почему?||Which word would you strike out of your own speech? Why?}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Аннотация||Dialogue 1. The abstract}__
+
+- **Anotacija turi būti iki 150 žodžių.**
+- **O kiek mano?**
+- **Keturi šimtai.**
+- **Ką išbraukti?**
+- **Tai, kas prasideda „kaip visiems žinoma“.**
+- **Tada lieka paantraštė.**
+
+
+__{Диалог 2. Выборка||Dialogue 2. The sample}__
+
+- **Kiek respondentų apklausėte?**
+- **Tris.**
+- **Ar rezultatai statistiškai reikšmingi?**
+- **Mano mamai – labai.**
+- **Ji viena iš trijų?**
+- **Ji visos trys.**
+
+__{Диалог 3. Слайды||Dialogue 3. The slides}__
+
+- **Kiek turite laiko pranešimui?**
+- **Dešimt minučių.**
+- **O skaidrių?**
+- **Aštuoniasdešimt keturias.**
+- **Tai septynios sekundės skaidrei.**
+- **Aštuntoji sekundė – klausimams.**
+
+{Слова к тексту: **sekundė** секунда.||Words for the text: **sekundė** second.}
+
+__{Диалог 4. Корректор||Dialogue 4. The proofreader}__
+
+- **Radau vieną klaidą.**
+- **Visoje disertacijoje? Puiku!**
+- **Viršelyje.**
+- **Kokią?**
+- **Jūsų pavardė.**
+- **Čia ne klaida, čia žemaičiai.**
+
+__{Диалог 5. Плагиат||Dialogue 5. Plagiarism}__
+
+- **Šis poskyris nurašytas.**
+- **Nuo ko?**
+- **Nuo manęs.**
+- **Kaip minėta, remiuosi geriausiais šaltiniais.**
+- **O nuoroda kur?**
+- **Norėjau padėkoti asmeniškai.**
+
+{Слова к тексту: **nurašytas** списанный.||Words for the text: **nurašytas** copied.}
+
+__{Диалог 6. Последний вопрос||Dialogue 6. The last question}__
+
+- **Ar komisija turi klausimų?**
+- **Vieną. Ar hipotezė pasitvirtino?**
+- **Teoriškai – taip.**
+- **O praktiškai?**
+- **Praktiškai paaiškėjo, kad klausimas buvo netikslus.**
+- **Štai dabar jūs mokslininkas.**
+
+__{Текст. Благодарность||Text. The acknowledgements}__
+
+**Elzbieta Rimkienė keturiasdešimt dvejus metus taisė svetimus tekstus. Per jos rankas perėjo akademikų monografijos, magistrantų darbai, vieno ministro dienoraščiai. Taisyklę turėjo vieną: jei žodį galima išbraukti – vadinasi, jo ten niekada nebuvo. Raudonų pieštukų nemėgo, braukė paprastu: „Tegu autorius mano, kad pats susiprotėjo.“**
+
+**Pavasarį doktorantas Tadas atnešė disertaciją apie nykstančias tarmes. Trys šimtai dvylika puslapių, tarpinis rankraštis. Po mėnesio liko du šimtai keturiasdešimt; dingo „atitinkamai“, „tam tikra prasme“ ir visas poskyris, kuriame autorius trimis būdais teigė, kad toliau teigs. Tekstas įgavo struktūrą, išryškėjo tai, ką jis iš tikrųjų rado: senieji žmonės pereina į tarmę ne tada, kai pavargsta, o tada, kai nustoja bijoti. „Šio sakinio neturėjote, – pasakė Elzbieta. – Jis gulėjo po kitais.“**
+
+**Paskutinis buvo padėkos lapas. „Dėkoju visiems, vienaip ar kitaip prisidėjusiems prie šio darbo.“ Paraštėje pieštuku atsirado vienas žodis: „Kam?“ Tadas perrašė: vadovui, katedrai, šeimai. „Kam?“ Jis sėdėjo ilgai. Už lango kažkas grėbė lapus, kvepėjo dūmais. Pagaliau parašė: „Močiutei Uršulei. Ji kalbėjo, aš taisiau. Atsiprašau.“ Elzbieta perskaitė, padėjo pieštuką ir pirmą kartą per keturiasdešimt dvejus metus nieko neišbraukė.**
+
+{Слова к тексту: **susiprotėti, susiprotėjo** догадаться; **įgauti, įgavo** приобрести; **grėbti, grėbė** сгребать; **kvepėti, kvepėjo** пахнуть; **močiutė (močiutei)** бабушка; **vienaip ar kitaip** так или иначе; **Elzbieta Rimkienė** Эльжбета Римкене; **Uršulė (Uršulei)** Уршуле; **Tadas** Тадас.||Words for the text: **susiprotėti, susiprotėjo** to realise by oneself; **įgauti, įgavo** to acquire; **grėbti, grėbė** to rake; **kvepėti, kvepėjo** to smell; **močiutė (močiutei)** granny; **vienaip ar kitaip** in one way or another; **Elzbieta Rimkienė** Elzbieta Rimkienė; **Uršulė (Uršulei)** Uršulė; **Tadas** Tadas.}
+
+__{Читаем вслух: одно и то же, три стиля||Read aloud: one thing, three styles}__
+
+| {В разговоре||In conversation} | {Нейтрально||Neutral} | {Научно||Academic} |
+|---|---|---|
+| **Išėjo, kaip sakiau.** | **Spėjimas buvo teisingas.** | **Hipotezė pasitvirtino.** |
+| **Pašnekinau žmones.** | **Apklausiau šimtą žmonių.** | **Apklausta šimtas respondentų.** |
+| **Žodžiu, taip.** | **Trumpai tariant, taip.** | **Apibendrinant galima teigti, kad…** |
+
+{Слова к тексту: **pašnekinti (pašnekinau)** поговорить с кем-то.||Words for the text: **pašnekinti (pašnekinau)** to have a chat with.}
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Hipotezė pasitvirtino. Spėjimas pasitvirtina. Baimės nepasitvirtino. Reziumuoja diskusiją. Reziumavo trumpai. Norėčiau reziumuoti. Rodikliai koreliuoja. Duomenys nekoreliavo. Gali koreliuoti. Įvardijo priežastį. Įvardija problemą. Sunku įvardyti. Sugretino du tekstus. Sugretina rezultatus. Verta sugretinti. Gretina kalbas. Gretino vertimus. Galima gretinti. Klasifikuoja klaidas. Klasifikavo tarmes. Kaip klasifikuoti? Plagijuoja studentas. Plagijavo ištisus puslapius. Plagijuoti draudžiama.**
+- **Apžvelgė literatūrą. Apžvelgia padarinius. Trumpai apžvelgti. Pažymėjo svarbą. Pažymi pranešėjas. Svarbu pažymėti. Tikslina terminą. Tikslino datas. Reikia tikslinti. Protokoluoja posėdį. Protokolavo sekretorė. Kas protokoluos? Klaidos pasikartoja. Istorija pasikartojo. Nenori pasikartoti. Išbraukė pastraipą. Išbraukia pusę. Išbraukti lengva. Brauko pieštuku. Braukė visą naktį. Nustok braukyti!**
+- **Aprėpia visą šalį. Aprėpė šimtmetį. Sunku aprėpti. Darbas apima tris dalis. Apėmė penkerius metus. Turi apimti viską. Moderuoja diskusiją. Moderavo profesorė. Kas moderuos? Apsigynė disertaciją. Apsigina birželį. Pavyko apsiginti. Padėkojo komisijai. Padėkoja visiems. Pamiršo padėkoti. Stažuojasi Osle. Stažavosi ligoninėje. Vyksta stažuotis. Dokumentuoja šnektas. Dokumentavo radinius. Būtina dokumentuoti.**
+- **Sistemina duomenis. Sistemino įrašus. Laikas sisteminti. Modeliuoja klimatą. Modeliavo eismą. Bando modeliuoti. Išryškina skirtumus. Išryškino mintį. Reikia išryškinti. Išryškėjo tendencija. Išryškėja problema. Gali išryškėti. Paaiškėjo tiesa. Paaiškėja vėliau. Turi paaiškėti. Koreguoja planą. Koregavo išvadas. Teks koreguoti. Jaunas disertantas. Disertanto kalba. Disertantė atsako. Pavargęs doktorantas. Doktorantų seminaras. Doktorantė iš Kauno.**
+- **Pirmas magistrantas. Magistrantų darbai. Magistrantė stažuojasi. Vienas respondentas. Respondentų amžius. Respondentė atsisakė. Garbingas akademikas. Akademikų susirinkimas. Akademikė paneigė. Griežtas korektorius. Korektoriaus akis. Korektorė rado klaidą. Puikus stilistas. Stilisto patarimas. Stilistė brauko. Žinomas plagiatorius. Plagiatoriaus darbas. Plagiatorė atsiprašė. Mano bendraautoris. Bendraautorių sąrašas. Bendraautorė pritarė.**
+- **Trumpa santrauka. Santraukos apimtis. Rašo santrauką. Anglų kalba anotacija. Anotacijos tekstas. Skaito anotaciją. Straipsnio reziumė. Reziumė lietuvių kalba. Glausta reziumė. Studento referatas. Referato tema. Rašo referatą. Apgynė disertaciją. Disertacijos gynimas. Disertacija išleista. Nauja monografija. Monografijos autorė. Dvi monografijos. Tarptautinis simpoziumas. Simpoziumo dalyviai. Vyko simpoziume. Paskutinė skaidrė. Skaidrių per daug. Rodo skaidrę.**
+- **Ilgas klausimynas. Klausimyno pildymas. Dalija klausimyną. Tyrimo metodika. Metodikos aprašymas. Taiko metodiką. Mokslo metodologija. Metodologijos skyrius. Aiški metodologija. Analizė ir sintezė. Baltymų sintezė. Sintezės metodas. Stipri koreliacija. Koreliacijos nerasta. Silpna koreliacija. Kalbos dėsningumas. Dėsningumų paieška. Rado dėsningumą. Grybų klasifikacija. Klasifikacijos kriterijai. Sena klasifikacija. Kainos kategorija. Dvi kategorijos. Kategorijų lentelė.**
+- **Tiksli apibrėžtis. Apibrėžties trūksta. Trys apibrėžtys. Teisės terminija. Terminijos komisija. Kuria terminiją. Darbo bibliografija. Bibliografijos sąrašas. Tvarko bibliografiją. Akivaizdus plagiatas. Plagiato atvejis. Kaltina plagiatu. Ginčija autorystę. Autorystės klausimas. Autorystė neaiški. Antra korektūra. Korektūros klaida. Skaito korektūrą. Trumpas įvadas. Įvado pabaiga. Rašo įvadą. Kitas poskyris. Poskyrio pavadinimas. Trys poskyriai. Knygos paantraštė. Paantraštės nereikia. Taikli paantraštė.**
+- **Braižo schemą. Sakinio schema. Schemos paaiškinimas. Graži iliustracija. Iliustracijų autorius. Be iliustracijų. Pagrindinis uždavinys. Darbo uždaviniai. Sunkus uždavinys. Tyrimo objektas. Objekto aprašymas. Neaiškus objektas. Temos aktualumas. Aktualumo pagrindimas. Prarado aktualumą. Darbo naujumas. Naujumo stoka. Koks naujumas? Miesto problematika. Problematikos ratas. Plati problematika. Rezultatų aptarimas. Aptarimo pabaiga. Po aptarimo. Išlaidų pagrindimas. Pagrindimo trūksta.**
+- **Drąsus tvirtinimas. Tvirtinimo esmė. Tuščias tvirtinimas. Gavo patvirtinimą. Patvirtinimo laiškas. Laukia patvirtinimo. Aukštas įvertinimas. Įvertinimo kriterijai. Be įvertinimo. Siekia objektyvumo. Žurnalisto objektyvumas. Objektyvumo stoka. Teksto glaustumas. Vertina glaustumą. Dėl glaustumo. Teksto rišlumas. Rišlumo priemonės. Tikrina rišlumą. Kalbos sklandumas. Sklandumo trūksta. Žavi sklandumas. Kūrinio vientisumas. Vientisumo nėra. Išlaiko vientisumą. Nereikalingas pasikartojimas. Pasikartojimų gausu. Vengia pasikartojimų.**
+- **Pagaliau švarraštis! Švarraščio nėra. Rašo švarraštį. Žinių spraga. Spragų pilna. Užpildo spragą. Tyrimo ribotumas. Ribotumo priežastys. Pripažino ribotumą. Darbo apimtis. Apimties reikalavimai. Didelės apimties darbas. Problemos mastas. Didelio masto. Suvokia mastą. Viešas gynimas. Gynimo diena. Ruošiasi gynimui. Nuoširdi padėka. Padėkos žodis. Rašo padėką. Oro stebėsena. Stebėsenos duomenys. Finansuoja stebėseną.**
+- **Tikslus matavimas. Matavimų rezultatai. Matavimo klaida. Skaičiavimo klaida. Tikrina skaičiavimus. Ilgas skaičiavimas. Teisės sistema. Sistemos klaida. Kuria sistemą. Sakinio struktūra. Struktūros nėra. Keičia struktūrą. Istorinė perspektyva. Karjeros perspektyvos. Ilgalaikė perspektyva. Atvira prieiga. Prieigos kodas. Teorinė prieiga. Mokslo disciplina. Dvi disciplinos. Drausmė ir disciplina. Tikslus atitikmuo. Lietuviškas atitikmuo. Atitikmens nėra. Jaunimo sekcija. Sekcijos pirmininkė. Dirba sekcijose.**
+- **Akademinis stilius. Akademinė etika. Akademiniai metai. Statistinis vidurkis. Statistinė klaida. Statistiniai duomenys. Reikšmingas skirtumas. Reikšminga data. Reikšmingi pokyčiai. Kiekybinis tyrimas. Kiekybinė analizė. Kiekybiniai metodai. Kokybinis tyrimas. Kokybinė analizė. Kokybiniai skirtumai. Empirinis tyrimas. Empirinė dalis. Empiriniai duomenys. Eksperimentinis teatras. Eksperimentinė grupė. Eksperimentiniai metodai. Lyginamasis tyrimas. Lyginamoji analizė. Lyginamosios kalbotyros darbas.**
+- **Metodologinis pagrindas. Metodologinė klaida. Metodologiniai klausimai. Dėsningas rezultatas. Dėsninga raida. Dėsningi pokyčiai. Dalykinis stilius. Dalykinė kalba. Dalykiniai terminai. Dalykiškas tonas. Dalykiška pastaba. Dalykiški klausimai. Kanceliarinis stilius. Kanceliarinė kalba. Kanceliarinės prekės. Stilistinis atspalvis. Stilistinė klaida. Stilistiniai pataisymai. Tarpinis etapas. Tarpinė ataskaita. Tarpiniai rezultatai. Pirminis šaltinis. Pirminė mintis. Pirminiai duomenys. Preliminarus planas. Preliminari data. Preliminarūs rezultatai.**
+- **Tolesnis tyrimas. Tolesnė eiga. Tolesni žingsniai. Tam tikras laikas. Tam tikra prasme. Yra tam tikrų sunkumų. Atitinkamas skyrius. Atitinkama įstaiga. Atitinkami dokumentai. Ribotas biudžetas. Ribota prieiga. Ribotos galimybės. Sistemingas darbas. Sisteminga klaida. Sistemingi stebėjimai. Struktūrinis modelis. Struktūrinė analizė. Struktūriniai pokyčiai. Tarpdisciplininis projektas. Tarpdisciplininė prieiga. Tarpdisciplininiai tyrimai. Taikomasis mokslas. Taikomoji kalbotyra. Taikomieji tyrimai.**
+- **Profesinis žodynas. Profesinė sąjunga. Profesinė mokykla. Vientisas tekstas. Vientisa sistema. Vientisi blokai. Netikslus vertimas. Netiksli citata. Netikslūs duomenys. Savitas stilius. Savita kultūra. Saviti raštai. Apibendrinant galima teigti. Apibendrinant norėčiau padėkoti. Taigi, apibendrinant… Toliau kalbėsime. Skaityk toliau. Kas toliau? Kaip minėta, imtis maža. Kaip minėta įvade. Kaip matyti iš lentelės. Kaip matyti, skirtumas ryškus.**
+- **Aiškiai pasakė. Aiškiai matyti. Rašyk aiškiai. Nuosekliai dėsto. Nuosekliai laikosi plano. Dirba nuosekliai. Sklandžiai skaito. Sklandžiai vyko. Kalba sklandžiai. Glaustai atsakė. Glaustai aprašo. Rašo glaustai. Logiškai mąsto. Logiškai susieta. Skamba logiškai. Kritiškai vertina. Kritiškai skaito. Pažvelk kritiškai. Objektyviai vertina. Objektyviai aprašo. Objektyviai žiūrint. Statistiškai reikšminga. Statistiškai nereikšminga. Statistiškai tikėtina. Teoriškai įmanoma. Teoriškai teisu. Teoriškai taip. Praktiškai neįmanoma. Praktiškai baigta. Praktiškai pritaikė.**
+
+{Слова к тексту: **svarba (svarbą)** важность; **Oslas (Osle)** Осло; **radinys (radinius)** находка; **pildymas** заполнение; **paieška** поиск; **atvejis** случай; **taiklus (taikli)** меткий; **drausmė** дисциплина, порядок; **kalbotyra (kalbotyros)** языкознание; **pataisymas (pataisymai)** исправление; **eiga** ход; **blokas (blokai)** блок; **matyti** видно; **susieta** связано; **pritaikyti, pritaikė** применить; **pažvelgti (pažvelk)** взглянуть; **ratas** круг; **priemonė (priemonės)** средство; **lietuvių kalba** литовский язык; **anglų kalba** английский язык.||Words for the text: **svarba (svarbą)** importance; **Oslas (Osle)** Oslo; **radinys (radinius)** find; **pildymas** filling in; **paieška** search; **atvejis** case; **taiklus (taikli)** apt; **drausmė** discipline, order; **kalbotyra (kalbotyros)** linguistics; **pataisymas (pataisymai)** correction; **eiga** course; **blokas (blokai)** block; **matyti** one can see; **susieta** linked; **pritaikyti, pritaikė** to apply; **pažvelgti (pažvelk)** to take a look; **ratas** circle, range; **priemonė (priemonės)** means; **lietuvių kalba** the Lithuanian language; **anglų kalba** the English language.}
+
+EX 3 1 {Послушайте доклад. Запишите||Listen to the talk. Write down}: {тему, сколько респондентов, метод, что подтвердилось, чего пока не хватает||the topic, how many respondents, the method, what was confirmed, what is still missing}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **įvadas · poskyris · bibliografija · respondentas**
+2. **rišlumas · glaustumas · sklandumas · matavimas**
+3. **doktorantas · magistrantas · korektorius · disertantas**
+4. **kiekybinis · kokybinis · empirinis · savitas**
+5. **apibendrinant · kaip minėta · toliau · plagijuoti**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Anotacija per ilga.** ({диалог 1||dialogue 1})
+2. **Pranešėjas turi per mažai skaidrių.** ({диалог 3||dialogue 3})
+3. **Redaktorė mėgo raudonus pieštukus.** ({текст||text})
+4. **Disertacija sutrumpėjo.** ({текст||text})
+5. **Paskutinę padėką redaktorė ištaisė.** ({текст||text})
+
+{Слова к тексту: **sutrumpėti, sutrumpėjo** стать короче; **ištaisyti, ištaisė** исправить.||Words for the text: **sutrumpėti, sutrumpėjo** to get shorter; **ištaisyti, ištaisė** to correct.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Связность: чем скреплён текст||Cohesion: what holds a text together}
+
+| {Функция||Function} | {Слова||Words} |
+|---|---|
+| {порядок||order} | **pirmiausia · toliau · galiausiai** |
+| {отсылка назад||pointing back} | **kaip minėta · šis · toks · pastarasis** |
+| {причина и следствие||cause and result} | **todėl · taigi · vadinasi** |
+| {противопоставление||contrast} | **tačiau · vis dėlto · priešingai** |
+| {уточнение||rephrasing} | **kitaip tariant · būtent** |
+| {итог||summing up} | **apibendrinant · trumpai tariant** |
+
+{Связывает и порядок слов: известное стоит в начале, новое в конце. **Apklausėme šimtą studentų. Studentai pildė klausimyną. Klausimyną sudarė trys dalys.**||Word order links too: the known comes first, the new comes last. **Apklausėme šimtą studentų. Studentai pildė klausimyną. Klausimyną sudarė trys dalys.**}
+
+### {Без союза||Without a conjunction}
+
+| {Знак||Mark} | {Смысл||Meaning} | {Пример||Example} |
+|---|---|---|
+| {двоеточие||colon} | {пояснение, причина||explanation, reason} | **Išvada aiški: hipotezė pasitvirtino.** |
+| {тире||dash} | {следствие, неожиданность, условие||result, surprise, condition} | **Nori suprasti – klausyk.** |
+| {запятая||comma} | {перечисление, одновременность||list, things going on together} | **Lyja, pučia vėjas, niekas neina.** |
+
+### {Выбор из синонимов||Choosing between synonyms}
+
+| {Разговорное||Spoken} | {Нейтральное||Neutral} | {Книжное||Bookish} |
+|---|---|---|
+| **šnekėti** | **kalbėti** | **teigti, dėstyti** |
+| **žiūrėti** | **tyrinėti** | **nagrinėti, analizuoti** |
+| **labai didelis** | **didelis** | **reikšmingas** |
+
+### {Редактируем: пять ходов||Editing: five moves}
+
+1. {Глагол вместо отглагольного имени||A verb, not a verbal noun}: **atliko matavimą → matavo**
+2. {Повтор долой||No repetition}: **tyrimas ištyrė → tyrimas parodė**
+3. {Пустые слова вон||Cut empty words}: **tam tikra prasme galima sakyti, kad lyja → lyja**
+4. {Одно предложение, одна мысль||One sentence, one idea}
+5. {Прочитайте вслух||Read it aloud}
+
+{Слова к тексту: **pastarasis** последний (из названных).||Words for the text: **pastarasis** the latter.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Išvada aiški: / , hipotezė pasitvirtino.**
+2. **Nori suprasti – / : klausyk.**
+3. **Kaip minėta / minėti, imtis maža.**
+4. **Imtis maža, tačiau / todėl rezultatai preliminarūs.**
+5. **Rezultatai preliminarūs, tačiau / todėl reikšmingi.**
+6. ({научный стиль||academic style}) **Autorius šneka / teigia, kad…**
+
+EX 7 3 {Отредактируйте||Edit}. **Atlikome matavimą. → Matavome.** 1 **Buvo atliktas klaidų klasifikavimas.** ({мы||we}) 2 **Tyrimas ištyrė, kad tarmės nyksta.** 3 **Tam tikra prasme galima sakyti, kad hipotezė pasitvirtino.** 4 **Atliekame duomenų sisteminimą.**
+
+EX 8 3 {Уберите союз, поставьте знак||Drop the conjunction, put a punctuation mark}. **Išvada aiški, nes hipotezė pasitvirtino. → Išvada aiški: hipotezė pasitvirtino.** 1 **Jei nori rašyti, skaityk.** 2 **Vėluojame, nes sugedo autobusas.** 3 **Atėjau, bet nieko nėra.**
+
+{Слова к тексту: **klasifikavimas** классифицирование; **sisteminimas (sisteminimą)** систематизация; **atliktas** выполненный.||Words for the text: **klasifikavimas** classifying; **sisteminimas (sisteminimą)** systematising; **atliktas** carried out.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Darbas … tris dalis.** (apimti, {сейчас||now})
+2. **Ji … disertaciją birželį.** (apsiginti, {прошлое||past})
+3. **Vėliau … tiesa.** (paaiškėti, {прошлое||past})
+4. **Redaktorė … tris pastraipas.** (išbraukti, {прошлое||past})
+5. **Profesorė … diskusiją.** (moderuoti, {сейчас||now})
+6. **Jis dvejus metus … Osle.** (stažuotis, {прошлое||past})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **didelės … darbas** (apimtis)
+2. **Šis žodis neturi …** (atitikmuo)
+3. **Įvade keliami trys …** (uždavinys)
+4. **Straipsnis be …** (reziumė)
+5. **Trūksta tikslios …** (apibrėžtis)
+6. **Atidavė …** (švarraštis)
+
+{Слова к тексту: **Oslas (Osle)** Осло; **keliamas (keliami)** ставится.||Words for the text: **Oslas (Osle)** Oslo; **keliamas (keliami)** set, raised.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **galima / apibendrinant / kad / pasitvirtino / teigti / hipotezė**
+2. **preliminarūs / kaip / rezultatai / minėta**
+3. **skirtumas / reikšmingas / statistiškai**
+4. **komisijai / disertantė / nuoširdžiai / padėkojo**
+5. **toliau / rezultatus / aptarsime**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Обобщая, можно утверждать, что гипотеза подтвердилась.||To sum up, it can be said that the hypothesis was confirmed.}
+2. {Как упоминалось, выборка мала.||As mentioned, the sample is small.}
+3. {Вывод ясен: нужны дальнейшие исследования.||The conclusion is clear: further research is needed.}
+4. {Работа состоит из трёх частей (охватывает три части).||The paper comprises three parts.}
+5. {Разница статистически значима.||The difference is statistically significant.}
+6. {Хочешь понять — слушай.||If you want to understand, listen.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Darbas apimtis yra didelis.
+2. Kaip minėti, imtis maža.
+3. Tyrimas ištyrė, kad kainos auga.
+4. Žodis neturi atitikmuo.
+5. Ji apsigynė disertacija.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Мини-конференция||A mini-conference}. {Каждый делает доклад на три минуты с тремя слайдами: вопрос, метод, вывод. Тема любая, например «Почему мои соседи не здороваются». Ведущий следит за временем, оппонент задаёт один вопрос по существу, докладчик честно называет ограничение своей работы.||Each of you gives a three-minute talk with three slides: question, method, conclusion. Any topic will do, for example "Why my neighbours do not say hello". The chair keeps the time, the opponent asks one question to the point, and the speaker honestly names a limitation of the work.}
+
+EX 16 5 {Аннотация и редактура||An abstract and an edit}. {Напишите аннотацию на 200–220 слов: тема и актуальность, цель, метод, результаты, вывод. Затем сократите её до 100 слов, не потеряв ни одной мысли. В конце напишите благодарность в одно предложение, над которой Эльжбета не взяла бы карандаш.||Write an abstract of 200 to 220 words: topic and relevance, aim, method, results, conclusion. Then cut it to 100 words without losing a single idea. Finish with an acknowledgement in one sentence for which Elzbieta would not pick up her pencil.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {У каждого предложения есть опора в предыдущем||Every sentence leans on the one before it}
+- {Двоеточие поясняет, тире показывает следствие||A colon explains, a dash shows the result}
+- {Глаголы вместо отглагольных имён||Verbs instead of verbal nouns}
+- {Нет слов, которые можно вычеркнуть||No word that could be struck out}
+- {Ограничения названы честно||The limitations are named honestly}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают контрольную 18, последнюю в курсе.** Задания 15–20 повторяют уроки 1–71.||20 items, one point each. **16 points open checkpoint 18, the last one in the course.** Items 15 to 20 repeat units 1 to 71.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что говорят о разнице?||What is said about the difference?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что сделала редактор?||What did the editor do?} | 1 | {Слова||Words} |
+| 3 | {Что значит **spraga**?||What does **spraga** mean?} | 1 | {Слова||Words} |
+| 4 | {Чистовой вариант текста||The final clean version of a text}: **švarraštis / įvadas / skaidrė** | 1 | {Слова||Words} |
+| 5 | **Išvada aiški: / , hipotezė pasitvirtino.** | 2 | {Без союза||No conjunction} |
+| 6 | **Imtis maža, todėl / tačiau išvados preliminarios.** | 2 | {Связность||Cohesion} |
+| 7 | **… minėta, imtis maža.** | 3 | {Связность||Cohesion} |
+| 8 | {Одним глаголом||With one verb}: **atliko matavimą → …** | 3 | {Редактура||Editing} |
+| 9 | {Научнее||More academic}: **Autorius šneka, kad… → Autorius …, kad…** | 3 | {Синонимы||Synonyms} |
+| 10 | **sklandus → kalba …** | 3 | {Наречия||Adverbs} |
+| 11 | **Žodis neturi …** (atitikmuo) | 3 | {Слова-исключения||Special words} |
+| 12 | **Vėliau … tiesa.** (paaiškėti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **teigti / galima / apibendrinant** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Гипотеза подтвердилась»||In Lithuanian: *The hypothesis was confirmed*} | 4 | {Фразы||Phrases} |
+| 15 | **… juokėmės, kad riedėjo ašaros.** ({так||so}) | 3 | {Урок 71||Unit 71} |
+| 16 | **Neisiu, … paprašytum.** ({разве что||unless}) | 3 | {Урок 71||Unit 71} |
+| 17 | **Diena … dienos kopėme aukštyn.** | 3 | {Урок 70||Unit 70} |
+| 18 | **… vertėtų pailsėti.** (jūs) | 3 | {Урок 69||Unit 69} |
+| 19 | **Buvau …, kai suskambo telefonas.** (išeiti, {мужчина||a man}) | 3 | {Урок 68||Unit 68} |
+| 20 | **miestelis siauromis …** (gatvelė) | 3 | {Урок 67||Unit 67} |
+
+{Слова к тексту: **suskambėti, suskambo** зазвонить; **gatvelė** улочка.||Words for the text: **suskambėti, suskambo** to ring; **gatvelė** little street.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Обобщая, можно утверждать» → **apibendrinant galima teigti**.
+- В русской науке любят имена («проведение измерения»), литовский редактор любит глагол: **matavome**.
+- **Apsiginti** + винительный: **apsigynė disertaciją**, «защитила диссертацию».
+- **Reziumė** не склоняется, а **santrauka** склоняется и звучит по-литовски.
+- Тире: «Хочешь понять — слушай» → **nori suprasti – klausyk**. Совпадает.
+@en
+- *To sum up* → **apibendrinant**; *as mentioned* → **kaip minėta**.
+- English joins with *and, so, because*; Lithuanian often lets a colon or a dash do it: **išvada aiški: …**
+- *To defend a thesis* → **apsiginti disertaciją** (accusative).
+- **Reziumė** never changes; **santrauka** does and sounds more Lithuanian.
+- *Significant* in statistics → **statistiškai reikšmingas**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena. Mano pranešimo tema – miestiečių pokalbiai laiptinėse. Apklausta aštuoniasdešimt respondentų trijuose miestuose, taikytas kokybinis metodas. Hipotezė pasitvirtino iš dalies: žmonės sveikinasi dažniau, kai liftas sugedęs. Tyrimo ribotumas akivaizdus: trūksta kaimo duomenų. Kaip matyti iš paskutinės skaidrės, tolesniam tyrimui reikia tik laiko ir sugedusių liftų. Ačiū už dėmesį.** |
+| 11 | 1 **Apibendrinant galima teigti, kad hipotezė pasitvirtino.** · 2 **Kaip minėta, rezultatai preliminarūs.** · 3 **Skirtumas statistiškai reikšmingas.** · 4 **Disertantė nuoširdžiai padėkojo komisijai.** · 5 **Toliau aptarsime rezultatus.** |
+| {Тест||Test} 1 | **Skirtumas statistiškai nereikšmingas.** |
+| {Тест||Test} 2 | **Redaktorė išbraukė visą įvadą.** |
+
+{Слова к тексту: **sveikintis, sveikinasi** здороваться; **taikytas** применён.||Words for the text: **sveikintis, sveikinasi** to greet; **taikytas** applied.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Taip juokėmės, kad riedėjo ašaros.** · 2 **Buvo tokia tyla, kad girdėjome laikrodį.** · 3 **Neisiu, nebent paprašysi (paprašytum).** · 4 **Atėjo labui trys žmonės.** |
+| 2 | {возможный ответ||a possible answer}: **Išbraukčiau žodį „tiesiog“. Kai jį sakau, dažniausiai niekas nebūna paprasta.** |
+| 3 | {разговоры горожан в подъездах · восемьдесят · качественный · подтвердилось частично: здороваются чаще, когда лифт сломан · данных из деревни||city dwellers' conversations in stairwells · eighty · qualitative · partly: people greet each other more when the lift is broken · data from the countryside} |
+| 4 | 1 **respondentas** · 2 **matavimas** · 3 **korektorius** · 4 **savitas** · 5 **plagijuoti** |
+| 5 | {1 верно · 2 неверно · 3 неверно · 4 верно · 5 неверно||1 true · 2 false · 3 false · 4 true · 5 false} |
+| 6 | {1 двоеточие · 2 тире||1 a colon · 2 a dash} · 3 **minėta** · 4 **todėl** · 5 **tačiau** · 6 **teigia** |
+| 7 | 1 **Klasifikavome klaidas.** · 2 **Tyrimas parodė, kad tarmės nyksta.** · 3 **Hipotezė pasitvirtino.** · 4 **Sisteminame duomenis.** |
+| 8 | 1 **Nori rašyti – skaityk.** · 2 **Vėluojame: sugedo autobusas.** · 3 **Atėjau – nieko nėra.** |
+| 9 | 1 **apima** · 2 **apsigynė** · 3 **paaiškėjo** · 4 **išbraukė** · 5 **moderuoja** · 6 **stažavosi** |
+| 10 | 1 **apimties** · 2 **atitikmens** · 3 **uždaviniai** · 4 **reziumė** · 5 **apibrėžties** · 6 **švarraštį** |
+| 12 | 1 **Apibendrinant galima teigti, kad hipotezė pasitvirtino.** · 2 **Kaip minėta, rezultatai preliminarūs.** · 3 **Skirtumas statistiškai reikšmingas.** · 4 **Disertantė nuoširdžiai padėkojo komisijai.** · 5 **Toliau aptarsime rezultatus.** |
+| 13 | 1 **Apibendrinant galima teigti, kad hipotezė pasitvirtino.** · 2 **Kaip minėta, imtis maža.** · 3 **Išvada aiški: reikia tolesnių tyrimų.** · 4 **Darbas apima tris dalis.** · 5 **Skirtumas statistiškai reikšmingas.** · 6 **Nori suprasti – klausyk.** |
+| 14 | 1 **Darbo apimtis didelė.** · 2 **Kaip minėta, imtis maža.** · 3 **Tyrimas parodė, kad kainos auga.** · 4 **Žodis neturi atitikmens.** · 5 **Ji apsigynė disertaciją.** |
+| {Тест||Test} | 1) {статистически незначима||it is not statistically significant} · 2) {вычеркнула всё введение||she struck out the whole introduction} · 3) {пробел||a gap} · 4) **švarraštis** · 5) {двоеточие||a colon} · 6) **todėl** · 7) **Kaip** · 8) **matavo** · 9) **teigia** · 10) **sklandžiai** · 11) **atitikmens** · 12) **paaiškėjo** · 13) **Apibendrinant galima teigti.** · 14) **Hipotezė pasitvirtino.** · 15) **Taip** · 16) **nebent** · 17) **po** · 18) **Jums** · 19) **beišeinąs** · 20) **gatvelėmis** |
+
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

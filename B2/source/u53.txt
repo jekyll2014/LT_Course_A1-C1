@@ -1,0 +1,462 @@
+# {B2, урок 53: Новости||B2 unit 53: News}
+
+{После этого урока вы сможете пересказать чужие слова, взять интервью и проверить, можно ли верить новости. В уроке 105 новых слов и косвенная речь: **žurnalistė paklausė, ar ministras atsistatydins**, «журналистка спросила, уйдёт ли министр в отставку». Время глагола при пересказе не меняется. Ещё вы научитесь узнавать причастие будущего: **būsiantis, ateisiantis**.||After this unit you can report what someone said, do an interview and check whether a piece of news can be trusted. The unit has 105 new words and indirect speech: **žurnalistė paklausė, ar ministras atsistatydins**, "the journalist asked whether the minister would resign". The tense does not shift when you report. You will also learn to recognise the future participle: **būsiantis, ateisiantis**.}
+
+## {105 новых слов||105 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (38)
+paneĩgti, paneĩgia, pàneigė|опровергнуть|to deny|
+teĩgti, teĩgia, teĩgė|утверждать|to state|
+tvìrtinti, tvìrtina, tvìrtino|утверждать, уверять|to claim|
+paréikšti, paréiškia, paréiškė|заявить|to declare|
+pridùrti, prìduria, pridū́rė|добавить (словами)|to add (in speech)|
+atskleĩsti, atskleĩdžia, atskleĩdė|раскрыть|to reveal|
+paminė́ti, pàmini, paminė́jo|упомянуть|to mention|
+užsimiñti, užsìmena, užsìminė|обмолвиться, намекнуть|to hint, to mention in passing|
+nutylė́ti, nutỹli, nutylė́jo|умолчать|to leave unsaid|
+abejóti, abejója, abejójo|сомневаться|to doubt|
+klausinė́ti, klausinė́ja, klausinė́jo|расспрашивать|to question|
+pasiteiráuti, pasiteiráuja, pasiteirãvo|осведомиться|to enquire|
+atsistatýdinti, atsistatýdina, atsistatýdino|уйти в отставку|to resign|
+liùdyti, liùdija, liùdijo|свидетельствовать|to testify|
+iškraipýti, iškraĩpo, iškraĩpė|исказить|to distort|
+išsigalvóti, išsigalvója, išsigalvójo|выдумать|to make up|
+klaidìnti, klaidìna, klaidìno|вводить в заблуждение|to mislead|
+suklaidìnti, suklaidìna, suklaidìno|ввести в заблуждение|to have misled|
+plìsti, pliñta, plìto|распространяться|to spread|
+paplìsti, papliñta, paplìto|распространиться|to become widespread|
+išplãtinti, išplãtina, išplãtino|распространить|to circulate|
+suklastóti, suklastója, suklastójo|подделать|to forge|
+mąstýti, mą̃sto, mą̃stė|мыслить|to think|
+paprašýti, paprãšo, paprãšė|попросить|to ask (for)|
+patikė́ti, pàtiki, patikė́jo|поверить; доверить|to believe; to entrust|
+pasiródyti, pasiródo, pasiródė|появиться; оказаться|to appear; to turn out|
+suláukti, suláukia, suláukė|дождаться; получить|to receive; to live to see|
+pérspėti, pérspėja, pérspėjo|предупредить|to warn|
+patìkslinti, patìkslina, patìkslino|уточнить|to specify|
+patìkinti, patìkina, patìkino|заверить|to assure|
+reagúoti, reagúoja, reagãvo|реагировать|to react|
+sukélti, sùkelia, sukė́lė|вызвать (что-то)|to cause|
+įrašýti, įrãšo, įrãšė|записать|to record|
+sužinóti, sužìno, sužinójo|узнать|to find out|
+šmeĩžti, šmeĩžia, šmeĩžė|клеветать|to slander|
+uždúoti, uždúoda, ùždavė|задать|to ask, to set|
+įsakýti, į̃sako, į̃sakė|приказать|to order|
+nufilmúoti, nufilmúoja, nufilmãvo|снять на видео|to film|
+G {Люди||People} (8)
+repòrteris, repòrterė|репортёр|reporter|
+komentãtorius, komentãtorė|комментатор|commentator|
+apžvalginiñkas, apžvalginiñkė|обозреватель|columnist|
+polìtikas, polìtikė|политик|politician|
+premjèras, premjèrė|премьер|prime minister|
+fotogrãfas, fotogrãfė|фотограф|photographer|
+mókslininkas, mókslininkė|учёный|scientist|
+stebė́tojas, stebė́toja|наблюдатель|observer|
+G {Новости и факты||News and facts} (36)
+žurnalìstika|журналистика|journalism|
+reportãžas|репортаж|report|
+pavadìnimas|название|name, title|
+žìnios (E4)|новости (передача)|the news|
+pranešìmas|сообщение|announcement|
+transliãcija|трансляция|broadcast|
+èteris|эфир|air (broadcast)|
+patikimùmas|надёжность|reliability|
+propagánda|пропаганда|propaganda|
+cenzūrà|цензура|censorship|
+fãktas|факт|fact|
+paneigìmas|опровержение|denial|
+pareiškìmas|заявление|statement|
+citatà|цитата|quotation|
+opozìcija|оппозиция|opposition|
+skandãlas|скандал|scandal|
+incideñtas|инцидент|incident|
+nutikìmas|происшествие, случай|occurrence|
+katastrofà|катастрофа|disaster|
+sensãcija|сенсация|sensation|
+apžvalgà|обзор|review, overview|
+tirãžas|тираж|print run|
+rùbrika|рубрика|section|
+skìltis (E3)|колонка|column|skilties skiltį skiltys skilčių skiltyje
+klastõtė|подделка|forgery|
+reãkcija|реакция|reaction|
+prasmė̃|смысл|meaning, sense|
+kontèkstas|контекст|context|
+ìšvada|вывод|conclusion|
+detãlė|деталь|detail|
+asmuõ (E1)|лицо, персона|person|asmens asmenį asmenys asmenų asmenis asmenims asmeniui
+statìstika|статистика|statistics|
+tikslùmas|точность|accuracy|
+mikrofònas|микрофон|microphone|
+kãmera|камера|camera|
+šmeĩžtas|клевета|slander|
+G {Какой? Какая?||What kind?} (12)
+nepàtikimas, nepàtikima|ненадёжный|unreliable|
+anonìminis, anonìminė|анонимный|anonymous|
+šãliškas, šãliška|пристрастный|biased|
+nešãliškas, nešãliška|беспристрастный|unbiased|
+internètinis, internètinė|сетевой, интернет-|online|
+artėjántis, artėjánti|приближающийся|approaching|
+vakarýkštis, vakarýkštė|вчерашний|yesterday's|
+šiandienìnis, šiandienìnė|сегодняшний|today's|
+aktualùs, aktualì|актуальный|topical|
+netìkras, netikrà|ненастоящий, фальшивый|fake|
+neįtikė́tinas, neįtikė́tina|невероятный|incredible|
+sensacìngas, sensacìnga|сенсационный|sensational|
+G {Коротко||Short words} (11)
+viešaĩ|публично|publicly|
+oficialiaĩ|официально|officially|
+neoficialiaĩ|неофициально|unofficially|
+trumpaĩ|кратко|briefly|
+išsamiaĩ|подробно|in detail|
+tiksliaĩ|точно|exactly|
+tą̃dien|в тот день|that day|
+kìtą diẽną|на следующий день|the next day|
+anót|по словам|according to|
+remiántis|на основании, опираясь|on the basis of|
+seniaũ|раньше, в прежние времена|in former times|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E1 | {как **vanduo, akmuo**||like **vanduo, akmuo**} | **asmuo** | **asmens, asmeniui, asmenį; asmenys, asmenų** |
+| E3 | {женский род на -is||feminine in -is} | **skiltis** | **skilties, skilčių** |
+| E4 | {только множественное||plural only} | **žinios** {(передача)||(the programme)} | **per žinias** |
+| {управление||case} | {родительный / творительный||genitive / instrumental} | **anot, remiantis** | **anot ministro; remiantis duomenimis** |
+
+## {Шаг 1. Разминка: урок 52 и раньше||Step 1. Warm-up: unit 52 and earlier}
+
+__{Читаем вслух: слова урока 52||Read aloud: words of unit 52}__
+
+**Šeštadienį Petras vežė uošvę į oro uostą, nes ji išskrido į Kanadą. Iš priemiesčio įsukome į prospektą, pravažiavome skverą, praėjo dešimt minučių, ir viskas sustojo: piko metas, statybos, eismo įvykis už kampo. Paspirtukas partrenkė pėsčiąjį; laimei, dviratininko šalmas ir sveikas protas išgelbėjo kitus. Automobilių srautas nejudėjo. „Apvažiuok!“ – patarė uošvė. „Kur? Kairėn vienpusis eismas, dešinėn duobėtas skersgatvis.“ Petras išsuko iš alėjos, apsisuko kryžkelėje, vos neapvirto kelkraštyje, užvažiavo ant suoliuko ir pasakė žodį, kurio čia nerašysiu. Kelių policija sustabdė: patikra. „Jūs blaivus?“ „Blaivus kaip vanduo, tik nervingas. Vežame močiutę!“ „Vairavimo pažymėjimą. Saugos diržas? Prisisekite. Greičio ribojimas čia trisdešimt; už tai jus nubausime.“ Girtas dainininkas perbėgo gatvę, kitas užlipo ant fontano ir nenorėjo nulipti; policininkas nubėgo, vieną ištraukė iš vandens, kitas pabėgo. Mes prasilenkėme su greitąja, aplenkėme tramvajų, žiedinėje sankryžoje apsukome tris ratus. Asfaltas slidus, ratai slysta, stabdžiai cypia, trinkelės šoka. „Uždrausti tokį vairavimą!“ – šaukė eismo dalyvis elektromobilyje. „Čia draudžiama! Ten leidžiama!“ Tunelis, aplinkkelis, užmiestis, daugiaaukštė aikštelė, požeminis garažas. Petras stūmė vežimėlį, aš nešiau lagaminą, uošvė bėgo priekyje. Suvažiavo visa giminė, nors niekas nekvietė. „Pavojus praėjo, niekas nenukentėjo ir nieko nesužeidė“, – atsiduso Petras. „Saugumas svarbiausia, – tarė uošvė. – Atgal atskrisiu po mėnesio. Atvežkite mane jūs.“ Lėktuvas nuskrido. Oro uostas ištuštėjo. Atėjo tyla. Namo važiavome viešuoju transportu: saugiai, per miegamąjį rajoną, pro naują apšvietimą, gera danga. Architektas, kuris projektuoja šį miestą ir nori jį pertvarkyti, sako: „Kaltininkas ne žmogus, o judėjimas be plano.“ Tarša, susidūrimas, triukšmas… Bilietas – vienas euras. Įlipau, užėjau dar į parduotuvę, nuvežiau tortą kaimynei. Jos tortą pervežti pavojinga: išbėga kremas. Pėsčiųjų perėja, dviračių takas, namai. Kitą kartą gelbėkitės patys. Raudona juosta ant durų: rajono pertvarka! Kas mus gelbėjo? Niekas. Kas išvežė šiukšles? Irgi niekas.**
+
+{Слова к тексту: **irgi** тоже; **protas** ум; **močiutė** бабушка; **apsukti, apsuka, apsuko** сделать круг; **cypti, cypia, cypė** визжать; **vežimėlis (vežimėlį)** тележка; **priekyje** впереди; **giminė** родня; **atsidusti, atsidūsta, atsiduso** вздохнуть; **tarti, taria, tarė** сказать; **tyla** тишина; **kremas** крем; **sustabdyti, sustabdo, sustabdė** остановить; **gelbėtis, gelbėjasi** спасаться; **greitoji (greitąja)** скорая; **patarti, pataria, patarė** посоветовать.||Words for the text: **irgi** also; **protas** mind, sense; **močiutė** grandma; **apsukti, apsuka, apsuko** to go round; **cypti, cypia, cypė** to squeal; **vežimėlis (vežimėlį)** trolley; **priekyje** ahead; **giminė** family, kin; **atsidusti, atsidūsta, atsiduso** to sigh; **tarti, taria, tarė** to say; **tyla** silence; **kremas** cream; **sustabdyti, sustabdo, sustabdė** to stop (someone); **gelbėtis, gelbėjasi** to save oneself; **greitoji (greitąja)** ambulance; **patarti, pataria, patarė** to advise.}
+
+EX 1 3 {Вставьте приставку: **į-, iš-, ap-, pra-, per-, at-**||Put in the prefix: **į-, iš-, ap-, pra-, per-, at-**} 1 **…važiuok tą duobę!** 2 **Teta …skrido pas mus iš Londono.** 3 **…eikime gatvę čia.** 4 **…lipk į autobusą, vėluojame.**
+
+EX 2 3 {Объясните дорогу от своего дома до магазина в четырёх фразах||Explain the way from your home to the shop in four sentences}.
+
+{Слова к тексту: **Londonas (Londono)** Лондон.||Words for the text: **Londonas (Londono)** London.}
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. На пресс-конференции||Dialogue 1. At a press conference}__
+
+- **Ministre, ar tiesa, kad atsistatydinsite?**
+- **Komentaro neturiu.**
+- **Opozicija teigia, kad slepiate dokumentus.**
+- **Opozicija daug ką teigia.**
+- **Tai jūs paneigiate?**
+- **Aš tik sakau, kad pietūs prasideda pirmą.**
+
+__{Диалог 2. Как это передали||Dialogue 2. How it was reported}__
+
+- **Ką pasakė ministras?**
+- **Žurnalistė paklausė, ar jis atsistatydins. Jis atsakė, kad komentaro neturi.**
+- **O dar?**
+- **Ji pasiteiravo, kur dokumentai. Jis pridūrė, kad pietūs prasideda pirmą.**
+- **Ir kokia išvada?**
+- **Antraštė jau yra: „Ministras alkanas“.**
+
+__{Диалог 3. Фальшивка||Dialogue 3. A fake}__
+
+- **Žiūrėk, sensacija! Ryklys Neryje!**
+- **Iš kur tai sužinojai?**
+- **Iš interneto. Dalijasi visi.**
+- **Šaltinis anoniminis, nuotrauka netikra: už ryklio matyti palmė.**
+- **O gal klimatas pasikeitė?**
+- **Per naktį? Mąstyk, prieš platindamas.**
+
+__{Диалог 4. Интервью||Dialogue 4. An interview}__
+
+- **Ar galiu įrašyti mūsų pokalbį?**
+- **Galite, bet prieš spausdindami atsiųskite citatas.**
+- **Žinoma. Pirmas klausimas: kodėl tapote mokslininke?**
+- **Seniau visų klausinėdavau „kodėl“. Niekas neatsakydavo, tai pradėjau ieškoti pati.**
+- **Ar jau radote?**
+- **Radau. Dabar turiu dvigubai daugiau „kodėl“.**
+
+__{Диалог 5. Передали не то||Dialogue 5. Passing it on wrong}__
+
+- **Direktorė pasakė, kad rytoj nedirbame!**
+- **Tiksliai taip ir pasakė?**
+- **Na, ji pasakė, kad rytoj nedirba… liftas.**
+- **Tu iškraipei jos žodžius!**
+- **Tik truputį patikslinau.**
+- **Dabar pusė skyriaus jau perka bilietus prie jūros.**
+
+__{Диалог 6. Просьба и приказ||Dialogue 6. A request and an order}__
+
+- **Skambino mama. Paprašė, kad nupirktum duonos.**
+- **O ko dar norėjo?**
+- **Klausė, kada atvažiuosi ir ar valgai sriubą.**
+- **Ką atsakei?**
+- **Kad atvažiuosi šeštadienį ir valgai tris kartus per dieną.**
+- **Tu visiškai nešališkas šaltinis.**
+
+{Слова к тексту: **ryklys** акула; **Neris (Neryje)** Нерис (река); **dalytis, dalijasi** делиться; **palmė** пальма; **na** ну; **atsiųsti, atsiunčia, atsiuntė** прислать.||Words for the text: **ryklys** shark; **Neris (Neryje)** the Neris (river); **dalytis, dalijasi** to share; **palmė** palm tree; **na** well; **atsiųsti, atsiunčia, atsiuntė** to send.}
+
+__{Текст. Одна новость в четырёх газетах||Text. One piece of news in four papers}__
+
+**Antradienio rytą Alytaus zoologijos sode dingo pingvinas, vardu Kęstas. Vietos laikraštis parašė trumpai ir tiksliai: „Pingvinas pabėgo pro atvirus vartus. Jo ieškoma.“ Portalas „Žaibas“ pasirodė su kita antrašte: „Mieste siautėja laukinis žvėris!“ Prieš tai redakcija nepaskambino nei sodo direktorei, nei policijai. Apžvalgininkė Barbora savo skiltyje klausė, ar šis incidentas neliudija gilesnės valstybės krizės. O nešališka vaikų radijo laida pasiteiravo, ką Kęstas mėgsta valgyti.**
+
+**Kitą dieną sodo direktorė surengė spaudos konferenciją. Ji patikino, kad pingvinas niekam nepavojingas, ir paprašė, kad žmonės tikrintų savo baseinus. Reporterė paklausė, kas kaltas. „Aš, – atsakė direktorė. – Pamiršau užrakinti vartus.“ Salėje pasidarė tylu: tokio atsakymo per dvidešimt darbo metų nebuvo girdėjęs niekas. Politikas, jau parengęs pareiškimą apie priešų propagandą, tyliai išėjo.**
+
+**Kęstą rado šaldytų žuvų sandėlyje. Anot sargo, jis atrodė patenkintas gyvenimu. „Žaibas“ apie tai neparašė nieko, nes laimingas pingvinas nesukelia sensacijos. Užtat vaikų laida sulaukė trijų šimtų laiškų. Beveik visuose buvo tas pats klausimas: ar jis dar kada nors pabėgs?**
+
+{Слова к тексту: **Alytus (Alytaus)** Алитус; **zoologijos sodas** зоопарк; **pingvinas** пингвин; **Kęstas** Кястас; **siautėti, siautėja** бушевать; **portalas** портал; **Barbora** Барбора; **surengti, surengia, surengė** устроить; **užrakinti, užrakina** запереть; **pasidaryti, pasidaro, pasidarė tylu** стать тихо; **tylu** тихо; **sargas (sargo)** сторож; **patenkintas** довольный; **šaldytas (šaldytų)** замороженный; **vardu** по имени.||Words for the text: **Alytus (Alytaus)** Alytus; **zoologijos sodas** zoo; **pingvinas** penguin; **Kęstas** Kęstas; **siautėti, siautėja** to run riot; **portalas** portal; **Barbora** Barbora; **surengti, surengia, surengė** to hold; **užrakinti, užrakina** to lock; **pasidaryti, pasidaro, pasidarė tylu** to become quiet; **tylu** quiet; **sargas (sargo)** watchman; **patenkintas** pleased; **šaldytas (šaldytų)** frozen; **vardu** by name.}
+
+__{Читаем вслух: прямая и косвенная речь||Read aloud: direct and indirect speech}__
+
+| {Он сказал||Direct} | {Мы передаём||Reported} |
+|---|---|
+| **„Aš dirbu Rygoje.“** | **Jis sakė, kad dirba Rygoje.** |
+| **„Rytoj ateisiu.“** | **Jis pažadėjo, kad kitą dieną ateis.** |
+| **„Ar turi laiko?“** | **Ji paklausė, ar turiu laiko.** |
+| **„Kur padėjai raktus?“** | **Mama klausė, kur padėjau raktus.** |
+| **„Palaukite!“** | **Jis paprašė, kad palauktume. Jis paprašė palaukti.** |
+
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Ministrė paneigė gandus. Paneikite, jei netiesa! Nei paneigia, nei patvirtina. Paneigimas pasirodė vėlai. Oficialus paneigimas. Paneigimo nebuvo. Jis teigia, kad nieko nežino. Teigė, kad miegojo. Ką teigia mokslininkai? Tvirtina, kad matė ateivius. Tvirtino priešingai. Ką jūs tvirtinate?**
+- **Premjeras pareiškė, kad lieka. Viešai pareikšti nuomonę. Ką pareiškia opozicija? Bendras pareiškimas. Pareiškimo tekstas. „Ir dar pinga“, – pridūrė jis. Ką dar pridursite? Ji priduria, kad skuba. Atskleidė paslaptį. Kas atskleis tiesą? Tyrimas atskleidžia klaidas.**
+- **Paminėjo ir mane. Nepaminėjo pavardės. Kas paminima tekste? Užsiminė apie vestuves. Tik užsimink! Apie pinigus neužsimena. Nutylėjo svarbią detalę. Nenutylėk! Kažką nutyli. Abejoju, ar jis ateis. Abejojo savo jėgomis. Neabejok!**
+- **Policija klausinėjo kaimynus. Vaikas visko klausinėja. Neklausinėk! Pasiteirauk registratūroje. Pasiteiravo, kiek kainuoja. Pasiteirausiu rytoj. Vyriausybė atsistatydino. Premjeras atsistatydins rudenį. Reikalauja atsistatydinti. Liudijo teisme. Skaičiai liudija ką kita. Kas liudys?**
+- **Iškraipė mano žodžius. Neiškraipyk faktų! Iškraipytas vaizdas. Išsigalvojo ligą. Ką čia išsigalvoji! Neišsigalvok! Antraštė klaidina. Neklaidinkite žmonių! Reklama klaidino. Suklaidino pirkėjus. Mane suklaidino ženklas. Skaičiai gali suklaidinti.**
+- **Gandai plinta greitai. Liga plito. Neleiskime plisti melui. Paplito nauja mada. Paplitusi klaida. Žinia paplito per valandą. Išplatino klastotę. Kas išplatino? Išplatinti šimtai lapelių. Suklastojo parašą. Suklastota citata. Lengva suklastoti nuotrauką.**
+- **Mąstyk savo galva! Mąstė ilgai. Kaip mąsto vaikai? Paprašiau pagalbos. Paprašyk mamos! Paprašė tylos. Nepatikėsi! Patikėjau melagiu. Patikėjo raktus kaimynei. Pasirodė nauja knyga. Pasirodo, jis teisus. Saulė pasirodys rytoj.**
+- **Sulaukė daug laiškų. Sulauksi skambučio. Nesulaukiau atsakymo. Perspėjo gyventojus. Perspėk mane! Mus perspėjo per vėlai. Patikslino datą. Patikslinkite adresą. Reikia patikslinti. Patikino, kad suspės. Gydytojas patikino mus. Patikinu jus!**
+- **Kaip reagavo publika? Nereaguok! Reaguoja greitai. Sukėlė skandalą. Rūkymas sukelia ligas. Kas sukels juoką? Įrašiau pokalbį. Įrašyk dainą! Slapta įrašė. Ką sužinojai? Sužinosiu rytoj. Sužinojo iš žinių. Šmeižia kaimyną. Šmeižė politiką. Nešmeižk! Tai šmeižtas! Šmeižto byla. Už šmeižtą baudžia.**
+- **Uždavė sunkų klausimą. Užduokite klausimus! Kas užduoda per daug? Įsakė tylėti. Kas tau įsakė? Įsako šuniui sėdėti. Nufilmavo gaisrą. Kas tai nufilmavo? Nufilmuok mane!**
+- **Drąsi reporterė. Reporteris su mikrofonu. Reporterių minia. Sporto komentatorius. Komentatorė juokauja. Komentatorių daug. Politikos apžvalgininkas. Apžvalgininkų nuomonės. Politikas žada. Politikai ginčijasi. Politikė atsiprašė. Premjero kalba. Premjerė atvyko. Vestuvių fotografas. Fotografė ieško šviesos. Fotografų paroda.**
+- **Garsus mokslininkas. Mokslininkė pristatė tyrimą. Tarptautiniai stebėtojai. Rinkimų stebėtojas. Stebėtojų ataskaita. Studijuoja žurnalistiką. Žurnalistikos etika. Laisva žurnalistika. Reportažas iš miško. Reportažo herojus. Įdomūs reportažai. Knygos pavadinimas. Pavadinimo neprisimenu. Keisti pavadinimai.**
+- **Vakaro žinios. Žiūriu žinias. Žinių laida. Svarbus pranešimas. Pranešimą perskaitė. Pranešimų daug. Tiesioginė transliacija. Transliacijos pradžia. Transliacija nutrūko. Esate eteryje! Tiesioginis eteris. Eteryje tyla. Šaltinio patikimumas. Patikimumo ženklas. Abejoju patikimumu.**
+- **Karo propaganda. Propagandos kalba. Propaganda veikia tyliai. Cenzūra uždrausta. Cenzūros laikai. Be cenzūros. Tai faktas! Faktų patikra. Remkimės faktais. Tiksli citata. Citatų knyga. Citatos kontekstas. Išimta iš konteksto. Kontekstas svarbus.**
+- **Opozicijos lyderis. Opozicija kritikuoja. Opozicijoje nuobodu. Didelis skandalas. Skandalo priežastis. Skandalų mėgėjas. Incidentas mokykloje. Incidento liudininkai. Po incidento. Juokingas nutikimas. Tikras nutikimas. Nutikimų knyga. Lėktuvo katastrofa. Katastrofos vieta. Tai ne katastrofa!**
+- **Pasaulinė sensacija. Sensacijų ieškotojai. Sensacija pasirodė netikra. Knygų apžvalga. Orų apžvalga. Apžvalgos pabaiga. Laikraščio tiražas. Tiražas krinta. Tūkstančio tiražu. Sporto rubrika. Rubrikos autorė. Skaitau šią rubriką. Humoro skiltis. Paskutinė skiltis. Savaitės skiltys. Paveikslas yra klastotė. Klastotės kaina. Klastočių paroda.**
+- **Žmonių reakcija. Greita reakcija. Reakcijos nebuvo. Žodžio prasmė. Nėra prasmės. Gyvenimo prasmė. Padarė išvadą. Išvados aiškios. Per greita išvada. Smulki detalė. Detalių nežinau. Detalės svarbios. Svarbus asmuo. Asmens dokumentas. Penki asmenys. Oficiali statistika. Statistikos duomenys. Statistika nemeluoja, meluoja žmonės.**
+- **Matavimo tikslumas. Tikslumas svarbu. Tikslumo trūksta. Mikrofonas įjungtas. Prie mikrofono. Du mikrofonai. Slapta kamera. Kamera filmuoja. Prieš kamerą. Nepatikimas šaltinis. Nepatikima draugė. Nepatikimi duomenys. Anoniminis laiškas. Anoniminė apklausa. Anoniminiai komentarai.**
+- **Šališkas teisėjas. Šališka nuomonė. Šališki komentarai. Nešališkas tyrimas. Nešališka žurnalistė. Internetinis dienraštis. Internetinė parduotuvė. Internetiniai gandai. Artėjantis lietus. Artėjanti šventė. Artėjantis traukinys. Vakarykštis laikraštis. Vakarykštė sriuba. Vakarykštės žinios. Šiandieninis pasaulis. Šiandieninė spauda. Šiandieniniai vaikai.**
+- **Aktualus klausimas. Aktuali tema. Aktualūs straipsniai. Netikras draugas. Netikri pinigai. Neįtikėtinas nutikimas. Neįtikėtina istorija. Neįtikėtina, bet tiesa! Sensacingas atradimas. Sensacinga antraštė. Sensacingi laikraščiai.**
+- **Viešai atsiprašė. Nekalbėk viešai. Viešai paneigė. Oficialiai patvirtinta. Oficialiai esame draugai. Dar neoficialiai. Neoficialiai kalbama, kad kainos augs. Neoficialiai sužinojome. Trumpai ir aiškiai. Atsakyk trumpai. Trumpai apie orus. Papasakok išsamiai. Išsamiai aprašė. Išsamiai atsakė. Tiksliai nežinau. Tiksliai devintą. Kiek tiksliai?**
+- **Tądien lijo. Tądien niekas neskambino. Tądien susipažinome. Kitą dieną viskas paaiškėjo. Kitą dieną paneigė. Anot policijos, niekas nenukentėjo. Anot tėvo, seniau buvo geriau. Anot jo, viskas gerai. Remiantis statistika, gyvename ilgiau. Remiantis įstatymu, draudžiama. Remiantis duomenimis, kainos kris. Seniau čia buvo miškas. Seniau rašė ranka.**
+
+{Слова к тексту: **ateivis (ateivius)** инопланетянин; **priešingai** наоборот; **tekstas** текст; **byla** дело; **teismas (teisme)** суд; **mada** мода; **lapelis (lapelių)** листовка; **melagis (melagiu)** лжец; **teisus** прав; **publika** публика; **bausti, baudžia, baudė** наказывать; **minia** толпа; **juokauti, juokauja, juokavo** шутить; **šviesa (šviesos)** свет; **etika** этика; **išimti, išima, išėmė** вынуть; **ieškotojas** искатель; **matavimas** измерение; **teisėjas** судья; **dienraštis** ежедневная газета; **atradimas** открытие; **susipažinti, susipažįsta, susipažino** познакомиться; **paaiškėti, paaiškėja, paaiškėjo** выясниться; **tyla (tylos)** тишина; **remtis, remiasi, rėmėsi** опираться; **netiesa** неправда; **jėga (jėgomis)** сила; **mėgėjas** любитель; **nuobodu** скучно; **pasaulinis (pasaulinė)** мировой.||Words for the text: **ateivis (ateivius)** alien; **priešingai** the opposite; **tekstas** text; **byla** case; **teismas (teisme)** court; **mada** fashion; **lapelis (lapelių)** leaflet; **melagis (melagiu)** liar; **teisus** right; **publika** audience; **bausti, baudžia, baudė** to punish; **minia** crowd; **juokauti, juokauja, juokavo** to joke; **šviesa (šviesos)** light; **etika** ethics; **išimti, išima, išėmė** to take out; **ieškotojas** seeker; **matavimas** measurement; **teisėjas** judge, referee; **dienraštis** daily paper; **atradimas** discovery; **susipažinti, susipažįsta, susipažino** to get acquainted; **paaiškėti, paaiškėja, paaiškėjo** to become clear; **tyla (tylos)** silence; **remtis, remiasi, rėmėsi** to rely on; **netiesa** untruth; **jėga (jėgomis)** strength; **mėgėjas** lover, fan; **nuobodu** boring; **pasaulinis (pasaulinė)** worldwide.}
+
+EX 3 1 {Послушайте выпуск новостей. Запишите, кто что сказал||Listen to the news. Write down who said what}: {полиция о пожаре, премьер, оппозиция, учёные, погода||the police about the fire, the prime minister, the opposition, scientists, the weather}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **teigti · tvirtinti · pareikšti · nutylėti**
+2. **reporterė · komentatorius · apžvalgininkas · katastrofa**
+3. **netikras · nepatikimas · šališkas · aktualus**
+4. **rubrika · skiltis · antraštė · mikrofonas**
+5. **trumpai · išsamiai · tiksliai · tądien**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Ministras tiesiai atsakė, kad lieka.** ({диалог 1||dialogue 1})
+2. **Nuotrauka su rykliu suklastota.** ({диалог 3||dialogue 3})
+3. **Rytoj skyrius tikrai nedirba.** ({диалог 5||dialogue 5})
+4. **Portalas prieš rašydamas paskambino direktorei.** ({текст||text})
+5. **Direktorė prisipažino, kad kalta pati.** ({текст||text})
+
+{Слова к тексту: **portalas** портал; **ryklys (rykliu)** акула.||Words for the text: **portalas** portal; **ryklys (rykliu)** shark.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Передаём чужие слова||Reporting what was said}
+
+| {Что было||Original} | {Союз||Linker} | {Пример||Example} |
+|---|---|---|
+| {сообщение||a statement} | **kad** | **Ji sakė, kad serga.** |
+| {вопрос да/нет||a yes/no question} | **ar** | **Jis paklausė, ar ji serga.** |
+| {вопрос со словом||a wh-question} | **kas, kur, kada, kodėl…** | **Jis paklausė, kada ji grįš.** |
+| {просьба, приказ||a request, an order} | **kad** + {сослагательное||conditional}, {или инфинитив||or the infinitive} | **Ji paprašė, kad palaukčiau. Ji paprašė palaukti.** |
+
+{Время остаётся как в прямой речи: **„Ateisiu“ → sakė, kad ateis**. Меняются лицо и слова времени: **rytoj → kitą dieną, šiandien → tądien, vakar → dieną prieš tai**. Перед **kad, ar, kur** всегда запятая.||The tense stays as in direct speech: **„Ateisiu“ → sakė, kad ateis**. The person and the time words change: **rytoj → kitą dieną, šiandien → tądien, vakar → dieną prieš tai**. There is always a comma before **kad, ar, kur**.}
+
+### {Глагол выдаёт отношение||The verb shows your attitude}
+
+| {Нейтрально||Neutral} | {Уверенно||With force} | {С сомнением||With doubt} |
+|---|---|---|
+| **sakė, pranešė, pridūrė** | **pareiškė, patikino, pabrėžė** | **teigia, tvirtina** {(мы не ручаемся)||(we do not vouch for it)} |
+
+### {Узнаём: причастие будущего||For recognition: the future participle}
+
+| {Форма||Form} | {Где встретите||Where you meet it} | {Смысл||Meaning} |
+|---|---|---|
+| **būsiantis, būsianti** | **būsiantis renginys** | {который будет||that will be} |
+| **ateisiantis** | **ateisiantys metai** | {который придёт||that will come} |
+| **atsistatydinsiąs** | **Ministras pareiškė atsistatydinsiąs.** | {что уйдёт||that he will resign} |
+
+{Это книжные формы: узнавайте, но сами говорите **kad atsistatydins**.||These are bookish forms: recognise them, but say **kad atsistatydins** yourself.}
+
+{Слова к тексту: **ateisiantis (ateisiantys)** грядущий; **ateisiantis** который придёт; **atsistatydinsiąs** что уйдёт в отставку; **būsiantis, būsianti** который будет.||Words for the text: **ateisiantis (ateisiantys)** coming; **ateisiantis** that will come; **atsistatydinsiąs** that he will resign; **būsiantis, būsianti** that will be.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Jis paklausė, ar / kad turiu laiko.**
+2. **Ona sakė, kad rytoj ateis / ateitų.**
+3. **Gydytoja paprašė, kad palauktume / palauksime.**
+4. **Žurnalistas pasiteiravo, kada / ar prasidės posėdis: ketvirtą ar penktą.**
+5. **Anot ministro / ministrui, viskas gerai.**
+6. **Jis teigia / patikino, kad nieko nežino, bet aš abejoju.**
+
+
+EX 7 3 {Передайте слова||Report the words}. **„Rytoj ateisiu.“ → Tomas sakė, kad kitą dieną ateis.** 1 **„Aš sergu.“ → Ona sakė, kad …** 2 **„Ar kalbate angliškai?“ → Vyras paklausė manęs, …** 3 **„Kur yra stotis?“ → Moteris pasiteiravo, …** 4 **„Nerūkykite!“ → Gydytojas paprašė, kad mes …**
+
+EX 8 3 {Верните прямую речь||Turn it back into direct speech} 1 **Jis paklausė, ar turiu dviratį.** 2 **Mama paprašė, kad nupirkčiau pieno.** 3 **Ona pažadėjo, kad paskambins.** 4 **Policininkas paklausė, kur gyvenu.**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Ministras … visus gandus.** (paneigti, {прошлое||past})
+2. **Iš kur tu tai …?** (sužinoti, {прошлое||past})
+3. **Netikros žinios … labai greitai.** (plisti, {сейчас||now})
+4. **Premjerė vakar oficialiai …** (atsistatydinti)
+5. **Kas … šį klausimą?** (užduoti, {прошлое||past})
+6. **Laikraštis … mano žodžius.** (iškraipyti, {прошлое||past})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Anot …, niekas nenukentėjo.** (policija)
+2. **Remiantis …, kainos auga.** (statistika)
+3. **Salėje buvo trys …** (asmuo)
+4. **Neteisinga daryti tokią greitą …** (išvada)
+5. **Citata ištraukta iš …** (kontekstas)
+6. **Girdėjau per …** (žinios)
+
+{Слова к тексту: **neteisinga** неправильно.||Words for the text: **neteisinga** (it is) wrong.}
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **ar / paklausė / ministras / žurnalistė / atsistatydins**
+2. **paprašė / telefonus / mokytoja / kad / išjungtume**
+3. **abejoju / šaltinio / šio / patikimumu**
+4. **pareiškė / kad / premjeras / lieka**
+5. **niekas / policijos / nenukentėjo / anot**
+
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Журналистка спросила, уйдёт ли министр в отставку.||The journalist asked whether the minister would resign.}
+2. {Он сказал, что придёт на следующий день.||He said he would come the next day.}
+3. {Мама попросила, чтобы я купил хлеба.||Mum asked me to buy some bread.}
+4. {По словам полиции, никто не пострадал.||According to the police, no one was hurt.}
+5. {Откуда вы это узнали?||How did you find that out?}
+6. {Сомневаюсь, что это правда.||I doubt that it is true.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Jis paklausė, kad aš turiu laiko.
+2. Ji sakė kad ateis.
+3. Mama paprašė, kad aš nupirksiu duonos.
+4. Anot ministrą, viskas gerai.
+5. Jis klausė, ar kada prasideda filmas.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Испорченный телефон||Pass it on}. {Втроём. Первый рассказывает второму новость из пяти фраз. Второй пересказывает третьему в косвенной речи. Третий проверяет, что исказилось, и задаёт уточняющие вопросы.||In threes. The first tells the second a five-sentence news story. The second reports it to the third in indirect speech. The third checks what was distorted and asks follow-up questions.}
+
+EX 16 5 {Репортаж||A report}. {Напишите заметку в 130–160 слов о событии в вашем городе: что случилось, что сказали свидетель, полиция и мэр (косвенная речь), чему можно верить и ваш вывод.||Write a report of 130 to 160 words about an event in your town: what happened, what a witness, the police and the mayor said (indirect speech), what can be trusted and your conclusion.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {**Kad** для сообщений, **ar** для вопросов без вопросительного слова||**Kad** for statements, **ar** for questions without a question word}
+- {Время глагола не сдвинуто||The tense has not been shifted}
+- {Просьба: **paprašė, kad** + сослагательное||A request: **paprašė, kad** + conditional}
+- {Три разных глагола речи||Three different reporting verbs}
+- {Запятая перед **kad, ar, kur**||A comma before **kad, ar, kur**}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 54.** Задания 15–20 повторяют уроки 1–52.||20 items, one point each. **16 points open unit 54.** Items 15 to 20 repeat units 1 to 52.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {О чём спросила журналистка?||What did the journalist ask?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {О чём попросил врач?||What did the doctor ask them to do?} | 1 | {Слова||Words} |
+| 3 | {Что значит **išvada**?||What does **išvada** mean?} | 1 | {Слова||Words} |
+| 4 | {Не настоящий, а подделанный документ||Not a real document but a forged one}: **klastotė / citata / skiltis** | 1 | {Слова||Words} |
+| 5 | **Ji paklausė, ar / kad aš alkanas.** | 2 | {Косвенная речь||Indirect speech} |
+| 6 | **Jis sakė, kad rytoj ateis / ateitų.** | 2 | {Косвенная речь||Indirect speech} |
+| 7 | **Mama paprašė, kad išneščiau / išnešiu šiukšles.** | 2 | {Косвенная речь||Indirect speech} |
+| 8 | **„Kada grįši?“ → Ji paklausė, … grįšiu.** | 3 | {Косвенная речь||Indirect speech} |
+| 9 | **„Dirbu.“ → Jis atsakė, kad …** | 3 | {Косвенная речь||Indirect speech} |
+| 10 | **Anot …, bus šalta.** (mokslininkai) | 3 | {Косвенная речь||Indirect speech} |
+| 11 | **trys** + asmuo → … | 3 | {Слова-исключения||Special words} |
+| 12 | **Gandas … per valandą.** (paplisti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **tiesa / ar / abejoju / tai** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Можно задать вопрос?»||In Lithuanian: *May I ask a question?*} | 4 | {Фразы||Phrases} |
+| 15 | **…važiavome spūstį per skersgatvį.** ({вокруг||round}) | 3 | {Урок 52||Unit 52} |
+| 16 | **Praleiskite …!** (pėsčiasis, {много||plural}) | 3 | {Урок 52||Unit 52} |
+| 17 | **Supykau ant …** (jis) | 3 | {Урок 51||Unit 51} |
+| 18 | **Mokykla dar …** (statyti, {сейчас||now}) | 3 | {Урок 50||Unit 50} |
+| 19 | **Iki rytojaus … baigusi.** (aš, būti) | 3 | {Урок 49||Unit 49} |
+| 20 | **Jeigu būtum …, būčiau padėjęs.** (prašyti, {мужчина||a man}) | 3 | {Урок 48||Unit 48} |
+
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Спросил, уйдёт ли»: частица «ли» это союз **ar** в начале: **paklausė, ar atsistatydins**.
+- Время как по-русски: сказал, что придёт, **sakė, kad ateis**.
+- «Попросил, чтобы я купил»: **paprašė, kad nupirkčiau**, сослагательное наклонение.
+- **Teigia, tvirtina** в новостях часто значат «а мы не проверяли».
+- **Žinios** во множественном: и «знания», и «новости». Одна весть: **žinia**.
+@en
+- No tense shift: *he said he **would** come* is **sakė, kad ateis**, in the plain future.
+- *Whether* and *if* in a reported question are both **ar**, never **jeigu**.
+- *She asked me to buy* is **paprašė, kad nupirkčiau** or **paprašė nupirkti**.
+- **Teigia** and **tvirtina** often signal *this is their claim, not ours*.
+- **Žinios** (the news) is plural; one piece of news is **žinia**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Žinios. Policija pranešė, kad per vakarykštį gaisrą niekas nenukentėjo. Premjeras pareiškė, jog neatsistatydins. Opozicija abejoja, ar jis sako tiesą. Mokslininkai perspėja, kad liga plinta sparčiau negu pernai. Rytoj, anot sinoptikų, visoje šalyje snigs.** |
+| 11 | 1 **Žurnalistė paklausė, ar ministras atsistatydins.** · 2 **Jis atsakė, kad komentaro neturi.** · 3 **Mama paprašė, kad nupirkčiau duonos.** · 4 **Anot policijos, niekas nenukentėjo.** · 5 **Abejoju, ar šis šaltinis patikimas.** |
+| {Тест||Test} 1 | **Žurnalistė paklausė, kiek kainavo naujasis tiltas.** |
+| {Тест||Test} 2 | **Gydytojas paprašė, kad išjungtume telefonus.** |
+
+{Слова к тексту: **jog** что (=kad); **sinoptikas (sinoptikų)** синоптик.||Words for the text: **jog** that (=kad); **sinoptikas (sinoptikų)** weather forecaster.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Ap** · 2 **at** · 3 **Per** · 4 **Į** |
+| 2 | {возможный ответ||a possible answer}: **Išeikite iš kiemo ir sukite kairėn. Praeikite mokyklą. Pereikite gatvę. Parduotuvė bus už kampo.** |
+| 3 | {никто не пострадал · не уйдёт в отставку · сомневается, правда ли это · болезнь распространяется быстрее · снег||no one was hurt · he will not resign · doubts he is telling the truth · the disease is spreading faster · snow} |
+| 4 | 1 **nutylėti** · 2 **katastrofa** · 3 **aktualus** · 4 **mikrofonas** · 5 **tądien** |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 неверно · 5 верно||1 false · 2 true · 3 false · 4 false · 5 true} |
+| 6 | 1 **ar** · 2 **ateis** · 3 **palauktume** · 4 **kada** · 5 **ministro** · 6 **teigia** |
+| 7 | 1 **… kad serga.** · 2 **… ar kalbu angliškai.** · 3 **… kur yra stotis.** · 4 **… nerūkytume.** |
+| 8 | 1 **„Ar turi (turite) dviratį?“** · 2 **„Nupirk pieno!“** · 3 **„Paskambinsiu.“** · 4 **„Kur gyvenate?“** |
+| 9 | 1 **paneigė** · 2 **sužinojai** · 3 **plinta** · 4 **atsistatydino** · 5 **uždavė** · 6 **iškraipė** |
+| 10 | 1 **policijos** · 2 **statistika** · 3 **asmenys** · 4 **išvadą** · 5 **konteksto** · 6 **žinias** |
+| 12 | 1 **Žurnalistė paklausė, ar ministras atsistatydins.** · 2 **Mokytoja paprašė, kad išjungtume telefonus.** · 3 **Abejoju šio šaltinio patikimumu.** · 4 **Premjeras pareiškė, kad lieka.** · 5 **Anot policijos, niekas nenukentėjo.** |
+| 13 | 1 **Žurnalistė paklausė, ar ministras atsistatydins.** · 2 **Jis sakė, kad ateis kitą dieną.** · 3 **Mama paprašė, kad nupirkčiau duonos.** · 4 **Anot policijos, niekas nenukentėjo.** · 5 **Iš kur tai sužinojote?** · 6 **Abejoju, ar tai tiesa.** |
+| 14 | 1 **Jis paklausė, ar turiu laiko.** · 2 **Ji sakė, kad ateis.** · 3 **Mama paprašė, kad nupirkčiau duonos.** · 4 **Anot ministro, viskas gerai.** · 5 **Jis klausė, kada prasideda filmas.** |
+| {Тест||Test} | 1) {сколько стоил новый мост||how much the new bridge had cost} · 2) {выключить телефоны||to switch off their phones} · 3) {вывод||conclusion} · 4) **klastotė** · 5) **ar** · 6) **ateis** · 7) **išneščiau** · 8) **kada** · 9) **dirba** · 10) **mokslininkų** · 11) **asmenys** · 12) **paplito** · 13) **Abejoju, ar tai tiesa.** · 14) **Ar galiu užduoti klausimą?** · 15) **Ap** · 16) **pėsčiuosius** · 17) **jo** · 18) **statoma** · 19) **būsiu** · 20) **prašęs** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

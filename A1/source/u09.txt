@@ -1,0 +1,403 @@
+# {A1, урок 9: На рынке||A1 unit 9: At the market}
+
+{После этого урока вы сможете спросить цену, назвать нужное количество, купить продукты и заплатить. В уроке 50 новых слов, родительный падеж множественного числа и числа после 100.||After this unit you can ask the price, say how much you need, buy food and pay. The unit has 50 new words, the genitive plural and numbers over 100.}
+
+## {50 новых слов||50 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Магазины||Shops} (5)
+prekýbos ceñtras|торговый центр|shopping centre|centras
+kepyklà|пекарня, булочная|bakery|
+knygýnas|книжный магазин|bookshop|
+kiòskas|киоск|kiosk|
+kasà|касса|till, checkout|
+G {Сколько?||How much?} (8)
+daũg|много|much, many|
+mažaĩ|мало|little, few|
+kelì, kẽlios|несколько|several, a few|kelis kelias
+kilogrãmas|килограмм|kilogram|
+grãmas|грамм|gram|
+lìtras|литр|litre|
+pùsė|половина|half|
+trupùtį|немного|a little|
+G {Упаковка||Packaging} (6)
+pakẽlis|пачка, пакет|packet|
+bùtelis|бутылка|bottle|
+maišẽlis|пакет, мешочек|bag|
+dėžùtė|коробочка|small box, tub|
+stiklaĩnis|банка|jar|
+gãbalas|кусок|piece|
+G {Большие числа||Big numbers} (2)
+dù šimtaĩ|200|200|šimtus šimtų
+tū́kstantis|тысяча|thousand|
+G {Деньги||Money} (7)
+eũras|евро|euro|
+ceñtas|цент|cent|
+káina|цена|price|
+pinigaĩ (E4)|деньги|money|pinigų pinigus
+núolaida|скидка|discount|
+čèkis|чек|receipt|
+kortẽlė|карта|card|
+G {Продукты||Food} (12)
+svogū̃nas|лук, луковица|onion|
+kopū̃stas|капуста, кочан|cabbage|
+grỹbas|гриб|mushroom|
+brãškė|клубника (ягода)|strawberry|
+kriáušė|груша|pear|
+vỹnuogė|виноградина; vỹnuogės виноград|grape|
+citrinà|лимон|lemon|
+slyvà|слива|plum|
+vyšnià|вишня|cherry|
+medùs|мёд|honey|
+grietìnė|сметана|sour cream|
+varškė̃|творог|curd cheese|
+G {Дёшево или дорого: какой?||Cheap or expensive} (2)
+pigùs, pigì|дешёвый, дешёвая|cheap|
+brangùs, brangì|дорогой, дорогая|expensive|
+G {Глаголы||Verbs} (3)
+kainúoti, kainúoja|стоить|to cost|
+mokė́ti, móka|платить|to pay|
+ieškóti, íeško|искать|to look for|
+G {В магазине||In the shop} (5)
+bandẽlė|булочка|bun|
+pirkė́jas, pirkė́ja|покупатель, покупательница|customer|
+eilė̃|очередь|queue|
+ùž|за (цена за что-то)|for (price for something)|
+vìskas, ìš vìso|всё; всего (сумма)|that's all; in total|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Что?||What?} | {много…||many, much…} |
+|---|---|---|---|
+| E4 | {только множественное||plural only} | **pinigai** | **daug pinigų** |
+| E4 | {только множественное||plural only} | **metai, sultys** | **daug metų, daug sulčių** |
+| E2 | {две основы||two stems} | **žmonės** | **daug žmonių** |
+| E1 | {основа удлиняется||the stem grows} | **seserys, dukterys, šunys** | **daug seserų, dukterų, šunų** |
+| E3 | {окончание -ų, а не -ių||the ending is -ų, not -ių} | **moterys, žuvys, naktys** | **daug moterų, žuvų, naktų** |
+
+## {Шаг 1. Разминка: урок 8 и раньше||Step 1. Warm-up: unit 8 and earlier}
+
+__{Читаем вслух: слова урока 8||Read aloud: words of unit 8}__
+
+**Aš gaminu pietus. Virtuvėje yra mėsa, vištiena, bulvės, morkos ir druska. Šaldytuve matau sviestą, sūrį, kiaušinius, pomidorus ir agurką. Vanduo šaltas, o sriuba karšta. Vaikai valgo ryžius, žuvį ir daržoves, geria sultis. Man patinka vaisiai: saldūs bananai ir švieži obuoliai. Mama perka tortą, sausainius ir cukrų. Ką daro tėvas? Jis skaito. Ar žinai, kur lėkštė, šakutė ir puodelis? Pusryčiai ir vakarienė visada namie. Maistas skanus. Skanaus!**
+
+EX 1 3 {После nevalgau||After nevalgau}: **mėsa, sūris, žuvis, cukrus, sriuba**
+
+EX 2 3 {После perku, много||After perku, many}: **agurkas, morka, sausainis, lėkštė, obuolys**
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Ягоды и фрукты||Dialogue 1. Berries and fruit}__
+
+- **Laba diena! Kiek kainuoja braškės?**
+- **Laba diena! Kilogramas braškių kainuoja keturis eurus.**
+- **O vyšnios?**
+- **Vyšnios pigios: trys eurai už kilogramą.**
+- **Gerai. Prašom kilogramą braškių ir pusę kilogramo vyšnių.**
+- **Prašom. Ar viskas?**
+- **Dar penkias kriaušes ir tris citrinas. Dabar viskas.**
+- **Iš viso aštuoni eurai ir dvidešimt centų.**
+
+__{Диалог 2. Список покупок||Dialogue 2. A shopping list}__
+
+- **Važiuoju į prekybos centrą. Ką perkame?**
+- **Dėžutę grietinės, pakelį varškės ir stiklainį medaus.**
+- **O kiek kiaušinių?**
+- **Dešimt kiaušinių. Ir du butelius vandens.**
+- **O daržovės?**
+- **Kilogramą svogūnų ir vieną kopūstą. Grybų neperku, jie labai brangūs.**
+- **Gerai. Ir maišelį sausainių!**
+
+__{Диалог 3. Очередь в пекарне||Dialogue 3. A queue at the bakery}__
+
+- **Kokia didelė eilė! Kiek čia žmonių?**
+- **Dvylika. Kepykla maža, bet bandelės labai skanios.**
+- **O kiek kainuoja bandelė?**
+- **Tik penkiasdešimt centų. Šiandien nuolaida.**
+- **Gerai, perku šešias bandeles!**
+- **O aš perku gabalą torto.**
+
+__{Диалог 4. На кассе||Dialogue 4. At the till}__
+
+- **Atsiprašau, kur yra kasa?**
+- **Kasa čia. Ar jūs turite kortelę?**
+- **Taip, čia mano kortelė. Kiek moku?**
+- **Iš viso penkiolika eurų. Prašom, čia čekis.**
+- **Ačiū! O kiek kainuoja maišelis?**
+- **Maišelis kainuoja dešimt centų.**
+
+__{Диалог 5. Где книжный?||Dialogue 5. Where is the bookshop?}__
+
+- **Laba diena! Ko ieškote?**
+- **Ieškau knygyno.**
+- **Knygynas yra šalia kiosko, prekybos centre.**
+- **Ar ten daug knygų?**
+- **Taip, daug, bet kainos didelės. Turguje knygos pigios.**
+- **Ačiū! Pinigų turiu mažai, einu į turgų.**
+
+__{Текст. Субботний рынок||Text. The Saturday market}__
+
+**Mūsų turgus yra miesto centre, šalia parko. Šeštadienį rytą čia daug žmonių. Pirkėjai perka daržoves, vaisius ir gėles. Kilogramas svogūnų kainuoja vieną eurą, kilogramas slyvų kainuoja du eurus, o vynuogės brangios: penki eurai už kilogramą. Viena pirkėja ieško grybų, bet mato tik kopūstus. Eglė perka pusę kilogramo varškės, truputį sviesto ir stiklainį medaus. Medus kainuoja devynis eurus. Paulius perka dvylika kiaušinių, litrą pieno ir kelias citrinas. Prie kiosko yra eilė: ten kava ir bandelės. Eglė moka tris eurus už kavą ir bandelę. Dabar pinigų turi mažai, tik kelis eurus. Viskas, dabar grįžta namo.**
+
+__{Читаем вслух: что лежит, сколько покупаем||Read aloud: what there is, how much we buy}__
+
+| {Что есть||What there is} | {Сколько||How much} |
+|---|---|
+| **Čia yra saldžios slyvos.** | **Perku kilogramą slyvų.** |
+| **Čia yra raudonos vyšnios.** | **Perku maišelį vyšnių.** |
+| **Čia yra žalios vynuogės.** | **Perku pusę kilogramo vynuogių.** |
+| **Čia yra didelės kriaušės.** | **Perku kelias kriaušes.** |
+| **Čia yra balti grybai.** | **Perku du šimtus gramų grybų.** |
+| **Čia yra šviežia varškė ir grietinė.** | **Perku pakelį varškės ir truputį grietinės.** |
+| **Čia yra pienas ir vanduo.** | **Perku litrą pieno ir butelį vandens.** |
+| **Čia yra sūris ir mėsa.** | **Perku tris šimtus gramų sūrio ir gabalą mėsos.** |
+| **Čia yra sausainiai.** | **Perku dėžutę sausainių ir pakelį cukraus.** |
+| **Čia yra kopūstai ir svogūnai.** | **Perku du kopūstus ir kelis svogūnus.** |
+
+__{Читаем вслух: цены||Read aloud: prices}__
+
+- **Kokia kompiuterio kaina? – Kompiuteris kainuoja šešis šimtus eurų. Brangus!**
+- **O sofa? – Sofa kainuoja tūkstantį eurų. Labai brangi!**
+- **O dviratis? – Du šimtai eurų. Šiandien didelė nuolaida.**
+- **Kokia lempos kaina? – Šimtas eurų. Kaina gera.**
+- **Kiek kainuoja automobilis? – Du tūkstančius eurų. Pigus, bet senas.**
+- **Kiek kainuoja šimtas gramų arbatos? – Tik du eurus. Pigi!**
+- **Ar turite čekį? – Taip, čekis ir kortelė čia.**
+
+{**Ko** это вопрос «чего?»: **Ko ieškai?**||**Ko** is "what" after verbs with the genitive: **Ko ieškai?**}
+
+__{Читаем вслух: ещё раз||Read aloud: once more}__
+
+- **Kiosko eilė maža, o knygyno eilė didelė. Kokia eilė kasoje?**
+- **Grietinė yra dėžutėje, medus stiklainyje. Čia du stiklainiai medaus.**
+- **Pirkėja turi mažai pinigų: tūkstantis centų yra tik dešimt eurų.**
+- **Gabalas sūrio ir gabalas mėsos: iš viso aštuoni eurai. Gabalas torto kainuoja tris eurus.**
+- **Citrinos ir vynuogės brangios. Viena citrina kainuoja eurą! Moku už citriną ir už litrą pieno.**
+- **Sofa brangi: tūkstantis eurų! O nuolaida? – Nuolaida tik šimtas eurų.**
+- **Kiek gramų yra kilogramas? – Tūkstantis gramų.**
+- **Čia mano kortelė ir pinigai. – Ar kortelė nauja? – Taip. Prašom, čekis.**
+- **Šaldytuve yra truputį pieno ir truputį sviesto.**
+
+EX 3 1 {Послушайте. Что она покупает и сколько?||Listen. What does she buy, and how much?} {Пять покупок||Five things}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **braškė · slyva · svogūnas · vyšnia**
+2. **butelis · pakelis · dėžutė · euras**
+3. **kepykla · knygynas · kriaušė · kioskas**
+4. **litras · gramas · kilogramas · kasa**
+5. **kaina · grybas · čekis · nuolaida**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Vyšnios kainuoja tris eurus.** ({диалог 1||dialogue 1})
+2. **Grybai yra pigūs.** ({диалог 2||dialogue 2})
+3. **Kepykla yra didelė.** ({диалог 3||dialogue 3})
+4. **Maišelis kainuoja dešimt centų.** ({диалог 4||dialogue 4})
+5. **Paulius perka dešimt kiaušinių.** ({текст||text})
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Родительный падеж множественного числа||The genitive plural}
+
+| {Один||One} | {Много: что?||Many: what?} | {Сколько?||How many?} |
+|---|---|---|
+| **euras, grybas** | **eurai, grybai** | **daug eurų, grybų** |
+| **butelis, obuolys** | **buteliai, obuoliai** | **daug butelių, obuolių** |
+| **slyva, knyga** | **slyvos, knygos** | **daug slyvų, knygų** |
+| **braškė, bandelė** | **braškės, bandelės** | **daug braškių, bandelių** |
+| **sūnus** | **sūnūs** | **daug sūnų** |
+| **vaisius** | **vaisiai** | **daug vaisių** |
+
+{Окончание всегда **-ų** или **-ių**. Перед -ių **t** меняется на **č**, а **d** на **dž**: **lėkštė → lėkščių, katė → kačių, medis → medžių, kėdė → kėdžių**.||The ending is always **-ų** or **-ių**. Before -ių **t** turns into **č** and **d** into **dž**: **lėkštė → lėkščių, katė → kačių, medis → medžių, kėdė → kėdžių**.}
+
+### {Когда он нужен||When you need it}
+
+| {После чего||After what} | {Много предметов||Things you count} | {Вещество, один предмет||Stuff, one thing} |
+|---|---|---|
+| **daug, mažai, kiek** | **daug obuolių** | **daug pieno** |
+| **kilogramas, litras, butelis, pakelis** | **kilogramas bulvių** | **butelis vandens** |
+| **pusė, truputį** | **pusė kilogramo vyšnių** | **truputį cukraus** |
+| {10–20, 30, 40… 100, 1000||10 to 20, 30, 40… 100, 1000} | **dešimt eurų, šimtas eurų** | |
+| {глагол с ne-||a verb with ne-} | **nevalgau bananų** | **nevalgau mėsos** |
+| **ieškau, laukiu** | **ieškau grybų** | **ieškau kasos, laukiu brolio** |
+
+{После 21, 31, 41 всё как после одного: **dvidešimt vienas euras**. После 22–29 как после 2–9: **dvidešimt penki eurai**.||After 21, 31, 41 the word is singular: **dvidešimt vienas euras**. After 22 to 29 it goes as after 2 to 9: **dvidešimt penki eurai**.}
+
+### {Покупаю и плачу: числа 1–9||I buy and pay: numbers 1 to 9}
+
+{После **perku**, **moku** и **kainuoja** числа 1–9 тоже стоят в винительном падеже.||After **perku**, **moku** and **kainuoja** the numbers 1 to 9 go into the accusative too.}
+
+| | {мужской род||masculine} | {женский род||feminine} |
+|---|---|---|
+| 1 | **vieną eurą** | **vieną slyvą** |
+| 2 | **du eurus** | **dvi slyvas** |
+| 3 | **tris eurus** | **tris slyvas** |
+| 4 | **keturis eurus** | **keturias slyvas** |
+| 5 | **penkis eurus** | **penkias slyvas** |
+| 6–9 | **šešis, septynis, aštuonis, devynis eurus** | **šešias, septynias, aštuonias, devynias slyvas** |
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **daug žmonės / žmonių**
+2. **kilogramas obuolių / obuolius**
+3. **penki eurai / eurų**
+4. **dvylika kiaušiniai / kiaušinių**
+5. **Perku penki / penkis bananus.**
+6. **Nevalgau grybų / grybus.**
+
+EX 7 3 {Много||Many}. **Daug…**: **draugas, knyga, gėlė, medis, katė**
+
+EX 8 3 {Сколько?||How many?} {Образец||Example}: 10 + **euras** → **dešimt eurų**
+
+1. 15 + **centas**
+2. **perku** 3 + **butelis**
+3. 30 + **gramas**
+4. **perku** 8 + **bandelė**
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Fill in the verb}
+
+1. **Kiek … vynuogės?** (kainuoti)
+2. **Aš … kasos.** (ieškoti)
+3. **Mes … dešimt eurų.** (mokėti)
+4. **Ko tu …?** (ieškoti)
+5. **Jie … kilogramą grybų.** (pirkti)
+6. **Kiek jūs …?** (mokėti)
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Prašom kilogramą …** (svogūnai)
+2. **Turiu mažai …** (pinigai)
+3. **Prašom butelį …** (vanduo)
+4. **Čia yra dvidešimt …** (kėdė)
+5. **Perku keturias …** (citrina)
+6. **Neperku …** (slyvos)
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **kilogramas / kiek / braškių / kainuoja**
+2. **daug / turguje / žmonių / yra**
+3. **grietinės / dėžutę / prašom / kopūstą / ir**
+4. **šalia / yra / kepykla / knygyno**
+5. **eurų / moka / pirkėjas / dvylika**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Сколько стоит виноград?||How much do the grapes cost?}
+2. {Полкило грибов, пожалуйста.||Half a kilo of mushrooms, please.}
+3. {Я ищу кассу.||I am looking for the till.}
+4. {Здесь много людей.||There are many people here.}
+5. {Мёд дорогой.||The honey is expensive.}
+6. {Это всё, спасибо.||That is all, thank you.}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Čia daug žmonės.
+2. Moku dešimt eurai.
+3. Prašom kilogramą bulves.
+4. Ieškau knygyną.
+5. Medus kainuoja penki eurai.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {На рынке||At the market}. {Один покупатель, другой продавец. Поздоровайтесь, спросите цены, купите четыре продукта, заплатите и попросите чек: **Kiek kainuoja…? Prašom kilogramą… Ar viskas? Iš viso…**||One of you is the customer, the other sells. Greet each other, ask prices, buy four things, pay and ask for a receipt: **Kiek kainuoja…? Prašom kilogramą… Ar viskas? Iš viso…**}
+
+EX 16 5 {Напишите список покупок на неделю||Write a shopping list for the week}. {Десять продуктов с количеством и три предложения о ценах.||Ten foods with amounts, and three sentences about prices.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Названы восемь продуктов||Eight foods are named}
+- {Пять раз верно использован родительный падеж после количества||The genitive after an amount is right five times}
+- {Есть три разные упаковки или меры||Three different packages or measures are used}
+- {Цена названа с **kainuoja** или **už**||A price is given with **kainuoja** or **už**}
+- {Числа 1–9 согласованы со словом||Numbers 1 to 9 agree with the word}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 10.** Задания 15–20 повторяют уроки 1–8.||20 items, one point each. **16 points open unit 10.** Items 15 to 20 repeat units 1 to 8.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Сколько стоят груши?||How much do the pears cost?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что он ищет?||What is he looking for?} | 1 | {Слова||Words} |
+| 3 | {Что значит **nuolaida**?||What does **nuolaida** mean?} | 1 | {Слова||Words} |
+| 4 | {Найдите противоположное слово||Give the opposite}: **pigus** | 1 | {Слова||Words} |
+| 5 | **daug knygos / knygų** | 2 | {Родительный||Genitive} |
+| 6 | **penkiolika eurų / eurai** | 2 | {Числа||Numbers} |
+| 7 | **septyni eurų / eurai** | 2 | {Числа||Numbers} |
+| 8 | **kilogramas** + bulvės → … | 3 | {Родительный||Genitive} |
+| 9 | **daug** + lėkštė → … | 3 | {Родительный||Genitive} |
+| 10 | **daug** + žmogus → … | 3 | {Слова-исключения||Special words} |
+| 11 | **perku** + 3 + citrina → … | 3 | {Числа||Numbers} |
+| 12 | **Aš … banko.** (ieškoti) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **medaus / prašom / stiklainį** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «Сколько стоит хлеб?»||In Lithuanian: *How much does the bread cost?*} | 4 | {Фразы||Phrases} |
+| 15 | **Man patinka obuoliai / obuolius.** | 2 | {Урок 8||Unit 8} |
+| 16 | **valgau** + žuvis → … | 3 | {Урок 8||Unit 8} |
+| 17 | **(gražus) gėlės** → … | 3 | {Урок 7||Unit 7} |
+| 18 | {Когда?||When?} **sekmadienis** → … | 3 | {Урок 6||Unit 6} |
+| 19 | **Mes … sūnų ir dukterį.** (turėti) | 3 | {Урок 5||Unit 5} |
+| 20 | {Где?||Where?} **ligoninė** → … | 3 | {Урок 3||Unit 3} |
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- **После 2, 3 и 4** в литовском множественное число, а не «два стола»: **du stalai, trys eurai**.
+- **После 5–9 тоже именительный:** «пять евро» **penki eurai**, а не родительный. Родительный начинается с десяти: **dešimt eurų**.
+- **Kainuoja** требует винительного: **kainuoja penkis eurus**. Без глагола стоит именительный: **Kaina: penki eurai**.
+- **Искать и ждать** в литовском всегда с родительным: **ieškau brolio, laukiu brolio**.
+- **Moka** значит и «платит», и «умеет». Второе значение будет в уроке 11.
+- **Не путайте:** **kaina** (цена) и **Kaunas**, **keli** (несколько) и **keturi**.
+@en
+- **Where English says "of", Lithuanian changes the ending:** a kilo of apples is **kilogramas obuolių**.
+- **2 to 9 and 10 or more behave differently:** **penki eurai**, but **dešimt eurų**.
+- **The price after "costs" is in the accusative:** **kainuoja penkis eurus**. Without the verb use the basic form: **penki eurai**.
+- **To look for and to wait for need no "for":** **ieškau kasos, laukiu brolio**, with the genitive.
+- **Moka** means "pays" and also "can, knows how to". The second meaning comes in unit 11.
+- **A decimal comma is used in prices:** 2,50 is **du eurai penkiasdešimt centų**.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Laba diena! Prašom kilogramą slyvų, du butelius sulčių, dešimt bandelių, stiklainį medaus ir tris citrinas. Viskas, ačiū!** |
+| 11 | 1 **Kiek kainuoja braškės?** · 2 **Prašom pusę kilogramo varškės.** · 3 **Turguje daug pirkėjų.** · 4 **Iš viso dvylika eurų.** · 5 **Kasa yra šalia kepyklos.** |
+| {Тест||Test} 1 | **Kriaušės šiandien pigios. Kilogramas kainuoja du eurus.** |
+| {Тест||Test} 2 | **Atsiprašau, aš ieškau kiosko.** |
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | **mėsos, sūrio, žuvies, cukraus, sriubos** |
+| 2 | **agurkus, morkas, sausainius, lėkštes, obuolius** |
+| 3 | {килограмм слив, две бутылки сока, десять булочек, банка мёда, три лимона||a kilo of plums, two bottles of juice, ten buns, a jar of honey, three lemons} |
+| 4 | 1 **svogūnas** · 2 **euras** · 3 **kriaušė** · 4 **kasa** · 5 **grybas** |
+| 5 | {1 верно · 2 неверно · 3 неверно · 4 верно · 5 неверно||1 true · 2 false · 3 false · 4 true · 5 false} |
+| 6 | 1 **žmonių** · 2 **obuolių** · 3 **eurai** · 4 **kiaušinių** · 5 **penkis** · 6 **grybų** |
+| 7 | **daug draugų, knygų, gėlių, medžių, kačių** |
+| 8 | 1 **penkiolika centų** · 2 **perku tris butelius** · 3 **trisdešimt gramų** · 4 **perku aštuonias bandeles** |
+| 9 | 1 **kainuoja** · 2 **ieškau** · 3 **mokame** · 4 **ieškai** · 5 **perka** · 6 **mokate** |
+| 10 | 1 **svogūnų** · 2 **pinigų** · 3 **vandens** · 4 **kėdžių** · 5 **citrinas** · 6 **slyvų** |
+| 12 | 1 **Kiek kainuoja kilogramas braškių?** · 2 **Turguje yra daug žmonių.** · 3 **Prašom dėžutę grietinės ir kopūstą.** · 4 **Kepykla yra šalia knygyno.** · 5 **Pirkėjas moka dvylika eurų.** |
+| 13 | 1 **Kiek kainuoja vynuogės?** · 2 **Prašom pusę kilogramo grybų.** · 3 **Ieškau kasos.** · 4 **Čia daug žmonių.** · 5 **Medus brangus.** · 6 **Viskas, ačiū.** |
+| 14 | 1 **Čia daug žmonių.** · 2 **Moku dešimt eurų.** · 3 **Prašom kilogramą bulvių.** · 4 **Ieškau knygyno.** · 5 **Medus kainuoja penkis eurus.** |
+| {Тест||Test} | 1) {2 евро за килограмм||2 euros a kilo} · 2) {киоск||a kiosk} · 3) {скидка||discount} · 4) **brangus** · 5) **knygų** · 6) **eurų** · 7) **eurai** · 8) **bulvių** · 9) **lėkščių** · 10) **žmonių** · 11) **tris citrinas** · 12) **ieškau** · 13) **Prašom stiklainį medaus.** · 14) **Kiek kainuoja duona?** · 15) **obuoliai** · 16) **žuvį** · 17) **gražios gėlės** · 18) **sekmadienį** · 19) **turime** · 20) **ligoninėje** |
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}

@@ -1,0 +1,174 @@
+# {B1, контрольная 12: уроки 45–48||B1 checkpoint 12: units 45 to 48}
+
+{Контрольная проверяет уроки 45–48. Новых слов и правил здесь нет. Время: 50 минут, без словаря и таблиц.||This checkpoint covers units 45 to 48. It has no new words or rules. Time: 50 minutes, without a dictionary or tables.}
+
+## {Как считать баллы||How it is marked}
+
+{Всего 60 баллов в семи частях. Урок 49 открыт, если выполнены оба условия:||There are 60 points in seven parts. Unit 49 is open when both conditions are met:}
+
+1. {всего не меньше 45 баллов (75%)||at least 45 points in total (75%)}
+2. {в каждой части не меньше 60%||at least 60% in every part}
+
+| {Часть||Part} | {Тема||Topic} | {Баллы||Points} | {Минимум||Minimum} | {Если меньше, повторите||If below, repeat} |
+|---|---|---|---|---|
+| A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 45–48||dialogues of units 45 to 48} |
+| B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 45–48||word lists of units 45 to 48} |
+| C | {**-damas** или **-ant**, если бы тогда||**-damas** or **-ant**, if only back then} | 10 | 6 | {шаг 3 уроков 45 и 48||step 3 of units 45 and 48} |
+| D | {**Nors, vis tiek, kol … tol, visi, kiekvienas, niekas**||**Nors, vis tiek, kol … tol, visi, kiekvienas, niekas**} | 10 | 6 | {шаг 3 уроков 46 и 47||step 3 of units 46 and 47} |
+| E | {**-ynas, -iukas, -okas**, частицы, слова-исключения||**-ynas, -iukas, -okas**, particles, special words} | 10 | 6 | {шаг 3 уроков 45, 47 и 48 и таблицы слов-исключений||step 3 of units 45, 47 and 48 and the tables of special words} |
+| F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 45–48||step 5 of units 45 to 48} |
+| G | {Разговор||Speaking} | 6 | 4 | {диалоги и шаг 5 уроков 45–48||dialogues and step 5 of units 45 to 48} |
+
+## {Часть A. Слушаем (8)||Part A. Listening (8)}
+
+{Каждый текст звучит два раза.||Each text is played twice.}
+
+__{Текст 1. Заполните карточку||Text 1. Fill in the card}__ (5)
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| {Какой праздник?||Which feast?} | 1. … |
+| {Во сколько начало?||When does it start?} | 2. … |
+| {Что нести с собой?||What should you bring?} | 3. … |
+| {Чем угостят?||What food will there be?} | 4. … |
+| {Где будут, если пойдёт дождь?||Where will it be if it rains?} | 5. … |
+
+__{Текст 2. Верно или неверно?||Text 2. True or false?}__ (3)
+
+6. **Jonas ir Eglė rado daug raudonikių.**
+7. **Telefonas veikė visą dieną.**
+8. **Namo juos parvežė miškininkas.**
+
+{Слова к тексту: **parvežti, parveža, parvežė** привезти домой; **miškininkas** лесник; **Eglė** Эгле.||Words for the text: **parvežti, parveža, parvežė** to bring home; **miškininkas** forester; **Eglė** Eglė.}
+
+## {Часть B. Читаем (10)||Part B. Reading (10)}
+
+**Pernai per Jonines sesuo tekėjo kaime. Viskas buvo suplanuota: bažnyčia, mugės muzikantai, laužas, vaišės po senomis liepomis. Tačiau planai tam ir yra, kad keistųsi. Ryte jaunasis įstrigo spūstyje, nes ant kelio užvirto eglė. Kunigas, laukdamas jo, suvalgė pusę šakočio. Pabrolys žiedus paliko namie, be to, dar ir susirgo. O kepant mėsą pradėjo lyti taip, kad laužas užgeso. Nors visi sušlapo, niekas nenuliūdo: persikėlėme į kluoną, sėdėjome ant šieno, dainavome iki ryto, o cepelinus kaimynė išvirė savo virtuvėje. „Jeigu nebūtų liję, būtų buvusios paprastos vestuvės“, – sako dabar sesuo. Kiekvienas svečias turi savo jų istoriją. Paparčio žiedo tą naktį niekas neieškojo. Turbūt jis žydėjo kluone.**
+
+{Слова к тексту: **tekėti, teka, tekėjo** выходить замуж; **suplanuotas (suplanuota)** спланированный; **muzikantas** музыкант; **užvirsti, užvirsta, užvirto** опрокинуться; **užgesti, užgęsta, užgeso** погаснуть; **nuliūsti, nuliūsta, nuliūdo** огорчиться; **kluonas (kluone)** гумно, сарай; **pradėti, pradeda, pradėjo** начать.||Words for the text: **tekėti, teka, tekėjo** to get married (of a woman); **suplanuotas (suplanuota)** planned; **muzikantas** musician; **užvirsti, užvirsta, užvirto** to fall over; **užgesti, užgęsta, užgeso** to go out; **nuliūsti, nuliūsta, nuliūdo** to become sad; **kluonas (kluone)** barn; **pradėti, pradeda, pradėjo** to begin.}
+
+__{Верно, неверно или не сказано?||True, false or not said?}__ (5)
+
+1. **Vestuvės vyko per Kalėdas.**
+2. **Jaunasis vėlavo dėl medžio ant kelio.**
+3. **Žiedus pamiršo pabrolys.**
+4. **Svečiai išsiskirstė, kai pradėjo lyti.**
+5. **Jaunoji vilkėjo prosenelės suknelę.**
+
+{Слова к тексту: **išsiskirstyti, išsiskirsto, išsiskirstė** разойтись; **prosenelė** прабабушка; **pradėti, pradeda, pradėjo** начать.||Words for the text: **išsiskirstyti, išsiskirsto, išsiskirstė** to go home, to disperse; **prosenelė** great-grandmother; **pradėti, pradeda, pradėjo** to begin.}
+
+__{Найдите лишнее слово||Find the odd one out}__ (5)
+
+6. **cepelinai · vėdarai · koldūnai · kočėlas**
+7. **kunigas · vyskupas · vienuolis · velnias**
+8. **stirna · elnias · šernas · uosis**
+9. **gaisras · potvynis · sutapimas · bėda**
+10. **snapas · sparnas · uodega · bala**
+
+## {Часть C. Пока готовил, если бы знал (10)||Part C. While cooking, if I had known (10)}
+
+{1–5: **-damas, -dama, -dami** или **-ant**||1 to 5: **-damas, -dama, -dami** or **-ant**}
+
+1. **Tėvas, … bulves, dainavo.** (skusti)
+2. **… mėsai, supjaustykite daržoves.** (kepti)
+3. **Merginos, … namo, juokėsi.** (eiti)
+4. **… lietui, sėdėjome namie.** (lyti)
+5. **Močiutė, … tešlą, pasakojo pasaką.** (minkyti)
+
+{6–10: если бы тогда||6 to 10: if only back then}
+
+6. **Jeigu aš ({мужчина||a man}) … žinojęs, būčiau atėjęs.** (būti)
+7. **Jeigu tu ({женщина||a woman}) būtum …, būtum suspėjusi.** (skubėti)
+8. **Jeigu mes būtume pasiėmę žemėlapį, … pasiklydę.** (nebūti)
+9. **Jeigu nebūtų …, būtume grybavę.** (lyti)
+10. **Jonas būtų …, bet neturėjo telefono.** (paskambinti)
+
+{Слова к тексту: **skusti, skuta, skuto** чистить (овощи), брить; **močiutė** бабушка; **nebūti** не быть.||Words for the text: **skusti, skuta, skuto** to peel, to shave; **močiutė** grandma; **nebūti** not to be.}
+
+## {Часть D. Хотя, пока, никто (10)||Part D. Although, as long as, no one (10)}
+
+1. **… lijo, visi atėjo.**
+2. **Buvo šalta, bet … tiek maudėmės.**
+3. **Nors … pavargęs, jis šoko.**
+4. **… lijo, tol sėdėjome beržyne.**
+5. **Tol ieškojome, … radome.**
+6. **… gavo po margutį.** ({каждый||each})
+7. **Per Kūčias … neturi būti vienas.** ({никто||no one})
+8. **Linkime … linksmų Kalėdų!** (visi)
+9. **Su … apie tai nekalbėjau.** (niekas)
+10. **Niekas … atsakymo.** (žinoti, {сейчас||now})
+
+## {Часть E. Маленькие слова и особые формы (10)||Part E. Little words and special forms (10)}
+
+{1–4: образуйте слово||1 to 4: make the word}
+
+1. **eglė** → … ({лес||a wood})
+2. **antis** → … ({детёныш||the young})
+3. **rūgštus** → … ({немного кислый||rather sour})
+4. **ilgas + ausis** → … **kiškis**
+
+{5–7: **juk, gi, nejaugi**||5 to 7: **juk, gi, nejaugi**}
+
+5. **… tu pamiršai mano vardą?**
+6. **Aš … sakiau, kad bus šalta!**
+7. **… šiandien sekmadienis, parduotuvė uždaryta.**
+
+{8–10: слова-исключения||8 to 10: special words}
+
+8. **per** + Velykos → …
+9. **daug** + žvėris → …
+10. **Stovime …** (spūstis)
+
+{Слова к тексту: **uždarytas (uždaryta)** закрытый.||Words for the text: **uždarytas (uždaryta)** closed.}
+
+## {Часть F. Пишем (6)||Part F. Writing (6)}
+
+{Напишите письмо другу, десять-одиннадцать предложений: вы были на празднике в деревне или в лесу, и не всё пошло по плану. Что готовили, кого встретили, что случилось, что было бы, если бы…||Write to a friend, ten or eleven sentences: you were at a feast in the country or in the forest, and not everything went to plan. What you cooked, whom you met, what happened, what would have been if…}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {одна фраза с **-damas** и одна с **-ant**||one sentence with **-damas** and one with **-ant**}
+- {**nors** или **vis tiek**||**nors** or **vis tiek**}
+- {**jeigu būčiau** с причастием||**jeigu būčiau** with a participle}
+- {праздник, блюдо и животное или растение||a feast, a dish and an animal or a plant}
+- {**kiekvienas** или **niekas** с верным глаголом||**kiekvienas** or **niekas** with the right verb}
+- {литовские буквы на месте, не больше трёх ошибок||Lithuanian letters are in place, with at most three mistakes}
+
+## {Часть G. Говорим (6)||Part G. Speaking (6)}
+
+{Две сценки, пять минут. Сначала вместе готовите праздничный ужин: один объясняет рецепт, другой делает и ошибается. Потом один опоздал на праздник и объясняет почему, другой его успокаивает.||Two short scenes, five minutes. First you cook a festive dinner together: one explains the recipe, the other cooks and makes mistakes. Then one is late for a party and explains why, and the other calms them down.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {дали три совета или указания по рецепту||gave three instructions for the recipe}
+- {спросили о количестве||asked about a quantity}
+- {извинились и объяснили причину||apologised and gave a reason}
+- {сказали, что было бы иначе||said what would have been different}
+- {ответили **nieko tokio** и добавили **juk** или **gi**||replied **nieko tokio** and added **juk** or **gi**}
+- {вас понимают без перевода||you are understood without translation}
+
+## {Мой результат||My result}
+
+| {Часть||Part} | A | B | C | D | E | F | G | {Всего||Total} |
+|---|---|---|---|---|---|---|---|---|
+| {Баллы||Points} | … /8 | … /10 | … /10 | … /10 | … /10 | … /6 | … /6 | … /60 |
+| {Минимум||Minimum} | 5 | 6 | 6 | 6 | 6 | 4 | 4 | 45 |
+
+{Если одна часть ниже минимума, повторите указанный шаг и через два-три дня пройдите только эту часть. Если всего меньше 45, повторите шаги 4 и 6 самого слабого урока и напишите контрольную ещё раз.||If one part is below its minimum, repeat the step shown and take only that part again after two or three days. If the total is below 45, repeat steps 4 and 6 of your weakest unit and take the checkpoint again.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+- {Текст 1||Text 1}: **Kviečiame visus švęsti Joninių prie ežero! Pradžia devintą vakaro. Atsineškite laukinių gėlių vainikams. Vaišinsime koldūnais ir naminiu sūriu. Vidurnaktį ieškosime paparčio žiedo. Jeigu lis, šventė persikels į mokyklos salę.**
+- {Текст 2||Text 2}: **Jonas ir Eglė išėjo grybauti į pušyną. Raudonikių nerado nė vieno, užtat prisirinko pilną krepšį voveraičių. Grįždami pasiklydo, o telefonas, žinoma, išsikrovė. Laimei, sutiko miškininką, kuris parvežė juos namo.**
+
+{Слова к тексту: **atsinešti, atsineša, atsinešė** принести с собой; **prisirinkti, prisirenka, prisirinko** набрать; **krepšys (krepšį)** корзина; **nė** ни.||Words for the text: **atsinešti, atsineša, atsinešė** to bring; **prisirinkti, prisirenka, prisirinko** to gather plenty; **krepšys (krepšį)** basket; **nė** not a (single).}
+
+## {Ответы||Answers}
+
+| {Часть||Part} | {Ответы||Answers} |
+|---|---|
+| A | 1 {Иванов день (**Joninės**)||Midsummer (**Joninės**)} · 2 {в 21:00||at 9 p.m.} · 3 {полевые цветы||wild flowers} · 4 {пельмени и домашний сыр||dumplings and home-made cheese} · 5 {в школьном зале||in the school hall} · {6 неверно · 7 неверно · 8 верно||6 false · 7 false · 8 true} |
+| B | {1 неверно · 2 верно · 3 верно · 4 неверно · 5 не сказано||1 false · 2 true · 3 true · 4 false · 5 not said} · 6 **kočėlas** · 7 **velnias** · 8 **uosis** · 9 **sutapimas** · 10 **bala** |
+| C | 1 **skusdamas** · 2 **Kepant** · 3 **eidamos** · 4 **Lyjant** · 5 **minkydama** · 6 **būčiau** · 7 **skubėjusi** · 8 **nebūtume** · 9 **liję** · 10 **paskambinęs** |
+| D | 1 **Nors** · 2 **vis** · 3 **ir** · 4 **Kol** · 5 **kol** · 6 **Kiekvienas** · 7 **niekas** · 8 **visiems** · 9 **niekuo** · 10 **nežino** |
+| E | 1 **eglynas** · 2 **ančiukas** · 3 **rūgštokas** · 4 **ilgaausis** · 5 **Nejaugi** · 6 **gi** · 7 **Juk** · 8 **Velykas** · 9 **žvėrių** · 10 **spūstyje** |

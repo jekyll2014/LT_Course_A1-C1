@@ -1,0 +1,169 @@
+# {A2, контрольная 5: уроки 17–20||A2 checkpoint 5: units 17 to 20}
+
+{Контрольная проверяет первые четыре урока уровня A2. Новых слов и правил здесь нет. Время: 50 минут, без словаря и таблиц.||This checkpoint covers the first four units of level A2. It has no new words or rules. Time: 50 minutes, without a dictionary or tables.}
+
+## {Как считать баллы||How it is marked}
+
+{Всего 60 баллов в семи частях. Урок 21 открыт, если выполнены оба условия:||There are 60 points in seven parts. Unit 21 is open when both conditions are met:}
+
+1. {всего не меньше 45 баллов (75%)||at least 45 points in total (75%)}
+2. {в каждой части не меньше 60%||at least 60% in every part}
+
+| {Часть||Part} | {Тема||Topic} | {Баллы||Points} | {Минимум||Minimum} | {Если меньше, повторите||If below, repeat} |
+|---|---|---|---|---|
+| A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 17–20||dialogues of units 17 to 20} |
+| B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 17–20||word lists of units 17 to 20} |
+| C | {Глаголы: приставки и пары||Verbs: prefixes and pairs} | 10 | 6 | {шаг 3 уроков 19 и 20||step 3 of units 19 and 20} |
+| D | {Падежи: кому, где, с кем||Cases: to whom, where, with whom} | 10 | 6 | {шаг 3 уроков 17, 18 и 20||step 3 of units 17, 18 and 20} |
+| E | {Предлоги, путь, **savo**, слова-исключения||Prepositions, the way, **savo**, special words} | 10 | 6 | {шаг 3 уроков 17–19 и таблицы слов-исключений||step 3 of units 17 to 19 and the tables of special words} |
+| F | {Письмо||Writing} | 6 | 4 | {шаг 5 урока 19||step 5 of unit 19} |
+| G | {Разговор||Speaking} | 6 | 4 | {шаг 5 уроков 17 и 18||step 5 of units 17 and 18} |
+
+## {Часть A. Слушаем (8)||Part A. Listening (8)}
+
+{Каждый текст звучит два раза.||Each text is played twice.}
+
+__{Текст 1. Заполните записку о поездке||Text 1. Fill in the notes about the trip}__ (5)
+
+| {Вопрос||Question} | {Ответ||Answer} |
+|---|---|
+| {Куда едет поезд?||Where is the train going?} | 1. {в||to} … |
+| {Во сколько отправляется?||What time does it depart?} | 2. … |
+| {Какая платформа?||Which platform?} | 3. … |
+| {Где пересадка?||Where is the change?} | 4. … |
+| {На каком этаже касса?||Which floor is the ticket office on?} | 5. … |
+
+__{Текст 2. Верно или неверно?||Text 2. True or false?}__ (3)
+
+6. **Svečiai jau atėjo.**
+7. **Pyragas dar kepa.**
+8. **Vyras nupirko vyno.**
+
+## {Часть B. Читаем (10)||Part B. Reading (10)}
+
+**Miela Ona! Vakar su draugais buvome Trakuose. Išvažiavome prieš pietus, mašiną vairavo mano pusbrolis. Greitkelyje buvo kamštis: avarija, sunkvežimis be rato. Todėl atvykome vėliau. Pirmiausia ėjome taku aplink ežerą, paskui perėjome tiltą ir apžiūrėjome pilį. Pilis nuostabi! Gidas buvo labai protingas: jis pasakojo apie bokštus, vartus ir rūmus. Ekskursija nebuvo nemokama, bet ir nebrangi. Po ekskursijos nuėjome į kavinę netoli krantinės. Aš suvalgiau žuvį su daržovėmis, o pusbrolis mėsą su grybais. Savo uošvei nupirkau suvenyrą, o anūkui knygą. Parvažiavome vakare, pavargę ir sotūs. Marti jau pagamino vakarienę, bet mes tik išgėrėme arbatos! Tavo Marta**
+
+{**Trakai** это город недалеко от Вильнюса, **Trakuose** значит «в Тракай».||**Trakai** is a town near Vilnius; **Trakuose** means "in Trakai".}
+
+__{Верно, неверно или не сказано?||True, false or not said?}__ (5)
+
+1. **Mašiną vairavo Marta.**
+2. **Greitkelyje buvo avarija.**
+3. **Jie apžiūrėjo pilį.**
+4. **Ona gyvena Trakuose.**
+5. **Marta valgė mėsą.**
+
+__{Найдите лишнее слово||Find the odd one out}__ (5)
+
+6. **žentas · uošvis · marti · dubuo**
+7. **bokštas · rotušė · česnakas · katedra**
+8. **peronas · tešla · vagonas · bagažas**
+9. **mandagus · malonus · nuoširdus · šeštas**
+10. **puodas · keptuvė · orkaitė · paslaptis**
+
+## {Часть C. Глаголы (10)||Part C. Verbs (10)}
+
+{1–4: выберите||1 to 4: choose}
+
+1. **Tomas įėjo / išėjo iš banko.**
+2. **Po darbo visi parėjo / perėjo namo.**
+3. **Dabar kepu / iškepu dešrą.**
+4. **Jau gėriau / išgėriau kavą, kavos nėra.**
+
+{5–8: прошедшее время||5 to 8: the past}
+
+5. **Vakar mes … gatvę prie šviesoforo.** (pereiti)
+6. **Traukinys … laiku.** (atvykti)
+7. **Aš jau … indus.** (išplauti)
+8. **Gidas … miesto istoriją.** (pasakoti)
+
+{9 и 10: будущее время||9 and 10: the future}
+
+9. **Rytoj aš … vaišes.** (pagaminti)
+10. **Jie … į klausimą vėliau.** (atsakyti)
+
+## {Часть D. Падежи (10)||Part D. Cases (10)}
+
+{Поставьте слова в скобках в нужную форму.||Put the words in brackets into the right form.}
+
+1. **Dėkoju …** (kaimynas)
+2. **Skambinu …** (senelė)
+3. **Rašau žinutę …** (sesuo)
+4. **Automobilis priklauso …** (brolis)
+5. **Senamiesčio … daug turistų.** (gatvės)
+6. **Vaikai žaidžia …** (parkai)
+7. **Butas yra … aukšte.** (trečias)
+8. **Blynai su …** (uogos)
+9. **Einu į kiną su …** (draugai)
+10. **Kalbu su …** (kaimynės)
+
+## {Часть E. Предлоги, путь, savo, слова-исключения (10)||Part E. Prepositions, the way, savo, special words (10)}
+
+{1–6: поставьте слово в нужную форму||1 to 6: put the word into the right form}
+
+1. **tarp … ir banko** (rotušė)
+2. **aplink …** (stadionas)
+3. **po …** (vakarienė)
+4. **prieš …** (kelionė)
+5. **pro …** (degalinė)
+6. **Einame …** (takas, {по тропинке||along the path})
+
+{7: выберите||7: choose}
+
+7. **Eglė labai myli savo / jos vyrą.**
+
+{8–10: слова-исключения||8 to 10: special words}
+
+8. **netoli** + pilis → …
+9. **padedu** + marti → …
+10. **į** + dubuo → …
+
+## {Часть F. Пишем (6)||Part F. Writing (6)}
+
+{Напишите другу о поездке в другой город, восемь предложений: когда и как вы ехали, по каким местам гуляли, что где стоит, с кем вы были, что ели, кому купили подарок и когда вернулись домой.||Write to a friend about a trip to another town, eight sentences: when and how you travelled, where you walked, what stands where, who you were with, what you ate, for whom you bought a present and when you came home.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {три глагола с разными приставками||three verbs with different prefixes}
+- {местный падеж множественного числа или этаж||a locative plural or a floor}
+- {**su** и верная форма множественного числа||**su** with the right plural form}
+- {верно сказано, кому подарок||it is said correctly who the present is for}
+- {есть **po** или **prieš** о времени||**po** or **prieš** is used for time}
+- {литовские буквы на месте, не больше трёх ошибок||Lithuanian letters are in place, with at most three mistakes}
+
+## {Часть G. Говорим (6)||Part G. Speaking (6)}
+
+{Две сценки с партнёром или преподавателем, четыре минуты. Сначала турист спрашивает дорогу к замку: объясните, как дойти, и расскажите, что рядом. Потом вы готовите ужин вдвоём: скажите, что уже сделано, и попросите помочь.||Two short scenes with a partner or a teacher, four minutes. First a tourist asks the way to the castle: explain how to get there and say what is nearby. Then you are cooking dinner together: say what is already done and ask for help.}
+
+{По одному баллу за каждый пункт:||One point for each:}
+
+- {есть два указания: **eikite, pereikite, sukite**||there are two directions: **eikite, pereikite, sukite**}
+- {есть **per** или **pro** с верной формой||**per** or **pro** is used with the right form}
+- {два предлога места с верной формой||two prepositions of place are used with the right form}
+- {два раза сказано, что уже сделано||two things are said to be done}
+- {есть вежливая просьба о помощи||there is a polite request for help}
+- {вас понимают без перевода||you are understood without translation}
+
+## {Мой результат||My result}
+
+| {Часть||Part} | A | B | C | D | E | F | G | {Всего||Total} |
+|---|---|---|---|---|---|---|---|---|
+| {Баллы||Points} | … /8 | … /10 | … /10 | … /10 | … /10 | … /6 | … /6 | … /60 |
+| {Минимум||Minimum} | 5 | 6 | 6 | 6 | 6 | 4 | 4 | 45 |
+
+{Если одна часть ниже минимума, повторите указанный шаг и через два-три дня пройдите только эту часть. Если всего меньше 45, повторите шаги 4 и 6 самого слабого урока и напишите контрольную ещё раз.||If one part is below its minimum, repeat the step shown and take only that part again after two or three days. If the total is below 45, repeat steps 4 and 6 of your weakest unit and take the checkpoint again.}
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+- {Текст 1||Text 1}: **Dėmesio! Traukinys į Klaipėdą išvyksta aštuntą valandą. Jis stovi trečiame perone. Traukinys nėra tiesioginis, persėdimas yra Kaune. Bilietų kasa yra antrame aukšte, šalia kavinės.**
+- {Текст 2||Text 2}: **Labas, čia aš. Kur tu? Svečiai ateis po valandos! – Aš parduotuvėje. Vyną jau nupirkau. Ar jau iškepei pyragą? – Dar ne, pyragas orkaitėje. Bet sriubą jau išviriau. Pareik greitai!**
+
+## {Ответы||Answers}
+
+| {Часть||Part} | {Ответы||Answers} |
+|---|---|
+| A | 1 **Klaipėdą** · 2 **aštuntą valandą** · 3 **trečias** · 4 **Kaune** · 5 **antrame** · {6 неверно · 7 верно · 8 верно||6 false · 7 true · 8 true} |
+| B | {1 неверно · 2 верно · 3 верно · 4 не сказано · 5 неверно||1 false · 2 true · 3 true · 4 not said · 5 false} · 6 **dubuo** · 7 **česnakas** · 8 **tešla** · 9 **šeštas** · 10 **paslaptis** |
+| C | 1 **išėjo** · 2 **parėjo** · 3 **kepu** · 4 **išgėriau** · 5 **perėjome** · 6 **atvyko** · 7 **išploviau** · 8 **pasakojo** · 9 **pagaminsiu** · 10 **atsakys** |
+| D | 1 **kaimynui** · 2 **senelei** · 3 **seseriai** · 4 **broliui** · 5 **gatvėse** · 6 **parkuose** · 7 **trečiame** · 8 **uogomis** · 9 **draugais** · 10 **kaimynėmis** |
+| E | 1 **rotušės** · 2 **stadioną** · 3 **vakarienės** · 4 **kelionę** · 5 **degalinę** · 6 **taku** · 7 **savo** · 8 **pilies** · 9 **marčiai** · 10 **dubenį** |

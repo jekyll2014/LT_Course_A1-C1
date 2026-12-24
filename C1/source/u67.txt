@@ -1,0 +1,501 @@
+# {C1, урок 67: Архитектура и дизайн||C1 unit 67: Architecture and design}
+
+{После этого урока вы сможете описать здание так, чтобы его увидели, и спорить о том, что сносить, а что беречь. В уроке 130 новых слов, признаки в творительном падеже: **namas raudonu stogu ir plačiais langais**, «дом с красной крышей и широкими окнами», сильное отрицание с **nė**, прилагательные с **po-** и возвратные существительные: **naudojimasis**.||After this unit you can describe a building so that people see it, and argue about what to pull down and what to keep. The unit has 130 new words, features in the instrumental: **namas raudonu stogu ir plačiais langais**, "a house with a red roof and wide windows", emphatic negation with **nė**, adjectives with **po-** and reflexive nouns: **naudojimasis**.}
+
+## {130 новых слов||130 new words}
+
+{Знак ударения нужен только для учёбы. Знак **(E)** отмечает слова-исключения.||The stress mark is only a learning aid. The mark **(E)** shows special words.}
+
+WORDS
+G {Глаголы||Verbs} (20)
+griáuti, griáuna, grióvė|сносить, рушить|to demolish|
+sugriū́ti, sugriū̃va, sugriùvo|рухнуть|to collapse|
+rekonstrúoti, rekonstrúoja, rekonstrãvo|реконструировать|to reconstruct|
+renovúoti, renovúoja, renovãvo|обновить (здание)|to renovate|
+tinkúoti, tinkúoja, tinkãvo|штукатурить|to plaster|
+suprojektúoti, suprojektúoja, suprojektãvo|спроектировать|to design (a building)|
+pérstatyti, pérstato, pérstatė|перестроить|to rebuild|
+dẽrinti, dẽrina, dẽrino|сочетать, согласовывать|to combine, to coordinate|
+sudẽrinti, sudẽrina, sudẽrino|согласовать, сочетать|to reconcile, to match|
+užstatýti, užstãto, užstãtė|застроить|to build up (an area)|
+apšviẽsti, apšviẽčia, àpšvietė|осветить|to light up|
+deñgti, deñgia, deñgė|покрывать|to cover|
+uždeñgti, uždeñgia, ùždengė|накрыть, закрыть|to cover up|
+grį̃sti, griñdžia, griñdė|мостить|to pave|
+stūksóti, stū̃kso, stūksójo|возвышаться, торчать|to loom, to stand out|
+dominúoti, dominúoja, dominãvo|доминировать|to dominate|
+iškìlti, iškỹla, iškìlo|вырасти, подняться|to rise|
+atsivérti, atsìveria, atsivė́rė|открыться (взору)|to open up|
+apžéldinti, apžéldina, apžéldino|озеленить|to plant with greenery|
+apstatýti, apstãto, apstãtė|обставить|to furnish|
+G {Люди||People} (4)
+urbanìstas, urbanìstė|градостроитель|urban planner|
+projektúotojas, projektúotoja|проектировщик|designer (of buildings)|
+statýtojas, statýtoja|строитель, застройщик|builder|
+paveldósaugininkas, paveldósaugininkė|специалист по охране наследия|heritage officer|
+G {Части здания||Parts of a building} (30)
+fasãdas|фасад|facade|
+interjèras|интерьер|interior|
+kolonà|колонна|column|
+árka|арка|arch|
+skliaũtas|свод|vault|
+kùpolas|купол|dome|
+bokštẽlis (E1)|башенка|turret|bokštelio bokštelį bokšteliai bokštelių bokšteliais
+var̃pinė|колокольня|bell tower|
+karnìzas|карниз|cornice|
+portãlas|портал|portal|
+nišà|ниша|niche|
+čérpė|черепица|roof tile|
+langìnė|ставень|shutter|
+palángė|подоконник|window sill|
+sleñkstis (E5)|порог|threshold|slenksčio slenkstį slenksčiai slenksčių slenksčiu
+turė̃klai (E4)|перила|railing|turėklų turėklus turėklais
+palė́pė|чердак|attic|
+mansárda|мансарда|attic flat|
+príestatas|пристройка|extension, annexe|
+veránda|веранда|veranda|
+vestibiùlis (E1)|вестибюль|lobby|vestibiulio vestibiulį vestibiulyje
+mẽnė|зал (во дворце)|great hall|
+pértvara|перегородка|partition|
+sijà|балка|beam|
+pamataĩ (E4)|фундамент|foundations|pamatų pamatus pamatais
+rą̃stas|бревно|log|
+patalpà|помещение|room, premises|
+atramà|опора|support|
+šviestùvas|светильник|lamp, light fitting|
+súolas|скамья|bench|
+G {Материал, размер, форма||Material, size, shape} (24)
+mū́ras|каменная кладка|masonry|
+betònas|бетон|concrete|
+pliẽnas|сталь|steel|
+granìtas|гранит|granite|
+tìnkas|штукатурка|plaster|
+slúoksnis (E1)|слой|layer|sluoksnio sluoksnį sluoksniai sluoksnių sluoksniu
+aũkštis (E5)|высота|height|aukščio aukštį aukštyje
+plõtis (E5)|ширина|width|pločio plotį
+il̃gis (E1)|длина|length|ilgio ilgį
+gỹlis (E1)|глубина|depth|gylio gylį gylyje
+tū̃ris (E1)|объём|volume|tūrio tūrį
+mastẽlis (E1)|масштаб|scale|mastelio mastelį masteliu
+brėžinỹs (E1)|чертёж|technical drawing|brėžinio brėžinį brėžiniai brėžinių brėžiniuose
+makètas|макет|model|
+fùnkcija|функция|function|
+propòrcija|пропорция|proportion|
+simètrija|симметрия|symmetry|
+kvadrãtas|квадрат|square|
+stačiãkampis (E1)|прямоугольник|rectangle|stačiakampio stačiakampį stačiakampiai stačiakampių
+trìkampis (E1)|треугольник|triangle|trikampio trikampį trikampiai trikampių
+siluètas|силуэт|silhouette|
+ornameñtas|орнамент|ornament|
+raižinỹs (E1)|резьба, гравюра|carving, engraving|raižinio raižinį raižiniai raižinių raižiniais
+puošýba|убранство, декор|decoration|
+G {Стили и город||Styles and the city} (21)
+architektūrà|архитектура|architecture|
+dizáinas|дизайн|design|
+estètika|эстетика|aesthetics|
+gòtika|готика|Gothic|
+baròkas|барокко|Baroque|
+renesánsas|ренессанс|Renaissance|
+klasicìzmas|классицизм|Classicism|
+modernìzmas|модернизм|modernism|
+paveldósauga|охрана наследия|heritage protection|
+rekonstrùkcija|реконструкция|reconstruction|
+renovãcija|реновация|renovation|
+statinỹs (E1)|строение|structure, building|statinio statinį statiniai statinių statiniais
+dangóraižis (E1)|небоскрёб|skyscraper|dangoraižio dangoraižį dangoraižiai dangoraižių
+vilà|вилла|villa|
+trobà|изба|farmhouse, cottage|
+svir̃nas|амбар, клеть|granary|
+grindinỹs (E1)|мостовая|paving|grindinio grindinį
+vejà|газон|lawn|
+gėlýnas|клумба|flower bed|
+panoramà|панорама|panorama|
+jaukùmas|уют|cosiness|
+G {Возвратные существительные||Reflexive nouns} (6)
+naudójimasis|пользование|use|naudojimosi naudojimuisi naudojimąsi naudojimusi
+lañkymasis|посещение|visiting|lankymosi lankymuisi lankymąsi lankymusi
+domė́jimasis|интерес, увлечение|interest|domėjimosi domėjimuisi domėjimąsi domėjimusi
+keitìmasis|обмен|exchange|keitimosi keitimuisi keitimąsi keitimusi
+žavėjimasís|восхищение|admiration|žavėjimosi žavėjimuisi žavėjimąsi žavėjimusi
+elgìmasis|поведение|conduct|elgimosi elgimuisi elgimąsi elgimusi
+G {Какой? Какая?||What kind?} (25)
+betòninis, betòninė|бетонный|concrete|
+plienìnis, plienìnė|стальной|steel|
+marmurìnis, marmurìnė|мраморный|marble|
+molìnis, molìnė|глиняный|clay|
+šiaudìnis, šiaudìnė|соломенный|straw, thatched|
+rą̃stinis, rą̃stinė|бревенчатый|log-built|
+gotikìnis, gotikìnė|готический|Gothic|
+baròkinis, baròkinė|барочный|Baroque|
+modernìstinis, modernìstinė|модернистский|modernist|
+architektū̃rinis, architektū̃rinė|архитектурный|architectural|
+funkcionalùs, funkcionalì|функциональный|functional|
+estètiškas, estètiška|эстетичный|aesthetically pleasing|
+simètriškas, simètriška|симметричный|symmetrical|
+apvalùs, apvalì|круглый|round|
+leñktas, lenktà|изогнутый|curved|
+smailùs, smailì|остроконечный|pointed|
+plókščias, plokščià|плоский|flat|
+puošnùs, puošnì|нарядный|ornate|
+talpùs, talpì|вместительный|roomy|
+bal̃kšvas, balkšvà|беловатый|whitish|
+gel̃svas, gelsvà|желтоватый|yellowish|
+raũsvas, rausvà|розоватый|pinkish|
+paìlgas, pailgà|продолговатый|elongated|
+pósenis, pósenė|староватый|oldish|
+pókreivis, pókreivė|кривоватый|slightly crooked|
+ENDWORDS
+
+### {Слова-исключения этого урока||Special words in this unit}
+
+| {Знак||Mark} | {Что особенного||What is special} | {Слово||Word} | {Формы||Forms} |
+|---|---|---|---|
+| E4 | {только множественное||plural only} | **turėklai, pamatai** | **turėklų, pamatų** |
+| E5 | {-tis с -čio||-tis with -čio} | **aukštis, plotis, slenkstis** | **aukščio, pločio, slenksčio** |
+| E1 | {-ys, -is с -io||-ys, -is with -io} | **statinys, brėžinys, gylis** | **statinio, brėžinio, gylio** |
+| {на -asis||in -asis} | {возвратное существительное||reflexive noun} | **naudojimasis** | **naudojimosi, naudojimąsi** |
+
+## {Шаг 1. Разминка: урок 66 и раньше||Step 1. Warm-up: unit 66 and earlier}
+
+__{Читаем вслух: слова урока 66||Read aloud: words of unit 66}__
+
+**Kaimo teatras gastroliuoja po rajoną. Pirmos gastrolės, sausakimša salė, anšlagas, net ložė užimta, nors ložėje miega katė. Simfoninis orkestras – tai pianistas, smuikininkas ir būgnininkas; dirigentas diriguoja šakute. Trimitininkas serga, vargonininkas groja kanklėmis, vargonai liko bažnyčioje. Prieblanda, prožektorius, pauzė. Solistas, tenoras, įžengia: išraiškinga laikysena, karališka eisena. Arija! Pirma gaida, antra… trūko smuiko styga, akordas dingo. Sopranas šnabždesiu šnabžda bosui, bosas improvizuoja. Improvizacija meistriška: ritmas, melodija, birbynė, būgnas, trimitas be trimitininko. Salėje šūksnis, riksmas, verksmas, juokas aidi, aidas grįžta. Akompaniatorius akompanuoja fortepijonu, duetas virsta kvartetu, ansamblis dainuoja sutartinę. Debiutantas debiutuoja: statistas, dubleris ir dar vienas personažas. Dirbtinis ūsas nukrito, bet mimika tikroviška, gestas įtaigus. Kulminacija! Sutemo: dingo elektra. Laukimas, jaudulys. Atomazga paprasta: rekvizitas, tikra žvakė, uždegė operatorius. Antraktas be antrakto. Vaidinimas baigėsi, ovacijos, virtuozas lankstosi, garsenybė iš sostinės švilpia, visi susijaudino. Recenzentas recenzuoja: „Ne tiek operetė, kiek miuziklas; ne tiek miuziklas, kiek farsas. Vieta banali, vieta ištęsta, sentimentali, bet kompozitorius subtilus, tembras melodingas, niuansas po niuanso. Įtaiga priblokštų ir akmenį. Interpretacija drąsi, raiška ritminga. Kas laukė fiasko, tą nuvylė.“ Atlikėjas skaitė ir verkė. Scenaristas epizodą ekranizuoja: trumpametražis, animacinis, su subtitrais. Montažas, kadras po kadro; įgarsina močiutė, dubliuoja senelis, montuoja anūkas, grimuoja kaimynė. Garso takelis – simfonija šaukštams. Ekranizacija pelnė nominaciją, filmą nominavo, apdovanojo, susilaukė dėmesio. Titrai ilgesni už filmą. Kas įkūnijo katę? Katė. Intriga išliko. Turistai užplūdo kaimą. Kaip tai interpretuoti? Nepriekaištingas debiutas, nepamirštamas vakaras, vidutiniškas grimas. Teatras užbūrė rajoną.**
+
+{Слова к тексту: **trūkti, trūko** лопнуть; **ūsas** ус; **močiutė** бабушка; **karališkas (karališka)** королевский; **virsti, virsta** превращаться; **išlikti, išliko** остаться.||Words for the text: **trūkti, trūko** to snap; **ūsas** moustache; **močiutė** grandma; **karališkas (karališka)** royal; **virsti, virsta** to turn into; **išlikti, išliko** to remain.}
+
+EX 1 3 {Скажите сильнее, через два «не»||Say it more strongly with two negatives}. **Visi plojo. → Nebuvo nė vieno, kuris nebūtų plojęs.** 1 **Visi verkė.** 2 **Turėjau juoktis. → Negalėjau …** 3 **Visi mėgsta kiną. → Kas gi …?** 4 **Visi suprato.**
+
+EX 2 3 {Опишите дом, в котором вы выросли: крыша, окна, двор. Что в нём было кривым, а что красивым?||Describe the house you grew up in: roof, windows, yard. What was crooked in it and what was beautiful?}
+
+
+{**Итог шага:** 80% (8 из 10).||**Step result:** 80% (8 of 10).}
+
+## {Шаг 2. Новые слова в диалогах||Step 2. New words in dialogues}
+
+__{Диалог 1. Реновация||Dialogue 1. Renovation}__
+
+- **Kokios spalvos bus mūsų namas po renovacijos?**
+- **Architektas siūlo balkšvą.**
+- **O gyventojai?**
+- **Gelsvą, rausvą ir jokios.**
+- **Ir kaip suderinote?**
+- **Kiekvienas balkonas bus kitoks.**
+
+{Слова к тексту: **joks (jokios)** никакой; **kitoks** другой, иной.||Words for the text: **joks (jokios)** none; **kitoks** different.}
+
+__{Диалог 2. Чертёж||Dialogue 2. The drawing}__
+
+- **Kur šiame brėžinyje durys?**
+- **Durų nėra. Čia minimalus dizainas.**
+- **O kaip žmonės įeis?**
+- **Tai jau ne estetikos, o funkcijos klausimas.**
+- **O kas projektavo funkciją?**
+- **Ji dar atostogauja.**
+
+{Слова к тексту: **minimalus** минимальный.||Words for the text: **minimalus** minimal.}
+
+__{Диалог 3. Охрана наследия||Dialogue 3. Heritage protection}__
+
+- **Noriu pakeisti langines.**
+- **Negalima. Vila saugoma.**
+- **Bet jos supuvusios!**
+- **Supuvusios, bet autentiškos.**
+- **O jei pačios nukris?**
+- **Tada galėsite rekonstruoti. Lygiai tokias pat.**
+
+{Слова к тексту: **supuvęs (supuvusios)** сгнивший; **autentiškas (autentiškos)** подлинный; **lygiai** точно.||Words for the text: **supuvęs (supuvusios)** rotten; **autentiškas (autentiškos)** authentic; **lygiai** exactly.}
+
+__{Диалог 4. Небоскрёб||Dialogue 4. A skyscraper}__
+
+- **Koks jūsų dangoraižio aukštis?**
+- **Penki aukštai.**
+- **Tai koks čia dangoraižis?!**
+- **Mūsų miestelyje dangus žemas.**
+- **O panorama iš viršaus?**
+- **Matyti visa kaimyno veja. Ir pats kaimynas.**
+
+{Слова к тексту: **dangus** небо; **žemas** низкий; **matyti** видно.||Words for the text: **dangus** sky; **žemas** low; **matyti** one can see.}
+
+__{Диалог 5. Скамья||Dialogue 5. The bench}__
+
+- **Šis suolas nepatogus.**
+- **Užtat apdovanotas. Dizaino konkursas, pirma vieta.**
+- **Ar kas nors ant jo sėdi?**
+- **Nė gyvos dvasios.**
+- **O kur sėdi žmonės?**
+- **Ant slenksčio. Jo niekas neprojektavo.**
+
+
+__{Диалог 6. Изба||Dialogue 6. The farmhouse}__
+
+- **Parduodama rąstinė troba šiaudiniu stogu.**
+- **O pamatai?**
+- **Posenė, bet jauki.**
+- **Klausiau apie pamatus.**
+- **Akmeniniai. Vienas kampas pokreivis.**
+- **Kuris?**
+- **Tas, ant kurio viskas laikosi.**
+
+{Слова к тексту: **parduodama** продаётся; **akmeninis (akmeniniai)** каменный.||Words for the text: **parduodama** for sale; **akmeninis (akmeniniai)** stone.}
+
+__{Текст. Лестница в никуда||Text. Stairs to nowhere}__
+
+**Kultūros rūmus plokščiu stogu ir betoniniu fasadu nutarta griauti. Niekas dėl to nesiginčijo: nei paveldosaugininkai, nei urbanistai, nei kaimynai, kuriems pilkas statinys jau keturiasdešimt metų užstojo saulę. „Nei gražus, nei funkcionalus“, – rašė laikraštis. Projektuotojai Mildai Aukštikalnytei pavesta suprojektuoti toje vietoje aikštę: veja, gėlynas, šviestuvai, keli suolai. Maketas buvo beveik baigtas, kai ji pastebėjo senuką pilku paltu, kas rytą sėdintį ant rūmų laiptų.**
+
+**„Jums čia patinka?“ – paklausė ji. „Nė kiek, – atsakė jis. – Stogas visada leido vandenį, vestibiulis tamsus, kolonos per storos. Žinau, nes pats projektavau.“ Milda sutriko. Tikėjosi pykčio, gynybos, bent liūdesio. O jis ramiai išvardijo klaidas, tartum skaitytų svetimą recenziją, ir baigė: „Griaukite. Tik ne laiptus.“ – „Kodėl?“ – „Pasėdėkite iki vakaro.“**
+
+**Ji pasėdėjo. Septintą ryto ant laiptų gėrė kavą šlavėjas, vidurdienį valgė bandeles gimnazistai, penktą kažkas kažko laukė su tulpėmis ir nesulaukė, o sutemus trys senutės aptarė visą miestą. Į pačius rūmus neįėjo nė vienas. Brėžinyje laiptų ilgis buvo dvidešimt keturi metrai, plotis – šeši, funkcija – „patekti į pastatą“. Dabar aikštės viduryje stūkso granitiniai laiptai, kurie niekur neveda. Turistai klausia, koks čia paminklas. Vietiniai nieko neaiškina: jie ten sėdi.**
+
+{Слова к тексту: **sutrikti, sutriko** растеряться; **užstoti, užstojo** заслонять; **pavesta** поручено; **senukas (senuką)** старичок; **sėdintis (sėdintį)** сидящий; **šlavėjas** дворник; **tulpė (tulpėmis)** тюльпан; **senutė (senutės)** старушка; **patekti** попасть; **vidurys (viduryje)** середина; **granitinis (granitiniai)** гранитный; **nutarta** решено; **Milda Aukštikalnytė (Mildai Aukštikalnytei)** Милда Аукштикальните; **baigtas** закончен; **nesulaukti, nesulaukė** не дождаться.||Words for the text: **sutrikti, sutriko** to be taken aback; **užstoti, užstojo** to block; **pavesta** assigned; **senukas (senuką)** old man; **sėdintis (sėdintį)** sitting; **šlavėjas** street sweeper; **tulpė (tulpėmis)** tulip; **senutė (senutės)** old lady; **patekti** to get into; **vidurys (viduryje)** middle; **granitinis (granitiniai)** granite; **nutarta** it was decided; **Milda Aukštikalnytė (Mildai Aukštikalnytei)** Milda Aukštikalnytė; **baigtas** finished; **nesulaukti, nesulaukė** to wait in vain.}
+
+__{Читаем вслух: здание в одной фразе||Read aloud: a building in one phrase}__
+
+| {Что||What} | {Чем: творительный||Feature: instrumental} | {Прибавка: **su**||Extra: **su**} |
+|---|---|---|
+| **bažnyčia** | **smailiais bokštais** | **su varpine** |
+| **vila** | **mėlynomis langinėmis** | **su veranda** |
+| **troba** | **šiaudiniu stogu** | **su svirnu** |
+| **salė** | **aukštais skliautais** | **su niša** |
+
+__{Читаем вслух: слова вместе||Read aloud: words together}__
+
+- **Griauna sieną. Griovė visą vasarą. Negriaukite namo! Sugriuvo tiltas. Tvora sugriūva. Viskas sugriuvo. Rekonstruoja pilį. Rekonstravo stotį. Verta rekonstruoti? Renovuoja mokyklą. Renovavo daugiabutį. Kada renovuos? Tinkuoja sienas. Tinkavo rūsį. Moka tinkuoti. Suprojektavo tiltą. Kas suprojektavo? Suprojektuos muziejų. Perstatė virtuvę. Perstato baldus. Namą perstatys.**
+- **Derina spalvas. Derino planus. Moka derinti. Suderino skonius. Suderina darbą ir šeimą. Suderinkime laiką! Užstatė krantinę. Užstato laukus. Viską užstatys. Apšvietė katedrą. Mėnulis apšviečia. Apšvieskite kiemą! Dengia stogą. Dengė čerpėmis. Stalą dengia staltiesė. Uždengė duobę. Debesys uždengia. Uždenk puodą! Grindžia gatvę. Grindė akmenimis. Aikštę grindžia.**
+- **Kalne stūkso pilis. Stūksojo vieniša kolona. Stūkso griuvėsiai. Dominuoja pilka. Dominavo barokas. Bokštas dominuoja. Iškilo dangoraižis. Iškyla klausimas. Iškilo rajonas. Atsivėrė panorama. Atsiveria vaizdas. Durys atsivėrė. Apželdino kiemą. Apželdina stogus. Apželdinkime balkonus! Apstatė butą. Apstato kabinetą. Skoningai apstatė.**
+- **Miesto urbanistas. Urbanistų ginčas. Urbanistė piešia. Tilto projektuotojas. Projektuotojo klaida. Projektuotoja tyli. Namų statytojas. Statytojų pažadai. Statytoja atsakinga. Griežtas paveldosaugininkas. Paveldosaugininko leidimas. Paveldosaugininkė sutiko. Namo fasadas. Fasado spalva. Du fasadai. Buto interjeras. Interjero dizaineris. Šiltas interjeras.**
+- **Balta kolona. Kolonų eilė. Kolonos storis. Vilniaus arka. Arkos apačia. Po arka. Bažnyčios skliautas. Skliautų menė. Aukšti skliautai. Auksinis kupolas. Kupolo aukštis. Be kupolo. Pilies bokštelis. Namas su bokšteliu. Du bokšteliai. Sena varpinė. Varpinės laiptai. Lipa į varpinę. Platus karnizas. Karnizo kampas. Balandžiai ant karnizo. Gotikinis portalas. Portalo raižiniai. Pro portalą. Sienos niša. Nišoje stovi šventasis. Dvi nišos.**
+- **Raudona čerpė. Čerpių stogas. Nukrito čerpė. Žalios langinės. Uždaryk langines! Langinė girgžda. Ant palangės. Plati palangė. Palangėje miega katė. Aukštas slenkstis. Ant slenksčio. Perlipo slenkstį. Laiptų turėklai. Laikykis turėklų! Turėklai šalti. Sena palėpė. Palėpėje šalta. Palėpės langas. Jauki mansarda. Mansardos kaina. Gyvena mansardoje. Stiklinis priestatas. Priestato stogas. Stato priestatą. Stiklinta veranda. Verandoje pusryčiauja. Verandos grindys.**
+- **Viešbučio vestibiulis. Vestibiulyje šalta. Vestibiulio šviestuvas. Pilies menė. Menėje šoko. Karalių menės. Plona pertvara. Pertvarą griauna. Už pertvaros. Medinė sija. Sijos girgžda. Dešimt sijų. Tvirti pamatai. Pamatų gylis. Be pamatų. Ąžuolo rąstas. Rąstų siena. Neša rąstą. Tuščia patalpa. Patalpų nuoma. Drėgna patalpa. Tilto atrama. Atramos storis. Be atramos. Apvalus šviestuvas. Šviestuvo šviesa. Du šviestuvai. Parko suolas. Ant suolo. Ilgi suolai.**
+- **Storas mūras. Mūro sienos. Senas mūras. Pilkas betonas. Betono dėžė. Lieja betoną. Stiklas ir plienas. Plieno atramos. Tvirtas kaip plienas. Juodas granitas. Granito laiptai. Šlifuoja granitą. Byra tinkas. Po tinku freska. Tinko sluoksnis. Dažų sluoksnis. Trys sluoksniai. Storas sluoksnis. Lubų aukštis. Aukščio baimė. Dešimties metrų aukštyje. Gatvės plotis. Tilto plotis. Matuoja plotį. Kambario ilgis. Upės ilgis. Vienodo ilgio.**
+- **Ežero gylis. Dešimties metrų gylyje. Matuoja gylį. Pastato tūris. Didelis tūris. Tūrio pojūtis. Žemėlapio mastelis. Žmogaus mastelis. Nesuprato mastelio. Tikslus brėžinys. Brėžinių krūva. Skaito brėžinį. Miesto maketas. Maketo mastelis. Popierinis maketas. Pastato funkcija. Funkcijos ir formos. Neatlieka funkcijos. Tikslios proporcijos. Proporcijų pojūtis. Graži proporcija. Griežta simetrija. Simetrijos ašis. Be simetrijos.**
+- **Juodas kvadratas. Kvadrato forma. Piešia kvadratą. Ilgas stačiakampis. Stačiakampio formos. Du stačiakampiai. Stogo trikampis. Trikampio kampai. Trikampiai langai. Bokšto siluetas. Miesto siluetas. Silueto nesugadino. Tautinis ornamentas. Ornamentų knyga. Juostos ornamentas. Medžio raižinys. Raižinių paroda. Senas raižinys. Kuklus puošybos stilius. Puošyba dingo. Fasado puošyba.**
+- **Medinė architektūra. Architektūros paminklas. Studijuoja architektūrą. Baldų dizainas. Dizaino studija. Patogus dizainas. Miesto estetika. Estetikos klausimas. Tylos estetika. Plytų gotika. Gotikos šedevras. Vilniaus gotika. Vilniaus barokas. Baroko bažnyčia. Lenkų barokas. Renesanso kiemas. Renesansas Lietuvoje. Renesanso menas. Klasicizmo rūmai. Griežtas klasicizmas. Klasicizmas ir tvarka. Kauno modernizmas. Modernizmo vila. Modernizmas sensta.**
+- **Paveldosaugos taisyklės. Paveldosauga prieštarauja. Paveldosaugos skyrius. Pilies rekonstrukcija. Rekonstrukcijos kaina. Po rekonstrukcijos. Namo renovacija. Renovacijos planas. Bijo renovacijos. Senas statinys. Statinio amžius. Mediniai statiniai. Stiklinis dangoraižis. Dangoraižio šešėlis. Dangoraižių miestas. Tarpukario vila. Vilos sodas. Vila prie jūros. Senelių troba. Trobos kvapas. Troboje šilta. Dvaro svirnas. Svirno durys. Svirne muziejus. Senas grindinys. Grindinio akmenys. Slidus grindinys. Žalia veja. Pjauna veją. Vejos nemindyti! Rožių gėlynas. Gėlyno viduryje. Laisto gėlyną. Miesto panorama. Panoramos taškas. Fotografuoja panoramą. Namų jaukumas. Jaukumo trūksta. Kuria jaukumą.**
+- **Naudojimasis liftu. Naudojimosi taisyklės. Draudžiamas naudojimasis. Lankymosi laikas. Lankymasis nemokamas. Lankymasis muziejuje. Domėjimasis menu. Domėjimosi sritis. Rodo domėjimąsi. Keitimasis butais. Keitimosi sutartis. Keitimasis nuomonėmis. Žavėjimasis gamta. Žavėjimosi nerodė. Tylus žavėjimasis. Elgimosi taisyklės. Keistas elgimasis. Elgimasis svečiuose.**
+- **Betoninis tiltas. Betoninė tvora. Betoniniai laiptai. Plieninis tiltas. Plieninė sija. Plieniniai turėklai. Marmurinis paminklas. Marmurinė palangė. Marmurinės kolonos. Molinis puodas. Molinė grindų danga. Moliniai puodeliai. Šiaudinis stogas. Šiaudinė skrybėlė. Šiaudiniai stogai. Rąstinis namas. Rąstinė pirtis. Rąstinės sienos. Gotikinis bokštas. Gotikinė arka. Gotikiniai langai. Barokinis altorius. Barokinė bažnyčia. Barokiniai rūmai. Modernistinis fasadas. Modernistinė vila. Modernistiniai baldai. Architektūrinis konkursas. Architektūrinė detalė. Architektūriniai sprendimai.**
+- **Funkcionalus butas. Funkcionali virtuvė. Funkcionalūs baldai. Estetiškas sprendimas. Estetiška lentyna. Estetiški žibintai. Simetriškas fasadas. Simetriška puošyba. Simetriški langai. Apvalus stalas. Apvali aikštė. Apvalūs langai. Lenktas tiltas. Lenkta siena. Lenkti laiptai. Smailus bokštas. Smaili arka. Smailūs stogai. Plokščias stogas. Plokščia lėkštė. Plokščias laukas. Puošnus portalas. Puošni menė. Puošnūs rūmai. Talpus svirnas. Talpi spinta. Talpios patalpos.**
+- **Balkšvas tinkas. Balkšva šviesa. Balkšvi dūmai. Gelsvas fasadas. Gelsva siena. Gelsvi lapai. Rausvas granitas. Rausva plyta. Rausvi debesys. Pailgas langas. Pailga patalpa. Pailgi suolai. Posenis paltas. Posenė vila. Poseniai baldai. Pokreivis kaminas. Pokreivė tvora. Pokreiviai laiptai.**
+
+{Слова к тексту: **mėnulis** луна; **storis** толщина; **apačia** низ; **balandis (balandžiai)** голубь; **auksinis** золотой; **girgždėti, girgžda** скрипеть; **perlipti, perlipo** переступить; **stiklintas (stiklinta)** застеклённый; **lieti, lieja** лить; **šlifuoti, šlifuoja** шлифовать; **birti, byra** осыпаться; **vienodas (vienodo)** одинаковый; **pojūtis** чувство; **krūva** куча; **popierinis** бумажный; **ašis** ось; **mindyti (nemindyti)** топтать; **vidurys (viduryje)** середина; **tyla (tylos)** тишина; **skoningai** со вкусом; **sugadinti (nesugadino)** испортить; **skrybėlė** шляпа.||Words for the text: **mėnulis** moon; **storis** thickness; **apačia** bottom; **balandis (balandžiai)** pigeon; **auksinis** golden; **girgždėti, girgžda** to creak; **perlipti, perlipo** to step over; **stiklintas (stiklinta)** glazed; **lieti, lieja** to pour; **šlifuoti, šlifuoja** to polish; **birti, byra** to crumble; **vienodas (vienodo)** equal; **pojūtis** sense; **krūva** heap; **popierinis** paper; **ašis** axis; **mindyti (nemindyti)** to trample; **vidurys (viduryje)** middle; **tyla (tylos)** silence; **skoningai** tastefully; **sugadinti (nesugadino)** to spoil; **skrybėlė** hat.}
+
+EX 3 1 {Послушайте экскурсовода. Запишите||Listen to the guide. Write down}: {какой это дом, крыша и окна, что было внутри, что теперь||what house it is, its roof and windows, what was inside, what is there now}.
+
+EX 4 1 {Найдите лишнее слово||Find the odd one out}
+
+1. **kupolas · bokštelis · varpinė · veja**
+2. **betonas · plienas · granitas · barokas**
+3. **aukštis · plotis · ilgis · slenkstis**
+4. **balkšvas · gelsvas · rausvas · talpus**
+5. **gotika · renesansas · klasicizmas · palėpė**
+
+EX 5 1 {Верно или неверно? Диалоги и текст||True or false? Dialogues and text}
+
+1. **Gyventojai susitarė dėl vienos spalvos.** ({диалог 1||dialogue 1})
+2. **Dangoraižis turi penkis aukštus.** ({диалог 4||dialogue 4})
+3. **Apdovanotas suolas visada pilnas.** ({диалог 5||dialogue 5})
+4. **Senasis architektas gynė savo pastatą.** ({текст||text})
+5. **Laiptai liko, nors rūmų nebėra.** ({текст||text})
+
+{Слова к тексту: **nebėra** больше нет.||Words for the text: **nebėra** is no longer.}
+
+{**Итог шага:** 90% (14 из 15).||**Step result:** 90% (14 of 15).}
+
+## {Шаг 3. Новая грамматика||Step 3. New grammar}
+
+### {Творительный или **su**||Instrumental or **su**}
+
+{Признак, без которого вещь не представить, стоит в творительном без предлога, обычно с прилагательным. Отдельная прибавка: **su**.||A feature that belongs to the thing takes the bare instrumental, usually with an adjective. A separate extra takes **su**.}
+
+| {Признак||Feature} | {Прибавка||Extra} |
+|---|---|
+| **namas raudonu stogu** | **namas su garažu** |
+| **senukas pilku paltu** | **senukas su šunimi** |
+| **mergaitė mėlynomis akimis** | **mergaitė su skėčiu** |
+
+### {Сильное отрицание||Emphatic negation}
+
+| {Модель||Pattern} | {Пример||Example} |
+|---|---|
+| **nė vienas, nė kiek** | **Neįėjo nė vienas. Nepavargau nė kiek.** |
+| **nė** + {родительный||genitive} | **Nėra nė gyvos dvasios. Neištarė nė žodžio.** |
+| **nei …, nei …** | **Nei gražus, nei funkcionalus.** |
+| **nieku gyvu** | **Nieku gyvu nesutiksiu!** |
+
+### {**Po-**, **-svas**, **-okas**: «слегка»||**Po-**, **-svas**, **-okas**: slightly}
+
+**senas → posenis · kreivas → pokreivis · baltas → balkšvas · geltonas → gelsvas · didelis → didokas · brangus → brangokas**
+
+### {Возвратные существительные||Reflexive nouns}
+
+| {Падеж||Case} | **naudotis → naudojimasis** |
+|---|---|
+| {Им.||Nom.} | **naudojimasis** |
+| {Род.||Gen.} | **naudojimosi** |
+| {Дат.||Dat.} | **naudojimuisi** |
+| {Вин.||Acc.} | **naudojimąsi** |
+| {Тв.||Ins.} | **naudojimusi** |
+
+{Местного падежа и множественного числа почти не бывает.||The locative and the plural are hardly ever used.}
+
+{Слова к тексту: **senukas** старичок; **didokas** великоватый; **brangokas** дороговатый; **naudotis** пользоваться.||Words for the text: **senukas** old man; **didokas** biggish; **brangokas** rather expensive; **naudotis** to use.}
+
+EX 6 2 {Выберите форму||Choose the form}
+
+1. **Tai namas raudonu stogu / su raudonas stogas.**
+2. **Nėra nė gyva dvasia / gyvos dvasios.**
+3. **Pastatas nei gražus, nei / ir patogus.**
+4. **Lifto naudojimosi / naudojimasis taisyklės**
+5. **Baldai poseni / poseniai, bet tvirti.**
+6. **Nieku gyvu sutiksiu / nesutiksiu!**
+
+
+EX 7 3 {Скажите короче, творительным||Shorten it with the instrumental}. **Namas, kurio stogas raudonas → namas raudonu stogu** 1 **bažnyčia, kurios bokštai smailūs** 2 **vila, kurios langinės žalios** 3 **vyras, kurio balsas žemas** 4 **salė, kurios lubos aukštos**
+
+EX 8 3 {Замените глагол существительным||Turn the verb into a noun} 1 **domėtis menu → … menu** 2 **keistis nuomonėmis → … nuomonėmis** 3 **taisyklės, kaip elgtis → … taisyklės** 4 **laikas, kada galima lankytis → … laikas**
+
+{Слова к тексту: **lankytis** посещать, бывать; **žemas** низкий; **keistis** обмениваться.||Words for the text: **lankytis** to visit; **žemas** low; **keistis** to exchange.}
+
+{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+
+## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
+
+EX 9 3 {Вставьте глагол||Put in the verb}
+
+1. **Senąją gamyklą …** (griauti, {сейчас, безличное «сносят»||now, "they are demolishing"})
+2. **Nuo kalno … miesto panorama.** (atsiverti, {сейчас||now})
+3. **Kas … šį tiltą?** (suprojektuoti, {прошлое||past})
+4. **Aikštę … granitu.** (grįsti, {прошлое||past})
+5. **Per audrą … priestatas.** (sugriūti, {прошлое||past})
+6. **Vakare katedrą … šviestuvai.** (apšviesti, {сейчас||now})
+
+EX 10 3 {Поставьте слово в скобках в нужную форму||Put the word in brackets into the right form}
+
+1. **Bijau …** (aukštis)
+2. **Laikykis …** (turėklai)
+3. **Sėdi ant …** (slenkstis)
+4. **… taisyklės** (naudojimasis)
+5. **Troba be …** (pamatai)
+6. **Senojo … amžius** (statinys)
+
+
+EX 11 3 {Диктант||Dictation}: {запишите пять строк||write the five lines you hear}.
+
+EX 12 4 {Составьте фразу||Put the words in order}
+
+1. **raudonu / namas / tai / langais / stogu / plačiais / ir**
+2. **nė / aikštėje / dvasios / gyvos / nėra**
+3. **nei / statinys / gražus / patogus / nei**
+4. **atsiveria / panorama / varpinės / iš / miesto**
+5. **nieku / griauti / laiptų / neleisime / gyvu**
+
+EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
+
+1. {Это дом с красной крышей и широкими окнами.||It is a house with a red roof and wide windows.}
+2. {На площади ни души.||There is not a soul in the square.}
+3. {Здание ни красивое, ни удобное.||The building is neither beautiful nor comfortable.}
+4. {Ни за что не соглашусь!||I will not agree for anything!}
+5. {Мебель староватая, но уютная.||The furniture is oldish but cosy.}
+6. {Кто спроектировал этот мост?||Who designed this bridge?}
+
+EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
+
+1. Tai namas su raudonu stogas.
+2. Nėra nė gyva dvasia.
+3. Nieku gyvu sutiksiu.
+4. Bijau aukštio.
+5. Lankymasio laikas nuo dešimtos.
+
+{**Итог шага:** 80% на каждой ступени.||**Step result:** 80% on each rung.}
+
+## {Шаг 5. Говорим и пишем сами||Step 5. Use it}
+
+EX 15 5 {Снести или сохранить?||Pull down or keep?} {Вчетвером: застройщик, специалист по наследию, житель, градостроитель. Предмет спора: пустой бетонный кинотеатр 1974 года в центре. Каждый описывает здание одной фразой в творительном и даёт два довода. Найдите решение, которое никого не радует, но всех устраивает.||In fours: a developer, a heritage officer, a resident, an urban planner. At stake: an empty concrete cinema from 1974 in the centre. Each describes the building in one phrase with the instrumental and gives two arguments. Find a solution that delights nobody but suits everyone.}
+
+EX 16 5 {Портрет здания||Portrait of a building}. {Напишите 180–200 слов о здании, мимо которого вы часто ходите. Внешний вид, материал, стиль, люди, ваш вывод. Обязательны три признака в творительном, два сильных отрицания, одно прилагательное с **po-** и одно возвратное существительное.||Write 180 to 200 words about a building you often walk past. Its look, material, style, people, your conclusion. You must use three features in the instrumental, two emphatic negatives, one adjective with **po-** and one reflexive noun.}
+
+{Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
+
+- {Признаки без **su**: **smailiu stogu**||Features without **su**: **smailiu stogu**}
+- {После **nė** глагол с **ne-**||With **nė** the verb has **ne-**}
+- {**aukščio, pločio, slenksčio** с -č-||**aukščio, pločio, slenksčio** with -č-}
+- {**naudojimosi**, а не «naudojimasio»||**naudojimosi**, not "naudojimasio"}
+- {Здание показано через людей||The building is shown through its people}
+
+## {Шаг 6. Тест||Step 6. Unit test}
+
+{20 заданий по одному баллу. **16 баллов открывают урок 68.** Задания 15–20 повторяют уроки 1–66.||20 items, one point each. **16 points open unit 68.** Items 15 to 20 repeat units 1 to 66.}
+
+| {№||Item} | {Задание||Task} | {Ступень||Rung} | {Тема||Topic} |
+|---|---|---|---|
+| 1 | {Послушайте||Listen}. {Что открывается с колокольни?||What can be seen from the bell tower?} | 1 | {Слова||Words} |
+| 2 | {Послушайте||Listen}. {Что решили сделать с виллой?||What was decided about the villa?} | 1 | {Слова||Words} |
+| 3 | {Что значит **skliautas**?||What does **skliautas** mean?} | 1 | {Слова||Words} |
+| 4 | {Помещение под самой крышей||A space right under the roof}: **palėpė / vestibiulis / varpinė** | 1 | {Слова||Words} |
+| 5 | **vila žalios langinės / žaliomis langinėmis** | 2 | {Признак||Feature} |
+| 6 | **Nėra nė vieno / vienas.** | 2 | {Отрицание||Negation} |
+| 7 | **Statinys … gražus, … patogus.** ({ни… ни||neither… nor}) | 3 | {Отрицание||Negation} |
+| 8 | **Nieku … nesutiksiu!** | 3 | {Отрицание||Negation} |
+| 9 | **senas → po…** | 3 | {Слегка||Slightly} |
+| 10 | **… taisyklės** (elgimasis) | 3 | {Возвратные||Reflexive nouns} |
+| 11 | **dešimties metrų …** (aukštis, {где||where}) | 3 | {Слова-исключения||Special words} |
+| 12 | **Namą …** (perstatyti, {прошлое||past}) | 3 | {Глаголы||Verbs} |
+| 13 | {Составьте||Put in order}: **stogu / troba / šiaudiniu / sena** | 4 | {Фразы||Phrases} |
+| 14 | {По-литовски: «На площади ни души».||In Lithuanian: *There is not a soul in the square.*} | 4 | {Фразы||Phrases} |
+| 15 | **Nebuvo nė vieno, kuris … supratęs.** ({поняли все||everybody understood}) | 3 | {Урок 66||Unit 66} |
+| 16 | **Verkė … džiaugsmo.** | 3 | {Урок 66||Unit 66} |
+| 17 | **Tėvui …, dukra grįžo.** (mirti) | 3 | {Урок 65||Unit 65} |
+| 18 | **Mes … faktais.** (remtis, {сейчас||now}) | 3 | {Урок 64||Unit 64} |
+| 19 | **Nepaisant …, minia stovėjo.** (šaltis) | 3 | {Урок 63||Unit 63} |
+| 20 | **Kalbėjau su proseneliu, …** (muitininkas) | 3 | {Урок 62||Unit 62} |
+
+{Слова к тексту: **dukra** дочь.||Words for the text: **dukra** daughter.}
+
+## {На что обратить внимание||Notes for English speakers}
+
+@ru
+- «Дом с красной крышей»: **namas raudonu stogu**. Предлог **su** здесь звучит как «дом и при нём крыша».
+- «Ни души»: **nė gyvos dvasios**, родительный. Глагол тоже с отрицанием.
+- **Nė** (одно «ни») и **nei… nei** (ни… ни) пишутся по-разному.
+- **Aukštas** «этаж» и «высокий», **aukštis** «высота».
+- **Mūras** это кладка, **siena** стена вообще.
+@en
+- *A house with a red roof* → **namas raudonu stogu**. With **su** it sounds like a house plus a roof.
+- *Not a soul* → **nė gyvos dvasios**, genitive, and the verb is negative too.
+- **Nė** is *not a single*, **nei… nei** is *neither… nor*.
+- **Aukštas** is both *floor* and *tall*; **aukštis** is *height*.
+- *-ish* → **po-** or **-svas**: **posenis** oldish, **gelsvas** yellowish.
+@end
+
+## {Тексты для чтения вслух||Texts to read aloud or record}
+
+| {Упражнение||Exercise} | {Текст||Text} |
+|---|---|
+| 3 | **Prieš jus – tarpukario vila apvaliais langais ir plokščiu stogu. Ją suprojektavo Kauno architektas savo žmonai pianistei, todėl svetainė ovali: taip geriau skamba fortepijonas. Po karo čia įkurdintos šešios šeimos, atsirado pertvaros, dingo veranda. Dabar vila rekonstruota, joje veikia dizaino mokykla. Fortepijono nėra, bet akustika liko.** |
+| 11 | 1 **Tai namas raudonu stogu ir plačiais langais.** · 2 **Aikštėje nėra nė gyvos dvasios.** · 3 **Statinys nei gražus, nei patogus.** · 4 **Iš varpinės atsiveria miesto panorama.** · 5 **Nieku gyvu neleisime griauti laiptų.** |
+| {Тест||Test} 1 | **Iš varpinės atsiveria senamiesčio panorama.** |
+| {Тест||Test} 2 | **Vilą nutarta ne griauti, o rekonstruoti.** |
+
+{Слова к тексту: **ovalus (ovali)** овальный; **įkurdintas (įkurdintos)** поселённый; **akustika** акустика; **nutarta** решено.||Words for the text: **ovalus (ovali)** oval; **įkurdintas (įkurdintos)** housed; **akustika** acoustics; **nutarta** it was decided.}
+
+## {Ответы||Answers}
+
+| {Упражнение||Exercise} | {Ответы||Answers} |
+|---|---|
+| 1 | 1 **Nebuvo nė vieno, kuris nebūtų verkęs.** · 2 **Negalėjau nesijuokti.** · 3 **Kas gi nemėgsta kino?** · 4 **Nebuvo nė vieno, kuris nebūtų supratęs.** |
+| 2 | {возможный ответ||a possible answer}: **Užaugau mediniame name žaliomis langinėmis. Laiptai buvo pokreiviai, stogas leido vandenį, bet verandoje visada kvepėjo obuoliais.** |
+| 3 | {вилла межвоенного времени · плоская крыша, круглые окна · овальная гостиная с фортепиано, потом шесть семей · школа дизайна||an interwar villa · a flat roof and round windows · an oval living room with a piano, later six families · a design school} |
+| 4 | 1 **veja** · 2 **barokas** · 3 **slenkstis** · 4 **talpus** · 5 **palėpė** |
+| 5 | {1 неверно · 2 верно · 3 неверно · 4 неверно · 5 верно||1 false · 2 true · 3 false · 4 false · 5 true} |
+| 6 | 1 **raudonu stogu** · 2 **gyvos dvasios** · 3 **nei** · 4 **naudojimosi** · 5 **poseniai** · 6 **nesutiksiu** |
+| 7 | 1 **bažnyčia smailiais bokštais** · 2 **vila žaliomis langinėmis** · 3 **vyras žemu balsu** · 4 **salė aukštomis lubomis** |
+| 8 | 1 **domėjimasis menu** · 2 **keitimasis nuomonėmis** · 3 **elgimosi taisyklės** · 4 **lankymosi laikas** |
+| 9 | 1 **griauna** · 2 **atsiveria** · 3 **suprojektavo** · 4 **grindė** · 5 **sugriuvo** · 6 **apšviečia** |
+| 10 | 1 **aukščio** · 2 **turėklų** · 3 **slenksčio** · 4 **naudojimosi** · 5 **pamatų** · 6 **statinio** |
+| 12 | 1 **Tai namas raudonu stogu ir plačiais langais.** · 2 **Aikštėje nėra nė gyvos dvasios.** · 3 **Statinys nei gražus, nei patogus.** · 4 **Iš varpinės atsiveria miesto panorama.** · 5 **Nieku gyvu neleisime griauti laiptų.** |
+| 13 | 1 **Tai namas raudonu stogu ir plačiais langais.** · 2 **Aikštėje nėra nė gyvos dvasios.** · 3 **Pastatas nei gražus, nei patogus.** · 4 **Nieku gyvu nesutiksiu!** · 5 **Baldai poseniai, bet jaukūs.** · 6 **Kas suprojektavo šį tiltą?** |
+| 14 | 1 **Tai namas raudonu stogu.** · 2 **Nėra nė gyvos dvasios.** · 3 **Nieku gyvu nesutiksiu.** · 4 **Bijau aukščio.** · 5 **Lankymosi laikas nuo dešimtos.** |
+| {Тест||Test} | 1) {панорама старого города||a panorama of the old town} · 2) {не сносить, а реконструировать||not to demolish but to reconstruct it} · 3) {свод||vault} · 4) **palėpė** · 5) **žaliomis langinėmis** · 6) **vieno** · 7) **nei, nei** · 8) **gyvu** · 9) **posenis** · 10) **elgimosi** · 11) **aukštyje** · 12) **perstatė** · 13) **Sena troba šiaudiniu stogu.** · 14) **Aikštėje nėra nė gyvos dvasios.** · 15) **nebūtų** · 16) **iš** · 17) **mirus** · 18) **remiamės** · 19) **šalčio** · 20) **muitininku** |
+
+{Слова к тексту: **žemas (žemu)** низкий; **kvepėti, kvepėjo** пахнуть.||Words for the text: **žemas (žemu)** low; **kvepėti, kvepėjo** to smell of.}
+
+{В упражнениях 12 и 13 порядок слов может быть другим, если формы верны.||In exercises 12 and 13 another word order is fine when the forms are right.}
