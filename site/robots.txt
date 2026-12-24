@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lt_course.jekyll2026.duckdns.org/sitemap.xml

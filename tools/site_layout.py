@@ -74,6 +74,33 @@ def answers(soup):
     return out, notes
 
 
+def variants(s):
+    """'kitaip (antraip)' -> kitaip|antraip; 'ruginė (rugių) duona' -> ruginė duona|rugių duona"""
+    m = re.fullmatch(r"(.*?)(\S+) \(([^)]+)\)(.*)", s)
+    return "|".join([m[1] + m[2] + m[4], m[1] + m[3] + m[4], s]) if m else s
+
+
+def gaps(B, lists, answer, x, t):
+    """Input fields where a numbered line has one gap and the answers give one Lithuanian form for it."""
+    got = {}
+    for s in answer.select("span"):
+        m = re.fullmatch(r'(\d+)\)? <b lang="lt">([^<]*)</b>', s.decode_contents())
+        if m:
+            got[int(m[1])] = m[2]
+    n = 0
+    for ol in lists:
+        for i, li in enumerate(ol.find_all("li", recursive=False), int(ol.get("start", 1))):
+            nodes = [s for s in li.find_all(string=re.compile("…"))]
+            if i not in got or len(nodes) != 1 or nodes[0].count("…") != 1:
+                continue
+            a, b = nodes[0].split("…")
+            field = B.new_tag("input", attrs={"class": "gap", "data-x": x, "data-a": variants(got[i]), "lang": "lt", "aria-label": f'{t["gap"]} {i}',
+                                              "autocomplete": "off", "autocapitalize": "off", "spellcheck": "false"})
+            nodes[0].replace_with(a, field, B.new_tag("span", attrs={"class": "say", "role": "status"}), b)
+            n += 1
+    return BeautifulSoup(f'<div class="try" data-x="{x}"><button type="button" class="btn">{t["check"]}</button><output></output></div>', "html.parser") if n else None
+
+
 def shape(body, key, t, lt):
     """HTML of the page and of the answers -> (page, answers, count of exercises, count with an answer)."""
     B, K = BeautifulSoup(body, "html.parser"), BeautifulSoup(key, "html.parser")
@@ -82,7 +109,7 @@ def shape(body, key, t, lt):
 
     def check(k):
         extra = "".join(h for nums, h in notes if k in nums)
-        return BeautifulSoup(f'<details class="check"><summary>{t["check"]}</summary><div>{ans[k]}{extra}</div></details>', "html.parser")
+        return BeautifulSoup(f'<details class="check"><summary>{t["show"]}</summary><div>{ans[k]}{extra}</div></details>', "html.parser")
 
     def title(p, tag="h3"):
         h = B.new_tag(tag)
@@ -101,7 +128,11 @@ def shape(body, key, t, lt):
     def close():
         nonlocal cur, done
         if cur is not None and cur["data-n"] in ans:
-            cur.append(check(cur["data-n"]))
+            c = check(cur["data-n"])
+            box = gaps(B, cur.find_all("ol"), c, cur["data-n"], t)
+            if box:
+                cur.append(box)
+            cur.append(c)
             done += 1
         cur = None
 
@@ -166,10 +197,20 @@ def shape(body, key, t, lt):
             k = {"А": "A", "В": "B", "С": "C", "Е": "E"}.get(k)
         if k in ans:
             nxt = h.find_next_sibling("h2")
-            nxt.insert_before(check(k)) if nxt else B.append(check(k))
+            c, lists = check(k), []
+            for x in h.find_next_siblings():
+                if x.name == "h2":
+                    break
+                lists += [x] if x.name == "ol" else []
+            box = gaps(B, lists, c, k, t)
+            for ol in lists:
+                ol["class"] = ["part"]
+            for x in [box, c]:
+                if x:
+                    nxt.insert_before(x) if nxt else B.append(x)
             done += 1
-    foot = B.new_tag("div", attrs={"class": "end"})
-    B.append(foot)
+    for i, h in enumerate(heads):
+        h["id"] = f"s{i}"
     return str(B), str(K), total, done
 
 
