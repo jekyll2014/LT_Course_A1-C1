@@ -339,7 +339,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Хотя, хоть и, всё равно||Although, even if, all the same}
+### {Уступка: хотя, хоть и, всё равно||Concession: although, even if, all the same}
 
 | {Что||What} | {Где стоит||Position} | {Пример||Example} |
 |---|---|---|
@@ -349,7 +349,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {После **nors** второе «но» не нужно: **nors lijo, atėjome**.||After **nors** no second "but" is needed: **nors lijo, atėjome**.}
 
-### {Все, каждый, никто||Everyone, each, no one}
+### {Visi, kiekvienas, niekas в падежах||Visi, kiekvienas, niekas in the cases}
 
 | {Падеж||Case} | **visi** | **kiekvienas** | **niekas** |
 |---|---|---|---|
@@ -360,7 +360,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {**Kiekvienas** с глаголом в единственном числе, **visi** во множественном. С **niekas** всегда **ne-**.||**Kiekvienas** goes with a singular verb, **visi** with the plural. **Niekas** always needs **ne-**.}
 
-### {Как я к этому отношусь||How I see it}
+### {Вводные слова: как я к этому отношусь||Comment words: how I see it}
 
 | {Уверен||Sure} | {Не совсем||Not quite} | {Моё мнение||My view} |
 |---|---|---|

@@ -281,6 +281,14 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {От инфинитива: **spręs-ti → spręstinas**. Значит «то, что следует (или стоит) сделать». Согласуется с существительным.||From the infinitive: **spręs-ti → spręstinas**. It means "to be done" or "worth doing" and agrees with its noun.}
 
+{Окончания:||The endings:}
+
+| {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+|---|---|---|---|
+| **-tinas** | **-tina** | **-tini** | **-tinos** |
+
+{Примеры:||Examples:}
+
 | {Род, число||Gender, number} | {Форма||Form} | {Пример||Example} |
 |---|---|---|
 | {м., ед.||m. sg.} | **spręstinas** | **Klausimas spręstinas šiandien.** |

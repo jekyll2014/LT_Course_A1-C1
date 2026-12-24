@@ -165,17 +165,31 @@ EX 5 1 {Прочитайте. Верно или неверно?||Read. True or f
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Глаголы на -a||Verbs in -a}
+### {Настоящее время: глаголы на -a||The present tense: verbs in -a}
 
-{У литовского глагола три главные формы. Сейчас нужна вторая, форма «он»: **dirba**. Если она оканчивается на **-a**, другие лица образуются так:||A Lithuanian verb has three main forms. Now you need the second one, the "he" form: **dirba**. If it ends in **-a**, the other persons are:}
+{У литовского глагола три главные формы, и учить их лучше сразу вместе: **dirbti, dirba, dirbo**. Первая отвечает на вопрос «что делать?». От неё образуются будущее время и повелительная форма. От второй образуется настоящее время, от третьей прошедшее. Сейчас нам нужно настоящее время, поэтому берём вторую форму: **dirba**. Уберите у неё последнее **-a** и добавьте окончание нужного лица.||A Lithuanian verb has three main forms, and it is best to learn them together: **dirbti, dirba, dirbo**. The first one means "to work", and it also gives the future tense and the imperative. The second gives the present tense, the third gives the past tense. Now we need the present, so we take the second form: **dirba**. Drop its final **-a** and add the ending of the person you need.}
+
+{Окончания личных форм учите как таблицу: они одинаковы у всех глаголов этого типа.||Learn the personal endings as a table: they are the same for all verbs of this type.}
+
+{Общее правило: слева вторая форма на **-a**, справа на **-ia**.||The general rule: on the left the second form ends in **-a**, on the right in **-ia**.}
+
+| | **-a** | **-ia** |
+|---|---|---|
+| **aš** | **-u** | **-iu** |
+| **tu** | **-i** | **-i** |
+| **jis, ji, jie, jos** | **-a** | **-ia** |
+| **mes** | **-ame** | **-iame** |
+| **jūs** | **-ate** | **-iate** |
+
+{Примеры:||Examples:}
 
 | | **dirbti** | **gyventi** | **laukti** | **studijuoti** |
 |---|---|---|---|---|
-| **aš** -u | **dirbu** | **gyvenu** | **laukiu** | **studijuoju** |
-| **tu** -i | **dirbi** | **gyveni** | **lauki** | **studijuoji** |
-| **jis, ji, jie, jos** -a | **dirba** | **gyvena** | **laukia** | **studijuoja** |
-| **mes** -ame | **dirbame** | **gyvename** | **laukiame** | **studijuojame** |
-| **jūs** -ate | **dirbate** | **gyvenate** | **laukiate** | **studijuojate** |
+| **aš** | **dirbu** | **gyvenu** | **laukiu** | **studijuoju** |
+| **tu** | **dirbi** | **gyveni** | **lauki** | **studijuoji** |
+| **jis, ji, jie, jos** | **dirba** | **gyvena** | **laukia** | **studijuoja** |
+| **mes** | **dirbame** | **gyvename** | **laukiame** | **studijuojame** |
+| **jūs** | **dirbate** | **gyvenate** | **laukiate** | **studijuojate** |
 
 {Так же: **pietauti (pietauja)** и уже знакомый **kalbėti (kalba)**. Отрицание пишут слитно: **nedirbu**, **negyvena**.||**Pietauti (pietauja)** and **kalbėti (kalba)**, which you know, follow the same pattern. The negative is one word: **nedirbu**, **negyvena**.}
 

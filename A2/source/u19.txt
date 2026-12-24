@@ -241,7 +241,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Прошедшее: **eina → ėjo**, поэтому **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. Отрицание **ne-** стоит впереди: **neišėjo**.||The past of **eina** is **ėjo**, so **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. The negative **ne-** comes first: **neišėjo**.}
 
-### {Какой дорогой? Без предлога||Which way? No preposition}
+### {Какой дорогой? Творительный падеж без предлога||Which way? The instrumental without a preposition}
 
 | {Что?||What?} | {По чему?||Along what?} |
 |---|---|

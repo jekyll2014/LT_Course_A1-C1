@@ -278,6 +278,16 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Если тот, кто говорит, и тот, о ком речь, это одно лицо, вместо **kad** можно поставить причастие в именительном падеже. Оно согласуется с подлежащим.||When the speaker talks about himself or herself, a nominative participle can replace **kad**. It agrees with the subject.}
 
+{Окончания:||The endings:}
+
+| | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+|---|---|---|---|---|
+| {сейчас: вторая форма на -a, -o||present: second form in -a, -o} | **-ąs** | **-anti** | **-ą** | **-ančios** |
+| {сейчас: на -i||present: in -i} | **-įs** | **-inti** | **-į** | **-inčios** |
+| {раньше||past} | **-ęs** | **-usi** | **-ę** | **-usios** |
+
+{Примеры:||Examples:}
+
 | {Кто||Who} | {Сейчас||Present} | {Раньше||Past} |
 |---|---|---|
 | **jis** | **sakosi žinąs** | **sakosi matęs** |
@@ -287,7 +297,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Глаголы: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. В настоящем времени мужской род короткий: **žinąs, dirbąs, esąs**.||Verbs: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. In the present the masculine is short: **žinąs, dirbąs, esąs**.}
 
-### {Сам не видел||I was not a witness}
+### {Чужие слова: сам не видел||Hearsay: I was not a witness}
 
 | {Средство||Means} | {Пример||Example} | {Что слышит собеседник||What the listener hears} |
 |---|---|---|

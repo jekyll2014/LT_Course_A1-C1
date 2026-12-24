@@ -306,6 +306,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Прилагательное плюс старое местоимение **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. Такая форма говорит, что предмет известен, единственный или входит в название.||The adjective plus the old pronoun **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. It says that the thing is known, the only one, or part of a name.}
 
+{Окончания:||The endings:}
+
+| | {он||masculine} | {она||feminine} | {они||plural m} | {они (женский род)||plural f} |
+|---|---|---|---|---|
+| {именительный||nominative} | **-asis** | **-oji** | **-ieji** | **-osios** |
+| {родительный||genitive} | **-ojo** | **-osios** | **-ųjų** | **-ųjų** |
+| {дательный||dative} | **-ajam** | **-ajai** | **-iesiems** | **-osioms** |
+| {винительный||accusative} | **-ąjį** | **-ąją** | **-uosius** | **-ąsias** |
+| {творительный||instrumental} | **-uoju** | **-ąja** | **-aisiais** | **-osiomis** |
+| {местный||locative} | **-ajame** | **-ojoje** | **-uosiuose** | **-osiose** |
+
+{Примеры:||Examples:}
+
 | | {он||masculine} | {она||feminine} | {они||plural m / f} |
 |---|---|---|---|
 | {именительный||nominative} | **senasis** | **senoji** | **senieji / senosios** |

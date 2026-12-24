@@ -235,7 +235,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Человек, который что-то чувствует, стоит в дательном падеже: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**||The person who feels something is in the dative: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**}
 
-### {Болит||It hurts}
+### {Болит: skauda и винительный падеж||It hurts: skauda and the accusative}
 
 | {Кому?||To whom?} | {Глагол||Verb} | {Что? Винительный||What? Accusative} |
 |---|---|---|
@@ -244,20 +244,28 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Форма **skauda** не меняется: **skauda ranką, skauda rankas**.||The form **skauda** never changes: **skauda ranką, skauda rankas**.}
 
-### {Нужно||Need}
+### {Нужно: reikia и родительный падеж||Need: reikia and the genitive}
 
 | {Кому?||To whom?} | {Глагол||Verb} | {Чего? Родительный||What? Genitive} | {Или что делать?||Or an action} |
 |---|---|---|---|
 | **man** | **reikia** | **vaistų, vandens** | **gulėti, miegoti** |
 | **mums** | **nereikia** | **recepto** | **laukti** |
 
-### {От чего?||Against what?}
+### {От чего? nuo и родительный падеж||Against what? nuo and the genitive}
 
 {После **nuo** стоит родительный: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.||**Nuo** takes the genitive: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.}
 
-### {Как вы себя чувствуете?||How do you feel?}
+### {Возвратный глагол jaustis: как вы себя чувствуете?||The reflexive verb jaustis: how do you feel?}
 
-**jaučiuosi · jautiesi · jaučiasi · jaučiamės · jaučiatės**: **Kaip jaučiatės? Jaučiuosi gerai.**
+| | {Окончание||Ending} | **jaustis** |
+|---|---|---|
+| **aš** | **-iuosi** | **jaučiuosi** |
+| **tu** | **-iesi** | **jautiesi** |
+| **jis, ji, jie, jos** | **-iasi** | **jaučiasi** |
+| **mes** | **-iamės** | **jaučiamės** |
+| **jūs** | **-iatės** | **jaučiatės** |
+
+**Kaip jaučiatės? Jaučiuosi gerai.**
 
 EX 6 2 {Выберите форму||Choose the form}
 

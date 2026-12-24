@@ -258,6 +258,16 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {творительный||instrumental} | **manimi** | **tavimi** | **mumis** | **jumis** | **savimi** |
 | {местный||locative} | **manyje** | **tavyje** | **mumyse** | **jumyse** | **savyje** |
 
+{Он, она, они:||He, she, they:}
+
+| | **jis** | **ji** | **jie** | **jos** |
+|---|---|---|---|---|
+| {родительный||genitive} | **jo** | **jos** | **jų** | **jų** |
+| {дательный||dative} | **jam** | **jai** | **jiems** | **joms** |
+| {винительный||accusative} | **jį** | **ją** | **juos** | **jas** |
+| {творительный||instrumental} | **juo** | **ja** | **jais** | **jomis** |
+| {местный||locative} | **jame** | **joje** | **juose** | **jose** |
+
 {**Mano draugas** «мой друг», но **be manęs** «без меня»: **mano** отвечает на вопрос «чей».||**Mano draugas** is "my friend", but **be manęs** is "without me": **mano** answers "whose".}
 
 ### {Пойти за чем-то: родительный цели||Going to get something: the genitive of purpose}

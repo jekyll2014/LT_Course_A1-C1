@@ -242,18 +242,44 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Кому? Дательный множественного||To whom? The dative plural}
 
-| {Кто?||Nominative} | {Кому?||Dative} | {Окончание||Ending} |
+| {Окончание||Ending} | {Кто?||Nominative} | {Кому?||Dative} |
 |---|---|---|
-| **draugai, vaikai** | **draugams, vaikams** | **-ams** |
-| **broliai, svečiai** | **broliams, svečiams** | **-iams** |
-| **mamos, slaugytojos** | **mamoms, slaugytojoms** | **-oms** |
-| **katės, braškės** | **katėms, braškėms** | **-ėms** |
-| **žuvys, seserys, šunys** | **žuvims, seserims, šunims** | **-ims** |
-| **turgūs** | **turgums** | **-ums** |
+| **-ams** | **draugai, vaikai** | **draugams, vaikams** |
+| **-iams** | **broliai, svečiai** | **broliams, svečiams** |
+| **-oms** | **mamos, slaugytojos** | **mamoms, slaugytojoms** |
+| **-ėms** | **katės, braškės** | **katėms, braškėms** |
+| **-ims** | **žuvys, seserys, šunys** | **žuvims, seserims, šunims** |
+| **-ums** | **turgūs** | **turgums** |
 
 {Где нужен: **padėti, dėkoti, patarti, alergiškas, alergija, reikia, skaudėti (galvą)**. **Vaikams skauda gerklę.**||Where you need it: **padėti, dėkoti, patarti, alergiškas, alergija, reikia, skaudėti (galvą)**. **Vaikams skauda gerklę.**}
 
-### {Sirgti + чем||Sirgti + instrumental}
+### {Все окончания существительных||All noun endings}
+
+{Теперь вы знаете все падежи. Один предмет:||You now know all the cases. One thing:}
+
+| | **draugas** | **brolis** | **turgus** | **mama** | **katė** | **žuvis** |
+|---|---|---|---|---|---|---|
+| {именительный||nominative} | **-as** | **-is, -ys** | **-us** | **-a** | **-ė** | **-is** |
+| {родительный||genitive} | **-o** | **-io** | **-aus** | **-os** | **-ės** | **-ies** |
+| {дательный||dative} | **-ui** | **-iui** | **-ui** | **-ai** | **-ei** | **-iai** |
+| {винительный||accusative} | **-ą** | **-į** | **-ų** | **-ą** | **-ę** | **-į** |
+| {творительный||instrumental} | **-u** | **-iu** | **-umi** | **-a** | **-e** | **-imi** |
+| {местный||locative} | **-e** | **-yje** | **-uje** | **-oje** | **-ėje** | **-yje** |
+
+{Много предметов:||Many things:}
+
+| | **draugas** | **brolis** | **turgus** | **mama** | **katė** | **žuvis** |
+|---|---|---|---|---|---|---|
+| {именительный||nominative} | **-ai** | **-iai** | **-ūs** | **-os** | **-ės** | **-ys** |
+| {родительный||genitive} | **-ų** | **-ių** | **-ų** | **-ų** | **-ių** | **-ių** |
+| {дательный||dative} | **-ams** | **-iams** | **-ums** | **-oms** | **-ėms** | **-ims** |
+| {винительный||accusative} | **-us** | **-ius** | **-us** | **-as** | **-es** | **-is** |
+| {творительный||instrumental} | **-ais** | **-iais** | **-umis** | **-omis** | **-ėmis** | **-imis** |
+| {местный||locative} | **-uose** | **-iuose** | **-uose** | **-ose** | **-ėse** | **-yse** |
+
+{Слова на **-ius**, как **vaisius**, в единственном числе идут по образцу **turgus**, а во множественном по образцу **brolis**: **vaisiaus**, но **vaisiai, vaisių**.||Words in **-ius**, such as **vaisius**, follow **turgus** in the singular and **brolis** in the plural: **vaisiaus**, but **vaisiai, vaisių**.}
+
+### {Sirgti + творительный падеж||Sirgti + instrumental}
 
 {**Sergu gripu, sergi angina, serga plaučių uždegimu.** Предлога нет, как и в русском.||**Sergu gripu, sergi angina, serga plaučių uždegimu.** There is no preposition: "I am ill with flu".}
 
@@ -265,7 +291,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **rūko** | **neberūko** |
 | **yra laiko** | **nebėra laiko** |
 
-### {Лучше, чаще, раньше||Better, more often, earlier}
+### {Степени сравнения наречий: лучше, чаще, раньше||Comparing adverbs: better, more often, earlier}
 
 | {Как?||How?} | {Как ещё?||Comparative} |
 |---|---|

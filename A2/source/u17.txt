@@ -230,13 +230,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Кому? Дательный падеж||To whom? The dative}
 
-| {Кто?||Who?} | {Кому?||To whom?} | {Окончание||Ending} |
+| {Окончание||Ending} | {Кто?||Who?} | {Кому?||To whom?} |
 |---|---|---|
-| **kaimynas** | **kaimynui** | **-as → -ui** |
-| **brolis, traukinys** | **broliui, traukiniui** | **-is, -ys → -iui** |
-| **sūnus** | **sūnui** | **-us → -ui** |
-| **mama** | **mamai** | **-a → -ai** |
-| **senelė** | **senelei** | **-ė → -ei** |
+| **-as → -ui** | **kaimynas** | **kaimynui** |
+| **-is, -ys → -iui** | **brolis, traukinys** | **broliui, traukiniui** |
+| **-us → -ui** | **sūnus** | **sūnui** |
+| **-a → -ai** | **mama** | **mamai** |
+| **-ė → -ei** | **senelė** | **senelei** |
 
 {Слова-исключения: **sesuo → seseriai, duktė → dukteriai, moteris → moteriai, marti → marčiai, šuo → šuniui, žmogus → žmogui**. Перед -iui **t** и **d** меняются: **giminaitis → giminaičiui**.||Special words: **sesuo → seseriai, duktė → dukteriai, moteris → moteriai, marti → marčiai, šuo → šuniui, žmogus → žmogui**. Before -iui **t** and **d** change: **giminaitis → giminaičiui**.}
 

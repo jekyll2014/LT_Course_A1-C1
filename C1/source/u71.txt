@@ -313,7 +313,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {До такой степени, что||To such a degree that}
+### {Степень: taip…, kad и toks…, kad||Degree: taip…, kad and toks…, kad}
 
 | {К чему относится||What it goes with} | {Слово||Word} | {Пример||Example} |
 |---|---|---|

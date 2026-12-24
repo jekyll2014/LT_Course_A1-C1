@@ -214,13 +214,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {С чем? su и творительный падеж||With what? su and the instrumental}
 
-| {Что?||What?} | {С чем?||With what?} | {Окончание||Ending} |
+| {Окончание||Ending} | {Что?||What?} | {С чем?||With what?} |
 |---|---|---|
-| **pienas, draugas** | **su pienu, su draugu** | **-as → -u** |
-| **sūris, kepsnys** | **su sūriu, su kepsniu** | **-is, -ys → -iu** |
-| **medus, cukrus** | **su medumi, su cukrumi** | **-us → -umi** |
-| **citrina, mėsa** | **su citrina, su mėsa** | **-a → -a** |
-| **grietinė, varškė** | **su grietine, su varške** | **-ė → -e** |
+| **-as → -u** | **pienas, draugas** | **su pienu, su draugu** |
+| **-is, -ys → -iu** | **sūris, kepsnys** | **su sūriu, su kepsniu** |
+| **-us → -umi** | **medus, cukrus** | **su medumi, su cukrumi** |
+| **-a → -a** | **citrina, mėsa** | **su citrina, su mėsa** |
+| **-ė → -e** | **grietinė, varškė** | **su grietine, su varške** |
 
 {Перед -iu **t** меняется на **č**, **d** на **dž**: **dviratis → su dviračiu, medis → su medžiu**. Пока говорим так только об одном предмете.||Before -iu **t** turns into **č** and **d** into **dž**: **dviratis → su dviračiu, medis → su medžiu**. For now use it for one thing only.}
 
@@ -230,7 +230,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 **su cukrumi – be cukraus · su pienu – be pieno · su mėsa – be mėsos · su grietine – be grietinės**
 
-### {Вкусно, дорого||It is tasty, it is expensive}
+### {Форма на -u и -a: skanu, brangu, šilta||The form in -u and -a: skanu, brangu, šilta}
 
 {Когда вы говорите не о предмете, а обо всём сразу, прилагательное теряет **-s**.||When you speak about everything at once, not about one thing, the adjective loses its **-s**.}
 
@@ -242,7 +242,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **šiltas patiekalas, šilta košė** | **Čia šilta.** |
 | **šaltas vanduo** | **Čia šalta.** |
 
-### {Вежливая просьба||A polite request}
+### {Вежливая просьба: norėčiau, gal galėtumėte||A polite request: norėčiau, gal galėtumėte}
 
 {После **norėčiau** называют то, чего хотят, в родительном падеже: **Norėčiau kavos. Norėčiau ledų.** После **gal galėtumėte** стоит начальная форма глагола: **Gal galėtumėte atnešti sąskaitą?** Другие формы этих глаголов сейчас учить не нужно.||After **norėčiau** the thing you want is in the genitive: **Norėčiau kavos. Norėčiau ledų.** After **gal galėtumėte** use the basic form of the verb: **Gal galėtumėte atnešti sąskaitą?** You do not need other forms of these verbs yet.}
 

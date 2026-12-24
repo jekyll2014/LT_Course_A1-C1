@@ -227,6 +227,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Винительный множественного у прилагательных||The accusative plural of adjectives}
 
+{Окончания:||The endings:}
+
+| | {Какие?||Nominative} | {Вижу, беру||Accusative} |
+|---|---|---|
+| {мужской -as||masculine -as} | **-i** | **-us** |
+| {мужской -us||masculine -us} | **-ūs** | **-ius** |
+| {мужской -is||masculine -is} | **-iai, -i** | **-ius** |
+| {женский -a||feminine -a} | **-os** | **-as** |
+| {женский -i||feminine -i} | **-ios** | **-ias** |
+| {женский -ė||feminine -ė} | **-ės** | **-es** |
+
+{Примеры:||Examples:}
+
 | | {Какие?||Nominative} | {Вижу, беру||Accusative} |
 |---|---|---|
 | {мужской -as||masculine -as} | **juodi batai** | **juodus batus** |

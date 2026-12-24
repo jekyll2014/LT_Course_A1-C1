@@ -302,7 +302,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Шесть причин||Six kinds of cause}
+### {Предлоги причины: dėl, iš, nuo, per, už, dėka||Prepositions of cause: dėl, iš, nuo, per, už, dėka}
 
 | {Слово||Word} | {Когда||When} | {Пример||Example} |
 |---|---|---|

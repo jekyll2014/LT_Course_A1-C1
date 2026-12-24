@@ -322,7 +322,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {наречие||adverb} | {каким образом||in what way} | **atidus → atidžiai, sąmoningas → sąmoningai** |
 | {готовые||set phrases} | | **iš lėto, be galo, kaipmat, veltui, savaip** |
 
-### {Насколько я уверен||How sure I am}
+### {Слова уверенности: насколько я уверен||Words of certainty: how sure I am}
 
 | {Уверенность||Certainty} | {Слова||Words} |
 |---|---|
@@ -330,7 +330,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {скорее да||probably} | **tikriausiai, turbūt, matyt, ko gero** |
 | {может быть||perhaps} | **galbūt, gal** |
 
-### {Совет и запрет||Advice and prohibition}
+### {Совет и запрет: слова с инфинитивом||Advice and prohibition: words with the infinitive}
 
 {Все с инфинитивом||All with the infinitive}: **pravartu žinoti · vertėtų pailsėti · privalu registruotis · nevalia šiukšlinti · tenka laukti**. {Кому: дательный||For whom: dative}: **Tau vertėtų pailsėti. Man teko laukti.** {Но||But} **privalėti** {с именительным||takes the nominative}: **Tu privalai žinoti.**
 

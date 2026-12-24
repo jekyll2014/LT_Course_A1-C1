@@ -261,7 +261,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **„Sirgau.“** | **Ji sakė, kad sirgo.** |
 | **„Ateisiu.“** | **Ji sakė, kad ateis.** |
 
-### {Связываем мысли||Joining ideas}
+### {Союзы kadangi, nors, tačiau||The conjunctions kadangi, nors, tačiau}
 
 | {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|

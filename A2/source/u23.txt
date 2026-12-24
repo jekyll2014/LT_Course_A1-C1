@@ -238,7 +238,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Основа та же, что в инфинитиве: **pirk-ti → pirkčiau, pirktum, pirktų**.||The stem is that of the infinitive: **pirk-ti → pirkčiau, pirktum, pirktų**.}
 
-### {Когда так говорят||When it is used}
+### {Когда нужна форма на «бы»||When the conditional is used}
 
 | {Зачем||What for} | {Пример||Example} |
 |---|---|

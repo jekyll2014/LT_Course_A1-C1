@@ -244,7 +244,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Числа 6–9 меняются как **penki**. После **dešimt**, **dvidešimt** и так далее идёт родительный: **su dešimt žmonių**.||The numbers 6 to 9 change like **penki**. After **dešimt**, **dvidešimt** and so on the noun stands in the genitive: **su dešimt žmonių**.}
 
-### {Как долго? На какой срок?||How long? For how long?}
+### {Как долго? На какой срок? Винительный и дательный||How long? For how long? Accusative and dative}
 
 | {Вопрос||Question} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|

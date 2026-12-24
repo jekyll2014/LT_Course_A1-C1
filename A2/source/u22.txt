@@ -228,6 +228,22 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Родительный прилагательных||The genitive of adjectives}
 
+{Окончания:||The endings:}
+
+| | {Какой?||Nominative} | {Какого?||Genitive} |
+|---|---|---|
+| {мужской||masculine} | **-as** | **-o** |
+| {мужской||masculine} | **-us** | **-aus** |
+| {мужской||masculine} | **-is** | **-io** |
+| {женский||feminine} | **-a** | **-os** |
+| {женский||feminine} | **-i** | **-ios** |
+| {женский||feminine} | **-ė** | **-ės** |
+| {много||plural} | **-i, -os** | **-ų** |
+| {много||plural} | **-ūs, -ios** | **-ių** |
+| {много||plural} | **-iai, -ės** | **-ių** |
+
+{Примеры:||Examples:}
+
 | | {Какой?||Nominative} | {Какого?||Genitive} |
 |---|---|---|
 | {мужской -as||masculine -as} | **geras butas** | **gero buto** |
@@ -241,7 +257,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Так же: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.||In the same way: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.}
 
-### {Когда нужен родительный||When you need the genitive}
+### {Когда нужен родительный падеж||When you need the genitive}
 
 | {После чего||After} | {Пример||Example} |
 |---|---|

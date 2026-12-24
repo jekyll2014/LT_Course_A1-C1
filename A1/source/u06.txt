@@ -192,7 +192,7 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 {«Вечером» обычно говорят в местном падеже: **vakare**. «Утром» можно двумя способами: **rytą** или **ryte**.||For "in the evening" people usually say **vakare**, in the locative. "In the morning" can be **rytą** or **ryte**.}
 
-### {Куда? į и pas||Where to? į and pas}
+### {Куда? į и pas с винительным падежом||Where to? į and pas with the accusative}
 
 | {Вопрос||Question} | {Место||Place} | {Человек||Person} |
 |---|---|---|
@@ -200,7 +200,7 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 {**Į** и **pas** берут винительный падеж. С местом всегда **į**, с человеком всегда **pas**. Домой одним словом: **namo**.||**Į** and **pas** take the accusative. Use **į** with a place and **pas** with a person. Going home is one word: **namo**.}
 
-### {Где, куда, откуда||Where, where to, where from}
+### {Где, куда, откуда: три падежа места||Where, where to, where from: the three cases of place}
 
 | {Где?||Where?} | {Куда?||Where to?} | {Откуда?||Where from?} |
 |---|---|---|
@@ -209,7 +209,7 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 | **parduotuvėje** | **į parduotuvę** | **iš parduotuvės** |
 | **namie** | **namo** | |
 
-### {Четыре глагола||Four verbs}
+### {Настоящее время: ещё четыре глагола||The present tense: four more verbs}
 
 | | **važiuoti** | **gerti** | **baigti** | **eiti** |
 |---|---|---|---|---|

@@ -222,18 +222,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Какой? Прилагательные в винительном падеже||Adjectives in the accusative}
 
-| {Что это?||What is it?} | {Вижу, покупаю: что?||I see, I buy: what?} | {Окончание||Ending} |
+| {Окончание||Ending} | {Что это?||What is it?} | {Вижу, покупаю: что?||I see, I buy: what?} |
 |---|---|---|
-| **šiltas paltas** | **šiltą paltą** | **-as → -ą** |
-| **šilta striukė** | **šiltą striukę** | **-a → -ą** |
-| **gražus sijonas** | **gražų sijoną** | **-us → -ų** |
-| **graži suknelė** | **gražią suknelę** | **-i → -ią** |
-| **didelis skėtis** | **didelį skėtį** | **-is → -į** |
-| **didelė kepurė** | **didelę kepurę** | **-ė → -ę** |
+| **-as → -ą** | **šiltas paltas** | **šiltą paltą** |
+| **-a → -ą** | **šilta striukė** | **šiltą striukę** |
+| **-us → -ų** | **gražus sijonas** | **gražų sijoną** |
+| **-i → -ią** | **graži suknelė** | **gražią suknelę** |
+| **-is → -į** | **didelis skėtis** | **didelį skėtį** |
+| **-ė → -ę** | **didelė kepurė** | **didelę kepurę** |
 
 {Перед -ią **t** меняется на **č**, **d** на **dž**: **saldi → saldžią, plati → plačią**. Пока говорим так только об одном предмете.||Before -ią **t** turns into **č** and **d** into **dž**: **saldi → saldžią, plati → plačią**. For now we do this for one thing only.}
 
-### {Этот и тот||This and that}
+### {Указательные местоимения: этот и тот||Demonstratives: this and that}
 
 | | {мужской||masculine} | {женский||feminine} |
 |---|---|---|
@@ -241,11 +241,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {вижу: кого? что?||I see: whom? what?} | **šį, tą** | **šią, tą** |
 | {много||plural} | **šie, tie** | **šios, tos** |
 
-### {Когда? Месяцы и времена года||When? Months and seasons}
+### {Когда? Месяцы и времена года в винительном падеже||When? Months and seasons in the accusative}
 
 {Как и дни недели, они стоят в винительном падеже без предлога: **sausį, liepą, vasarą, rudenį**.||Like days of the week, they are in the accusative without a preposition: **sausį, liepą, vasarą, rudenį**.}
 
-### {Идёт дождь, мне подходит||It rains, it suits me}
+### {Глаголы без «он»: lyja, sninga, tinka||Verbs without a person: lyja, sninga, tinka}
 
 {**Lyja, sninga** говорят без слова «дождь» или «снег». **Tinka** требует дательного: **Man tinka ši striukė.** Одежда на человеке: **vilkiu paltą**.||**Lyja, sninga** need no subject. **Tinka** takes the dative: **Man tinka ši striukė.** For clothes on your body: **vilkiu paltą**.}
 

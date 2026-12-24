@@ -258,6 +258,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Который: kuris, kuri||Who, which, that: kuris, kuri}
 
+{Окончания те же, что у слова **šis**.||The endings are the same as those of **šis**.}
+
+| | {он||masculine} | {она||feminine} | {они||plural m} | {они (женский род)||plural f} |
+|---|---|---|---|---|
+| {именительный||nominative} | **-is** | **-i** | **-ie** | **-ios** |
+| {родительный||genitive} | **-io** | **-ios** | **-ių** | **-ių** |
+| {дательный||dative} | **-iam** | **-iai** | **-iems** | **-ioms** |
+| {винительный||accusative} | **-į** | **-ią** | **-iuos** | **-ias** |
+| {творительный||instrumental} | **-iuo** | **-ia** | **-iais** | **-iomis** |
+| {местный||locative} | **-iame** | **-ioje** | **-iuose** | **-iose** |
+
+{Примеры:||Examples:}
+
 | | {он||masculine} | {она||feminine} | {они||plural} |
 |---|---|---|---|
 | {именительный||nominative} | **kuris** | **kuri** | **kurie, kurios** |
@@ -269,7 +282,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Род берём от слова, к которому относится **kuris**, а падеж от глагола рядом: **Butas, kurį užsakėme** (заказали что?). Перед **kuris** всегда запятая.||The gender comes from the noun, the case from the verb inside the clause: **Butas, kurį užsakėme** ("which we booked", so accusative). There is always a comma before **kuris**.}
 
-### {Двое, трое||Special numbers}
+### {Числа vieneri, dveji, treji: слова без единственного числа||The numbers vieneri, dveji, treji: plural-only words}
 
 | {Обычные слова||Ordinary words} | {Слова без единственного||Plural-only words} |
 |---|---|

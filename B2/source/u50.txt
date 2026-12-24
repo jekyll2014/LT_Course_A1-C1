@@ -281,7 +281,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Строится или построен?||Being built or built?}
+### {Страдательный залог: строится или построен?||The passive: being built or built?}
 
 | | {Процесс: **-mas**||Process: **-mas**} | {Результат: **-tas**||Result: **-tas**} |
 |---|---|---|
@@ -291,7 +291,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Кто делает, стоит в родительном перед причастием: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.||The doer goes in the genitive: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.}
 
-### {Никто не назван||No one is named}
+### {Безличный пассив: никто не назван||The impersonal passive: no one is named}
 
 | {Безлично, форма на **-ta, -ma**||Impersonal, in **-ta, -ma**} | {Смысл||Meaning} |
 |---|---|
@@ -300,7 +300,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **Sutartyje parašyta aiškiai.** | {написано||it says} |
 | **Apie tai nekalbama.** | {об этом не говорят||it is not talked about} |
 
-### {Лично или официально||Personal or official}
+### {Стиль: лично или официально||Style: personal or official}
 
 | {В разговоре||In talk} | {В документе||In a document} |
 |---|---|

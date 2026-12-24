@@ -207,6 +207,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Родительный падеж множественного числа||The genitive plural}
 
+{Окончания:||The endings:}
+
+| {Один||One} | {Много: что?||Many: what?} | {Сколько?||How many?} |
+|---|---|---|
+| **-as** | **-ai** | **-ų** |
+| **-is, -ys** | **-iai** | **-ių** |
+| **-ius** | **-iai** | **-ių** |
+| **-us** | **-ūs** | **-ų** |
+| **-a** | **-os** | **-ų** |
+| **-ė** | **-ės** | **-ių** |
+
+{Примеры:||Examples:}
+
 | {Один||One} | {Много: что?||Many: what?} | {Сколько?||How many?} |
 |---|---|---|
 | **euras, grybas** | **eurai, grybai** | **daug eurų, grybų** |
@@ -218,7 +231,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Окончание всегда **-ų** или **-ių**. Перед -ių **t** меняется на **č**, а **d** на **dž**: **lėkštė → lėkščių, katė → kačių, medis → medžių, kėdė → kėdžių**.||The ending is always **-ų** or **-ių**. Before -ių **t** turns into **č** and **d** into **dž**: **lėkštė → lėkščių, katė → kačių, medis → medžių, kėdė → kėdžių**.}
 
-### {Когда он нужен||When you need it}
+### {Когда нужен родительный падеж||When you need the genitive}
 
 | {После чего||After what} | {Много предметов||Things you count} | {Вещество, один предмет||Stuff, one thing} |
 |---|---|---|

@@ -327,7 +327,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Если бы тогда…||If only, back then…}
+### {«Бы» о прошлом: если бы тогда…||The past conditional: if only, back then…}
 
 | {Кто||Who} | {Мужчина||Man} | {Женщина||Woman} |
 |---|---|---|
@@ -340,7 +340,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Обе части в этой форме: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** «Не» всегда у **būti**: **nebūčiau pavėlavęs**.||Both halves take this form: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** The "not" sticks to **būti**: **nebūčiau pavėlavęs**.}
 
-### {Маленькие слова||Little words}
+### {Частицы juk, gi, vis, nejaugi||The particles juk, gi, vis, nejaugi}
 
 | {Слово||Word} | {Что добавляет||What it adds} | {Пример||Example} |
 |---|---|---|
@@ -349,7 +349,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **vis** | {снова и снова||again and again} | **Jis vis klausia.** |
 | **nejaugi** | {не могу поверить||I can't believe it} | **Nejaugi tiesa?** |
 
-### {Как говорят и как пишут||Spoken and written}
+### {Краткие разговорные формы: как говорят и как пишут||Short spoken forms: spoken and written}
 
 | {Говорят||Spoken} | {Пишут||Written} |
 |---|---|

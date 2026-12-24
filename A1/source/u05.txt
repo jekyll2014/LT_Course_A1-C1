@@ -181,7 +181,19 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Глаголы на -i||Verbs in -i}
+### {Настоящее время: глаголы на -i||The present tense: verbs in -i}
+
+{Настоящее время, как и раньше, образуется от второй главной формы. У этих глаголов она оканчивается на **-i**: **turėti, turi**. Уберите это **-i** и добавьте окончание лица.||As before, the present tense is built from the second main form. In these verbs it ends in **-i**: **turėti, turi**. Drop this **-i** and add the personal ending.}
+
+| | **-i** | {сравните:||compare:} **-a**, **-ia** |
+|---|---|---|
+| **aš** | **-iu** | **-u, -iu** |
+| **tu** | **-i** | **-i** |
+| **jis, ji, jie, jos** | **-i** | **-a, -ia** |
+| **mes** | **-ime** | **-ame, -iame** |
+| **jūs** | **-ite** | **-ate, -iate** |
+
+{Примеры:||Examples:}
 
 | | **turėti** | **mylėti** | **sėdėti** | **stovėti** | **gulėti** | **žiūrėti** |
 |---|---|---|---|---|---|---|

@@ -277,7 +277,16 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Делая: полупричастие||While doing: the half-participle}
 
-{Берём инфинитив без **-ti** и добавляем **-damas, -dama, -dami, -damos**: **ei-ti → eidamas**. Оба действия делает **один и тот же человек**.||Take the infinitive without **-ti** and add **-damas, -dama, -dami, -damos**: **ei-ti → eidamas**. Both actions are done by **the same person**.}
+{Берём инфинитив без **-ti** и добавляем окончание: **ei-ti → eidamas**. Оба действия делает **один и тот же человек**.||Take the infinitive without **-ti** and add the ending: **ei-ti → eidamas**. Both actions are done by **the same person**.}
+
+{Окончания:||The endings:}
+
+| | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+|---|---|---|---|---|
+| {обычные||plain verbs} | **-damas** | **-dama** | **-dami** | **-damos** |
+| {возвратные||reflexive verbs} | **-damasis** | **-damasi** | **-damiesi** | **-damosi** |
+
+{Примеры:||Examples:}
 
 | {Кто||Who} | {Пример||Example} |
 |---|---|
@@ -288,7 +297,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {У возвратных глаголов **-si** уходит в конец: **mokytis → mokydamasis, mokydamasi**.||With reflexive verbs **-si** moves to the end: **mokytis → mokydamasis, mokydamasi**.}
 
-### {Как назвать жителя||Naming inhabitants}
+### {Суффиксы -ietis и -iškis: как назвать жителя||The suffixes -ietis and -iškis: naming inhabitants}
 
 | {Суффикс||Suffix} | {Место||Place} | {Житель||Person} |
 |---|---|---|

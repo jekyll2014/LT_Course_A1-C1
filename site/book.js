@@ -18,26 +18,31 @@ draw();
 // first-visit notice
 if(saved('notice')!=='1'){$('note').hidden=false;$('note').querySelector('button').onclick=()=>{save('notice','1');$('note').hidden=true}}
 
-if(id){
-  save('last',id);
+if(id||D.tables){
+  if(id)save('last',id);
   // sections menu; the language link keeps the section
   const side=$('side'),links=[...side.querySelectorAll(':scope>a')],heads=[...document.querySelectorAll('article h2')],other=[...document.querySelectorAll('.lang')],plainUrl=other[0].getAttribute('href');
   const menu=v=>{side.classList.toggle('on',v);$('menu').setAttribute('aria-expanded',v)};
   $('menu').onclick=()=>menu(!side.classList.contains('on'));
   addEventListener('click',e=>{if(side.classList.contains('on')&&(e.target.closest('#side>a')||!e.target.closest('#side,#menu')))menu(false)});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&side.classList.contains('on')){e.stopImmediatePropagation();menu(false);$('menu').focus()}});
   const mark=()=>{const k=heads.findLastIndex(h=>h.getBoundingClientRect().top<140),old=side.querySelector('[aria-current]'),a=links[k];
     if(a===(old??undefined))return;old?.removeAttribute('aria-current');for(const o of other)o.setAttribute('href',plainUrl+(k<0?'':'#s'+k));
     if(a){a.setAttribute('aria-current','true');const t=a.offsetTop-side.scrollTop;if(t<0||t>side.clientHeight-60)side.scrollTop=a.offsetTop-80}};
   addEventListener('scroll',mark,{passive:true});mark();
+  // open the page at the address, once the fonts have set the height of the text
+  if(location.hash)document.fonts.ready.then(()=>{const h=$(location.hash.slice(1));if(h&&Math.abs(h.getBoundingClientRect().top)<900)h.scrollIntoView()});
+}
+if(id){
+  const side=$('side');
   // answers panel
   let open=saved('answers')==='1';
   const set=v=>{open=v;$('key').hidden=!v;$('ans').setAttribute('aria-expanded',v);root.classList.toggle('open',v)},shut=()=>{set(false);save('answers','0');$('ans').focus()};
   $('ans').onclick=()=>{set(!open);save('answers',open?'1':'0')};$('key').querySelector('.shut').onclick=shut;set(open);
-  addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(side.classList.contains('on')){menu(false);$('menu').focus()}else if(open)shut()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&open&&!side.classList.contains('on'))shut()});
   // finished
   const b=$('done'),show=()=>{const v=done.has(id);b.setAttribute('aria-pressed',v);b.textContent=v?'✓ '+ui.finished:ui.finish};
   b.onclick=()=>{done.has(id)?done.delete(id):done.add(id);save('done',[...done].join('.'));show()};show();
-  if(location.hash)document.fonts.ready.then(()=>{const h=$(location.hash.slice(1));if(h&&Math.abs(h.getBoundingClientRect().top)<900)h.scrollIntoView()});
 
   // gap exercises: the letters bar, Check, a mark at every gap
   const norm=s=>s.normalize('NFC').toLowerCase().replace(/[.,!?;:„“"]/g,' ').replace(/\s+/g,' ').trim(),bare=s=>norm(s).normalize('NFD').replace(/\p{M}/gu,'');

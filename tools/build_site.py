@@ -1,11 +1,12 @@
 """Build the book site (static pages, Russian and English) from the built .md files.
 
-python -X utf8 tools/build_site.py      -> site/ru|en/unit-N.html, checkpoint-N.html, index.html (contents); it also opens from disk
+python -X utf8 tools/build_site.py      -> site/ru|en/unit-N.html, checkpoint-N.html, index.html (contents), tables.html; it also opens from disk
 The .md files stay the source of truth; never edit site/ by hand.
 """
 import hashlib, html, json, pathlib, re, shutil
 import markdown
 from site_layout import fold, index, lithuanian, plain, shape
+from site_tables import T as TABLES, connect, plan as table_plan, tables_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -144,13 +145,16 @@ def main():
     md = {(ed, name): (ROOT / lv / ed / f"{name}.md").read_text(encoding="utf-8") for ed in T for lv, name in plan}
     for (ed, name), s in md.items():
         names[ed, name] = s.splitlines()[0].split(": ", 1)[1].strip()
+    linked = table_plan({n: s for (ed, n), s in md.items() if ed == "ru"})
     for ed, t in T.items():
         (out / ed).mkdir()
+        store, tb = {}, TABLES[ed]
         label = lambda n: f'{t["unit"]} {int(n[1:])}' if n[0] == "u" else f'{t["cp"]} {n[2:]}'
         ui, found, tasks, checks, fields = {k: t[k] for k in SEEN}, [], 0, 0, 0
         for i, (lv, name) in enumerate(plan):
             uid, here = name.replace("u0", "u"), f"{label(name)}. {names[ed, name]}"
             body, key, n, k = shape(*convert(md[ed, name], t), t, lithuanian(md["ru", name], md["en", name]))
+            body = connect(body, md[ed, name], linked.get(name, []), ed, store)
             tasks, checks, fields = tasks + n, checks + k, fields + body.count('class="gap"')
             found += [[plain(a), b, fold(a + " " + b), u, s] for a, b, u, s in index(body, uid)]
             heads = [html.unescape(re.sub("<[^>]+>", "", h)) for h in re.findall(r"<h2[^>]*>(.*?)</h2>", body, re.S)]
@@ -167,11 +171,18 @@ def main():
             meta = meta if len(meta) <= 200 else meta[:197].rsplit(" ", 1)[0] + "…"
             s = f"""<a class="btn skip" href="#text">{t["skip"]}</a>
 <nav class="bar" aria-label="{t["contents"]}">{turn(i - 1, t["prev"], "←", "")}<a class="btn" href="index.html" aria-label="{t["contents"]}" title="{t["contents"]}">{HOME}<span class="w">{t["contents"]}</span></a><button class="btn" id="menu" aria-controls="side" aria-expanded="false" aria-label="{t["sections"]}" title="{t["sections"]}">{LIST}<span class="w">{t["sections"]}</span></button><span class="here">{html.escape(here)}</span><a class="btn look" href="index.html#search" aria-label="{t["search"]}" title="{t["search"]}">{LOOK}</a><button class="btn" id="ans" aria-controls="key" aria-expanded="false">{t["answers"]}</button>{turn(i + 1, t["next"], "", "→")}{settings(t, ed, slug(name))}</nav>
-<div class="page"><nav id="side" aria-label="{t["sections"]}">{side}{settings(t, ed, slug(name))}</nav>
+<div class="page"><nav id="side" aria-label="{t["sections"]}">{side}<p class="all"><a href="tables.html">{tb["title"]} →</a></p>{settings(t, ed, slug(name))}</nav>
 <main id="text"><article>{body}<div class="end"><button class="btn" id="done"></button>{nxt}</div><p class="foot"><a href="index.html#about">{t["about"]}</a></p></article></main>
 <aside id="key" aria-label="{t["answers"]}" hidden><div><h2>{t["answers"]}</h2><button class="btn shut">{t["hide"]}</button></div>{key}</aside></div>
 {notice(t, "index.html#about")}"""
             write(f"{ed}/{slug(name)}", page(ed, slug(name), f"{here} · {t['title']}", meta, s, {"lang": ed, "id": uid, "ui": ui}))
+        side, body = tables_page(store, ed)
+        s = f"""<a class="btn skip" href="#text">{t["skip"]}</a>
+<nav class="bar" aria-label="{t["contents"]}"><a class="btn" href="index.html" aria-label="{t["contents"]}" title="{t["contents"]}">{HOME}<span class="w">{t["contents"]}</span></a><button class="btn" id="menu" aria-controls="side" aria-expanded="false" aria-label="{t["sections"]}" title="{t["sections"]}">{LIST}<span class="w">{t["sections"]}</span></button><span class="here">{tb["title"]}</span><a class="btn look" href="index.html#search" aria-label="{t["search"]}" title="{t["search"]}">{LOOK}</a>{settings(t, ed, "tables.html")}</nav>
+<div class="page"><nav id="side" aria-label="{t["sections"]}">{side}{settings(t, ed, "tables.html")}</nav>
+<main id="text"><article class="tables">{body}<p class="foot"><a href="index.html#about">{t["about"]}</a></p></article></main></div>
+{notice(t, "index.html#about")}"""
+        write(f"{ed}/tables.html", page(ed, "tables.html", f"{tb['title']} · {t['title']}", tb["lead"], s, {"lang": ed, "ui": ui, "tables": True}))
         rows = f"window.bookSearch={json.dumps(found, ensure_ascii=False)};\n"
         write(f"{ed}/search.js", rows)
         levels = ""
@@ -182,6 +193,7 @@ def main():
         s = f"""<header id="cover"><div><h1>{t["title"]}</h1><p>{t["lead"]}</p><a class="go" href="unit-1.html">{t["start"]}</a>{settings(t, ed, "index.html")}</div>
 {(ASSETS / "sash.svg").read_text(encoding="utf-8")}</header>
 <main id="toc"><div class="find" role="search"><label for="q">{t["search"]}</label><input id="q" type="search" autocomplete="off" placeholder="{t["find"]}"><div id="hits"></div></div>
+<p class="all"><a href="tables.html">{tb["title"]} →</a></p>
 {levels}</main><footer id="about"><h2>{t["about"]}</h2>{legal[ed]}</footer>
 {notice(t, "#about")}"""
         write(f"{ed}/index.html", page(ed, "", t["title"], t["meta"], s, {"lang": ed, "ui": ui, "search": "search.js?v=" + hashlib.sha256(rows.encode()).hexdigest()[:8]}))
@@ -197,7 +209,7 @@ location.replace(l+'/'+(h[3]?(h[2]==='u'?'unit-':'checkpoint-')+h[3]+'.html'+(h[
     write("index.html", s + f'<header><div><h1>{TITLE}</h1><p>{both}</p></div></header></body></html>\n')
     s = page("en", "", T["en"]["nopage"], T["en"]["nopage"], "", {}, up="/", index=False)
     write("404.html", s[:s.index("<script type=\"application/json\"")] + "<header><div>" + "".join(f'<h1 lang="{ed}">{t["nopage"]}</h1><p><a class="go" href="/{ed}/" lang="{ed}">{t["contents"]}</a></p>' for ed, t in T.items()) + "</div></header></body></html>\n")
-    urls = [""] + [slug(n) for _, n in plan]
+    urls = ["", "tables.html"] + [slug(n) for _, n in plan]
     alt = lambda u: "".join(f'<xhtml:link rel="alternate" hreflang="{e}" href="{BASE}/{e}/{u}"/>' for e in T)
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "".join(f"<url><loc>{BASE}/{ed}/{u}</loc>{alt(u)}</url>\n" for ed in T for u in urls) + "</urlset>\n")

@@ -253,7 +253,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Желаем, празднуем, благодарим||Wishing, celebrating, thanking}
+### {Какой падеж после глагола: желаем, празднуем, благодарим||Which case after the verb: wishing, celebrating, thanking}
 
 | {Глагол||Verb} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|
@@ -273,7 +273,31 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Пишут так: **2026 m. gegužės 1 d.** Сначала год, потом месяц, потом день.||In writing: **2026 m. gegužės 1 d.** The year comes first, then the month, then the day.}
 
-### {Прилагательное рядом с местоимением||The adjective follows the pronoun}
+### {Прилагательные во всех падежах||Adjectives in all cases}
+
+{Все окончания прилагательных. Один предмет:||All adjective endings. One thing:}
+
+| | **geras** | **gera** | **gražus** | **graži** |
+|---|---|---|---|---|
+| {именительный||nominative} | **-as** | **-a** | **-us** | **-i** |
+| {родительный||genitive} | **-o** | **-os** | **-aus** | **-ios** |
+| {дательный||dative} | **-am** | **-ai** | **-iam** | **-iai** |
+| {винительный||accusative} | **-ą** | **-ą** | **-ų** | **-ią** |
+| {творительный||instrumental} | **-u** | **-a** | **-iu** | **-ia** |
+| {местный||locative} | **-ame** | **-oje** | **-iame** | **-ioje** |
+
+{Много:||Plural:}
+
+| | **geras** | **gera** | **gražus** | **graži** |
+|---|---|---|---|---|
+| {именительный||nominative} | **-i** | **-os** | **-ūs** | **-ios** |
+| {родительный||genitive} | **-ų** | **-ų** | **-ių** | **-ių** |
+| {дательный||dative} | **-iems** | **-oms** | **-iems** | **-ioms** |
+| {винительный||accusative} | **-us** | **-as** | **-ius** | **-ias** |
+| {творительный||instrumental} | **-ais** | **-omis** | **-iais** | **-iomis** |
+| {местный||locative} | **-uose** | **-ose** | **-iuose** | **-iose** |
+
+{Примеры:||Examples:}
 
 | | {он||masculine} | {она||feminine} |
 |---|---|---|

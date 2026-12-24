@@ -327,13 +327,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Возвратные существительные||Reflexive nouns}
 
-| {Падеж||Case} | **naudotis → naudojimasis** |
-|---|---|
-| {Им.||Nom.} | **naudojimasis** |
-| {Род.||Gen.} | **naudojimosi** |
-| {Дат.||Dat.} | **naudojimuisi** |
-| {Вин.||Acc.} | **naudojimąsi** |
-| {Тв.||Ins.} | **naudojimusi** |
+| {Падеж||Case} | {Окончание||Ending} | **naudotis → naudojimasis** |
+|---|---|---|
+| {Им.||Nom.} | **-imasis** | **naudojimasis** |
+| {Род.||Gen.} | **-imosi** | **naudojimosi** |
+| {Дат.||Dat.} | **-imuisi** | **naudojimuisi** |
+| {Вин.||Acc.} | **-imąsi** | **naudojimąsi** |
+| {Тв.||Ins.} | **-imusi** | **naudojimusi** |
 
 {Местного падежа и множественного числа почти не бывает.||The locative and the plural are hardly ever used.}
 

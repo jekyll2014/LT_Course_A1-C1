@@ -208,9 +208,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Сделай! Сделайте!||Do it!}
+### {Повелительное наклонение: сделай! сделайте!||The imperative: do it!}
 
 {Уберите **-ti** и добавьте **-k** для одного друга, **-kite** для нескольких людей или вежливо.||Take away **-ti** and add **-k** for one friend, **-kite** for several people or politely.}
+
+{Окончания:||The endings:}
+
+| | {tu||tu} | {jūs||jūs} |
+|---|---|---|
+| {сделай||do} | **-k** | **-kite** |
+| {не делай||do not} | **ne-…-k** | **ne-…-kite** |
+
+{Примеры:||Examples:}
 
 | | {tu||tu} | {jūs||jūs} | {не надо||do not} |
 |---|---|---|---|
@@ -235,7 +244,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Пешком: **einu pėsčiomis**.||On foot: **einu pėsčiomis**.}
 
-### {Слева или налево?||On the left or to the left?}
+### {Направление: слева или налево?||Direction: on the left or to the left?}
 
 | {Где?||Where?} | {Куда?||Where to?} |
 |---|---|
@@ -243,7 +252,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **dešinėje** | **į dešinę** |
 | **čia, ten** | **tiesiai, atgal** |
 
-### {До, за, через||As far as, behind, across}
+### {Предлоги iki, už, per: до, за, через||The prepositions iki, už, per: as far as, behind, across}
 
 | {Слово||Word} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|

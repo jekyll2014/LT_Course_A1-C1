@@ -275,7 +275,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Сделано: причастие результата||Done: the participle of result}
 
-{Инфинитив без **-ti** и окончания **-tas, -ta, -ti, -tos**: **nudažyti → nudažytas**. Причастие согласуется с тем, что сделано.||The infinitive without **-ti** plus **-tas, -ta, -ti, -tos**: **nudažyti → nudažytas**. The participle agrees with the thing that is done.}
+{Инфинитив без **-ti** и окончание причастия: **nudažyti → nudažytas**. Причастие согласуется с тем, что сделано.||The infinitive without **-ti** plus the participle ending: **nudažyti → nudažytas**. The participle agrees with the thing that is done.}
+
+{Окончания:||The endings:}
+
+| {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+|---|---|---|---|
+| **-tas** | **-ta** | **-ti** | **-tos** |
+
+{Примеры:||Examples:}
 
 | {Действие||Action} | {Результат||Result} |
 |---|---|
@@ -296,7 +304,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **mano rašytas laiškas** | {письмо, написанное мной||a letter written by me} |
 | **meistro sutaisytas čiaupas** | {кран, починенный мастером||a tap repaired by a repairman} |
 
-### {Два полезных суффикса||Two useful suffixes}
+### {Суффиксы -inis и -inti||The suffixes -inis and -inti}
 
 | {Суффикс||Suffix} | {Смысл||Meaning} | {Примеры||Examples} |
 |---|---|---|

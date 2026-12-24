@@ -235,6 +235,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Берём инфинитив без **-ti** и ставим **-dav-**: **gyven-ti → gyvendavau**.||Take the infinitive without **-ti** and add **-dav-**: **gyven-ti → gyvendavau**.}
 
+{Окончания:||The endings:}
+
+| | {Окончание||Ending} | {С -si||With -si} |
+|---|---|---|
+| **aš** | **-davau** | **-davausi** |
+| **tu** | **-davai** | **-davaisi** |
+| **jis, ji, jie, jos** | **-davo** | **-davosi** |
+| **mes** | **-davome** | **-davomės** |
+| **jūs** | **-davote** | **-davotės** |
+
+{Примеры:||Examples:}
+
 | | **gyventi** | **eiti** | **mokytis** |
 |---|---|---|---|
 | **aš** | **gyvendavau** | **eidavau** | **mokydavausi** |
@@ -243,7 +255,21 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **mes** | **gyvendavome** | **eidavome** | **mokydavomės** |
 | **jūs** | **gyvendavote** | **eidavote** | **mokydavotės** |
 
-### {Kai, kol, kada||Kai, kol, kada}
+### {Все окончания глагола||All verb endings}
+
+{Вы знаете все простые времена и форму на «бы». Вот их окончания вместе.||You know all the simple tenses and the conditional. Here are their endings together.}
+
+| | {Сейчас||Present} | {Прошлое||Past} | {Раньше часто||Used to} | {Будущее||Future} | {«Бы»||Would} |
+|---|---|---|---|---|---|
+| **aš** | **-u, -iu, -au** | **-au, -iau** | **-davau** | **-siu** | **-čiau** |
+| **tu** | **-i, -ai** | **-ai, -ei** | **-davai** | **-si** | **-tum** |
+| **jis, ji, jie, jos** | **-a, -ia, -i, -o** | **-o, -ė** | **-davo** | **-s** | **-tų** |
+| **mes** | **-ame, -iame, -ime, -ome** | **-ome, -ėme** | **-davome** | **-sime** | **-tume** |
+| **jūs** | **-ate, -iate, -ite, -ote** | **-ote, -ėte** | **-davote** | **-site** | **-tumėte** |
+
+{Настоящее время берём от второй главной формы, прошедшее от третьей, а остальное от первой, без **-ti**.||The present comes from the second main form, the past from the third, and the rest from the first, without **-ti**.}
+
+### {Когда и пока: kai, kol, kada||When and while: kai, kol, kada}
 
 | {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
@@ -251,7 +277,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **kai** | {когда, в придаточном||when, joining two parts} | **Kai buvau maža, bijojau šunų.** |
 | **kol** | {пока||while, until} | **Kol lyja, būsime namie.** |
 
-### {Туда-сюда: -ioti, -inėti||Here and there: -ioti, -inėti}
+### {Глаголы на -ioti и -inėti: туда-сюда||Verbs in -ioti and -inėti: here and there}
 
 | {Один раз, в одну сторону||One way} | {Много раз, туда-сюда||Many times, about} |
 |---|---|
@@ -259,7 +285,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **nešti** | **nešioti** |
 | **eiti** | **vaikščioti** |
 
-### {Маленький и милый||Small and dear}
+### {Уменьшительные слова: маленький и милый||Diminutives: small and dear}
 
 | {Окончание||Ending} | {Примеры||Examples} |
 |---|---|

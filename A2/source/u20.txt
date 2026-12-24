@@ -220,19 +220,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {С чем? С кем? Много||With what? With whom? Many}
+### {Творительный падеж множественного числа: с чем? с кем?||The instrumental plural: with what? with whom?}
 
-| {Один||One} | {Много||Many} | {Окончание||Ending} |
+| {Окончание||Ending} | {Один||One} | {Много||Many} |
 |---|---|---|
-| **su grybu** | **su grybais** | **-ais** |
-| **su obuoliu, su svečiu** | **su obuoliais, su svečiais** | **-iais** |
-| **su uoga** | **su uogomis** | **-omis** |
-| **su braške** | **su braškėmis** | **-ėmis** |
-| **su žuvimi** | **su žuvimis** | **-imis** |
+| **-ais** | **su grybu** | **su grybais** |
+| **-iais** | **su obuoliu, su svečiu** | **su obuoliais, su svečiais** |
+| **-omis** | **su uoga** | **su uogomis** |
+| **-ėmis** | **su braške** | **su braškėmis** |
+| **-imis** | **su žuvimi** | **su žuvimis** |
 
 {Инструмент и транспорт тоже без предлога: **pjaustau peiliais, važiuojame dviračiais**.||Tools and transport need no preposition here, either: **pjaustau peiliais, važiuojame dviračiais**.}
 
-### {Делать и сделать: пары глаголов||Doing and done: verb pairs}
+### {Приставка и результат: делать и сделать||Prefix and result: doing and done}
 
 | {Процесс, привычка||Process, habit} | {Результат, один раз до конца||Result, once and finished} |
 |---|---|

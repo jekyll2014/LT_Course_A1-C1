@@ -301,7 +301,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Принимается, выдаётся: причастие -mas||Is accepted, is issued: the participle -mas}
 
-{Берём третье лицо настоящего времени и добавляем **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Кто делает, неважно или и так ясно.||Take the third person of the present and add **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Who does it is unimportant or clear.}
+{Берём вторую главную форму и добавляем **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Кто делает, неважно или и так ясно.||Take the second main form and add **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Who does it is unimportant or clear.}
+
+{Окончания:||The endings:}
+
+| {Вторая форма||Second form} | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+|---|---|---|---|---|
+| **-a** | **-amas** | **-ama** | **-ami** | **-amos** |
+| **-ia** | **-iamas** | **-iama** | **-iami** | **-iamos** |
+| **-i** | **-imas** | **-ima** | **-imi** | **-imos** |
+| **-o** | **-omas** | **-oma** | **-omi** | **-omos** |
+
+{Примеры:||Examples:}
 
 | {Кто-то делает||Somebody does it} | {Объявление||Notice} |
 |---|---|

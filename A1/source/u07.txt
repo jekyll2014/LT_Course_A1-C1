@@ -187,7 +187,17 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слово **mokytojas** и другие на -jas: **mokytojai, gydytojai, virėjai**.||Words such as **mokytojas** in -jas: **mokytojai, gydytojai, virėjai**.}
 
-### {Прилагательное идёт за существительным||The adjective follows the noun}
+### {Прилагательные: род и число||Adjectives: gender and number}
+
+{Окончания:||The endings:}
+
+| {Он||He} | {Она||She} | {Они||They (men, mixed)} | {Они (женский род)||They (women)} |
+|---|---|---|---|
+| **-as** | **-a** | **-i** | **-os** |
+| **-us** | **-i** | **-ūs** | **-ios** |
+| **-is** | **-ė** | **-i** | **-ės** |
+
+{Примеры:||Examples:}
 
 | | {Он||He} | {Она||She} | {Они||They (men, mixed)} | {Они (женский род)||They (women)} |
 |---|---|---|---|---|
@@ -199,7 +209,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слово **žalias** во множественном числе: **žali, žalios**.||The plural of **žalias** is **žali, žalios**.}
 
-### {Числа 1–9 тоже согласуются||Numbers 1 to 9 agree too}
+### {Числа 1–9: мужской и женский род||Numbers 1 to 9: masculine and feminine}
 
 | | 1 | 2 | 3 | 4 | 5 | 9 |
 |---|---|---|---|---|---|---|

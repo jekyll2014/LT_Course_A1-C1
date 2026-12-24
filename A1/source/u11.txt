@@ -206,6 +206,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Прошедшее время: два типа||The past tense: two types}
 
+{Для прошедшего времени нужна третья главная форма: **dirbti, dirba, dirbo**; **skaityti, skaito, skaitė**. Она оканчивается на **-o** или на **-ė**. Уберите этот гласный и добавьте окончание лица.||The past tense is built from the third main form: **dirbti, dirba, dirbo**; **skaityti, skaito, skaitė**. It ends in **-o** or in **-ė**. Drop that vowel and add the personal ending.}
+
+| | **-o** | **-ė** |
+|---|---|---|
+| **aš** | **-au** | **-iau** |
+| **tu** | **-ai** | **-ei** |
+| **jis, ji, jie, jos** | **-o** | **-ė** |
+| **mes** | **-ome** | **-ėme** |
+| **jūs** | **-ote** | **-ėte** |
+
+{Примеры:||Examples:}
+
 | | **dirbti** | **norėti** | **skaityti** | **rašyti** | **būti** |
 |---|---|---|---|---|---|
 | **aš** | **dirbau** | **norėjau** | **skaičiau** | **rašiau** | **buvau** |
@@ -214,9 +226,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **mes** | **dirbome** | **norėjome** | **skaitėme** | **rašėme** | **buvome** |
 | **jūs** | **dirbote** | **norėjote** | **skaitėte** | **rašėte** | **buvote** |
 
-{Запоминайте форму «он»: она заканчивается на **-o** или на **-ė**, и по ней строятся остальные. В типе -ė перед -iau **t** меняется на **č**, **d** на **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Отрицание: **nebuvau, nedirbau**.||Learn the "he" form: it ends in **-o** or in **-ė**, and the rest is built from it. In the -ė type, before -iau **t** turns into **č** and **d** into **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Not: **nebuvau, nedirbau**.}
+{В типе -ė перед -iau **t** меняется на **č**, **d** на **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Отрицание: **nebuvau, nedirbau**.||In the -ė type, before -iau **t** turns into **č** and **d** into **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Not: **nebuvau, nedirbau**.}
 
-### {Знакомые глаголы в прошедшем||Verbs you know, in the past}
+### {Прошедшее время знакомых глаголов||The past tense of the verbs you know}
 
 | {Тип -o||Type -o} | {Тип -ė||Type -ė} |
 |---|---|
@@ -228,7 +240,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Глаголы на -uoti и -auti в прошедшем имеют **-avo**: **studijuoja – studijavo, keliauja – keliavo**.||Verbs in -uoti and -auti have **-avo** in the past: **studijuoja – studijavo, keliauja – keliavo**.}
 
-### {Хочу, умею, люблю||I want, I can, I like}
+### {Глагол и инфинитив: хочу, умею, люблю||A verb and an infinitive: I want, I can, I like}
 
 | | **norėti** | **mokėti** | **mėgti** |
 |---|---|---|---|
@@ -240,7 +252,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {После них стоит начальная форма глагола: **Noriu miegoti. Moku plaukti. Mėgstu keliauti.** С предметом: **noriu kavos** (родительный), **mėgstu muziką** (винительный).||They are followed by the basic form of a verb: **Noriu miegoti. Moku plaukti. Mėgstu keliauti.** With a thing: **noriu kavos** (genitive), **mėgstu muziką** (accusative).}
 
-### {Играю на чём, во что; слушаю||Playing and listening}
+### {Какой падеж после глагола: играю, слушаю||Which case after the verb: playing and listening}
 
 **groju gitara · žaidžiu futbolą · klausau muzikos · susitinku su draugu · niekada nežaidžiu futbolo**
 

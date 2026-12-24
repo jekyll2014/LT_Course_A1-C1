@@ -225,7 +225,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Возвратные глаголы: времена||Reflexive verbs: the tenses}
+### {Возвратные глаголы: настоящее, прошедшее и будущее время||Reflexive verbs: the present, past and future tenses}
+
+{Возвратное **-si** сливается с личным окончанием.||The reflexive **-si** joins the personal ending.}
+
+| | {Сейчас: -a, -ia||Now: -a, -ia} | {Прошлое: -o||Past: -o} | {Прошлое: -ė||Past: -ė} | {Будущее||Future} |
+|---|---|---|---|---|
+| **aš** | **-uosi, -iuosi** | **-ausi** | **-iausi** | **-siuosi** |
+| **tu** | **-iesi** | **-aisi** | **-eisi** | **-siesi** |
+| **jis, ji, jie, jos** | **-asi, -iasi** | **-osi** | **-ėsi** | **-sis** |
+| **mes** | **-amės, -iamės** | **-omės** | **-ėmės** | **-simės** |
+| **jūs** | **-atės, -iatės** | **-otės** | **-ėtės** | **-sitės** |
+
+{Примеры:||Examples:}
 
 | | {Сейчас||Now} | {Прошлое||Past} | {Будущее||Future} |
 |---|---|---|---|
@@ -237,7 +249,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Просьба: **kelkis! kelkitės! kelkimės!** Инфинитив: **keltis**.||Imperative: **kelkis! kelkitės! kelkimės!** Infinitive: **keltis**.}
 
-### {Где стоит -si-||Where -si- goes}
+### {Возвратные глаголы: где стоит -si-||Reflexive verbs: where -si- goes}
 
 | {Глагол||Verb} | {Место||Place} | {Пример||Example} |
 |---|---|---|

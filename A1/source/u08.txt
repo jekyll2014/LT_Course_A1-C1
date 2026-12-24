@@ -192,7 +192,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Глаголы на -o||Verbs in -o}
+### {Настоящее время: глаголы на -o||The present tense: verbs in -o}
+
+{Настоящее время, как и раньше, образуется от второй главной формы. У этих глаголов она оканчивается на **-o**: **valgyti, valgo**. Вот окончания всех трёх типов настоящего времени.||As before, the present tense is built from the second main form. In these verbs it ends in **-o**: **valgyti, valgo**. These are the endings of all three present-tense types.}
+
+| | **-o** | **-a, -ia** | **-i** |
+|---|---|---|---|
+| **aš** | **-au** | **-u, -iu** | **-iu** |
+| **tu** | **-ai** | **-i** | **-i** |
+| **jis, ji, jie, jos** | **-o** | **-a, -ia** | **-i** |
+| **mes** | **-ome** | **-ame, -iame** | **-ime** |
+| **jūs** | **-ote** | **-ate, -iate** | **-ite** |
+
+{Примеры:||Examples:}
 
 | | **valgyti** | **skaityti** | **matyti** | **žinoti** | {сравните: **pirkti**||compare: **pirkti**} |
 |---|---|---|---|---|---|
@@ -205,6 +217,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 {Так же: **darau, darai, daro**. Теперь вы знаете все три типа: -a, -i и -o. Слово **mokausi** тоже отсюда: **mokau-si**. Глаголы **pirkti** и **gaminti** относятся к типу -a.||**Darau, darai, daro** goes the same way. You now know all three types: -a, -i and -o. **Mokausi** belongs here too: **mokau-si**. The verbs **pirkti** and **gaminti** are of the -a type.}
 
 ### {Винительный падеж множественного числа||The accusative plural}
+
+{Окончания:||The endings:}
+
+| {Один||One} | {Много: что есть||Many: what there is} | {Много: что ем, покупаю||Many: what I eat, buy} |
+|---|---|---|
+| **-as** | **-ai** | **-us** |
+| **-is, -ys** | **-iai** | **-ius** |
+| **-ius** | **-iai** | **-ius** |
+| **-us** | **-ūs** | **-us** |
+| **-a** | **-os** | **-as** |
+| **-ė** | **-ės** | **-es** |
+
+{Примеры:||Examples:}
 
 | {Один||One} | {Много: что есть||Many: what there is} | {Много: что ем, покупаю||Many: what I eat, buy} |
 |---|---|---|

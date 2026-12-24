@@ -272,6 +272,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Берём прошедшее время без окончания: **gyven-o → gyven-ęs, gyven-usi**. У глаголов на **-yti** с прошедшим на **-ė** в женском роде **-iusi**: **matė → mačiusi, sakė → sakiusi**.||Take the past tense without its ending: **gyven-o → gyven-ęs, gyven-usi**. Verbs in **-yti** with the past in **-ė** have **-iusi** in the feminine: **matė → mačiusi, sakė → sakiusi**.}
 
+{Окончания:||The endings:}
+
+| | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+|---|---|---|---|---|
+| {большинство глаголов||most verbs} | **-ęs** | **-usi** | **-ę** | **-usios** |
+| {глаголы на -yti, прошедшее на -ė||verbs in -yti with the past in -ė} | **-ęs** | **-iusi** | **-ę** | **-iusios** |
+
+{Примеры:||Examples:}
+
 | {Когда||When} | {Форма||Form} | {Смысл||Meaning} |
 |---|---|---|
 | **esu gyvenęs, gyvenusi** | {būti сейчас||būti, present} | {есть такой опыт||experience up to now} |
@@ -280,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Причастие согласуется с человеком: **jis yra gyvenęs, ji yra gyvenusi, mes esame gyvenę**.||The participle agrees with the person: **jis yra gyvenęs, ji yra gyvenusi, mes esame gyvenę**.}
 
-### {Всё ещё, уже не, только что||Still, no longer, just}
+### {Tebe-, nebe-, ką tik: всё ещё, уже не, только что||Tebe-, nebe-, ką tik: still, no longer, just}
 
 | {Слово||Word} | {Пример||Example} | {Смысл||Meaning} |
 |---|---|---|
