@@ -3,3 +3,4 @@ _old/
 .remember/
 __pycache__/
 *.pyc
+.serena/
