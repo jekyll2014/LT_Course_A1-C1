@@ -2,7 +2,7 @@
 
 | Folder | What is in it |
 |---|---|
-| `plan/` | `units.txt` (72 units), `units_notes.md` (word growth, pass marks), `exceptions.csv` (special words E1–E9) |
+| `plan/` | `units.txt` (72 units), `units_notes.md` (word growth, pass marks), `exceptions.csv` (special words E1–E9), `grammar_titles.txt` (grammar of each unit in one line: Lithuanian, Russian, English; second line in the contents and in the web course titles) |
 | `A1/` `A2/` `B1/` `B2/` `C1/` | One folder per level, three subfolders each |
 | `<level>/source/` | One bilingual source per unit: `u02.txt`, `cp1.txt` … Edit only these |
 | `<level>/ru/`, `<level>/en/` | Built LT–RU and LT–EN editions, same file names. Do not edit by hand |

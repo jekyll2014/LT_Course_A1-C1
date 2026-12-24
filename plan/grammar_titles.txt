@@ -1,0 +1,72 @@
+abėcėlė ir tarimas | алфавит и произношение | the alphabet and pronunciation
+veiksmažodis „būti“, klausimai su „ar“ | глагол būti, вопросы с ar | the verb būti, questions with ar
+-a tipo veiksmažodžiai, vietininkas | глаголы на -a, местный падеж | verbs in -a, the locative
+vienaskaitos kilmininkas, „koks“ ir „kokia“ | родительный падеж, koks и kokia | the genitive singular, koks and kokia
+-i tipo veiksmažodžiai, vienaskaitos galininkas | глаголы на -i, винительный падеж | verbs in -i, the accusative singular
+laiko galininkas, „į“ ir „pas“ | винительный времени, į и pas | the accusative of time, į and pas
+daugiskaitos vardininkas, būdvardžių derinimas | множественное число, согласование прилагательных | the plural, adjective agreement
+-o tipo veiksmažodžiai, daugiskaitos galininkas | глаголы на -o, винительный множественного числа | verbs in -o, the accusative plural
+daugiskaitos kilmininkas, kiekis ir skaičiai | родительный множественного числа, количество и числа | the genitive plural, quantities and numbers
+„su“ ir įnagininkas, „be“ ir kilmininkas | su с творительным, be с родительным | su + instrumental, be + genitive
+būtasis kartinis laikas, „norėti“, „mokėti“, „mėgti“ | прошедшее однократное время, norėti, mokėti, mėgti | the simple past tense, norėti, mokėti, mėgti
+liepiamoji nuosaka, transporto įnagininkas | повелительное наклонение, творительный для транспорта | the imperative, the instrumental for transport
+„yra“ ir „nėra“, būdvardžių laipsniai | yra и nėra, степени сравнения | yra and nėra, comparison of adjectives
+įvardžių naudininkas, „skauda“ ir „reikia“ | дательный местоимений, skauda и reikia | the dative of pronouns, skauda and reikia
+būdvardžių galininkas, „šis“ ir „tas“ | винительный прилагательных, šis и tas | the accusative of adjectives, šis and tas
+būsimasis laikas, „nes“, „jeigu“, „kad“ | будущее время, nes, jeigu, kad | the future tense, nes, jeigu, kad
+vienaskaitos naudininkas, „savo“ | дательный падеж, savo | the dative singular, savo
+daugiskaitos vietininkas, vietos prielinksniai | местный множественного числа, предлоги места | the locative plural, prepositions of place
+judėjimo veiksmažodžių priešdėliai, „per“ ir „pro“ | приставки глаголов движения, per и pro | prefixes of motion verbs, per and pro
+daugiskaitos įnagininkas, veikslo poros | творительный множественного числа, пары глаголов | the instrumental plural, verb pairs
+sangrąžiniai veiksmažodžiai, laikas „nuo … iki“ | возвратные глаголы, время nuo … iki | reflexive verbs, time with nuo … iki
+būdvardžių kilmininkas, „ieškoti“ ir „reikėti“ | родительный прилагательных, ieškoti и reikėti | the genitive of adjectives, ieškoti and reikėti
+tariamoji nuosaka, „po“ ir įnagininkas | сослагательное наклонение, po с творительным | the conditional, po + instrumental
+būdvardžių daugiskaitos galininkas, „tas pats“ | винительный множественного числа прилагательных, tas pats | the accusative plural of adjectives, tas pats
+daugiskaitos naudininkas, „sirgti“ ir įnagininkas | дательный множественного числа, sirgti с творительным | the dative plural, sirgti + instrumental
+skaičių linksniavimas, trukmė ir terminas | числа в падежах, длительность и срок | numbers in the cases, duration and time limits
+būtasis dažninis laikas, „kai“, „kol“, „kada“ | прошедшее многократное время, kai, kol, kada | the past frequentative, kai, kol, kada
+„kad“ ir tariamoji nuosaka, „sakė, kad“ | kad с сослагательным наклонением, sakė, kad | kad + conditional, sakė, kad
+aukštesnysis laipsnis, „negu“ ir „už“ | сравнительная степень в падежах, negu и už | comparatives in the cases, negu and už
+asmeniniai įvardžiai, tikslo kilmininkas | личные местоимения, родительный цели | personal pronouns, the genitive of purpose
+„kuris“, „dveji“ ir „treji“, metai | kuris, dveji и treji, годы | kuris, dveji and treji, years
+„linkėti“ ir „švęsti“, pilna data | linkėti и švęsti, полная дата | linkėti and švęsti, full dates
+būtojo laiko dalyvis, „tebe-“ ir „nebe-“ | причастие прошедшего времени, tebe- и nebe- | the past participle, tebe- and nebe-
+priesagos -umas ir -ingas, ypatybės kilmininkas | суффиксы -umas и -ingas, родительный качества | the suffixes -umas and -ingas, the genitive of quality
+pusdalyvis, priesagos -ietis ir -iškis | полупричастие, суффиксы -ietis и -iškis | the half-participle, the suffixes -ietis and -iškis
+neveikiamasis dalyvis -tas, veikėjo kilmininkas | страдательное причастие на -tas, кем сделано | the passive participle in -tas, who did it
+įvardžiuotiniai būdvardžiai, „ties“, „palei“, „link“ | местоимённые прилагательные, ties, palei, link | definite adjectives, ties, palei, link
+neveikiamasis dalyvis -mas | страдательное причастие на -mas | the passive participle in -mas
+padalyvis, priesagos -ybė ir -uomenė | деепричастие padalyvis, суффиксы -ybė и -uomenė | the padalyvis, the suffixes -ybė and -uomenė
+priežasties prielinksniai, tikslo naudininkas | предлоги причины, дательный цели | prepositions of cause, the dative of purpose
+priesagos -imas ir -ymas, „užuot“, „pagal“ | суффиксы -imas и -ymas, užuot, pagal | the suffixes -imas and -ymas, užuot, pagal
+„kuris“ su linksniais, būseną reiškiantys dalyviai | kuris в падежах, причастия состояния | kuris in the cases, participles of state
+trupmenos ir procentai, „kuo … tuo“ | дроби и проценты, kuo … tuo | fractions and percentages, kuo … tuo
+veikiamasis dalyvis, „kažkas“ ir „kas nors“ | действительное причастие, kažkas и kas nors | the active participle, kažkas and kas nors
+pusdalyvis ar padalyvis, -okas ir -utis | полупричастие или деепричастие, -okas и -utis | half-participle or padalyvis, -okas and -utis
+nuolaida su „nors“, „visi“, „kiekvienas“, „niekas“ | уступка с nors, visi, kiekvienas, niekas | concession with nors, visi, kiekvienas, niekas
+priesagos -ynas ir -iukas, sudurtiniai žodžiai | суффиксы -ynas и -iukas, сложные слова | the suffixes -ynas and -iukas, compound words
+tariamosios nuosakos būtasis laikas, dalelytės | сослагательное наклонение прошедшего времени, частицы | the past conditional, particles
+sudurtiniai veikiamieji laikai | составные времена с причастием | compound active tenses
+sudurtiniai neveikiamieji laikai, beasmeniai sakiniai | составные времена пассива, безличные предложения | compound passive tenses, impersonal sentences
+jausmų veiksmažodžių valdymas, sangrąžos reikšmės | падежи при глаголах чувства, значения -si | cases with verbs of feeling, meanings of -si
+krypties priešdėliai | приставки направления | prefixes of direction
+netiesioginė kalba, būsimojo laiko dalyvis | косвенная речь, причастие будущего времени | indirect speech, the future participle
+atpasakojimas dalyviais, bevardė giminė | косвенное наклонение, пассив без деятеля | the indirect mood, the neuter passive
+rezultato ir kiekio priešdėliai, veikslas | приставки результата и количества, вид глагола | prefixes of result and amount, aspect
+priežasties, tikslo ir sąlygos sakiniai | придаточные причины, цели и условия | clauses of cause, purpose and condition
+laiko, vietos ir būdo sakiniai | придаточные времени, места и образа действия | clauses of time, place and manner
+reikiamybės dalyvis, kilmininkų grandinės | причастие необходимости, цепочки родительных | the participle of necessity, chains of genitives
+„kuris“ ar dalyvis, skyryba | kuris или причастие, запятые | kuris or a participle, commas
+priesagos -inėti ir -telėti, būdinys | суффиксы -inėti и -telėti, būdinys | the suffixes -inėti and -telėti, the būdinys
+žodžių tvarka, pabrėžiamosios dalelytės | порядок слов, выделительные частицы | word order, focus particles
+priedėlis, sudėtingas derinimas, skaičiai | приложение, трудное согласование, числа | apposition, difficult agreement, numbers
+nuolaida ir priešprieša, „tegu“ | уступка и противопоставление, tegu | concession and contrast, tegu
+teksto siejimas, ilgi sakiniai | связки в тексте, длинные предложения | linking a text, long sentences
+padalyvis po „matyti“ ir „girdėti“, dalelytės | деепричастие после «видеть» и «слышать», частицы | the padalyvis after seeing and hearing, particles
+dvigubas neiginys, „ne tiek … kiek“ | двойное отрицание, ne tiek … kiek | the double negative, ne tiek … kiek
+pabrėžtas neigimas, ypatybės įnagininkas | сильное отрицание, творительный признака | emphatic negation, the instrumental of features
+nutrauktas veiksmas „buvo be-“, dviskaita | прерванное действие buvo be-, двойственное число | interrupted action with buvo be-, the dual
+būdo raiška, modaliniai žodžiai, „manasis“ | образ действия, модальные слова, manasis | manner, modal words, manasis
+„vedinas“ ir „nešinas“, spėjimas, „vos“ | vedinas и nešinas, догадка, vos | vedinas and nešinas, guessing, vos
+laipsnio sakiniai, „bent“ ir „nebent“ | придаточные степени, bent и nebent | clauses of degree, bent and nebent
+teksto rišlumas, sinonimai, stiliaus redagavimas | связность текста, синонимы, правка стиля | cohesion, synonyms, editing for style

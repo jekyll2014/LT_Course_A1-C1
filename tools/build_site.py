@@ -187,8 +187,11 @@ def main():
         rows = f"window.bookSearch={json.dumps(found, ensure_ascii=False)};\n"
         write(f"{ed}/search.js", rows)
         levels = ""
+        topic = [row.split(" | ")[1 if ed == "ru" else 2].strip() for row in (ROOT / "plan/grammar_titles.txt").read_text(encoding="utf-8").splitlines()]
+        assert len(topic) == 72, "one line per unit"
+        two = lambda n: f'<span>{html.escape(names[ed, n])}<small>{html.escape(topic[int(n[1:]) - 1][0].upper() + topic[int(n[1:]) - 1][1:])}</small></span>'
         for g, lv in zip(t["goal"], LEVELS):
-            li = "".join(f'<li data-id="{n.replace("u0", "u")}"{"" if n[0] == "u" else " class=cp"}><a href="{slug(n)}">' + (f"<b>{int(n[1:])}</b>{html.escape(names[ed, n])}" if n[0] == "u" else label(n)) + "</a></li>"
+            li = "".join(f'<li data-id="{n.replace("u0", "u")}"{"" if n[0] == "u" else " class=cp"}><a href="{slug(n)}">' + (f"<b>{int(n[1:])}</b>{two(n)}" if n[0] == "u" else label(n)) + "</a></li>"
                          for l, n in plan if l == lv)
             levels += f'<section class="lv"><div><h2>{lv}</h2><p>{g}</p><p class="n"></p></div><ul>{li}</ul></section>\n'
         s = f"""<header id="cover"><div><h1>{t["title"]}</h1><p>{t["lead"]}</p><a class="go" href="unit-1.html">{t["start"]}</a>{settings(t, ed, "index.html")}</div>
