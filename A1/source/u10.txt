@@ -212,7 +212,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {С чем? su и творительный падеж||With what? su and the instrumental}
+### {Творительный падеж с предлогом su (с чем?)||The instrumental case with su (with what?)}
 
 | {Окончание||Ending} | {Что?||What?} | {С чем?||With what?} |
 |---|---|---|
@@ -226,11 +226,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Без **su** творительный отвечает на вопрос «чем?»: **moku kortele**.||Without **su** the instrumental says "by means of": **moku kortele**.}
 
-### {Без чего? be и родительный падеж||Without what? be and the genitive}
+### {Родительный падеж с предлогом be (без чего?)||The genitive case with be (without what?)}
 
 **su cukrumi – be cukraus · su pienu – be pieno · su mėsa – be mėsos · su grietine – be grietinės**
 
-### {Форма на -u и -a: skanu, brangu, šilta||The form in -u and -a: skanu, brangu, šilta}
+### {Средний род прилагательных (форма на -u и -a): skanu, brangu, šilta||The neuter form of adjectives (in -u and -a): skanu, brangu, šilta}
 
 {Когда вы говорите не о предмете, а обо всём сразу, прилагательное теряет **-s**.||When you speak about everything at once, not about one thing, the adjective loses its **-s**.}
 

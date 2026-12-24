@@ -274,7 +274,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Пересказ с причастием||Reporting with a participle}
+### {Косвенное наклонение (пересказ с причастием)||The indirect mood (reporting with a participle)}
 
 {Если тот, кто говорит, и тот, о ком речь, это одно лицо, вместо **kad** можно поставить причастие в именительном падеже. Оно согласуется с подлежащим.||When the speaker talks about himself or herself, a nominative participle can replace **kad**. It agrees with the subject.}
 
@@ -288,7 +288,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Кто||Who} | {Сейчас||Present} | {Раньше||Past} |
+| {Кто||Who} | {Настоящее||Present} | {Прошедшее||Past} |
 |---|---|---|
 | **jis** | **sakosi žinąs** | **sakosi matęs** |
 | **ji** | **sakosi žinanti** | **sakosi mačiusi** |
@@ -297,7 +297,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Глаголы: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. В настоящем времени мужской род короткий: **žinąs, dirbąs, esąs**.||Verbs: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. In the present the masculine is short: **žinąs, dirbąs, esąs**.}
 
-### {Чужие слова: сам не видел||Hearsay: I was not a witness}
+### {Средства косвенного наклонения (сам не видел)||Ways to mark hearsay (I was not a witness)}
 
 | {Средство||Means} | {Пример||Example} | {Что слышит собеседник||What the listener hears} |
 |---|---|---|
@@ -305,7 +305,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {причастие вместо глагола||a participle instead of a verb} | **Direktorius pabėgęs.** | {по слухам||by hearsay} |
 | **pasak, anot** | **Anot tyrėjos, jis kaltas.** | {источник назван||the source is named} |
 
-### {Пассив без деятеля: **-ta, -ma**||The neuter passive: **-ta, -ma**}
+### {Страдательный залог без деятеля: **-ta, -ma**||The neuter passive: **-ta, -ma**}
 
 | {Форма||Form} | {Пример||Example} | {Смысл||Meaning} |
 |---|---|---|

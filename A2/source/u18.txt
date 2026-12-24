@@ -217,7 +217,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Местный падеж множественного числа: где?||The locative plural: where?}
+### {Местный падеж множественного числа (где?)||The locative plural (where?)}
 
 | {Окончание||Ending} | {Где? один||Where? one} | {Где? много||Where? many} |
 |---|---|---|
@@ -229,7 +229,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {В единственном числе вы видите **j**, во множественном **s**: **kavinėje → kavinėse**.||The singular has **j**, the plural has **s**: **kavinėje → kavinėse**.}
 
-### {Порядковые числа в местном падеже: на каком этаже?||Ordinals in the locative: on which floor?}
+### {Порядковые числительные в местном падеже (на каком этаже?)||Ordinal numbers in the locative (on which floor?)}
 
 | {Какой?||Which?} | {Где? (он)||Where? (masculine)} | {Где? (она)||Where? (feminine)} |
 |---|---|---|

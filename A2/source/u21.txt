@@ -229,7 +229,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Возвратное **-si** сливается с личным окончанием.||The reflexive **-si** joins the personal ending.}
 
-| | {Сейчас: -a, -ia||Now: -a, -ia} | {Прошлое: -o||Past: -o} | {Прошлое: -ė||Past: -ė} | {Будущее||Future} |
+| | {Настоящее: -a, -ia||Present: -a, -ia} | {Прошедшее: -o||Past: -o} | {Прошедшее: -ė||Past: -ė} | {Будущее||Future} |
 |---|---|---|---|---|
 | **aš** | **-uosi, -iuosi** | **-ausi** | **-iausi** | **-siuosi** |
 | **tu** | **-iesi** | **-aisi** | **-eisi** | **-siesi** |
@@ -239,7 +239,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| | {Сейчас||Now} | {Прошлое||Past} | {Будущее||Future} |
+| | {Настоящее||Present} | {Прошедшее||Past} | {Будущее||Future} |
 |---|---|---|---|
 | **aš** | **keliuosi** | **kėliausi** | **kelsiuosi** |
 | **tu** | **keliesi** | **kėleisi** | **kelsiesi** |

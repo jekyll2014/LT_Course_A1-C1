@@ -268,7 +268,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Причастие прошедшего времени||The past active participle}
+### {Действительное причастие прошедшего времени (сделавший)||The past active participle (having done)}
 
 {Берём прошедшее время без окончания: **gyven-o → gyven-ęs, gyven-usi**. У глаголов на **-yti** с прошедшим на **-ė** в женском роде **-iusi**: **matė → mačiusi, sakė → sakiusi**.||Take the past tense without its ending: **gyven-o → gyven-ęs, gyven-usi**. Verbs in **-yti** with the past in **-ė** have **-iusi** in the feminine: **matė → mačiusi, sakė → sakiusi**.}
 
@@ -289,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Причастие согласуется с человеком: **jis yra gyvenęs, ji yra gyvenusi, mes esame gyvenę**.||The participle agrees with the person: **jis yra gyvenęs, ji yra gyvenusi, mes esame gyvenę**.}
 
-### {Tebe-, nebe-, ką tik: всё ещё, уже не, только что||Tebe-, nebe-, ką tik: still, no longer, just}
+### {Приставки tebe-, nebe- и наречие ką tik (всё ещё, уже не, только что)||The prefixes tebe-, nebe- and the adverb ką tik (still, no longer, just)}
 
 | {Слово||Word} | {Пример||Example} | {Смысл||Meaning} |
 |---|---|---|

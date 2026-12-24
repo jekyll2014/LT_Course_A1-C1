@@ -217,13 +217,13 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 | -a | -ą | **teta → tetą, šeima → šeimą** |
 | -ė | -ę | **katė → katę, dėdė → dėdę** |
 
-### {У меня нет: neturiu brolio||I do not have: neturiu brolio}
+### {Родительный падеж при отрицании (у меня нет): neturiu brolio||The genitive with a negative verb (I do not have): neturiu brolio}
 
 {После **neturėti** стоит родительный падеж. Вы его знаете по уроку 4.||After **neturėti** use the genitive. You know it from unit 4.}
 
 **Turiu brolį. → Neturiu brolio. · Turiu tetą. → Neturiu tetos. · Turiu katę. → Neturiu katės. · Turiu sūnų. → Neturiu sūnaus.**
 
-### {Чей? mano, tavo, jo, jos||Whose? mano, tavo, jo, jos}
+### {Притяжательные местоимения (чей?): mano, tavo, jo, jos||Possessives (whose?): mano, tavo, jo, jos}
 
 {Эти слова не меняются и стоят первыми: **mano tėvas, mano mama, mano brolį**. Имя тоже стоит первым: **Martos vyras, dėdės automobilis**.||These words never change and come first: **mano tėvas, mano mama, mano brolį**. A name also comes first: **Martos vyras, dėdės automobilis**.}
 

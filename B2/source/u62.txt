@@ -305,7 +305,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {**Šimtas, tūkstantis, milijonas** склоняются; **dvidešimt, trisdešimt** обычно не меняются; последняя цифра согласуется с существительным: **su šimtu trisdešimt dviem pabėgėliais**. **Pusantro, pusantros** + родительный единственного: **pusantro mėnesio, pusantros valandos**.||**Šimtas, tūkstantis, milijonas** decline; **dvidešimt, trisdešimt** usually stay as they are; the last digit agrees with the noun: **su šimtu trisdešimt dviem pabėgėliais**. **Pusantro, pusantros** + genitive singular: **pusantro mėnesio, pusantros valandos**.}
 
-### {Определённая форма: известное всем||The definite form: known to all}
+### {Местоимённые прилагательные (известное всем)||Definite adjectives (known to all)}
 
 **senoji karta, jaunoji karta, gimtasis kraštas, Naujasis Pasaulis, didžioji dalis**
 

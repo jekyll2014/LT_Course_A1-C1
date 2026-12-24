@@ -226,7 +226,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {«Бы»: сослагательное наклонение||The conditional: would, could}
+### {Сослагательное наклонение («бы»)||The conditional mood (would, could)}
 
 | | {Окончание||Ending} | **taisyti** | **kreiptis** |
 |---|---|---|---|
@@ -238,7 +238,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Основа та же, что в инфинитиве: **pirk-ti → pirkčiau, pirktum, pirktų**.||The stem is that of the infinitive: **pirk-ti → pirkčiau, pirktum, pirktų**.}
 
-### {Когда нужна форма на «бы»||When the conditional is used}
+### {Когда нужно сослагательное наклонение («бы»)||When the conditional mood is used}
 
 | {Зачем||What for} | {Пример||Example} |
 |---|---|
@@ -271,7 +271,7 @@ EX 8 3 {Под чем?||Under what?} **Raktas yra po…**: **stalas, kėdė, pag
 
 ## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
 
-EX 9 3 {Вставьте глагол в форме с «бы»||Put the verb into the conditional}
+EX 9 3 {Вставьте глагол в сослагательном наклонении («бы»)||Put the verb into the conditional}
 
 1. **Aš … brangų telefoną.** (nepirkti)
 2. **Ką tu … mano vietoje?** (daryti)
@@ -326,7 +326,7 @@ EX 16 5 {Жалоба||A complaint}. {Напишите письмо в маст�
 
 {Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
 
-- {Есть три верные формы с «бы»||There are three correct conditional forms}
+- {Есть три верные формы сослагательного наклонения («бы»)||There are three correct conditional forms}
 - {Есть вежливая просьба с **ar galėtumėte**||There is a polite request with **ar galėtumėte**}
 - {Сказано, что сломалось и почему||It says what is broken and why}
 - {**Veikti** и **dirbti** не перепутаны||**Veikti** and **dirbti** are not mixed up}
@@ -342,12 +342,12 @@ EX 16 5 {Жалоба||A complaint}. {Напишите письмо в маст�
 | 2 | {Послушайте||Listen}. {Когда клиент заберёт вещь?||When will the customer collect the item?} | 1 | {Слова||Words} |
 | 3 | {Что значит **padanga**?||What does **padanga** mean?} | 1 | {Слова||Words} |
 | 4 | {Он чинит кран||He repairs taps}: **siuvėjas / santechnikas / elektrikas** | 1 | {Слова||Words} |
-| 5 | **Tu galėtum / galėtų ateiti rytoj.** | 2 | {«Бы»||Conditional} |
+| 5 | **Tu galėtum / galėtų ateiti rytoj.** | 2 | {Сослагательное||Conditional} |
 | 6 | **Batai yra po spinta / spintos.** | 2 | **po** |
 | 7 | **Laikrodis veikia / dirba puikiai.** | 2 | {Слова||Words} |
-| 8 | **Aš mielai … kavos.** (gerti) | 3 | {«Бы»||Conditional} |
-| 9 | **Ar jūs … rytoj?** (galėti) | 3 | {«Бы»||Conditional} |
-| 10 | **Vaikai … ledų.** (norėti, {«бы»||conditional}) | 3 | {«Бы»||Conditional} |
+| 8 | **Aš mielai … kavos.** (gerti) | 3 | {Сослагательное||Conditional} |
+| 9 | **Ar jūs … rytoj?** (galėti) | 3 | {Сослагательное||Conditional} |
+| 10 | **Vaikai … ledų.** (norėti, {«бы»||conditional}) | 3 | {Сослагательное||Conditional} |
 | 11 | **be** + žirklės → … | 3 | {Слова-исключения||Special words} |
 | 12 | **Vakar meistras … stabdį.** (pataisyti) | 3 | {Глаголы||Verbs} |
 | 13 | {Составьте||Put in order}: **norėčiau / paltą / atsiimti** | 4 | {Фразы||Phrases} |
@@ -362,7 +362,7 @@ EX 16 5 {Жалоба||A complaint}. {Напишите письмо в маст�
 ## {На что обратить внимание||Notes for English speakers}
 
 @ru
-- **«Бы»** в литовском спрятано в окончание: **norėčiau** «хотел бы», **galėtum** «мог бы». Отдельного слова нет.
+- **Сослагательное наклонение**: русское «бы» в литовском спрятано в окончание: **norėčiau** «хотел бы», **galėtum** «мог бы». Отдельного слова нет.
 - После **jeigu** обе части стоят в этой форме: **Ateičiau, jeigu turėčiau laiko**.
 - **Po** имеет два значения: **po darbo** «после работы», **po stalu** «под столом».
 - **Veikti** о телефоне и машине, **dirbti** о человеке. По-русски оба «работать».

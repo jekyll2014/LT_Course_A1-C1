@@ -275,7 +275,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Делая: полупричастие||While doing: the half-participle}
+### {Полупричастие (делая)||The half-participle, pusdalyvis (while doing)}
 
 {Берём инфинитив без **-ti** и добавляем окончание: **ei-ti → eidamas**. Оба действия делает **один и тот же человек**.||Take the infinitive without **-ti** and add the ending: **ei-ti → eidamas**. Both actions are done by **the same person**.}
 

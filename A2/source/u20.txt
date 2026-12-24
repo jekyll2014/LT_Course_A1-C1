@@ -220,7 +220,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Творительный падеж множественного числа: с чем? с кем?||The instrumental plural: with what? with whom?}
+### {Творительный падеж множественного числа (с чем? с кем?)||The instrumental plural (with what? with whom?)}
 
 | {Окончание||Ending} | {Один||One} | {Много||Many} |
 |---|---|---|
@@ -232,7 +232,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Инструмент и транспорт тоже без предлога: **pjaustau peiliais, važiuojame dviračiais**.||Tools and transport need no preposition here, either: **pjaustau peiliais, važiuojame dviračiais**.}
 
-### {Приставка и результат: делать и сделать||Prefix and result: doing and done}
+### {Вид глагола: приставка и результат (делать и сделать)||Verb aspect: prefix and result (doing and done)}
 
 | {Процесс, привычка||Process, habit} | {Результат, один раз до конца||Result, once and finished} |
 |---|---|

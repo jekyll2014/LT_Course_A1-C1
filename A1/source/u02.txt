@@ -182,7 +182,7 @@ EX 5 1 {Соедините страну и людей||Match the country and the
 
 {Среднего рода у существительных нет.||Every noun is one or the other; there is no "it" gender.}
 
-### {Как позвать по имени||Calling someone by name}
+### {Звательный падеж (как позвать по имени)||The vocative case (calling someone by name)}
 
 | {Имя||Name} | {Зовём||Calling} | {Правило||Rule} |
 |---|---|---|

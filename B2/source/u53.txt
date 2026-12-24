@@ -274,7 +274,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Передаём чужие слова||Reporting what was said}
+### {Косвенная речь (передаём чужие слова)||Indirect speech (reporting what was said)}
 
 | {Что было||Original} | {Союз||Linker} | {Пример||Example} |
 |---|---|---|
@@ -285,13 +285,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Время остаётся как в прямой речи: **„Ateisiu“ → sakė, kad ateis**. Меняются лицо и слова времени: **rytoj → kitą dieną, šiandien → tądien, vakar → dieną prieš tai**. Перед **kad, ar, kur** всегда запятая.||The tense stays as in direct speech: **„Ateisiu“ → sakė, kad ateis**. The person and the time words change: **rytoj → kitą dieną, šiandien → tądien, vakar → dieną prieš tai**. There is always a comma before **kad, ar, kur**.}
 
-### {Глагол выдаёт отношение||The verb shows your attitude}
+### {Глаголы речи и отношение говорящего||Verbs of speech and the speaker's attitude}
 
 | {Нейтрально||Neutral} | {Уверенно||With force} | {С сомнением||With doubt} |
 |---|---|---|
 | **sakė, pranešė, pridūrė** | **pareiškė, patikino, pabrėžė** | **teigia, tvirtina** {(мы не ручаемся)||(we do not vouch for it)} |
 
-### {Узнаём: причастие будущего||For recognition: the future participle}
+### {Причастие будущего времени (только узнавать)||The future participle (for recognition)}
 
 | {Форма||Form} | {Где встретите||Where you meet it} | {Смысл||Meaning} |
 |---|---|---|

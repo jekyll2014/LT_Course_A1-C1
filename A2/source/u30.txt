@@ -270,7 +270,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {**Mano draugas** «мой друг», но **be manęs** «без меня»: **mano** отвечает на вопрос «чей».||**Mano draugas** is "my friend", but **be manęs** is "without me": **mano** answers "whose".}
 
-### {Пойти за чем-то: родительный цели||Going to get something: the genitive of purpose}
+### {Родительный падеж цели (пойти за чем-то)||The genitive of purpose (going to get something)}
 
 {После глаголов движения (**eiti, važiuoti, ateiti**) дополнение инфинитива стоит в родительном.||After verbs of motion (**eiti, važiuoti, ateiti**) the object of the infinitive stands in the genitive.}
 

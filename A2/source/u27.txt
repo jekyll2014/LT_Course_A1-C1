@@ -231,7 +231,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Раньше часто: прошедшее многократное||Used to: the past frequentative}
+### {Прошедшее многократное время (раньше часто)||The past frequentative tense (used to)}
 
 {Берём инфинитив без **-ti** и ставим **-dav-**: **gyven-ti → gyvendavau**.||Take the infinitive without **-ti** and add **-dav-**: **gyven-ti → gyvendavau**.}
 
@@ -257,9 +257,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Все окончания глагола||All verb endings}
 
-{Вы знаете все простые времена и форму на «бы». Вот их окончания вместе.||You know all the simple tenses and the conditional. Here are their endings together.}
+{Вы знаете все простые времена и сослагательное наклонение. Вот их окончания вместе.||You know all the simple tenses and the conditional. Here are their endings together.}
 
-| | {Сейчас||Present} | {Прошлое||Past} | {Раньше часто||Used to} | {Будущее||Future} | {«Бы»||Would} |
+| | {Настоящее||Present} | {Прошедшее однократное||Simple past} | {Прошедшее многократное (раньше часто)||Past frequentative (used to)} | {Будущее||Future} | {Сослагательное наклонение («бы»)||Conditional (would)} |
 |---|---|---|---|---|---|
 | **aš** | **-u, -iu, -au** | **-au, -iau** | **-davau** | **-siu** | **-čiau** |
 | **tu** | **-i, -ai** | **-ai, -ei** | **-davai** | **-si** | **-tum** |
@@ -269,7 +269,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Настоящее время берём от второй главной формы, прошедшее от третьей, а остальное от первой, без **-ti**.||The present comes from the second main form, the past from the third, and the rest from the first, without **-ti**.}
 
-### {Когда и пока: kai, kol, kada||When and while: kai, kol, kada}
+### {Союзы времени kai, kol, kada (когда и пока)||The conjunctions of time kai, kol, kada (when and while)}
 
 | {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
@@ -285,7 +285,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **nešti** | **nešioti** |
 | **eiti** | **vaikščioti** |
 
-### {Уменьшительные слова: маленький и милый||Diminutives: small and dear}
+### {Уменьшительные существительные (маленький и милый)||Diminutives (small and dear)}
 
 | {Окончание||Ending} | {Примеры||Examples} |
 |---|---|

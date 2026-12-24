@@ -315,7 +315,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова к тексту: **pyktis (pykčio)** злость; **nuobodulys (nuobodulio)** скука.||Words for the text: **pyktis (pykčio)** anger; **nuobodulys (nuobodulio)** boredom.}
 
-### {Для кого, для чего: дательный||For whom, for what: the dative}
+### {Дательный падеж назначения (для кого, для чего)||The dative of purpose (for whom, for what)}
 
 | {Литовский||Lithuanian} | {Смысл||Meaning} |
 |---|---|

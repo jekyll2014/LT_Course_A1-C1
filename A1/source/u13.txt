@@ -239,7 +239,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **virš** | **virš lovos, virš durų** |
 | **vidury** | **vidury kambario, vidury kiemo** |
 
-### {Степени сравнения: больше и самый большой||Comparison: bigger and the biggest}
+### {Степени сравнения прилагательных (больше, самый большой)||Degrees of comparison of adjectives (bigger, the biggest)}
 
 {Окончания:||The endings:}
 

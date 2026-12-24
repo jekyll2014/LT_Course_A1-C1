@@ -1,6 +1,6 @@
 # {A2, урок 28: Письма и учреждения||A2 unit 28: Messages and offices}
 
-{После этого урока вы сможете написать официальное письмо, заполнить анкету, передать чужие слова, попросить что-то сделать и сообщить в полицию о краже. В уроке 55 новых слов, **kad** с формой на «бы» (**Prašo, kad užpildyčiau anketą**), пересказ с **sakė, kad** и слова **kadangi, nors, tačiau**. После урока вас ждёт контрольная 7.||After this unit you can write a formal letter, fill in a form, pass on what someone said, ask for something to be done and report a theft. The unit has 55 new words, **kad** with the conditional (**Prašo, kad užpildyčiau anketą**), reporting with **sakė, kad**, and the words **kadangi, nors, tačiau**. Checkpoint 7 comes after this unit.}
+{После этого урока вы сможете написать официальное письмо, заполнить анкету, передать чужие слова, попросить что-то сделать и сообщить в полицию о краже. В уроке 55 новых слов, **kad** с сослагательным наклонением (**Prašo, kad užpildyčiau anketą**), пересказ с **sakė, kad** и слова **kadangi, nors, tačiau**. После урока вас ждёт контрольная 7.||After this unit you can write a formal letter, fill in a form, pass on what someone said, ask for something to be done and report a theft. The unit has 55 new words, **kad** with the conditional (**Prašo, kad užpildyčiau anketą**), reporting with **sakė, kad**, and the words **kadangi, nors, tačiau**. Checkpoint 7 comes after this unit.}
 
 ## {55 новых слов||55 new words}
 
@@ -241,7 +241,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Чтобы: kad + форма на «бы»||So that, that: kad + conditional}
+### {Союз kad с сослагательным наклонением (чтобы)||The conjunction kad with the conditional mood (so that, that)}
 
 | {Зачем||What for} | {Пример||Example} |
 |---|---|
@@ -251,7 +251,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Если действует тот же человек, хватит инфинитива: **Noriu ateiti**. Если другой, нужен **kad**: **Noriu, kad tu ateitum**.||If the same person acts, the infinitive is enough: **Noriu ateiti**. If it is someone else, use **kad**: **Noriu, kad tu ateitum**.}
 
-### {Пересказ: sakė, kad||Reporting: sakė, kad}
+### {Косвенная речь (пересказ): sakė, kad||Indirect speech (reporting): sakė, kad}
 
 {Время глагола остаётся таким, каким было в речи.||The verb keeps the tense the speaker used.}
 
@@ -353,7 +353,7 @@ EX 16 5 {Официальное письмо||A formal letter}. {Напишит�
 
 {Задание выполнено, если есть четыре пункта из пяти.||The task is met with four of the five points.}
 
-- {Есть **Prašau, kad** с формой на «бы»||**Prašau, kad** is used with the conditional}
+- {Есть **Prašau, kad** с сослагательным наклонением||**Prašau, kad** is used with the conditional}
 - {Есть **kadangi**, **nors** или **tačiau**||**kadangi**, **nors** or **tačiau** is used}
 - {Чьи-то слова пересказаны с **sakė, kad**||Someone's words are reported with **sakė, kad**}
 - {Обращение и прощание оформлены верно||The greeting and the ending are correct}
@@ -389,7 +389,7 @@ EX 16 5 {Официальное письмо||A formal letter}. {Напишит�
 ## {На что обратить внимание||Notes for English speakers}
 
 @ru
-- **Kad** это и «что», и «чтобы». После **sakė, kad** обычное время, после **prašau, kad** форма на «бы».
+- **Kad** это и «что», и «чтобы». После **sakė, kad** обычное время, после **prašau, kad** сослагательное наклонение.
 - В пересказе время не сдвигается, как и в русском: **Sakė, kad serga**, «сказал, что болеет».
 - **Noriu ateiti**, но **Noriu, kad tu ateitum**.
 - **Tačiau** ближе к письму, **bet** к разговору.

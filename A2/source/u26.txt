@@ -228,7 +228,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Кем? Работа в творительном||As what? The job in the instrumental}
+### {Творительный падеж профессии (кем?)||The instrumental of occupation (as what?)}
 
 {**Dirbu vairuotoju. Ji dirba mokytoja. Tapo direktoriumi. Noriu būti gydytoja.** Как по-русски: «работаю водителем».||**Dirbu vairuotoju. Ji dirba mokytoja. Tapo direktoriumi. Noriu būti gydytoja.** Lithuanian says "I work by-means-of driver": no word for "as".}
 
@@ -244,7 +244,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Числа 6–9 меняются как **penki**. После **dešimt**, **dvidešimt** и так далее идёт родительный: **su dešimt žmonių**.||The numbers 6 to 9 change like **penki**. After **dešimt**, **dvidešimt** and so on the noun stands in the genitive: **su dešimt žmonių**.}
 
-### {Как долго? На какой срок? Винительный и дательный||How long? For how long? Accusative and dative}
+### {Винительный и дательный падежи срока (как долго? на какой срок?)||The accusative and dative of duration (how long? for how long?)}
 
 | {Вопрос||Question} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|

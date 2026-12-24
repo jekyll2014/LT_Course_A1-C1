@@ -241,7 +241,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Здесь все окончания короткие: **-us, -ius, -as, -es**. «Носика» во множественном числе нет.||All the endings here are short: **-us, -ius, -as, -es**. There is no tail in the plural.}
 
-### {Не ем, не вижу: родительный падеж||I do not eat, I do not see: the genitive}
+### {Родительный падеж при отрицании (не ем, не вижу)||The genitive with a negative verb (I do not eat, I do not see)}
 
 {После любого глагола с **ne-** прямое дополнение стоит в родительном падеже, как после **neturiu**.||After any verb with **ne-** the object goes into the genitive, as after **neturiu**.}
 
@@ -249,7 +249,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Пока делаем это только в единственном числе. «Не ем бананов» будет в уроке 9.||For now do this in the singular only. "I do not eat bananas" comes in unit 9.}
 
-### {Мне нравится: man patinka||I like: man patinka}
+### {Глагол patikti с дательным падежом (мне нравится): man patinka||The verb patikti with the dative (I like): man patinka}
 
 {То, что нравится, стоит в именительном падеже: **Man patinka sriuba. Man patinka obuoliai. Man nepatinka žuvis.** Глагол не меняется. Кому: **man, tau, jam, jai**.||The thing you like is in the basic form: **Man patinka sriuba. Man patinka obuoliai. Man nepatinka žuvis.** The verb does not change. To whom: **man, tau, jam, jai**.}
 

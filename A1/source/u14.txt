@@ -225,7 +225,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Кому? Дательный падеж местоимений||To whom? The dative of pronouns}
+### {Дательный падеж местоимений (кому?)||The dative of pronouns (to whom?)}
 
 {Вопрос: **Kam?**||The question is **Kam?**}
 
@@ -235,7 +235,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Человек, который что-то чувствует, стоит в дательном падеже: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**||The person who feels something is in the dative: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**}
 
-### {Болит: skauda и винительный падеж||It hurts: skauda and the accusative}
+### {Глагол skaudėti с винительным падежом (болит): skauda||The verb skaudėti with the accusative (it hurts): skauda}
 
 | {Кому?||To whom?} | {Глагол||Verb} | {Что? Винительный||What? Accusative} |
 |---|---|---|
@@ -244,14 +244,14 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Форма **skauda** не меняется: **skauda ranką, skauda rankas**.||The form **skauda** never changes: **skauda ranką, skauda rankas**.}
 
-### {Нужно: reikia и родительный падеж||Need: reikia and the genitive}
+### {Глагол reikėti с родительным падежом (нужно): reikia||The verb reikėti with the genitive (need): reikia}
 
 | {Кому?||To whom?} | {Глагол||Verb} | {Чего? Родительный||What? Genitive} | {Или что делать?||Or an action} |
 |---|---|---|---|
 | **man** | **reikia** | **vaistų, vandens** | **gulėti, miegoti** |
 | **mums** | **nereikia** | **recepto** | **laukti** |
 
-### {От чего? nuo и родительный падеж||Against what? nuo and the genitive}
+### {Родительный падеж с предлогом nuo (от чего?)||The genitive case with nuo (against what?)}
 
 {После **nuo** стоит родительный: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.||**Nuo** takes the genitive: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.}
 

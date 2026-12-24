@@ -336,7 +336,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Множественное||Plural}: **žmonės, kurie dirba; kurių nepažįstu; kuriems padedu; kuriuos matau; su kuriais kalbu; miestai, kuriuose gyvenau; moterys, kurios dirba; su kuriomis kalbu**.
 
-### {В каком состоянии? Причастие||In what state? A participle}
+### {Причастие состояния (в каком состоянии?)||The participle of state (in what state?)}
 
 | {Он||He} | {Она||She} | {Они||They} |
 |---|---|---|

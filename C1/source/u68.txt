@@ -304,7 +304,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Прерванное действие: **buvo be-** + причастие||Interrupted action: **buvo be-** + participle}
+### {Начинательные составные времена (прерванное действие): **buvo be-** + причастие||The inceptive compound tenses (interrupted action): **buvo be-** + participle}
 
 {Кто-то уже собирался что-то сделать или начинал, но вмешалось другое.||Somebody was about to do something, or had just begun, when something else cut in.}
 
@@ -317,7 +317,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {В разговоре то же говорят проще||In speech people say it more simply}: **Jau ėjau, kai…**
 
-### {Местоимения для двоих||Pronouns for two}
+### {Двойственное число местоимений (для двоих)||The dual of pronouns (for two)}
 
 | {Им.||Nom.} | {Род.||Gen.} | {Дат.||Dat.} | {Женский род||Feminine} |
 |---|---|---|---|
@@ -327,7 +327,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Глагол обычный||The verb is the ordinary one}: **Mudu einame, judu tylite.** {В старых текстах есть и особое окончание||Old texts also have a special ending}: **einava, tylita**.
 
-### {Старые формы места: только узнавать||Old place forms: recognise only}
+### {Старые падежи места (только узнавать)||The old cases of place (recognise only)}
 
 | {Форма||Form} | {Смысл||Meaning} | {Где живёт сегодня||Where it lives today} |
 |---|---|---|

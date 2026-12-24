@@ -228,7 +228,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Кому? Дательный падеж||To whom? The dative}
+### {Дательный падеж (кому?)||The dative case (to whom?)}
 
 | {Окончание||Ending} | {Кто?||Who?} | {Кому?||To whom?} |
 |---|---|---|
@@ -240,7 +240,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова-исключения: **sesuo → seseriai, duktė → dukteriai, moteris → moteriai, marti → marčiai, šuo → šuniui, žmogus → žmogui**. Перед -iui **t** и **d** меняются: **giminaitis → giminaičiui**.||Special words: **sesuo → seseriai, duktė → dukteriai, moteris → moteriai, marti → marčiai, šuo → šuniui, žmogus → žmogui**. Before -iui **t** and **d** change: **giminaitis → giminaičiui**.}
 
-### {Глаголы с вопросом kam?||Verbs with kam?}
+### {Глаголы с дательным падежом (kam?)||Verbs with the dative (kam?)}
 
 | {Что делаю?||Verb} | {Кому?||To whom?} | {Что?||What?} |
 |---|---|---|
@@ -249,11 +249,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Знакомые выражения теперь тоже с именем: **Mamai skauda galvą. Broliui reikia pagalbos. Onai patinka gėlės.**||Phrases you know now work with names, too: **Mamai skauda galvą. Broliui reikia pagalbos. Onai patinka gėlės.**}
 
-### {Свой: savo||One's own: savo}
+### {Возвратно-притяжательное местоимение savo (свой)||The reflexive possessive savo (one's own)}
 
 {**Savo** не меняется и относится к тому, кто действует: **Tomas skambina savo broliui** (своему), **Tomas skambina jo broliui** (брату другого человека).||**Savo** never changes and points back to the person who acts: **Tomas skambina savo broliui** (his own brother), **Tomas skambina jo broliui** (another man's brother).}
 
-### {О чём? Apie||About what? Apie}
+### {Предлог apie с винительным падежом (о чём?)||The preposition apie with the accusative (about what?)}
 
 {После **apie** стоит винительный: **apie šeimą, apie darbą**.||**Apie** takes the accusative: **apie šeimą, apie darbą**.}
 

@@ -237,7 +237,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Сравнительная степень в падежах||Comparatives in the cases}
+### {Сравнительная степень прилагательных в падежах||The comparative degree of adjectives in the cases}
 
 {Окончания:||The endings:}
 
@@ -262,7 +262,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {в каком||locative} | **didesniame** | **didesnėje** |
 | {какие||plural} | **didesni, didesnių, didesnius** | **didesnės, didesnių, didesnes** |
 
-### {Чем: negu или už||Than: negu or už}
+### {Сравнение с negu и už (чем)||Comparing with negu and už (than)}
 
 | {Слово||Word} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|
@@ -271,7 +271,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Самый из всех: **didžiausias iš visų**, **aukščiausias Lietuvoje**.||The most of all: **didžiausias iš visų**, **aukščiausias Lietuvoje**.}
 
-### {Когда? Винительный и творительный без предлога||When? Accusative and instrumental without a preposition}
+### {Винительный и творительный падежи времени (когда?)||The accusative and instrumental of time (when?)}
 
 | {Форма||Form} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|

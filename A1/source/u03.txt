@@ -193,7 +193,7 @@ EX 5 1 {Прочитайте. Верно или неверно?||Read. True or f
 
 {Так же: **pietauti (pietauja)** и уже знакомый **kalbėti (kalba)**. Отрицание пишут слитно: **nedirbu**, **negyvena**.||**Pietauti (pietauja)** and **kalbėti (kalba)**, which you know, follow the same pattern. The negative is one word: **nedirbu**, **negyvena**.}
 
-### {Где? Местный падеж||Where? The locative case}
+### {Местный падеж (где?)||The locative case (where?)}
 
 {На вопрос **kur?** отвечает одно слово с новым окончанием, без предлога.||The question **kur?** is answered by one word with a new ending. There is no word for "in" or "at".}
 

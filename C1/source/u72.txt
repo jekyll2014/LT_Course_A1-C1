@@ -317,7 +317,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Связывает и порядок слов: известное стоит в начале, новое в конце. **Apklausėme šimtą studentų. Studentai pildė klausimyną. Klausimyną sudarė trys dalys.**||Word order links too: the known comes first, the new comes last. **Apklausėme šimtą studentų. Studentai pildė klausimyną. Klausimyną sudarė trys dalys.**}
 
-### {Без союза||Without a conjunction}
+### {Бессоюзное предложение||Sentences without a conjunction}
 
 | {Знак||Mark} | {Смысл||Meaning} | {Пример||Example} |
 |---|---|---|

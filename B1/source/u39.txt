@@ -294,7 +294,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Когда что-то делает другой: padalyvis||When someone else does it: the padalyvis}
+### {Деепричастие padalyvis (когда что-то делает другой)||The gerund, padalyvis (when someone else does it)}
 
 {Если в двух частях **разные** люди или предметы, первое действие стоит в неизменяемой форме, а тот, кто его делает, в **дательном**.||When the two parts have **different** subjects, the first action takes an unchanging form, and its doer stands in the **dative**.}
 
@@ -317,7 +317,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Возвратные: **leidžiantis, juokiantis**.||Reflexive verbs: **leidžiantis, juokiantis**.}
 
-### {Eidamas или einant: один человек или два?||Eidamas or einant: one person or two?}
+### {Полупричастие или деепричастие (один человек или два?): eidamas или einant||The half-participle or the gerund (one person or two?): eidamas or einant}
 
 | {Один и тот же||Same subject} | {Разные||Different subjects} |
 |---|---|

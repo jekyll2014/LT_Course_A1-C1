@@ -272,11 +272,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Чувство требует падежа||A feeling wants its case}
+### {Падеж при глаголах чувства||The case after verbs of feeling}
 
 {Учите глагол сразу с вопросом: **ilgėtis ko? džiaugtis kuo? pykti ant ko? atleisti kam?** Русские падежи совпадают не всегда: **užjausti ką** (сочувствовать кому), **neapkęsti ko** (ненавидеть кого), **įsimylėti ką** (влюбиться в кого).||Learn the verb together with its question: **ilgėtis ko? džiaugtis kuo? pykti ant ko? atleisti kam?** English often uses a preposition where Lithuanian uses a bare case: **didžiuotis dukra** is to be proud of one's daughter.}
 
-### {Возвратное -si: что оно меняет||The reflexive -si: what it changes}
+### {Возвратная частица -si (что она меняет)||The reflexive particle -si (what it changes)}
 
 | {Значение||Meaning} | {Без **-si**||Without **-si**} | {С **-si**||With **-si**} |
 |---|---|---|

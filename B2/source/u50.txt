@@ -281,7 +281,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Страдательный залог: строится или построен?||The passive: being built or built?}
+### {Страдательный залог (строится или построен?)||The passive voice (being built or built?)}
 
 | | {Процесс: **-mas**||Process: **-mas**} | {Результат: **-tas**||Result: **-tas**} |
 |---|---|---|
@@ -291,7 +291,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Кто делает, стоит в родительном перед причастием: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.||The doer goes in the genitive: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.}
 
-### {Безличный пассив: никто не назван||The impersonal passive: no one is named}
+### {Безличный страдательный залог (никто не назван)||The impersonal passive (no one is named)}
 
 | {Безлично, форма на **-ta, -ma**||Impersonal, in **-ta, -ma**} | {Смысл||Meaning} |
 |---|---|

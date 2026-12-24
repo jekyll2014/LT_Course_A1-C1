@@ -299,7 +299,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Принимается, выдаётся: причастие -mas||Is accepted, is issued: the participle -mas}
+### {Страдательное причастие настоящего времени (принимается, выдаётся)||The present passive participle (is accepted, is issued)}
 
 {Берём вторую главную форму и добавляем **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Кто делает, неважно или и так ясно.||Take the second main form and add **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Who does it is unimportant or clear.}
 

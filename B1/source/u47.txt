@@ -341,14 +341,14 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Лес из берёз: -ynas||A wood of birches: -ynas}
+### {Суффикс -ynas (лес из берёз)||The suffix -ynas (a wood of birches)}
 
 | {Дерево или предмет||Tree or thing} | {Много в одном месте||Many in one place} |
 |---|---|
 | **beržas, pušis, eglė, ąžuolas** | **beržynas, pušynas, eglynas, ąžuolynas** |
 | **knyga, žodis, akmuo** | **knygynas, žodynas, akmenynas** |
 
-### {Детёныши: -iukas||Young animals: -iukas}
+### {Суффикс -iukas (детёныши)||The suffix -iukas (young animals)}
 
 | {Взрослый||Adult} | {Маленький||Young} |
 |---|---|
@@ -356,7 +356,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **katė, antis, višta** | **kačiukas, ančiukas, viščiukas** {(**t** меняется на **č**)||(**t** becomes **č**)} |
 | **karvė, arklys** | **veršiukas, kumeliukas** {(другое слово)||(a different word)} |
 
-### {Сложные слова: два слова в одном||Compound words: two words in one}
+### {Сложные слова (два слова в одном)||Compound words (two words in one)}
 
 | {Части||Parts} | {Слово||Word} |
 |---|---|

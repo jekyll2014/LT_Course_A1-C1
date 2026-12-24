@@ -277,7 +277,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Причастие необходимости на **-tinas**||The participle of necessity in **-tinas**}
+### {Причастие необходимости на **-tinas** (что нужно сделать)||The participle of necessity in **-tinas** (what must be done)}
 
 {От инфинитива: **spręs-ti → spręstinas**. Значит «то, что следует (или стоит) сделать». Согласуется с существительным.||From the infinitive: **spręs-ti → spręstinas**. It means "to be done" or "worth doing" and agrees with its noun.}
 

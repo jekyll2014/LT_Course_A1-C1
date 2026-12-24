@@ -287,11 +287,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **-otas, -uotas** | {с чем-то на виду||having something visible} | **barzda → barzdotas, ūsai → ūsuotas** |
 | **-uolis, -uolė** | {человек с таким свойством||a person like that} | **gudrus → gudruolis, geras → geruolis** |
 
-### {Родительный качества: человек какого характера?||The genitive of quality: a person of what nature?}
+### {Родительный падеж качества (человек какого характера?)||The genitive of quality (a person of what nature?)}
 
 {Прилагательное и существительное вместе в родительном: **ramaus būdo žmogus, aukšto ūgio vyras, mėlynų akių mergaitė**. По-русски похоже: «человек широкой души».||The adjective and the noun both stand in the genitive: **ramaus būdo žmogus** "a person of calm nature", **aukšto ūgio vyras**, **mėlynų akių mergaitė**.}
 
-### {Общий род||Common gender}
+### {Существительные общего рода||Nouns of common gender}
 
 | {О мужчине||About a man} | {О женщине||About a woman} |
 |---|---|

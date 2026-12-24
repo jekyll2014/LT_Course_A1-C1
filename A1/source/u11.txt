@@ -204,9 +204,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Прошедшее время: два типа||The past tense: two types}
+### {Прошедшее однократное время (обычное прошедшее): два типа||The simple past tense: two types}
 
-{Для прошедшего времени нужна третья главная форма: **dirbti, dirba, dirbo**; **skaityti, skaito, skaitė**. Она оканчивается на **-o** или на **-ė**. Уберите этот гласный и добавьте окончание лица.||The past tense is built from the third main form: **dirbti, dirba, dirbo**; **skaityti, skaito, skaitė**. It ends in **-o** or in **-ė**. Drop that vowel and add the personal ending.}
+{В литовском два простых прошедших времени: **однократное** (обычное, о нём этот урок) и **многократное** (раньше часто, урок 27). Для однократного нужна третья главная форма: **dirbti, dirba, dirbo**; **skaityti, skaito, skaitė**. Она оканчивается на **-o** или на **-ė**. Уберите этот гласный и добавьте окончание лица.||Lithuanian has two simple past tenses: the **simple past** (the usual one, in this unit) and the **past frequentative** (used to, unit 27). The simple past is built from the third main form: **dirbti, dirba, dirbo**; **skaityti, skaito, skaitė**. It ends in **-o** or in **-ė**. Drop that vowel and add the personal ending.}
 
 | | **-o** | **-ė** |
 |---|---|---|
@@ -228,7 +228,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {В типе -ė перед -iau **t** меняется на **č**, **d** на **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Отрицание: **nebuvau, nedirbau**.||In the -ė type, before -iau **t** turns into **č** and **d** into **dž**: **skaitė → skaičiau, žaidė → žaidžiau**. Not: **nebuvau, nedirbau**.}
 
-### {Прошедшее время знакомых глаголов||The past tense of the verbs you know}
+### {Прошедшее однократное время знакомых глаголов||The simple past tense of the verbs you know}
 
 | {Тип -o||Type -o} | {Тип -ė||Type -ė} |
 |---|---|
@@ -240,7 +240,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Глаголы на -uoti и -auti в прошедшем имеют **-avo**: **studijuoja – studijavo, keliauja – keliavo**.||Verbs in -uoti and -auti have **-avo** in the past: **studijuoja – studijavo, keliauja – keliavo**.}
 
-### {Глагол и инфинитив: хочу, умею, люблю||A verb and an infinitive: I want, I can, I like}
+### {Глагол с инфинитивом (хочу, умею, люблю)||A verb with an infinitive (I want, I can, I like)}
 
 | | **norėti** | **mokėti** | **mėgti** |
 |---|---|---|---|

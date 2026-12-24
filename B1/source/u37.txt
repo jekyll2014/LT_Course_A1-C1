@@ -302,7 +302,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Определённые прилагательные||Definite adjectives}
+### {Местоимённые прилагательные (определённая форма)||Definite adjectives (the long form)}
 
 {Прилагательное плюс старое местоимение **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. Такая форма говорит, что предмет известен, единственный или входит в название.||The adjective plus the old pronoun **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. It says that the thing is known, the only one, or part of a name.}
 
@@ -334,7 +334,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова к тексту: **kanjonas** каньон.||Words for the text: **kanjonas** canyon.}
 
-### Ties, palei, link
+### {Предлоги места ties, palei, link||The prepositions of place ties, palei, link}
 
 | {Предлог||Word} | {Смысл||Meaning} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|---|
@@ -342,7 +342,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **palei** | {вдоль||along} | {винительный||accusative} | **palei upę** |
 | **link** | {к, в направлении||towards} | {родительный||genitive} | **link miško, miško link** |
 
-### {Место рядом: приставка pa-||The place beside: the prefix pa}
+### {Приставка pa- у существительных (место рядом)||The prefix pa- in nouns (the place beside)}
 
 **jūra → pajūris, miškas → pamiškė, ežeras → paežerė, kelias → pakelė, krantas → pakrantė**
 

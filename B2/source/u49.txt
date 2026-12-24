@@ -281,7 +281,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Составные времена: быть + -ęs, -usi||Compound tenses: to be + -ęs, -usi}
+### {Составные времена глагола (būti + причастие на -ęs, -usi)||Compound tenses (būti + the participle in -ęs, -usi)}
 
 | | {Мужчина||Man} | {Женщина||Woman} | {Мы||We} |
 |---|---|---|---|
@@ -292,7 +292,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Причастие согласуется с тем, кто делает: **Ona buvo parašiusi, Jonas buvo parašęs, mes buvome parašę.** «Не» ставится у **būti**: **nesu buvęs, nebuvau girdėjusi**.||The participle agrees with the doer: **Ona buvo parašiusi, Jonas buvo parašęs, mes buvome parašę.** The "not" goes on **būti**: **nesu buvęs, nebuvau girdėjusi**.}
 
-### {Простое или составное?||Simple or compound?}
+### {Простое или составное время?||A simple or a compound tense?}
 
 | {Простое прошедшее||Simple past} | {Составное||Compound} |
 |---|---|

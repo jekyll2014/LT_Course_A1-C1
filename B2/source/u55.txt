@@ -278,7 +278,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Сколько и до чего: приставки||How much and how far: prefixes}
+### {Приставки меры (сколько и до чего)||Prefixes of measure (how much and how far)}
 
 | {Без приставки||Without a prefix} | {С приставкой||With a prefix} | {Разница||Difference} |
 |---|---|---|
@@ -289,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **stengiausi** | **persistengiau** | {старался → перестарался||tried → overdid it} |
 | **miegojau** | **pramiegojau darbą** | {спал → проспал||slept → overslept} |
 
-### {Вид: процесс или результат||Aspect: process or result}
+### {Вид глагола (процесс или результат)||Verb aspect (process or result)}
 
 | {Вопрос||Question} | {Процесс||Process} | {Результат||Result} |
 |---|---|---|
@@ -297,7 +297,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {после **pradėti, baigti, nustoti**||after **pradėti, baigti, nustoti**} | **Pradėjo tvarstyti.** | {приставка результата не ставится||no result prefix here} |
 | {настоящее время||present tense} | **Dabar tvarsto.** | **Sutvarsto per minutę** {(каждый раз)||(every time)} |
 
-### {Родительный после «много» и «потери»||The genitive after "plenty" and "loss"}
+### {Родительный падеж количества (после «много» и «потери»)||The genitive of quantity (after "plenty" and "loss")}
 
 | {Глагол||Verb} | {Пример||Example} |
 |---|---|

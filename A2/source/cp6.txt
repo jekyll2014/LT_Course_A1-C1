@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 21–24||dialogues of units 21 to 24} |
 | B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 21–24||word lists of units 21 to 24} |
-| C | {Глаголы: возвратные и «бы»||Verbs: reflexive and conditional} | 10 | 6 | {шаг 3 уроков 21 и 23||step 3 of units 21 and 23} |
+| C | {Глаголы: возвратные и сослагательное наклонение («бы»)||Verbs: reflexive and conditional} | 10 | 6 | {шаг 3 уроков 21 и 23||step 3 of units 21 and 23} |
 | D | {Прилагательные в падежах||Adjectives in the cases} | 10 | 6 | {шаг 3 уроков 22 и 24||step 3 of units 22 and 24} |
 | E | {Время, предлоги, **tas pats**, слова-исключения||Time, prepositions, **tas pats**, special words} | 10 | 6 | {шаг 3 уроков 21, 23 и 24 и таблицы слов-исключений||step 3 of units 21, 23 and 24 and the tables of special words} |
 | F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 21–24||step 5 of units 21 to 24} |
@@ -74,7 +74,7 @@ __{Найдите лишнее слово||Find the odd one out}__ (5)
 6. **Mes … prie ežero.** (ilsėtis)
 7. **Ona … suknelę.** (matuotis)
 
-{8–10: форма с «бы»||8 to 10: the conditional}
+{8–10: сослагательное наклонение («бы»)||8 to 10: the conditional}
 
 8. **Ar jūs … man padėti?** (galėti)
 9. **Aš tavo vietoje … į meistrą.** (kreiptis)
@@ -122,7 +122,7 @@ __{Найдите лишнее слово||Find the odd one out}__ (5)
 
 {По одному баллу за каждый пункт:||One point for each:}
 
-- {две верные формы с «бы»||two correct conditional forms}
+- {две верные формы сослагательного наклонения («бы»)||two correct conditional forms}
 - {родительный прилагательного после **reikia** или **trūksta**||the genitive of an adjective after **reikia** or **trūksta**}
 - {сказано, что не работает (**neveikia** или **sugedo**)||it says what does not work (**neveikia** or **sugedo**)}
 - {время с **pusė**, **ketvirtis** или **nuo … iki**||a time with **pusė**, **ketvirtis** or **nuo … iki**}

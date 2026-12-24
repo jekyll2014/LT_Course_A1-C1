@@ -227,7 +227,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приставки: куда идём?||Prefixes: which way?}
+### {Приставки движения (куда идём?)||Prefixes of motion (which way?)}
 
 | {Приставка||Prefix} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
@@ -241,7 +241,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Прошедшее: **eina → ėjo**, поэтому **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. Отрицание **ne-** стоит впереди: **neišėjo**.||The past of **eina** is **ėjo**, so **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. The negative **ne-** comes first: **neišėjo**.}
 
-### {Какой дорогой? Творительный падеж без предлога||Which way? The instrumental without a preposition}
+### {Творительный падеж пути (какой дорогой?)||The instrumental of route (which way?)}
 
 | {Что?||What?} | {По чему?||Along what?} |
 |---|---|
@@ -254,7 +254,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Оба требуют винительного. **Per tiltą** значит «через мост, по мосту», **pro tiltą** значит «мимо моста». С окном и дверью **pro** значит «сквозь»: **žiūriu pro langą**.||Both take the accusative. **Per tiltą** is "across the bridge", **pro tiltą** is "past the bridge". With windows and doors **pro** means "through": **žiūriu pro langą**.}
 
-### {Когда? Po и prieš||When? Po and prieš}
+### {Предлоги времени po и prieš (когда?)||The prepositions of time po and prieš (when?)}
 
 | {После + родительный||After + genitive} | {До + винительный||Before + accusative} |
 |---|---|

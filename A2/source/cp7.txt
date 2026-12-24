@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | A | {Понимание на слух||Listening} | 8 | 5 | {диалоги уроков 25–28||dialogues of units 25 to 28} |
 | B | {Чтение и слова||Reading and words} | 10 | 6 | {списки слов уроков 25–28||word lists of units 25 to 28} |
-| C | {Глаголы: **-davau**, «бы» после **kad**, **nebe-**||Verbs: **-davau**, the conditional after **kad**, **nebe-**} | 10 | 6 | {шаг 3 уроков 25, 27 и 28||step 3 of units 25, 27 and 28} |
+| C | {Глаголы: **-davau**, сослагательное наклонение после **kad**, **nebe-**||Verbs: **-davau**, the conditional after **kad**, **nebe-**} | 10 | 6 | {шаг 3 уроков 25, 27 и 28||step 3 of units 25, 27 and 28} |
 | D | {Дательный множественного, творительный, числа||Dative plural, instrumental, numbers} | 10 | 6 | {шаг 3 уроков 25 и 26||step 3 of units 25 and 26} |
 | E | {Срок, союзы, сравнение, слова-исключения||Duration, linking words, comparison, special words} | 10 | 6 | {шаг 3 уроков 25–28 и таблицы слов-исключений||step 3 of units 25 to 28 and the tables of special words} |
 | F | {Письмо||Writing} | 6 | 4 | {шаг 5 уроков 25–28||step 5 of units 25 to 28} |

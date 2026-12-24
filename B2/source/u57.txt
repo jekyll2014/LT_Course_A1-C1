@@ -266,7 +266,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Когда: придаточные времени||When: clauses of time}
+### {Придаточные времени (когда)||Clauses of time (when)}
 
 | {Союз||Linker} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
@@ -279,7 +279,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {О будущем в обеих частях стоит будущее время: **Kai tik grįšiu, paskambinsiu**.||For the future both clauses take the future tense: **Kai tik grįšiu, paskambinsiu**, *as soon as I **get** back I'll call*.}
 
-### {Где и куда: придаточные места||Where: clauses of place}
+### {Придаточные места (где и куда)||Clauses of place (where)}
 
 | {Пара||Pair} | {Пример||Example} |
 |---|---|
@@ -288,7 +288,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **kur tik** | **Kur tik pažiūrėsi, visur plastikas.** |
 | **iš ten, kur** | **Vanduo teka iš ten, kur tirpsta ledynai.** |
 
-### {Как: придаточные образа действия||How: clauses of manner}
+### {Придаточные образа действия (как)||Clauses of manner (how)}
 
 | {Средство||Means} | {Форма||Form} | {Пример||Example} |
 |---|---|---|

@@ -287,7 +287,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {**-inėti**: много раз, без цели||**-inėti**: again and again, with no aim}
+### {Многократные глаголы на **-inėti** (много раз, без цели)||Frequentative verbs in **-inėti** (again and again, with no aim)}
 
 | {Глагол||Verb} | {С **-inėti**||With **-inėti**} | {Пример||Example} |
 |---|---|---|
@@ -295,7 +295,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **sėdėti** | **sėdinėti, sėdinėja** | **Jis sėdinėja be darbo.** |
 | **bėgti** | **bėginėti, bėginėja** | **Bėginėju po įstaigas.** |
 
-### {**-telėti**: один раз, коротко||**-telėti**: once, briefly}
+### {Однократные глаголы на **-telėti** (один раз, коротко)||Verbs of a single action in **-telėti** (once, briefly)}
 
 | {Глагол||Verb} | {Настоящее||Present} | {Прошедшее||Past} | {Пример||Example} |
 |---|---|---|---|
@@ -303,7 +303,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **stuktelėti** | **stukteli** | **stuktelėjo** | **Kažkas stuktelėjo į duris.** |
 | **mostelėti** | **mosteli** | **mostelėjo** | **Ji mostelėjo ranka.** |
 
-### {**-te**: усиление (būdinys)||**-te**: emphasis (the būdinys)}
+### {Усилительная форма būdinys на **-te**||The emphatic form būdinys in **-te**}
 
 {Основа инфинитива + **-te**, рядом тот же глагол: **bėgte bėgo**, «бегом бежал»; **šokte iššoko**, «так и выскочил»; **šaukte šaukė**, «криком кричал». Не меняется.||Infinitive stem + **-te** next to the same verb: **bėgte bėgo**, "ran for all he was worth"; **šokte iššoko**, "fairly leapt out"; **šaukte šaukė**, "shouted and shouted". It never changes.}
 

@@ -316,7 +316,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Глагол становится предметом: -imas, -ymas||A verb becomes a noun: -imas, -ymas}
+### {Отглагольные существительные на -imas, -ymas (глагол становится предметом)||Verbal nouns in -imas, -ymas (a verb becomes a noun)}
 
 | {Глагол на||Verb in} | {Суффикс||Suffix} | {Примеры||Examples} |
 |---|---|---|
@@ -327,7 +327,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Что делают, стоит в родительном: **knygų skaitymas, darbų vertinimas**.||The object goes into the genitive: **knygų skaitymas, darbų vertinimas**.}
 
-### {Вместо того чтобы: užuot||Instead of: užuot}
+### {Союз užuot (вместо того чтобы)||The conjunction užuot (instead of)}
 
 {После **užuot** стоит причастие прошедшего времени, оно согласуется с подлежащим.||After **užuot** comes the past active participle; it agrees with the subject.}
 

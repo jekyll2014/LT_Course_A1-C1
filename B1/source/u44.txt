@@ -318,7 +318,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Причастие настоящего времени: читающий вместо kuris||The present active participle: reading instead of kuris}
+### {Действительное причастие настоящего времени (читающий вместо kuris)||The present active participle (reading instead of kuris)}
 
 {Возьмите вторую главную форму, ту же, что для настоящего времени, и замените окончание.||Take the second main form, the one used for the present tense, and change the ending.}
 
@@ -341,7 +341,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Причастие стоит либо перед словом (**miegantis vaikas**), либо после, с запятой (**vaikas, miegantis vežimėlyje**). Падеж всегда как у слова: **matau vaiką, miegantį vežimėlyje**.||The participle stands before the noun (**miegantis vaikas**) or after it, with a comma (**vaikas, miegantis vežimėlyje**). It always takes the case of the noun: **matau vaiką, miegantį vežimėlyje**.}
 
-### {Неопределённые местоимения: кто-то, кто-нибудь, кто угодно||Indefinite pronouns: someone, anyone, whoever}
+### {Неопределённые местоимения (кто-то, кто-нибудь, кто угодно)||Indefinite pronouns (someone, anyone, whoever)}
 
 | {Ряд||Set} | {Смысл||Meaning} | {Пример||Example} |
 |---|---|---|

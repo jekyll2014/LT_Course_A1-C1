@@ -277,7 +277,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приставки движения: куда?||Prefixes of motion: which way?}
+### {Приставки движения (куда?)||Prefixes of motion (which way?)}
 
 | {Пара||Pair} | {Разница||Difference} | {Пример||Example} |
 |---|---|---|

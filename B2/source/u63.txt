@@ -310,7 +310,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **užtat** | {зато||to make up for it} | **Lėtai, užtat saugiai.** |
 | **antra vertus** | {с другой стороны||on the other hand} | **Antra vertus, tai brangu.** |
 
-### {Пусть: **tegu, tegul, tebūnie**||Let: **tegu, tegul, tebūnie**}
+### {Третье лицо повелительного наклонения (пусть): **tegu, tegul, tebūnie**||The third-person imperative (let): **tegu, tegul, tebūnie**}
 
 **Tegu ateina. Tegul kalba. Tebūnie taika!**
 

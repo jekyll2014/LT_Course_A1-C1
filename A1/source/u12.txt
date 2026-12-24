@@ -208,7 +208,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Повелительное наклонение: сделай! сделайте!||The imperative: do it!}
+### {Повелительное наклонение (сделай! сделайте!)||The imperative mood (do it!)}
 
 {Уберите **-ti** и добавьте **-k** для одного друга, **-kite** для нескольких людей или вежливо.||Take away **-ti** and add **-k** for one friend, **-kite** for several people or politely.}
 
@@ -233,7 +233,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Если перед -ti уже стоит **k** или **g**, второе k не добавляем: **sukti → suk, baigti → baik**. Слово **prašom** делает просьбу вежливой.||If there is already a **k** or **g** before -ti, do not add a second k: **sukti → suk, baigti → baik**. The word **prašom** makes the request polite.}
 
-### {На чём? Творительный без su||How? The instrumental without su}
+### {Творительный падеж без предлога (на чём?)||The instrumental without a preposition (how do you travel?)}
 
 | {Что?||What?} | {На чём?||How?} |
 |---|---|

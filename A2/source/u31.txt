@@ -256,7 +256,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Который: kuris, kuri||Who, which, that: kuris, kuri}
+### {Относительное местоимение kuris, kuri (который)||The relative pronoun kuris, kuri (who, which, that)}
 
 {Окончания те же, что у слова **šis**.||The endings are the same as those of **šis**.}
 
@@ -282,7 +282,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Род берём от слова, к которому относится **kuris**, а падеж от глагола рядом: **Butas, kurį užsakėme** (заказали что?). Перед **kuris** всегда запятая.||The gender comes from the noun, the case from the verb inside the clause: **Butas, kurį užsakėme** ("which we booked", so accusative). There is always a comma before **kuris**.}
 
-### {Числа vieneri, dveji, treji: слова без единственного числа||The numbers vieneri, dveji, treji: plural-only words}
+### {Числительные vieneri, dveji, treji (слова без единственного числа)||The numbers vieneri, dveji, treji (plural-only words)}
 
 | {Обычные слова||Ordinary words} | {Слова без единственного||Plural-only words} |
 |---|---|
@@ -291,7 +291,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **trys stalai** | **treji metai, trejos durys** |
 | **matau du, tris stalus** | **turiu dvejus, trejus akinius; dvejas, trejas kelnes** |
 
-### {В каком году?||In which year?}
+### {Год в местном падеже (в каком году?)||The year in the locative (in which year?)}
 
 {Меняется только последнее число, оно порядковое, в творительном множественного: **du tūkstančiai dvidešimt šeštais metais**.||Only the last number changes: it is an ordinal in the instrumental plural: **du tūkstančiai dvidešimt šeštais metais**.}
 

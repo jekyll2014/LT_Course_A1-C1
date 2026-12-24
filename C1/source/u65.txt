@@ -307,7 +307,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Видел, как: винительный + падалывис||Saw someone doing: accusative + padalyvis}
+### {Винительный падеж с деепричастием (видел, как)||The accusative with the gerund (saw someone doing)}
 
 {После глаголов **matyti, girdėti, jausti, pastebėti** деятель стоит в винительном, а действие в неизменяемой форме **-ant, -int**.||After **matyti, girdėti, jausti, pastebėti** the doer is in the accusative and the action in the unchanging form **-ant, -int**.}
 
@@ -350,7 +350,7 @@ EX 6 2 {Выберите форму||Choose the form}
 
 {Слова к тексту: **rinktis (renkantis)** собираться; **dukra** дочь.||Words for the text: **rinktis (renkantis)** to gather; **dukra** daughter.}
 
-EX 7 3 {Сократите с падалывисом||Shorten with a padalyvis}. **Mačiau, kaip jis eina. → Mačiau jį einant.** 1 **Girdėjau, kaip ji verkia.** 2 **Matėme, kaip griauna paminklą. (paminklas griūva)** 3 **Jaučiau, kaip auga įtampa.** 4 **Pastebėjo, kaip agentas rašo.**
+EX 7 3 {Сократите с деепричастием||Shorten with a gerund (padalyvis)}. **Mačiau, kaip jis eina. → Mačiau jį einant.** 1 **Girdėjau, kaip ji verkia.** 2 **Matėme, kaip griauna paminklą. (paminklas griūva)** 3 **Jaučiau, kaip auga įtampa.** 4 **Pastebėjo, kaip agentas rašo.**
 
 EX 8 3 {Соедините в одну фразу без союзов||Join into one sentence without conjunctions} 1 **Ji atvėrė voką. Ji pravirko.** 2 **Režimas žlugo. Bylas išslaptino.** 3 **Jis klausėsi radijo. Jis daugino lapelius.** 4 **Tėvas grįžo. Vaikai nutilo.**
 

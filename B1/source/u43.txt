@@ -329,7 +329,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {процент||per cent} | {склоняется как обычное слово||declines like any noun} | **vienas procentas, penki procentai, dešimt procentų** |
 | {на сколько изменилось||changed by how much} | {творительный дроби, винительный или творительный процентов||instrumental of the fraction, accusative or instrumental of per cent} | **pabrango penktadaliu; pabrango penkis procentus, penkiais procentais** |
 
-### {Пары: чем… тем, столько… сколько||Pairs: the… the, as much… as}
+### {Парные союзы (чем… тем, столько… сколько)||Paired conjunctions (the… the, as much… as)}
 
 | {Литовский||Lithuanian} | {Форма||Form} |
 |---|---|
@@ -337,7 +337,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **Valgyk tiek, kiek nori.** | {количество||amount} |
 | **Čia tiek pat žmonių, kiek vakar.** | {**tiek pat** «столько же»||**tiek pat** "the same amount"} |
 
-### {Самый любимый: степени причастия||The most loved: degrees of the participle}
+### {Степени сравнения причастий (самый любимый)||Degrees of comparison of participles (the most loved)}
 
 | {Причастие||Participle} | {Сравнительная||Comparative} | {Превосходная||Superlative} |
 |---|---|---|

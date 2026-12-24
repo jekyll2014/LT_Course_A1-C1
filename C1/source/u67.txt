@@ -312,7 +312,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **senukas pilku paltu** | **senukas su šunimi** |
 | **mergaitė mėlynomis akimis** | **mergaitė su skėčiu** |
 
-### {Сильное отрицание||Emphatic negation}
+### {Усилительное отрицание (ни один, ничуть)||Emphatic negation (not a single one)}
 
 | {Модель||Pattern} | {Пример||Example} |
 |---|---|

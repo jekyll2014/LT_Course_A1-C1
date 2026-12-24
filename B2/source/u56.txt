@@ -272,7 +272,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Почему: причина||Why: cause}
+### {Придаточные причины (почему)||Clauses of cause (why)}
 
 | {Союз||Linker} | {Где стоит||Position} | {Пример||Example} |
 |---|---|---|
@@ -281,7 +281,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **dėl to, kad** | {подчёркивает причину||stresses the cause} | **Vėluoja dėl to, kad nėra darbuotojų.** |
 | **dėl** + {родительный||genitive} | {перед существительным||before a noun} | **Dėl ligos negali dirbti.** |
 
-### {Зачем: цель||What for: purpose}
+### {Придаточные цели (зачем)||Clauses of purpose (what for)}
 
 | {Средство||Means} | {Форма глагола||Verb form} | {Пример||Example} |
 |---|---|---|
@@ -289,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {инфинитив||infinitive} | {то же лицо, глагол движения||same person, verb of motion} | **Atėjo pagelbėti.** |
 | **norint, siekiant** | {+ инфинитив, официально||+ infinitive, formal} | **Norint gauti būstą, reikia laukti.** |
 
-### {При каком условии||On what condition}
+### {Придаточные условия (при каком условии)||Clauses of condition (on what condition)}
 
 | {Союз||Linker} | {Пример||Example} |
 |---|---|
