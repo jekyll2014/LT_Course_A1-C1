@@ -6,12 +6,12 @@
 | `A1/` `A2/` `B1/` `B2/` `C1/` | One folder per level, three subfolders each |
 | `<level>/source/` | One bilingual source per unit: `u02.txt`, `cp1.txt` … Edit only these |
 | `<level>/ru/`, `<level>/en/` | Built LT–RU and LT–EN editions, same file names. Do not edit by hand |
-| `tools/` | `build.py`, `build_site.py` + `site_template.html` (book pages), `check_plan.py`, `check_units.py` (u05–u20), `check_later.py` (u21 and later: vocabulary, recycling, stress), `check_keys.py` (answer keys against exercises), `stress.py` |
+| `tools/` | `build.py`, `build_site.py` + `site_layout.py` + `site_template.html` + `fonts/` (book pages; Noto fonts, SIL Open Font License), `check_plan.py`, `check_units.py` (u05–u20), `check_later.py` (u21 and later: vocabulary, recycling, stress), `check_keys.py` (answer keys against exercises), `stress.py` |
 
 
 Names: `u01`–`u72` are units, `cp1`–`cp18` are checkpoints, numbered through the whole course. Levels: A1 = u01–u16, cp1–cp4; A2 = u17–u32, cp5–cp8; B1 = u33–u48, cp9–cp12; B2 = u49–u64, cp13–cp16; C1 = u65–u72, cp17–cp18. All written. `build.py` picks the folder from the number.
 Exception: unit 1 has no bilingual source. Edit `A1/ru/u01.md` and `A1/en/u01.md` directly and keep the Lithuanian identical.
 
 Build: `python tools/build.py u05 cp2` (no names = all).
-Book pages: `python -X utf8 tools/build_site.py` (all units) writes `site/index.html` (one page, language and theme switch) and its texts in `site/units/ru` and `site/units/en`; page design in `tools/site_template.html`. Never edit `site/` by hand.
+Book pages: `python -X utf8 tools/build_site.py` (all units) writes `site/index.html` (one page, language and theme switch) and its texts and search lists in `site/units/ru` and `site/units/en`; page design in `tools/site_template.html`. Never edit `site/` by hand.
 Checks: `python -X utf8 tools/check_later.py u21 cp6`, `python -X utf8 tools/check_keys.py`, `python -X utf8 tools/check_units.py`. Known harmless reports: old layout in u01–u05, count in u07 and cp1, hint text in u28.
