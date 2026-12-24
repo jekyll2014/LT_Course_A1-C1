@@ -172,7 +172,7 @@ __{Текст. Дом, который отремонтировали||Text. The 
 
 __{Читаем вслух: сделано||Read aloud: it is done}__
 
-| {Инфинитив||Infinitive} | {он||masculine} | {она||feminine} | {они||plural} |
+| *Bendratis* {(Инфинитив)||(Infinitive)} | {он||masculine} | {она||feminine} | {они||plural} |
 |---|---|---|---|
 | **išplauti** | **išplautas** | **išplauta** | **išplauti, išplautos** |
 | **nudažyti** | **nudažytas** | **nudažyta** | **nudažyti, nudažytos** |
@@ -273,9 +273,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Страдательное причастие прошедшего времени (сделано)||The past passive participle (done)}
-
-{По-литовски||In Lithuanian}: *būtojo laiko neveikiamasis dalyvis*
+### *Būtojo laiko neveikiamasis dalyvis* {(Страдательное причастие прошедшего времени, сделано)||(The past passive participle, done)}
 
 {Инфинитив без **-ti** и окончание причастия: **nudažyti → nudažytas**. Причастие согласуется с тем, что сделано.||The infinitive without **-ti** plus the participle ending: **nudažyti → nudažytas**. The participle agrees with the thing that is done.}
 
@@ -298,7 +296,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова к тексту: **suremontuoti, suremontuoja, suremontavo** отремонтировать.||Words for the text: **suremontuoti, suremontuoja, suremontavo** to renovate.}
 
-### {Родительный падеж деятеля (kieno? кем сделано?)||The genitive of agent (kieno? by whom?)}
+### *Veikėjo kilmininkas* {(Родительный падеж деятеля)||(The genitive of agent)}: **kieno?** {(кем сделано?)||(by whom?)}
 
 | {По-литовски||Lithuanian} | {Значение||Meaning} |
 |---|---|
@@ -306,9 +304,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **mano rašytas laiškas** | {письмо, написанное мной||a letter written by me} |
 | **meistro sutaisytas čiaupas** | {кран, починенный мастером||a tap repaired by a repairman} |
 
-### {Суффиксы -inis и -inti||The suffixes -inis and -inti}
+### *Priesagos* {(Суффиксы -inis и -inti)||(The suffixes -inis and -inti)}
 
-| {Суффикс||Suffix} | {Значение||Meaning} | {Примеры||Examples} |
+| *Priesaga* {(Суффикс)||(Suffix)} | {Значение||Meaning} | {Примеры||Examples} |
 |---|---|---|
 | **-inis, -inė** | {из чего, для чего||made of, meant for} | **stiklas → stiklinis, virtuvė → virtuvinis** |
 | **-inti** | {делать таким||to make it so} | **ilgas → ilginti, gražus → gražinti** |

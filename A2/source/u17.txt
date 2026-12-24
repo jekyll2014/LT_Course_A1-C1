@@ -146,7 +146,7 @@ __{Текст. Семья бабушки Оны||Text. Grandmother Ona's family}
 
 __{Читаем вслух: кто? кому?||Read aloud: who? to whom?}__
 
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|
 | **Kaimynas neša siuntinį.** | **Nešu siuntinį kaimynui.** |
 | **Brolis skolina dviratį.** | **Skolinu dviratį broliui.** |
@@ -228,11 +228,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Дательный падеж (kam? кому?)||The dative case (kam? to whom?)}
+### *Naudininkas* {(Дательный падеж)||(The dative case)}: **kam?** {(кому?)||(to whom?)}
 
-{По-литовски||In Lithuanian}: *naudininkas*
-
-| {Окончание||Ending} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} |
+| *Galūnė* {(Окончание)||(Ending)} | *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|---|
 | **-as → -ui** | **kaimynas** | **kaimynui** |
 | **-is, -ys → -iui** | **brolis, traukinys** | **broliui, traukiniui** |
@@ -244,7 +242,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Глаголы с дательным падежом (kam? кому?)||Verbs with the dative (kam? to whom?)}
 
-| {Глагол||Verb} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **padedu, dėkoju, patariu, tikiu, trukdau, skambinu, atsakau** | **draugui** | |
 | **rašau, nešu, skolinu, dovanoju, perku, aiškinu, pasakoju** | **draugui** | **laišką, knygą…** |

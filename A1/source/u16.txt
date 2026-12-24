@@ -222,15 +222,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Будущее время||The future tense}
-
-{По-литовски||In Lithuanian}: *būsimasis laikas*
+### *Būsimasis laikas* {(Будущее время)||(The future tense)}
 
 {Будущее время образуется от первой главной формы. Уберите **-ti** и добавьте окончание.||The future is built from the first main form. Take away **-ti** and add the ending.}
 
 {Окончания у всех глаголов одни и те же.||The endings are the same for all verbs.}
 
-| | {Окончание||Ending} |
+| | *Galūnė* {(Окончание)||(Ending)} |
 |---|---|
 | **aš** {(я)||(I)} | **-siu** |
 | **tu** {(ты)||(you, one person)} | **-si** |
@@ -248,9 +246,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **mes** {(мы)||(we)} | **dirbsime** | **skaitysime** | **važiuosime** | **būsime** |
 | **jūs** {(вы)||(you, several or polite)} | **dirbsite** | **skaitysite** | **važiuosite** | **būsite** |
 
-### {Будущее время: если перед -ti стоит s, š или ž||The future tense: if there is s, š or ž before -ti}
+### *Būsimasis laikas* {(Будущее время)||(The future tense)}{: если перед -ti стоит s, š или ž||: if there is s, š or ž before -ti}
 
-| {Глагол||Verb} | {Будущее||Future} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | *Būsimasis laikas* {(Будущее время)||(Future tense)} |
 |---|---|
 | **švęsti, skristi, žaisti** | **švęsiu, skrisiu, žaisiu** |
 | **piešti, pamiršti** | **piešiu, pamiršiu** |
@@ -258,11 +256,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Отрицание: **nebūsiu, neateis**. Дождь: **lyja, lijo, lis**.||Not: **nebūsiu, neateis**. Rain: **lyja, lijo, lis**.}
 
-### {Союзы: потому что, если, что, пусть||Joining words: because, if, that, let}
+### *Jungtukai* {(Союзы)||(Joining words)}{: потому что, если, что, пусть||: because, if, that, let}
 
-{По-литовски||In Lithuanian}: *jungtukai*
-
-| {Союз||Conjunction} | {Пример||Example} |
+| *Jungtukas* {(Союз)||(Conjunction)} | {Пример||Example} |
 |---|---|
 | **nes** | **Neateisiu, nes būsiu užimtas.** |
 | **jeigu** | **Jeigu bus šilta, eisime į parką.** |

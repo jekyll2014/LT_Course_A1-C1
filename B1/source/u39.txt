@@ -294,15 +294,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Деепричастие padalyvis (когда что-то делает другой)||The gerund, padalyvis (when someone else does it)}
-
-{По-литовски||In Lithuanian}: *padalyvis*
+### *Padalyvis* {(Деепричастие, когда что-то делает другой)||(The gerund, when someone else does it)}
 
 {Если в двух частях **разные** люди или предметы, первое действие стоит в неизменяемой форме, а тот, кто его делает, в **дательном**.||When the two parts have **different** subjects, the first action takes an unchanging form, and its doer stands in the **dative**.}
 
 {Окончания:||The endings:}
 
-| {От какой формы||From which form} | {Она оканчивается на||It ends in} | {Окончание||Ending} |
+| {От какой формы||From which form} | {Она оканчивается на||It ends in} | *Galūnė* {(Окончание)||(Ending)} |
 |---|---|---|
 | {Вторая: одновременно||Second: at the same time} | **-a, -o** | **-ant** |
 | {Вторая: одновременно||Second: at the same time} | **-ia** | **-iant** |
@@ -319,16 +317,16 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Возвратные: **leidžiantis, juokiantis**.||Reflexive verbs: **leidžiantis, juokiantis**.}
 
-### {Полупричастие или деепричастие (один человек или два?): eidamas или einant||The half-participle or the gerund (one person or two?): eidamas or einant}
+### *Pusdalyvis ar padalyvis* {(Полупричастие или деепричастие, один человек или два?)||(The half-participle or the gerund, one person or two?)}{: eidamas или einant||: eidamas or einant}
 
 | {Один и тот же||Same subject} | {Разные||Different subjects} |
 |---|---|
 | **Eidamas namo, Jonas sutiko draugą.** | **Jonui einant namo, lijo.** |
 | **Valgydami kalbėjome.** | **Mums valgant, suskambo telefonas.** |
 
-### {Суффиксы -ybė и -uomenė: качество и группа людей||The suffixes -ybė and -uomenė: a quality and a group of people}
+### *Priesagos* {(Суффиксы -ybė и -uomenė)||(The suffixes -ybė and -uomenė)}{: качество и группа людей||: a quality and a group of people}
 
-| {Суффикс||Suffix} | {Примеры||Examples} |
+| *Priesaga* {(Суффикс)||(Suffix)} | {Примеры||Examples} |
 |---|---|
 | **-ybė** | **vienas → vienybė, lygus → lygybė, daug → daugybė** |
 | **-uomenė** | **jaunas → jaunuomenė, aukštas → aukštuomenė, visas → visuomenė** |

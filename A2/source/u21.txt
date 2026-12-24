@@ -225,13 +225,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Возвратные глаголы: настоящее, прошедшее и будущее время||Reflexive verbs: the present, past and future tenses}
-
-{По-литовски||In Lithuanian}: *sangrąžiniai veiksmažodžiai*
+### *Sangrąžiniai veiksmažodžiai* {(Возвратные глаголы)||(Reflexive verbs)}{: настоящее, прошедшее и будущее время||: the present, past and future tenses}
 
 {Возвратное **-si** сливается с личным окончанием.||The reflexive **-si** joins the personal ending.}
 
-| | {Настоящее: -a, -ia||Present: -a, -ia} | {Прошедшее: -o||Past: -o} | {Прошедшее: -ė||Past: -ė} | {Будущее||Future} |
+| | *Esamasis laikas* {(Настоящее время)||(Present tense)}: **-a, -ia** | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)}: **-o** | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)}: **-ė** | *Būsimasis laikas* {(Будущее время)||(Future tense)} |
 |---|---|---|---|---|
 | **aš** {(я)||(I)} | **-uosi, -iuosi** | **-ausi** | **-iausi** | **-siuosi** |
 | **tu** {(ты)||(you, one person)} | **-iesi** | **-aisi** | **-eisi** | **-siesi** |
@@ -241,7 +239,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| | {Настоящее||Present} | {Прошедшее||Past} | {Будущее||Future} |
+| | *Esamasis laikas* {(Настоящее время)||(Present tense)} | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)} | *Būsimasis laikas* {(Будущее время)||(Future tense)} |
 |---|---|---|---|
 | **aš** {(я)||(I)} | **keliuosi** | **kėliausi** | **kelsiuosi** |
 | **tu** {(ты)||(you, one person)} | **keliesi** | **kėleisi** | **kelsiesi** |
@@ -251,9 +249,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Просьба: **kelkis! kelkitės! kelkimės!** Инфинитив: **keltis**.||Imperative: **kelkis! kelkitės! kelkimės!** Infinitive: **keltis**.}
 
-### {Возвратные глаголы: где стоит -si-||Reflexive verbs: where -si- goes}
+### *Sangrąžiniai veiksmažodžiai* {(Возвратные глаголы)||(Reflexive verbs)}{: где стоит -si-||: where -si- goes}
 
-| {Глагол||Verb} | {Место||Place} | {Пример||Example} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | {Место||Place} | {Пример||Example} |
 |---|---|---|
 | {Без приставки||No prefix} | {в конце||at the end} | **keliuosi, prausiuosi** |
 | {С приставкой||With a prefix} | {после приставки||after the prefix} | **atsikeliu, nusiprausiu, apsirengiu** |

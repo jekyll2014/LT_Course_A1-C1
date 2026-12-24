@@ -217,7 +217,7 @@ __{Текст. Открытие по ошибке||Text. A discovery by mistake}
 
 __{Читаем вслух: причастие необходимости||Read aloud: the participle of necessity}__
 
-| {Глагол||Verb} | {Причастие||Participle} | {Пример||Example} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | *Dalyvis* {(Причастие)||(Participle)} | {Пример||Example} |
 |---|---|---|
 | **spręsti** | **spręstinas** | **Klausimas spręstinas tuoj pat.** |
 | **taisyti** | **taisytinas** | **Tekstas dar taisytinas.** |
@@ -277,9 +277,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Причастие необходимости на **-tinas** (что нужно сделать)||The participle of necessity in **-tinas** (what must be done)}
-
-{По-литовски||In Lithuanian}: *reikiamybės dalyvis*
+### *Reikiamybės dalyvis* {(Причастие необходимости на **-tinas**, что нужно сделать)||(The participle of necessity in **-tinas**, what must be done)}
 
 {От инфинитива: **spręs-ti → spręstinas**. Значит «то, что следует (или стоит) сделать». Согласуется с существительным.||From the infinitive: **spręs-ti → spręstinas**. It means "to be done" or "worth doing" and agrees with its noun.}
 
@@ -291,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Род, число||Gender, number} | {Форма||Form} | {Пример||Example} |
+| *Giminė, skaičius* {(Род, число)||(Gender, number)} | {Форма||Form} | {Пример||Example} |
 |---|---|---|
 | **jis** {(он, мужской род)||(he, masculine)} | **spręstinas** | **Klausimas spręstinas šiandien.** |
 | **ji** {(она, женский род)||(she, feminine)} | **spręstina** | **Problema spręstina greitai.** |
@@ -301,7 +299,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Сравните||Compare}: **spręstinas klausimas** {(нужно решить)||(must be solved)}, **sprendžiamas klausimas** {(решается сейчас)||(is being solved)}, **išspręstas klausimas** {(решён)||(solved)}.
 
-### {Цепочка родительных: читаем с конца||Chains of genitives: read from the end}
+### *Kilmininkų grandinė* {(Цепочка родительных)||(Chains of genitives)}{: читаем с конца||: read from the end}
 
 | {По-литовски||Lithuanian} | {По шагам||Step by step} |
 |---|---|

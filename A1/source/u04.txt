@@ -169,11 +169,9 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Родительный падеж (ko? кого? чего?): prie tilto, iš banko||The genitive case (ko? of whom? of what?): prie tilto, iš banko}
+### *Kilmininkas* {(Родительный падеж)||(The genitive case)}: **ko?** {(кого? чего?)||(of whom? of what?)}; prie tilto, iš banko
 
-{По-литовски||In Lithuanian}: *kilmininkas*
-
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | {Примеры||Examples} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | {Примеры||Examples} |
 |---|---|---|
 | -as | -o | **tiltas → prie tilto, bankas → iš banko** |
 | -is | -io | **numeris → numerio, viešbutis → viešbučio** |

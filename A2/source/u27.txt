@@ -231,15 +231,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Прошедшее многократное время (раньше часто)||The past frequentative tense (used to)}
-
-{По-литовски||In Lithuanian}: *būtasis dažninis laikas*
+### *Būtasis dažninis laikas* {(Прошедшее многократное время, раньше часто)||(The past frequentative tense, used to)}
 
 {Берём инфинитив без **-ti** и ставим **-dav-**: **gyven-ti → gyvendavau**.||Take the infinitive without **-ti** and add **-dav-**: **gyven-ti → gyvendavau**.}
 
 {Окончания:||The endings:}
 
-| | {Окончание||Ending} | {С -si||With -si} |
+| | *Galūnė* {(Окончание)||(Ending)} | {С -si||With -si} |
 |---|---|---|
 | **aš** {(я)||(I)} | **-davau** | **-davausi** |
 | **tu** {(ты)||(you, one person)} | **-davai** | **-davaisi** |
@@ -261,7 +259,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Вы знаете все простые времена и сослагательное наклонение. Вот их окончания вместе.||You know all the simple tenses and the conditional. Here are their endings together.}
 
-| | {Настоящее||Present} *esamasis laikas* | {Прошедшее однократное||Simple past} *būtasis kartinis laikas* | {Прошедшее многократное||Past frequentative} *būtasis dažninis laikas* {(раньше часто)||(used to)} | {Будущее||Future} *būsimasis laikas* | {Сослагательное наклонение||Conditional} *tariamoji nuosaka* {(«бы»)||(would)} |
+| | *Esamasis laikas* {(Настоящее время)||(Present tense)} | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)} | *Būtasis dažninis laikas* {(Прошедшее многократное время, раньше часто)||(Past frequentative tense, used to)} | *Būsimasis laikas* {(Будущее время)||(Future tense)} | *Tariamoji nuosaka* {(Сослагательное наклонение, «бы»)||(Conditional mood, would)} |
 |---|---|---|---|---|---|
 | **aš** {(я)||(I)} | **-u, -iu, -au** | **-au, -iau** | **-davau** | **-siu** | **-čiau** |
 | **tu** {(ты)||(you, one person)} | **-i, -ai** | **-ai, -ei** | **-davai** | **-si** | **-tum** |
@@ -273,7 +271,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Союзы времени kai, kol, kada (kada? когда?)||The conjunctions of time kai, kol, kada (kada? when?)}
 
-| {Союз||Conjunction} | {Значение||Meaning} | {Пример||Example} |
+| *Jungtukas* {(Союз)||(Conjunction)} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **kada?** | {вопрос||a question} | **Kada gimei?** |
 | **kai** | {когда, в придаточном||when, joining two parts} | **Kai buvau maža, bijojau šunų.** |
@@ -289,7 +287,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Уменьшительные существительные (маленький и милый)||Diminutives (small and dear)}
 
-| {Окончание||Ending} | {Примеры||Examples} |
+| *Galūnė* {(Окончание)||(Ending)} | {Примеры||Examples} |
 |---|---|
 | **-elis, -elė** ({два слога||short words}) | **namas → namelis, knyga → knygelė** |
 | **-ėlis, -ėlė** ({длиннее||longer words}) | **paveikslas → paveikslėlis** |

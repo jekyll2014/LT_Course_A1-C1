@@ -192,14 +192,14 @@ __{Текст. Сто подписчиков||Text. A hundred followers}__
 
 __{Читаем вслух: читающий во всех падежах||Read aloud: reading, in every case}__
 
-| {Падеж||Case} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
+| *Linksnis* {(Падеж)||(Case)} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **skaitantis vyras** | **skaitanti moteris** |
-| {Родительный||Genitive} **kieno?** {(чей?)||(whose?)} | **skaitančio vyro** | **skaitančios moters** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **skaitančiam vyrui** | **skaitančiai moteriai** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **skaitantį vyrą** | **skaitančią moterį** |
-| {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **su skaitančiu vyru** | **su skaitančia moterimi** |
-| {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | **skaitantys vyrai** | **skaitančios moterys** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **skaitantis vyras** | **skaitanti moteris** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **kieno?** {(чей?)||(whose?)} | **skaitančio vyro** | **skaitančios moters** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **skaitančiam vyrui** | **skaitančiai moteriai** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **skaitantį vyrą** | **skaitančią moterį** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **su skaitančiu vyru** | **su skaitančia moterimi** |
+| *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | **skaitantys vyrai** | **skaitančios moterys** |
 
 __{Читаем вслух: ещё раз||Read aloud: once more}__
 
@@ -318,9 +318,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Действительное причастие настоящего времени (читающий вместо kuris)||The present active participle (reading instead of kuris)}
-
-{По-литовски||In Lithuanian}: *esamojo laiko veikiamasis dalyvis*
+### *Esamojo laiko veikiamasis dalyvis* {(Действительное причастие настоящего времени, читающий вместо kuris)||(The present active participle, reading instead of kuris)}
 
 {Возьмите вторую главную форму, ту же, что для настоящего времени, и замените окончание.||Take the second main form, the one used for the present tense, and change the ending.}
 
@@ -334,7 +332,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Вторая главная форма||Second main form} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | {Родительный||Genitive} **kieno?** {(чей? он, она)||(whose? he, she)} |
+| {Вторая главная форма||Second main form} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | *Kilmininkas* {(Родительный)||(Genitive)} **kieno?** {(чей? он, она)||(whose? he, she)} |
 |---|---|---|---|
 | **skaito** | **skaitantis** | **skaitanti** | **skaitančio, skaitančios** |
 | **dirba** | **dirbantis** | **dirbanti** | **dirbančio, dirbančios** |
@@ -343,9 +341,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Причастие стоит либо перед словом (**miegantis vaikas**), либо после, с запятой (**vaikas, miegantis vežimėlyje**). Падеж всегда как у слова: **matau vaiką, miegantį vežimėlyje**.||The participle stands before the noun (**miegantis vaikas**) or after it, with a comma (**vaikas, miegantis vežimėlyje**). It always takes the case of the noun: **matau vaiką, miegantį vežimėlyje**.}
 
-### {Неопределённые местоимения (кто-то, кто-нибудь, кто угодно)||Indefinite pronouns (someone, anyone, whoever)}
-
-{По-литовски||In Lithuanian}: *neapibrėžtiniai įvardžiai*
+### *Neapibrėžtiniai įvardžiai* {(Неопределённые местоимения, кто-то, кто-нибудь, кто угодно)||(Indefinite pronouns, someone, anyone, whoever)}
 
 | {Ряд||Set} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|

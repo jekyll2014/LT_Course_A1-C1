@@ -312,8 +312,8 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Модель||Pattern} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
-| {Именительный + **po** + родительный||Nominative + **po** + genitive} | {одно за другим, движение вперёд||one after another, moving on} | **Diena po dienos artėjome prie jūros.** |
-| {Именительный + **iš** + родительный||Nominative + **iš** + genitive} | {всё то же, без перемен||always the same} | **Metai iš metų ta pati daina.** |
+| *vardininkas* {(именительный)||(nominative)} + **po** + *kilmininkas* {(родительный)||(genitive)} | {одно за другим, движение вперёд||one after another, moving on} | **Diena po dienos artėjome prie jūros.** |
+| *vardininkas* {(именительный)||(nominative)} + **iš** + *kilmininkas* {(родительный)||(genitive)} | {всё то же, без перемен||always the same} | **Metai iš metų ta pati daina.** |
 
 ### {**nešinas, vedinas** + творительный||**nešinas, vedinas** + instrumental}
 
@@ -327,7 +327,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 **Ar tik ne čia?** {«Уж не здесь ли?»||"Isn't it here, by any chance?"} · **Ar tik nepaklydome?** · **Spėju, kad…** · **Kažin ar ateis.** {«Вряд ли придёт»||"I doubt he will come"} · **Matyt, vėluoja.**
 
-### {Третье лицо повелительного наклонения (пусть): **tegu, tegul, te-**||The third-person imperative (let it be): **tegu, tegul, te-**}
+### *Liepiamoji nuosaka* {(Третье лицо повелительного наклонения, пусть)||(The third-person imperative, let it be)}: **tegu, tegul, te-**
 
 | {Обычно||Usual} | {Торжественно||Solemn} |
 |---|---|

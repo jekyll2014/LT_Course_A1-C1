@@ -240,11 +240,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Дательный падеж множественного числа (kam? кому?)||The dative plural (kam? to whom?)}
+### *Daugiskaitos naudininkas* {(Дательный падеж множественного числа)||(The dative plural)}: **kam?** {(кому?)||(to whom?)}
 
-{По-литовски||In Lithuanian}: *daugiskaitos naudininkas*
-
-| {Окончание||Ending} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Дательный, множественное число||Dative plural} **kam?** {(кому? чему?)||(to whom? to what?)} |
+| *Galūnė* {(Окончание)||(Ending)} | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | *Naudininkas* {(Дательный, множественное число)||(Dative, plural)} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|---|
 | **-ams** | **draugai, vaikai** | **draugams, vaikams** |
 | **-iams** | **broliai, svečiai** | **broliams, svečiams** |
@@ -257,27 +255,27 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Все окончания существительных||All noun endings}
 
-{Теперь вы знаете все падежи. Единственное число (один):||You now know all the cases. Singular (one):}
+{Теперь вы знаете все падежи. *Vienaskaita* (Единственное число, один):||You now know all the cases. *Vienaskaita* (Singular, one):}
 
 | | **draugas** | **brolis** | **turgus** | **mama** | **katė** | **žuvis** |
 |---|---|---|---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-as** | **-is, -ys** | **-us** | **-a** | **-ė** | **-is** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-o** | **-io** | **-aus** | **-os** | **-ės** | **-ies** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-ui** | **-iui** | **-ui** | **-ai** | **-ei** | **-iai** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-ą** | **-į** | **-ų** | **-ą** | **-ę** | **-į** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-u** | **-iu** | **-umi** | **-a** | **-e** | **-imi** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **-e** | **-yje** | **-uje** | **-oje** | **-ėje** | **-yje** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **-as** | **-is, -ys** | **-us** | **-a** | **-ė** | **-is** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **-o** | **-io** | **-aus** | **-os** | **-ės** | **-ies** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **-ui** | **-iui** | **-ui** | **-ai** | **-ei** | **-iai** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **-ą** | **-į** | **-ų** | **-ą** | **-ę** | **-į** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **-u** | **-iu** | **-umi** | **-a** | **-e** | **-imi** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **-e** | **-yje** | **-uje** | **-oje** | **-ėje** | **-yje** |
 
-{Множественное число (много):||Plural (many):}
+{*Daugiskaita* (Множественное число, много):||*Daugiskaita* (Plural, many):}
 
 | | **draugas** | **brolis** | **turgus** | **mama** | **katė** | **žuvis** |
 |---|---|---|---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-ai** | **-iai** | **-ūs** | **-os** | **-ės** | **-ys** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-ų** | **-ių** | **-ų** | **-ų** | **-ių** | **-ių** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-ams** | **-iams** | **-ums** | **-oms** | **-ėms** | **-ims** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-us** | **-ius** | **-us** | **-as** | **-es** | **-is** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-ais** | **-iais** | **-umis** | **-omis** | **-ėmis** | **-imis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **-uose** | **-iuose** | **-uose** | **-ose** | **-ėse** | **-yse** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **-ai** | **-iai** | **-ūs** | **-os** | **-ės** | **-ys** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **-ų** | **-ių** | **-ų** | **-ų** | **-ių** | **-ių** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **-ams** | **-iams** | **-ums** | **-oms** | **-ėms** | **-ims** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **-us** | **-ius** | **-us** | **-as** | **-es** | **-is** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **-ais** | **-iais** | **-umis** | **-omis** | **-ėmis** | **-imis** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **-uose** | **-iuose** | **-uose** | **-ose** | **-ėse** | **-yse** |
 
 {Слова на **-ius**, как **vaisius**, в единственном числе идут по образцу **turgus**, а во множественном по образцу **brolis**: **vaisiaus**, но **vaisiai, vaisių**.||Words in **-ius**, such as **vaisius**, follow **turgus** in the singular and **brolis** in the plural: **vaisiaus**, but **vaisiai, vaisių**.}
 
@@ -293,11 +291,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **rūko** | **neberūko** |
 | **yra laiko** | **nebėra laiko** |
 
-### {Степени сравнения наречий (лучше, чаще, раньше)||Degrees of comparison of adverbs (better, more often, earlier)}
+### *Prieveiksmių laipsniai* {(Степени сравнения наречий, лучше, чаще, раньше)||(Degrees of comparison of adverbs, better, more often, earlier)}
 
-{По-литовски||In Lithuanian}: *prieveiksmių laipsniai*
-
-| **kaip?** {(как?)||(how?)} | {Сравнительная степень||Comparative} |
+| **kaip?** {(как?)||(how?)} | *Aukštesnysis laipsnis* {(Сравнительная степень)||(Comparative)} |
 |---|---|
 | **gerai, blogai** | **geriau, blogiau** |
 | **dažnai, retai** | **dažniau, rečiau** |

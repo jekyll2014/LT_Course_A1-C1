@@ -159,7 +159,7 @@ __{Текст. Четыре края||Text. Four regions}__
 
 __{Читаем вслух: сравниваем||Read aloud: comparing}__
 
-| **koks? kokia?** {(какой? какая?)||(what kind?)} | {Сравнительная степень (более)||Comparative (more)} | {Превосходная степень (самый)||Superlative (most)} |
+| **koks? kokia?** {(какой? какая?)||(what kind?)} | *Aukštesnysis laipsnis* {(Сравнительная степень, более)||(Comparative, more)} | *Aukščiausiasis laipsnis* {(Превосходная степень, самый)||(Superlative, most)} |
 |---|---|---|
 | **didelis** | **didesnis** | **didžiausias** |
 | **gražus** | **gražesnis** | **gražiausias** |
@@ -237,43 +237,41 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Сравнительная степень прилагательных в падежах||The comparative degree of adjectives in the cases}
-
-{По-литовски||In Lithuanian}: *aukštesnysis laipsnis*
+### *Aukštesnysis laipsnis* {(Сравнительная степень прилагательных в падежах)||(The comparative degree of adjectives in the cases)}
 
 {Окончания:||The endings:}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-esnis** | **-esnė** | **-esni** | **-esnės** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-esnio** | **-esnės** | **-esnių** | **-esnių** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-esniam** | **-esnei** | **-esniems** | **-esnėms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-esnį** | **-esnę** | **-esnius** | **-esnes** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-esniu** | **-esne** | **-esniais** | **-esnėmis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **-esniame** | **-esnėje** | **-esniuose** | **-esnėse** |
+| *Vardininkas* {(Именительный)||(Nominative)} **koks? kokia?** {(какой? какая?)||(what kind?)} | **-esnis** | **-esnė** | **-esni** | **-esnės** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} | **-esnio** | **-esnės** | **-esnių** | **-esnių** |
+| *Naudininkas* {(Дательный)||(Dative)} **kokiam? kokiai?** {(какому? какой?)||(to what kind?)} | **-esniam** | **-esnei** | **-esniems** | **-esnėms** |
+| *Galininkas* {(Винительный)||(Accusative)} **kokį? kokią?** {(какого? какой? какую?)||(what kind?)} | **-esnį** | **-esnę** | **-esnius** | **-esnes** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kokiu? kokia?** {(каким? какой?)||(with what kind?)} | **-esniu** | **-esne** | **-esniais** | **-esnėmis** |
+| *Vietininkas* {(Местный)||(Locative)} **kokiame? kokioje?** {(в каком? в какой?)||(in what kind?)} | **-esniame** | **-esnėje** | **-esniuose** | **-esnėse** |
 
 {Примеры:||Examples:}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **didesnis** | **didesnė** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **didesnio** | **didesnės** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **didesniam** | **didesnei** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **didesnį** | **didesnę** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **didesniu** | **didesne** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **didesniame** | **didesnėje** |
-| {Множественное число: именительный, родительный, винительный||Plural: nominative, genitive, accusative} | **didesni, didesnių, didesnius** | **didesnės, didesnių, didesnes** |
+| *Vardininkas* {(Именительный)||(Nominative)} **koks? kokia?** {(какой? какая?)||(what kind?)} | **didesnis** | **didesnė** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} | **didesnio** | **didesnės** |
+| *Naudininkas* {(Дательный)||(Dative)} **kokiam? kokiai?** {(какому? какой?)||(to what kind?)} | **didesniam** | **didesnei** |
+| *Galininkas* {(Винительный)||(Accusative)} **kokį? kokią?** {(какого? какой? какую?)||(what kind?)} | **didesnį** | **didesnę** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kokiu? kokia?** {(каким? какой?)||(with what kind?)} | **didesniu** | **didesne** |
+| *Vietininkas* {(Местный)||(Locative)} **kokiame? kokioje?** {(в каком? в какой?)||(in what kind?)} | **didesniame** | **didesnėje** |
+| *Daugiskaita* {(Множественное число): именительный, родительный, винительный||(Plural): nominative, genitive, accusative} | **didesni, didesnių, didesnius** | **didesnės, didesnių, didesnes** |
 
 ### {Сравнение с negu и už (чем)||Comparing with negu and už (than)}
 
-| {Слово||Word} | {Падеж||Case} | {Пример||Example} |
+| {Слово||Word} | *Linksnis* {(Падеж)||(Case)} | {Пример||Example} |
 |---|---|---|
 | **negu** | {как в первой части||same as the first part} | **Vilkas didesnis negu lapė.** |
-| **už** | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **Vilkas didesnis už lapę.** |
+| **už** | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **Vilkas didesnis už lapę.** |
 
 {Самый из всех: **didžiausias iš visų**, **aukščiausias Lietuvoje**.||The most of all: **didžiausias iš visų**, **aukščiausias Lietuvoje**.}
 
-### {Винительный и творительный падежи времени (kada? когда?)||The accusative and instrumental of time (kada? when?)}
+### *Galininkas ir įnagininkas* {(Винительный и творительный падежи времени)||(The accusative and instrumental of time)}: **kada?** {(когда?)||(when?)}
 
 | {Форма||Form} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|

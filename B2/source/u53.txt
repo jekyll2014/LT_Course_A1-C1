@@ -274,11 +274,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Косвенная речь (передаём чужие слова)||Indirect speech (reporting what was said)}
+### *Netiesioginė kalba* {(Косвенная речь, передаём чужие слова)||(Indirect speech, reporting what was said)}
 
-{По-литовски||In Lithuanian}: *netiesioginė kalba*
-
-| {Что было||Original} | {Союз||Conjunction} | {Пример||Example} |
+| {Что было||Original} | *Jungtukas* {(Союз)||(Conjunction)} | {Пример||Example} |
 |---|---|---|
 | {Сообщение||A statement} | **kad** | **Ji sakė, kad serga.** |
 | {Вопрос да/нет||A yes/no question} | **ar** | **Jis paklausė, ar ji serga.** |
@@ -293,7 +291,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 |---|---|---|
 | **sakė, pranešė, pridūrė** | **pareiškė, patikino, pabrėžė** | **teigia, tvirtina** {(мы не ручаемся)||(we do not vouch for it)} |
 
-### {Причастие будущего времени (только узнавать)||The future participle (for recognition)}
+### *Būsimojo laiko dalyvis* {(Причастие будущего времени, только узнавать)||(The future participle, for recognition)}
 
 | {Форма||Form} | {Где встретите||Where you meet it} | {Значение||Meaning} |
 |---|---|---|

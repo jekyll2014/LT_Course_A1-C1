@@ -220,9 +220,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Прилагательные в винительном падеже (kokį? kokią? какой? какую?)||Adjectives in the accusative (kokį? kokią? what kind?)}
+### *Būdvardžių galininkas* {(Прилагательные в винительном падеже)||(Adjectives in the accusative)}: **kokį? kokią?** {(какой? какую?)||(what kind?)}
 
-| {Окончание||Ending} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} |
+| *Galūnė* {(Окончание)||(Ending)} | *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **-as → -ą** | **šiltas paltas** | **šiltą paltą** |
 | **-a → -ą** | **šilta striukė** | **šiltą striukę** |
@@ -233,17 +233,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Перед -ią **t** меняется на **č**, **d** на **dž**: **saldi → saldžią, plati → plačią**. Пока говорим так только об одном предмете.||Before -ią **t** turns into **č** and **d** into **dž**: **saldi → saldžią, plati → plačią**. For now we do this for one thing only.}
 
-### {Указательные местоимения (šis этот, tas тот)||Demonstrative pronouns (šis this, tas that)}
-
-{По-литовски||In Lithuanian}: *parodomieji įvardžiai*
+### *Parodomieji įvardžiai* {(Указательные местоимения, šis этот, tas тот)||(Demonstrative pronouns, šis this, tas that)}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **šis, tas** | **ši, ta** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **šį, tą** | **šią, tą** |
-| {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | **šie, tie** | **šios, tos** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **šis, tas** | **ši, ta** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **šį, tą** | **šią, tą** |
+| *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | **šie, tie** | **šios, tos** |
 
-### {Винительный падеж времени (kada? когда?): месяцы и времена года||The accusative of time (kada? when?): months and seasons}
+### *Laiko galininkas* {(Винительный падеж времени)||(The accusative of time)}: **kada?** {(когда?)||(when?)}{; месяцы и времена года||; months and seasons}
 
 {Как и дни недели, они стоят в винительном падеже без предлога: **sausį, liepą, vasarą, rudenį**.||Like days of the week, they are in the accusative without a preposition: **sausį, liepą, vasarą, rudenį**.}
 

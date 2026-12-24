@@ -124,7 +124,7 @@ __{Текст. Класс Оксаны||Text. Oksana's classroom}__
 
 __{Читаем вслух: один и много||Read aloud: one and many}__
 
-| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} |
+| *Vienaskaita* {(Единственное число, один)||(Singular, one)} | *Daugiskaita* {(Множественное число, много)||(Plural, many)} |
 |---|---|
 | **vienas senas stalas, viena bloga kėdė** | **trys seni stalai, trys blogos kėdės** |
 | **vienas įdomus paveikslas, viena įdomi knyga** | **du įdomūs paveikslai, dvi įdomios knygos** |
@@ -173,11 +173,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Множественное число||The plural}
+### *Daugiskaita* {(Множественное число)||(The plural)}
 
-{По-литовски||In Lithuanian}: *daugiskaita*
-
-| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} | {Примеры||Examples} |
+| *Vienaskaita* {(Единственное число, один)||(Singular, one)} | *Daugiskaita* {(Множественное число, много)||(Plural, many)} | {Примеры||Examples} |
 |---|---|---|
 | -as | -ai | **stalas → stalai, langas → langai** |
 | -is, -ys | -iai | **brolis → broliai, kambarys → kambariai** |
@@ -189,9 +187,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слово **mokytojas** и другие на -jas: **mokytojai, gydytojai, virėjai**.||Words such as **mokytojas** in -jas: **mokytojai, gydytojai, virėjai**.}
 
-### {Прилагательные: род и число||Adjectives: gender and number}
-
-{По-литовски||In Lithuanian}: *būdvardžiai*
+### *Būdvardžiai* {(Прилагательные)||(Adjectives)}{: род и число||: gender and number}
 
 {Окончания:||The endings:}
 
@@ -213,9 +209,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слово **žalias** во множественном числе: **žali, žalios**.||The plural of **žalias** is **žali, žalios**.}
 
-### {Числа 1–9: мужской и женский род||Numbers 1 to 9: masculine and feminine}
-
-{По-литовски||In Lithuanian}: *skaitvardžiai*
+### *Skaitvardžiai* {(Числа 1–9)||(Numbers 1 to 9)}{: мужской и женский род||: masculine and feminine}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|

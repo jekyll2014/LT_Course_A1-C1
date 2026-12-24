@@ -226,11 +226,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Сослагательное наклонение («бы»)||The conditional mood (would, could)}
+### *Tariamoji nuosaka* {(Сослагательное наклонение, «бы»)||(The conditional mood, would, could)}
 
-{По-литовски||In Lithuanian}: *tariamoji nuosaka*
-
-| | {Окончание||Ending} | **taisyti** | **kreiptis** |
+| | *Galūnė* {(Окончание)||(Ending)} | **taisyti** | **kreiptis** |
 |---|---|---|---|
 | **aš** {(я)||(I)} | **-čiau** | **taisyčiau** | **kreipčiausi** |
 | **tu** {(ты)||(you, one person)} | **-tum** | **taisytum** | **kreiptumeisi** |
@@ -251,10 +249,10 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Po: «после» и «под»||Po: "after" and "under"}
 
-| {Значение||Meaning} | {Падеж||Case} | {Пример||Example} |
+| {Значение||Meaning} | *Linksnis* {(Падеж)||(Case)} | {Пример||Example} |
 |---|---|---|
-| {После||After} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **po darbo, po valandos** |
-| {Под (где?)||Under (where?)} | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **po stalu, po lova, po kėde** |
+| {После||After} | *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **po darbo, po valandos** |
+| {Под (где?)||Under (where?)} | *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **po stalu, po lova, po kėde** |
 
 EX 6 2 {Выберите форму||Choose the form}
 

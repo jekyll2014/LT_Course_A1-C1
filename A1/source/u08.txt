@@ -192,9 +192,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Настоящее время: глаголы на -o||The present tense: verbs in -o}
-
-{По-литовски||In Lithuanian}: *esamasis laikas*
+### *Esamasis laikas* {(Настоящее время)||(The present tense)}{: глаголы на -o||: verbs in -o}
 
 {Настоящее время, как и раньше, образуется от второй главной формы. У этих глаголов она оканчивается на **-o**: **valgyti, valgo**. Вот окончания всех трёх типов настоящего времени.||As before, the present tense is built from the second main form. In these verbs it ends in **-o**: **valgyti, valgo**. These are the endings of all three present-tense types.}
 
@@ -218,13 +216,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Так же: **darau, darai, daro**. Теперь вы знаете все три типа: -a, -i и -o. Слово **mokausi** тоже отсюда: **mokau-si**. Глаголы **pirkti** и **gaminti** относятся к типу -a.||**Darau, darai, daro** goes the same way. You now know all three types: -a, -i and -o. **Mokausi** belongs here too: **mokau-si**. The verbs **pirkti** and **gaminti** are of the -a type.}
 
-### {Винительный падеж множественного числа (ką? кого? что?)||The accusative plural (ką? whom? what?)}
-
-{По-литовски||In Lithuanian}: *daugiskaitos galininkas*
+### *Daugiskaitos galininkas* {(Винительный падеж множественного числа)||(The accusative plural)}: **ką?** {(кого? что?)||(whom? what?)}
 
 {Окончания:||The endings:}
 
-| {Именительный, единственное число||Nominative singular} **kas?** {(кто? что?)||(who? what?)} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Винительный, множественное число||Accusative plural} **ką?** {(кого? что?)||(whom? what?)} |
+| *Vardininkas* {(Именительный, единственное число)||(Nominative, singular)} **kas?** {(кто? что?)||(who? what?)} | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | *Galininkas* {(Винительный, множественное число)||(Accusative, plural)} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **-as** | **-ai** | **-us** |
 | **-is, -ys** | **-iai** | **-ius** |
@@ -235,7 +231,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Именительный, единственное число||Nominative singular} **kas?** {(кто? что?)||(who? what?)} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Винительный, множественное число||Accusative plural} **ką?** {(кого? что?)||(whom? what?)} |
+| *Vardininkas* {(Именительный, единственное число)||(Nominative, singular)} **kas?** {(кто? что?)||(who? what?)} | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | *Galininkas* {(Винительный, множественное число)||(Accusative, plural)} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **bananas** | **bananai** | **bananus** |
 | **obuolys, sausainis** | **obuoliai, sausainiai** | **obuolius, sausainius** |
@@ -245,7 +241,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Здесь все окончания короткие: **-us, -ius, -as, -es**. «Носика» во множественном числе нет.||All the endings here are short: **-us, -ius, -as, -es**. There is no tail in the plural.}
 
-### {Родительный падеж при отрицании (не ем, не вижу)||The genitive with a negative verb (I do not eat, I do not see)}
+### *Kilmininkas* {(Родительный падеж при отрицании, не ем, не вижу)||(The genitive with a negative verb, I do not eat, I do not see)}
 
 {После любого глагола с **ne-** прямое дополнение стоит в родительном падеже, как после **neturiu**.||After any verb with **ne-** the object goes into the genitive, as after **neturiu**.}
 

@@ -225,28 +225,28 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Винительный множественного у прилагательных||The accusative plural of adjectives}
+### *Būdvardžių daugiskaitos galininkas* {(Винительный множественного у прилагательных)||(The accusative plural of adjectives)}
 
 {Окончания:||The endings:}
 
-| | {Именительный, множественное число||Nominative plural} **kokie? kokios?** {(какие?)||(what kind?)} | {Винительный, множественное число||Accusative plural} **kokius? kokias?** {(каких? какие?)||(what kind?)} |
+| | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kokie? kokios?** {(какие?)||(what kind?)} | *Galininkas* {(Винительный, множественное число)||(Accusative, plural)} **kokius? kokias?** {(каких? какие?)||(what kind?)} |
 |---|---|---|
-| {Мужской -as||Masculine -as} | **-i** | **-us** |
-| {Мужской -us||Masculine -us} | **-ūs** | **-ius** |
-| {Мужской -is||Masculine -is} | **-iai, -i** | **-ius** |
-| {Женский -a||Feminine -a} | **-os** | **-as** |
-| {Женский -i||Feminine -i} | **-ios** | **-ias** |
-| {Женский -ė||Feminine -ė} | **-ės** | **-es** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-as** | **-i** | **-us** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-us** | **-ūs** | **-ius** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-is** | **-iai, -i** | **-ius** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-a** | **-os** | **-as** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-i** | **-ios** | **-ias** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-ė** | **-ės** | **-es** |
 
 {Примеры:||Examples:}
 
-| | {Именительный, множественное число||Nominative plural} **kokie? kokios?** {(какие?)||(what kind?)} | {Винительный, множественное число||Accusative plural} **kokius? kokias?** {(каких? какие?)||(what kind?)} |
+| | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kokie? kokios?** {(какие?)||(what kind?)} | *Galininkas* {(Винительный, множественное число)||(Accusative, plural)} **kokius? kokias?** {(каких? какие?)||(what kind?)} |
 |---|---|---|
-| {Мужской -as||Masculine -as} | **juodi batai** | **juodus batus** |
-| {Мужской -us||Masculine -us} | **sunkūs lagaminai** | **sunkius lagaminus** |
-| {Мужской -is||Masculine -is} | **mediniai, dideli stalai** | **medinius, didelius stalus** |
-| {Женский -a||Feminine -a} | **juodos kojinės** | **juodas kojines** |
-| {Женский -i||Feminine -i} | **sunkios rankinės** | **sunkias rankines** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-as** | **juodi batai** | **juodus batus** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-us** | **sunkūs lagaminai** | **sunkius lagaminus** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-is** | **mediniai, dideli stalai** | **medinius, didelius stalus** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-a** | **juodos kojinės** | **juodas kojines** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-i** | **sunkios rankinės** | **sunkias rankines** |
 | **šis, ši** {(этот, эта)||(this)} | **šie, šios** | **šiuos, šias** |
 | **tas, ta** {(тот, та)||(that)} | **tie, tos** | **tuos, tas** |
 
@@ -254,9 +254,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | | {Тот самый||The same one} | {Такой же||The same kind} |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **tas pats, ta pati** | **toks pats, tokia pati** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **tą patį, tą pačią** | **tokį patį, tokią pačią** |
-| {Винительный, множественное число||Accusative plural} **ką?** {(кого? что?)||(whom? what?)} | **tuos pačius, tas pačias** | **tokius pačius, tokias pačias** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **tas pats, ta pati** | **toks pats, tokia pati** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **tą patį, tą pačią** | **tokį patį, tokią pačią** |
+| *Galininkas* {(Винительный, множественное число)||(Accusative, plural)} **ką?** {(кого? что?)||(whom? what?)} | **tuos pačius, tas pačias** | **tokius pačius, tokias pačias** |
 
 ### {Слишком: per||Too: per}
 

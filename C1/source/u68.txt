@@ -317,16 +317,14 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {В разговоре то же говорят проще||In speech people say it more simply}: **Jau ėjau, kai…**
 
-### {Двойственное число местоимений (для двоих)||The dual of pronouns (for two)}
-
-{По-литовски||In Lithuanian}: *dviskaita*
+### *Dviskaita* {(Двойственное число местоимений, для двоих)||(The dual of pronouns, for two)}
 
 | | {Мы двое||We two} | {Вы двое||You two} | {Они двое||They two} |
 |---|---|---|---|
-| {Именительный, мужской род||Nominative masculine} **kas?** {(кто?)||(who?)} | **mudu** | **judu** | **juodu** |
-| {Именительный, женский род||Nominative feminine} **kas?** {(кто?)||(who?)} | **mudvi** | **judvi** | **jiedvi** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **mudviejų** | **judviejų** | **juodviejų** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **mudviem** | **judviem** | **juodviem** |
+| *Vardininkas* {(Именительный, мужской род)||(Nominative, masculine)} **kas?** {(кто?)||(who?)} | **mudu** | **judu** | **juodu** |
+| *Vardininkas* {(Именительный, женский род)||(Nominative, feminine)} **kas?** {(кто?)||(who?)} | **mudvi** | **judvi** | **jiedvi** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **mudviejų** | **judviejų** | **juodviejų** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **mudviem** | **judviem** | **juodviem** |
 
 {Глагол обычный||The verb is the ordinary one}: **Mudu einame, judu tylite.** {В старых текстах есть и особое окончание||Old texts also have a special ending}: **einava, tylita**.
 

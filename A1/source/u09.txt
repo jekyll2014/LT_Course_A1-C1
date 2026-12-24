@@ -205,13 +205,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Родительный падеж множественного числа (ko? kiek? чего? сколько?)||The genitive plural (ko? kiek? of what? how many?)}
-
-{По-литовски||In Lithuanian}: *daugiskaitos kilmininkas*
+### *Daugiskaitos kilmininkas* {(Родительный падеж множественного числа)||(The genitive plural)}: **ko? kiek?** {(чего? сколько?)||(of what? how many?)}
 
 {Окончания:||The endings:}
 
-| {Именительный, единственное число||Nominative singular} **kas?** {(кто? что?)||(who? what?)} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Родительный, множественное число||Genitive plural} **ko?** {(чего? сколько?)||(of what? how many?)} |
+| *Vardininkas* {(Именительный, единственное число)||(Nominative, singular)} **kas?** {(кто? что?)||(who? what?)} | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | *Kilmininkas* {(Родительный, множественное число)||(Genitive, plural)} **ko?** {(чего? сколько?)||(of what? how many?)} |
 |---|---|---|
 | **-as** | **-ai** | **-ų** |
 | **-is, -ys** | **-iai** | **-ių** |
@@ -222,7 +220,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Именительный, единственное число||Nominative singular} **kas?** {(кто? что?)||(who? what?)} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Родительный, множественное число||Genitive plural} **ko?** {(чего? сколько?)||(of what? how many?)} |
+| *Vardininkas* {(Именительный, единственное число)||(Nominative, singular)} **kas?** {(кто? что?)||(who? what?)} | *Vardininkas* {(Именительный, множественное число)||(Nominative, plural)} **kas?** {(кто? что?)||(who? what?)} | *Kilmininkas* {(Родительный, множественное число)||(Genitive, plural)} **ko?** {(чего? сколько?)||(of what? how many?)} |
 |---|---|---|
 | **euras, grybas** | **eurai, grybai** | **daug eurų, grybų** |
 | **butelis, obuolys** | **buteliai, obuoliai** | **daug butelių, obuolių** |

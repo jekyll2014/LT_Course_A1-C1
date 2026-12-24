@@ -237,7 +237,7 @@ __{Читаем вслух: уступка||Read aloud: concession}__
 | **nors…, (vis dėlto)** | **Nors bijojo, vis dėlto liko.** |
 | **kad ir…** | **Kad ir silpnas, jis nepasidavė.** |
 | **kad ir kaip, kad ir kas** | **Kad ir kas būtų, neišeisime.** |
-| **nepaisant** + {родительный||genitive} | **Nepaisant pavojaus, minia nesitraukė.** |
+| **nepaisant** + *kilmininkas* {(родительный)||(genitive)} | **Nepaisant pavojaus, minia nesitraukė.** |
 | **užtat** | **Maisto trūko, užtat dainų buvo daug.** |
 | **viena vertus…, antra vertus…** | **Viena vertus, brangu, antra vertus, saugu.** |
 
@@ -290,18 +290,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Уступка: союз, предлог, частица||Concession: conjunction, preposition, particle}
+### *Nuolaida* {(Уступка)||(Concession)}{: союз, предлог, частица||: conjunction, preposition, particle}
 
 | {Что||What} | {С чем||With what} | {Пример||Example} |
 |---|---|---|
 | **nors** | {предложение||a clause} | **Nors lijo, minia stovėjo.** |
-| **nepaisant, nežiūrint** | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **Nepaisant lietaus, minia stovėjo.** |
+| **nepaisant, nežiūrint** | *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **Nepaisant lietaus, minia stovėjo.** |
 | **kad ir** | {слово или предложение||a word or a clause} | **Kad ir silpna, ji nepasidavė.** |
 | **kad ir kaip, kad ir kas** | {условное или изъявительное||conditional or indicative} | **Kad ir kas nutiktų, būsime kartu.** |
 
 {После **nors** в главной части часто стоит **vis dėlto**, но не **bet**.||After **nors** the main clause often has **vis dėlto**, but not **bet**.}
 
-### {Противопоставление: четыре оттенка||Contrast: four shades}
+### *Priešprieša* {(Противопоставление)||(Contrast)}{: четыре оттенка||: four shades}
 
 | {Слово||Word} | {Оттенок||Shade} | {Пример||Example} |
 |---|---|---|
@@ -310,7 +310,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **užtat** | {зато||to make up for it} | **Lėtai, užtat saugiai.** |
 | **antra vertus** | {с другой стороны||on the other hand} | **Antra vertus, tai brangu.** |
 
-### {Третье лицо повелительного наклонения (пусть): **tegu, tegul, tebūnie**||The third-person imperative (let): **tegu, tegul, tebūnie**}
+### *Liepiamoji nuosaka* {(Третье лицо повелительного наклонения, пусть)||(The third-person imperative, let)}: **tegu, tegul, tebūnie**
 
 **Tegu ateina. Tegul kalba. Tebūnie taika!**
 

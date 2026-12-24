@@ -148,7 +148,7 @@ __{Текст. Экскурсия по столице||Text. A tour of the capit
 
 __{Читаем вслух: где? один и много||Read aloud: where? one and many}__
 
-| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} |
+| *Vienaskaita* {(Единственное число, один)||(Singular, one)} | *Daugiskaita* {(Множественное число, много)||(Plural, many)} |
 |---|---|
 | **Vaikščioju parke.** | **Vaikščioju parkuose.** |
 | **Turistai kavinėje.** | **Turistai kavinėse.** |
@@ -217,11 +217,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Местный падеж множественного числа (kur? где?)||The locative plural (kur? where?)}
+### *Daugiskaitos vietininkas* {(Местный падеж множественного числа)||(The locative plural)}: **kur?** {(где?)||(where?)}
 
-{По-литовски||In Lithuanian}: *daugiskaitos vietininkas*
-
-| {Окончание||Ending} | {Местный, единственное число||Locative singular} **kur?** {(где?)||(where?)} | {Местный, множественное число||Locative plural} **kur?** {(где?)||(where?)} |
+| *Galūnė* {(Окончание)||(Ending)} | *Vietininkas* {(Местный, единственное число)||(Locative, singular)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | *Vietininkas* {(Местный, множественное число)||(Locative, plural)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} |
 |---|---|---|
 | **-uose** | **parke** | **parkuose** |
 | **-iuose** | **viešbutyje** | **viešbučiuose** |
@@ -231,22 +229,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {В единственном числе вы видите **j**, во множественном **s**: **kavinėje → kavinėse**.||The singular has **j**, the plural has **s**: **kavinėje → kavinėse**.}
 
-### {Порядковые числительные в местном падеже (kuriame aukšte? на каком этаже?)||Ordinal numbers in the locative (kuriame aukšte? on which floor?)}
+### *Kelintiniai skaitvardžiai* {(Порядковые числительные в местном падеже)||(Ordinal numbers in the locative)}: **kuriame aukšte?** {(на каком этаже?)||(on which floor?)}
 
-{По-литовски||In Lithuanian}: *kelintiniai skaitvardžiai*
-
-| **kelintas? kelinta?** {(какой по счёту?)||(which in order?)} | {Местный, мужской род||Locative masculine} **kur?** {(где?)||(where?)} | {Местный, женский род||Locative feminine} **kur?** {(где?)||(where?)} |
+| **kelintas? kelinta?** {(какой по счёту?)||(which in order?)} | *Vietininkas* {(Местный, мужской род)||(Locative, masculine)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | *Vietininkas* {(Местный, женский род)||(Locative, feminine)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} |
 |---|---|---|
 | **pirmas, pirma** | **pirmame aukšte** | **pirmoje gatvėje** |
 | **antras, antra** | **antrame aukšte** | **antroje klasėje** |
 | **trečias, trečia** | **trečiame aukšte** | **trečioje stotelėje** |
 | **devintas, devinta** | **devintame aukšte** | **devintoje grupėje** |
 
-### {Предлоги места||Prepositions of place}
+### *Prielinksniai* {(Предлоги места)||(Prepositions of place)}
 
-{По-литовски||In Lithuanian}: *prielinksniai*
-
-| {С родительным||With the genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | {С винительным||With the accusative} **ką?** {(кого? что?)||(whom? what?)} |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko?** {(кого? чего?)||(of whom? of what?)} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|
 | **šalia rotušės** | **aplink rotušę** |
 | **netoli fontano** | **priešais fontaną** |

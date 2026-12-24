@@ -275,9 +275,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Полупричастие (делая)||The half-participle, pusdalyvis (while doing)}
-
-{По-литовски||In Lithuanian}: *pusdalyvis*
+### *Pusdalyvis* {(Полупричастие, делая)||(The half-participle, while doing)}
 
 {Берём инфинитив без **-ti** и добавляем окончание: **ei-ti → eidamas**. Оба действия делает **один и тот же человек**.||Take the infinitive without **-ti** and add the ending: **ei-ti → eidamas**. Both actions are done by **the same person**.}
 
@@ -299,9 +297,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {У возвратных глаголов **-si** уходит в конец: **mokytis → mokydamasis, mokydamasi**.||With reflexive verbs **-si** moves to the end: **mokytis → mokydamasis, mokydamasi**.}
 
-### {Суффиксы -ietis и -iškis: как назвать жителя||The suffixes -ietis and -iškis: naming inhabitants}
+### *Priesagos* {(Суффиксы -ietis и -iškis)||(The suffixes -ietis and -iškis)}{: как назвать жителя||: naming inhabitants}
 
-| {Суффикс||Suffix} | {Место||Place} | {Житель||Person} |
+| *Priesaga* {(Суффикс)||(Suffix)} | {Место||Place} | {Житель||Person} |
 |---|---|---|
 | **-ietis, -ietė** | **Vilnius, Kaunas, miestas** | **vilnietis, kaunietė, miestietis** |
 | **-iškis, -iškė** | **Klaipėda** | **klaipėdiškis, klaipėdiškė** |

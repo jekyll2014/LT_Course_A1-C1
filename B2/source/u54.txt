@@ -274,15 +274,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Косвенное наклонение (пересказ с причастием)||The indirect mood (reporting with a participle)}
-
-{По-литовски||In Lithuanian}: *netiesioginė nuosaka*
+### *Netiesioginė nuosaka* {(Косвенное наклонение, пересказ с причастием)||(The indirect mood, reporting with a participle)}
 
 {Если тот, кто говорит, и тот, о ком речь, это одно лицо, вместо **kad** можно поставить причастие в именительном падеже. Оно согласуется с подлежащим.||When the speaker talks about himself or herself, a nominative participle can replace **kad**. It agrees with the subject.}
 
 {Окончания:||The endings:}
 
-| | {Настоящее: вторая форма на -a, -o||Present: second form in -a, -o} | {Настоящее: на -i||Present: in -i} | {Прошедшее||Past} |
+| | {Настоящее: вторая форма на -a, -o||Present: second form in -a, -o} | {Настоящее: на -i||Present: in -i} | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)} |
 |---|---|---|---|
 | **jis** {(он)||(he)} | **-ąs** | **-įs** | **-ęs** |
 | **ji** {(она)||(she)} | **-anti** | **-inti** | **-usi** |
@@ -291,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Кто||Who} | {Настоящее||Present} | {Прошедшее||Past} |
+| {Кто||Who} | *Esamasis laikas* {(Настоящее время)||(Present tense)} | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)} |
 |---|---|---|
 | **jis** {(он)||(he)} | **sakosi žinąs** | **sakosi matęs** |
 | **ji** {(она)||(she)} | **sakosi žinanti** | **sakosi mačiusi** |
@@ -308,11 +306,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {Причастие вместо глагола||A participle instead of a verb} | **Direktorius pabėgęs.** | {по слухам||by hearsay} |
 | **pasak, anot** | **Anot tyrėjos, jis kaltas.** | {источник назван||the source is named} |
 
-### {Страдательный залог без деятеля: **-ta, -ma**||The neuter passive: **-ta, -ma**}
+### *Bevardė giminė* {(Страдательный залог без деятеля)||(The neuter passive)}: **-ta, -ma**
 
 | {Форма||Form} | {Пример||Example} | {Значение||Meaning} |
 |---|---|---|
-| **-ta** + {родительный||genitive} | **Čia būta žmonių. Palikta pėdsakų.** | {судя по следам||judging by the traces} |
+| **-ta** + *kilmininkas* {(родительный)||(genitive)} | **Čia būta žmonių. Palikta pėdsakų.** | {судя по следам||judging by the traces} |
 | **-ta** | **Įsilaužta naktį. Nieko nerasta.** | {сделано, кем, неизвестно||done, by whom is unknown} |
 | **-ma** | **Kalbama, ieškoma, manoma** | {говорят, ищут, считают||it is said, sought, believed} |
 

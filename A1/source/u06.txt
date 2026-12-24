@@ -178,13 +178,11 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Винительный падеж времени (kada? когда?)||The accusative of time (kada? when?)}
-
-{По-литовски||In Lithuanian}: *laiko galininkas*
+### *Laiko galininkas* {(Винительный падеж времени)||(The accusative of time)}: **kada?** {(когда?)||(when?)}
 
 {Дни, ночь, неделя и час стоят в винительном падеже, без предлога.||Days, the night, the week and the hour stand in the accusative, with no small word before them.}
 
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **kada?** {(когда?)||(when?)} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Galininkas* {(Винительный)||(Accusative)} **kada?** {(когда?)||(when?)} |
 |---|---|
 | **pirmadienis, sekmadienis** | **pirmadienį, sekmadienį** |
 | **savaitgalis** | **savaitgalį** |
@@ -194,26 +192,24 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 {«Вечером» обычно говорят в местном падеже: **vakare**. «Утром» можно двумя способами: **rytą** или **ryte**.||For "in the evening" people usually say **vakare**, in the locative. "In the morning" can be **rytą** or **ryte**.}
 
-### {Винительный падеж направления (kur? куда?): į и pas||The accusative of direction (kur? where to?): į and pas}
+### *Galininkas* {(Винительный падеж направления)||(The accusative of direction)}: **kur?** {(куда?)||(where to?)}{; į и pas||; į and pas}
 
-| {Вопрос||Question} | {Место: **į** + винительный||Place: **į** + accusative} | {Человек: **pas** + винительный||Person: **pas** + accusative} |
+| {Вопрос||Question} | {Место||Place}: **į** + *galininkas* {(винительный)||(accusative)} | {Человек||Person}: **pas** + *galininkas* {(винительный)||(accusative)} |
 |---|---|---|
 | **Kur eini?** | **į banką, į mokyklą, į darbą** | **pas brolį, pas Oną, pas gydytoją** |
 
 {**Į** и **pas** берут винительный падеж. С местом всегда **į**, с человеком всегда **pas**. Домой одним словом: **namo**.||**Į** and **pas** take the accusative. Use **į** with a place and **pas** with a person. Going home is one word: **namo**.}
 
-### {Падежи места (kur? где? куда? iš kur? откуда?)||The cases of place (kur? where? where to? iš kur? where from?)}
+### *Linksniai* {(Падежи места)||(The cases of place)}: **kur? iš kur?** {(где? куда? откуда?)||(where? where to? where from?)}
 
-| {Местный||Locative} **kur?** {(где?)||(where?)} | {**į** + винительный||**į** + accusative} **kur?** {(куда?)||(where to?)} | {**iš** + родительный||**iš** + genitive} **iš kur?** {(откуда?)||(where from?)} |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **į** + *galininkas* {(Винительный)||(Accusative)} **kur?** {(куда?)||(where to?)} | **iš** + *kilmininkas* {(Родительный)||(Genitive)} **iš kur?** {(откуда?)||(where from?)} |
 |---|---|---|
 | **banke** | **į banką** | **iš banko** |
 | **mokykloje** | **į mokyklą** | **iš mokyklos** |
 | **parduotuvėje** | **į parduotuvę** | **iš parduotuvės** |
 | **namie** | **namo** | |
 
-### {Настоящее время: ещё четыре глагола||The present tense: four more verbs}
-
-{По-литовски||In Lithuanian}: *esamasis laikas*
+### *Esamasis laikas* {(Настоящее время)||(The present tense)}{: ещё четыре глагола||: four more verbs}
 
 | | **važiuoti** | **gerti** | **baigti** | **eiti** |
 |---|---|---|---|---|

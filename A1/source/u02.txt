@@ -173,20 +173,16 @@ EX 5 1 {Соедините страну и людей||Match the country and the
 
 {Со словами **kas**, **kaip**, **kur** слово **ar** не нужно: **Iš kur tu esi?**||With **kas**, **kaip** and **kur** no **ar** is needed: **Iš kur tu esi?**}
 
-### {Мужской и женский род||Masculine and feminine}
+### *Vyriškoji ir moteriškoji giminė* {(Мужской и женский род)||(Masculine and feminine)}
 
-{По-литовски||In Lithuanian}: *vyriškoji ir moteriškoji giminė*
-
-| {Род||Gender} | {Окончание||Ending} | {Знакомые слова||Words you know} |
+| *Giminė* {(Род)||(Gender)} | *Galūnė* {(Окончание)||(Ending)} | {Знакомые слова||Words you know} |
 |---|---|---|
 | **jis** {(он, мужской род)||(he, masculine)} | -as, -is | **rytas**, **vardas**, **žodis**, **draugas**, **lietuvis** |
 | **ji** {(она, женский род)||(she, feminine)} | -a, -ė | **diena**, **kava**, **upė**, **draugė**, **lietuvė** |
 
 {Среднего рода у существительных нет.||Every noun is one or the other; there is no "it" gender.}
 
-### {Звательный падеж (как позвать по имени)||The vocative case (calling someone by name)}
-
-{По-литовски||In Lithuanian}: *šauksmininkas*
+### *Šauksmininkas* {(Звательный падеж, как позвать по имени)||(The vocative case, calling someone by name)}
 
 | {Имя||Name} | {Зовём||Calling} | {Правило||Rule} |
 |---|---|---|

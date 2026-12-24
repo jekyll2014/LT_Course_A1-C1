@@ -196,7 +196,7 @@ __{Текст. Письмо выпускникам||Text. A letter to school lea
 
 __{Читаем вслух: действие как предмет||Read aloud: actions as things}__
 
-| {Глагол||Verb} | {Существительное||Noun} | {Пример||Example} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | {Существительное||Noun} | {Пример||Example} |
 |---|---|---|
 | **skaityti** | **skaitymas** | **Skaitymas lavina mąstymą.** |
 | **vertinti** | **vertinimas** | **Vertinimas objektyvus.** |
@@ -318,7 +318,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Отглагольные существительные на -imas, -ymas (глагол становится предметом)||Verbal nouns in -imas, -ymas (a verb becomes a noun)}
 
-| {Глагол на||Verb in} | {Суффикс||Suffix} | {Примеры||Examples} |
+| {Глагол на||Verb in} | *Priesaga* {(Суффикс)||(Suffix)} | {Примеры||Examples} |
 |---|---|---|
 | **-yti** | **-ymas** | **rašyti → rašymas, skaityti → skaitymas** |
 | **-inti, -uoti, -ėti** | **-inimas, -avimas, -ėjimas** | **vertinti → vertinimas, bendrauti → bendravimas, tikėti → tikėjimas** |

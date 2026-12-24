@@ -220,7 +220,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Есть и нет: yra и nėra||There is and there is not: yra and nėra}
 
-| {Есть: именительный||There is: nominative} **kas?** {(кто? что?)||(who? what?)} | {Нет: родительный||There is not: genitive} **ko?** {(кого? чего?)||(of whom? of what?)} |
+| {Есть||There is}: *vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | {Нет||There is not}: *kilmininkas* {(Родительный)||(Genitive)} **ko?** {(кого? чего?)||(of whom? of what?)} |
 |---|---|
 | **Yra stalas.** | **Nėra stalo.** |
 | **Yra lempa.** | **Nėra lempos.** |
@@ -229,32 +229,28 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Вчера: **buvo stalas, nebuvo stalo**.||Yesterday: **buvo stalas, nebuvo stalo**.}
 
-### {Предлоги ant, virš, vidury: на, над, посреди||The prepositions ant, virš, vidury: on, above, in the middle of}
-
-{По-литовски||In Lithuanian}: *prielinksniai*
+### *Prielinksniai* {(Предлоги ant, virš, vidury)||(The prepositions ant, virš, vidury)}{: на, над, посреди||: on, above, in the middle of}
 
 {Все три слова требуют родительного падежа.||All three words take the genitive.}
 
-| {Предлог||Preposition} | {Пример||Example} |
+| *Prielinksnis* {(Предлог)||(Preposition)} | {Пример||Example} |
 |---|---|
 | **ant** | **ant stalo, ant sienos, ant grindų** |
 | **virš** | **virš lovos, virš durų** |
 | **vidury** | **vidury kambario, vidury kiemo** |
 
-### {Степени сравнения прилагательных (больше, самый большой)||Degrees of comparison of adjectives (bigger, the biggest)}
-
-{По-литовски||In Lithuanian}: *būdvardžių laipsniai*
+### *Būdvardžių laipsniai* {(Степени сравнения прилагательных, больше, самый большой)||(Degrees of comparison of adjectives, bigger, the biggest)}
 
 {Окончания:||The endings:}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {Сравнительная степень (более)||Comparative (more)} | **-esnis** | **-esnė** | **-esni** | **-esnės** |
-| {Превосходная степень (самый)||Superlative (most)} | **-iausias** | **-iausia** | **-iausi** | **-iausios** |
+| *Aukštesnysis laipsnis* {(Сравнительная степень, более)||(Comparative, more)} | **-esnis** | **-esnė** | **-esni** | **-esnės** |
+| *Aukščiausiasis laipsnis* {(Превосходная степень, самый)||(Superlative, most)} | **-iausias** | **-iausia** | **-iausi** | **-iausios** |
 
 {Примеры:||Examples:}
 
-| **koks? kokia?** {(какой? какая?)||(what kind?)} | {Сравнительная степень (более)||Comparative (more)} | {Превосходная степень (самый)||Superlative (most)} |
+| **koks? kokia?** {(какой? какая?)||(what kind?)} | *Aukštesnysis laipsnis* {(Сравнительная степень, более)||(Comparative, more)} | *Aukščiausiasis laipsnis* {(Превосходная степень, самый)||(Superlative, most)} |
 |---|---|---|
 | **senas, sena** | **senesnis, senesnė** | **seniausias, seniausia** |
 | **gražus, graži** | **gražesnis, gražesnė** | **gražiausias, gražiausia** |

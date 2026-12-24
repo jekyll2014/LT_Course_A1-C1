@@ -227,11 +227,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приставки движения (kur? куда?)||Prefixes of motion (kur? where to?)}
+### *Priešdėliai* {(Приставки движения)||(Prefixes of motion)}: **kur?** {(куда?)||(where to?)}
 
-{По-литовски||In Lithuanian}: *priešdėliai*
-
-| {Приставка||Prefix} | {Значение||Meaning} | {Пример||Example} |
+| *Priešdėlis* {(Приставка)||(Prefix)} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **iš-** | {наружу, из||out of} | **išeinu iš namų** |
 | **į-** | {внутрь||into} | **įeinu į kambarį** |
@@ -243,9 +241,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Прошедшее: **eina → ėjo**, поэтому **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. Отрицание **ne-** стоит впереди: **neišėjo**.||The past of **eina** is **ėjo**, so **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. The negative **ne-** comes first: **neišėjo**.}
 
-### {Творительный падеж пути (kuo? какой дорогой?)||The instrumental of route (kuo? which way?)}
+### *Įnagininkas* {(Творительный падеж пути)||(The instrumental of route)}: **kuo?** {(какой дорогой?)||(which way?)}
 
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Творительный||Instrumental} **kuo?** {(по чему? какой дорогой?)||(along what? which way?)} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Įnagininkas* {(Творительный)||(Instrumental)} **kuo?** {(по чему? какой дорогой?)||(along what? which way?)} |
 |---|---|
 | **gatvė** | **einu gatve** |
 | **takas** | **einu taku** |
@@ -256,9 +254,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Оба требуют винительного. **Per tiltą** значит «через мост, по мосту», **pro tiltą** значит «мимо моста». С окном и дверью **pro** значит «сквозь»: **žiūriu pro langą**.||Both take the accusative. **Per tiltą** is "across the bridge", **pro tiltą** is "past the bridge". With windows and doors **pro** means "through": **žiūriu pro langą**.}
 
-### {Предлоги времени po и prieš (kada? когда?)||The prepositions of time po and prieš (kada? when?)}
+### *Prielinksniai* {(Предлоги времени po и prieš)||(The prepositions of time po and prieš)}: **kada?** {(когда?)||(when?)}
 
-| {После: **po** + родительный||After: **po** + genitive} **ko?** {(чего?)||(what?)} | {До: **prieš** + винительный||Before: **prieš** + accusative} **ką?** {(чего?)||(what?)} |
+| {После||After}: **po** + *kilmininkas* {(Родительный)||(Genitive)} **ko?** {(чего?)||(what?)} | {До||Before}: **prieš** + *galininkas* {(Винительный)||(Accusative)} **ką?** {(чего?)||(what?)} |
 |---|---|
 | **po darbo** | **prieš darbą** |
 | **po paskaitos** | **prieš paskaitą** |

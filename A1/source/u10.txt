@@ -212,11 +212,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Творительный падеж с предлогом su (su kuo? с кем? с чем?)||The instrumental case with su (su kuo? with whom? with what?)}
+### *Įnagininkas* {(Творительный падеж с предлогом su)||(The instrumental case with su)}: **su kuo?** {(с кем? с чем?)||(with whom? with what?)}
 
-{По-литовски||In Lithuanian}: *įnagininkas*
-
-| {Окончание||Ending} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} |
+| *Galūnė* {(Окончание)||(Ending)} | *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Įnagininkas* {(Творительный)||(Instrumental)} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} |
 |---|---|---|
 | **-as → -u** | **pienas, draugas** | **su pienu, su draugu** |
 | **-is, -ys → -iu** | **sūris, kepsnys** | **su sūriu, su kepsniu** |
@@ -228,13 +226,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Без **su** творительный отвечает на вопрос «чем?»: **moku kortele**.||Without **su** the instrumental says "by means of": **moku kortele**.}
 
-### {Родительный падеж с предлогом be (be ko? без чего?)||The genitive case with be (be ko? without what?)}
+### *Kilmininkas* {(Родительный падеж с предлогом be)||(The genitive case with be)}: **be ko?** {(без чего?)||(without what?)}
 
 **su cukrumi – be cukraus · su pienu – be pieno · su mėsa – be mėsos · su grietine – be grietinės**
 
-### {Средний род прилагательных (форма на -u и -a): skanu, brangu, šilta||The neuter form of adjectives (in -u and -a): skanu, brangu, šilta}
-
-{По-литовски||In Lithuanian}: *bevardė giminė*
+### *Bevardė giminė* {(Средний род прилагательных, форма на -u и -a)||(The neuter form of adjectives, in -u and -a)}: skanu, brangu, šilta
 
 {Когда вы говорите не о предмете, а обо всём сразу, прилагательное теряет **-s**.||When you speak about everything at once, not about one thing, the adjective loses its **-s**.}
 

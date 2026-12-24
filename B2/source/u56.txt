@@ -272,26 +272,26 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Придаточные причины (kodėl? почему?)||Clauses of cause (kodėl? why?)}
+### *Priežasties sakiniai* {(Придаточные причины)||(Clauses of cause)}: **kodėl?** {(почему?)||(why?)}
 
-| {Союз||Conjunction} | {Где стоит||Position} | {Пример||Example} |
+| *Jungtukas* {(Союз)||(Conjunction)} | {Где стоит||Position} | {Пример||Example} |
 |---|---|---|
 | **nes** | {только в середине||only in the middle} | **Gavo pašalpą, nes neturi darbo.** |
 | **kadangi** | {чаще в начале||usually first} | **Kadangi neturi darbo, gavo pašalpą.** |
 | **dėl to, kad** | {подчёркивает причину||stresses the cause} | **Vėluoja dėl to, kad nėra darbuotojų.** |
-| **dėl** + {родительный||genitive} | {перед существительным||before a noun} | **Dėl ligos negali dirbti.** |
+| **dėl** + *kilmininkas* {(родительный)||(genitive)} | {перед существительным||before a noun} | **Dėl ligos negali dirbti.** |
 
-### {Придаточные цели (kam? зачем?)||Clauses of purpose (kam? what for?)}
+### *Tikslo sakiniai* {(Придаточные цели)||(Clauses of purpose)}: **kam?** {(зачем?)||(what for?)}
 
 | {Средство||Means} | {Форма глагола||Verb form} | {Пример||Example} |
 |---|---|---|
 | **kad; tam, kad** | {сослагательное||conditional} | **Dirba tam, kad vaikai galėtų mokytis.** |
-| {Инфинитив||Infinitive} | {то же лицо, глагол движения||same person, verb of motion} | **Atėjo pagelbėti.** |
+| *Bendratis* {(Инфинитив)||(Infinitive)} | {то же лицо, глагол движения||same person, verb of motion} | **Atėjo pagelbėti.** |
 | **norint, siekiant** | {+ инфинитив, официально||+ infinitive, formal} | **Norint gauti būstą, reikia laukti.** |
 
-### {Придаточные условия (при каком условии)||Clauses of condition (on what condition)}
+### *Sąlygos sakiniai* {(Придаточные условия, при каком условии)||(Clauses of condition, on what condition)}
 
-| {Союз||Conjunction} | {Пример||Example} |
+| *Jungtukas* {(Союз)||(Conjunction)} | {Пример||Example} |
 |---|---|
 | **jei, jeigu** | **Jei gimsta trečias vaikas, išmoka didėja.** |
 | **su sąlyga, kad** | **Padėsime su sąlyga, kad pateiksite dokumentus.** |

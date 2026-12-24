@@ -289,7 +289,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Многократные глаголы на **-inėti** (много раз, без цели)||Frequentative verbs in **-inėti** (again and again, with no aim)}
 
-| {Глагол||Verb} | {С **-inėti**||With **-inėti**} | {Пример||Example} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | {С **-inėti**||With **-inėti**} | {Пример||Example} |
 |---|---|---|
 | **vaikščioti** | **vaikštinėti, vaikštinėja** | **Vakarais vaikštinėjame po parką.** |
 | **sėdėti** | **sėdinėti, sėdinėja** | **Jis sėdinėja be darbo.** |
@@ -297,7 +297,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Однократные глаголы на **-telėti** (один раз, коротко)||Verbs of a single action in **-telėti** (once, briefly)}
 
-| {Глагол||Verb} | {Настоящее||Present} | {Прошедшее||Past} | {Пример||Example} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | *Esamasis laikas* {(Настоящее время)||(Present tense)} | *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)} | {Пример||Example} |
 |---|---|---|---|
 | **žvilgtelėti** | **žvilgteli** | **žvilgtelėjo** | **Žvilgtelėk pro langą!** |
 | **stuktelėti** | **stukteli** | **stuktelėjo** | **Kažkas stuktelėjo į duris.** |

@@ -278,16 +278,16 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Суффиксы -umas, -ingas, -otas, -uolis||The suffixes -umas, -ingas, -otas, -uolis}
+### *Priesagos* {(Суффиксы -umas, -ingas, -otas, -uolis)||(The suffixes -umas, -ingas, -otas, -uolis)}
 
-| {Суффикс||Suffix} | {Что получается||Result} | {Примеры||Examples} |
+| *Priesaga* {(Суффикс)||(Suffix)} | {Что получается||Result} | {Примеры||Examples} |
 |---|---|---|
 | **-umas** | {свойство||a quality} | **geras → gerumas, drovus → drovumas** |
 | **-ingas** | {полный чего-то||full of something} | **protas → protingas, laimė → laimingas** |
 | **-otas, -uotas** | {с чем-то на виду||having something visible} | **barzda → barzdotas, ūsai → ūsuotas** |
 | **-uolis, -uolė** | {человек с таким свойством||a person like that} | **gudrus → gudruolis, geras → geruolis** |
 
-### {Родительный падеж качества (kokio būdo? какого характера?)||The genitive of quality (kokio būdo? of what nature?)}
+### *Ypatybės kilmininkas* {(Родительный падеж качества)||(The genitive of quality)}: **kokio būdo?** {(какого характера?)||(of what nature?)}
 
 {Прилагательное и существительное вместе в родительном: **ramaus būdo žmogus, aukšto ūgio vyras, mėlynų akių mergaitė**. По-русски похоже: «человек широкой души».||The adjective and the noun both stand in the genitive: **ramaus būdo žmogus** "a person of calm nature", **aukšto ūgio vyras**, **mėlynų akių mergaitė**.}
 

@@ -302,9 +302,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Местоимённые прилагательные (определённая форма)||Definite adjectives (the long form)}
-
-{По-литовски||In Lithuanian}: *įvardžiuotiniai būdvardžiai*
+### *Įvardžiuotiniai būdvardžiai* {(Местоимённые прилагательные, определённая форма)||(Definite adjectives, the long form)}
 
 {Прилагательное плюс старое местоимение **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. Такая форма говорит, что предмет известен, единственный или входит в название.||The adjective plus the old pronoun **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. It says that the thing is known, the only one, or part of a name.}
 
@@ -312,21 +310,21 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-asis** | **-oji** | **-ieji** | **-osios** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-ojo** | **-osios** | **-ųjų** | **-ųjų** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-ajam** | **-ajai** | **-iesiems** | **-osioms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-ąjį** | **-ąją** | **-uosius** | **-ąsias** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-uoju** | **-ąja** | **-aisiais** | **-osiomis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **-ajame** | **-ojoje** | **-uosiuose** | **-osiose** |
+| *Vardininkas* {(Именительный)||(Nominative)} **koks? kokia?** {(какой? какая?)||(what kind?)} | **-asis** | **-oji** | **-ieji** | **-osios** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} | **-ojo** | **-osios** | **-ųjų** | **-ųjų** |
+| *Naudininkas* {(Дательный)||(Dative)} **kokiam? kokiai?** {(какому? какой?)||(to what kind?)} | **-ajam** | **-ajai** | **-iesiems** | **-osioms** |
+| *Galininkas* {(Винительный)||(Accusative)} **kokį? kokią?** {(какого? какой? какую?)||(what kind?)} | **-ąjį** | **-ąją** | **-uosius** | **-ąsias** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kokiu? kokia?** {(каким? какой?)||(with what kind?)} | **-uoju** | **-ąja** | **-aisiais** | **-osiomis** |
+| *Vietininkas* {(Местный)||(Locative)} **kokiame? kokioje?** {(в каком? в какой?)||(in what kind?)} | **-ajame** | **-ojoje** | **-uosiuose** | **-osiose** |
 
 {Примеры:||Examples:}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie, jos** {(они)||(they)} |
 |---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **senasis** | **senoji** | **senieji / senosios** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **senojo** | **senosios** | **senųjų** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **senąjį** | **senąją** | **senuosius / senąsias** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **senajame** | **senojoje** | **senuosiuose / senosiose** |
+| *Vardininkas* {(Именительный)||(Nominative)} **koks? kokia?** {(какой? какая?)||(what kind?)} | **senasis** | **senoji** | **senieji / senosios** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} | **senojo** | **senosios** | **senųjų** |
+| *Galininkas* {(Винительный)||(Accusative)} **kokį? kokią?** {(какого? какой? какую?)||(what kind?)} | **senąjį** | **senąją** | **senuosius / senąsias** |
+| *Vietininkas* {(Местный)||(Locative)} **kokiame? kokioje?** {(в каком? в какой?)||(in what kind?)} | **senajame** | **senojoje** | **senuosiuose / senosiose** |
 
 | {Когда нужна||When you need it} | {Пример||Example} |
 |---|---|
@@ -338,11 +336,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Предлоги места ties, palei, link||The prepositions of place ties, palei, link}
 
-| {Предлог||Preposition} | {Значение||Meaning} | {Падеж||Case} | {Пример||Example} |
+| *Prielinksnis* {(Предлог)||(Preposition)} | {Значение||Meaning} | *Linksnis* {(Падеж)||(Case)} | {Пример||Example} |
 |---|---|---|---|
-| **ties** | {у, на уровне||at, level with} | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **ties tiltu** |
-| **palei** | {вдоль||along} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **palei upę** |
-| **link** | {к, в направлении||towards} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **link miško, miško link** |
+| **ties** | {у, на уровне||at, level with} | *Įnagininkas* {(Творительный)||(Instrumental)} **kokiu? kokia?** {(каким? какой?)||(with what kind?)} | **ties tiltu** |
+| **palei** | {вдоль||along} | *Galininkas* {(Винительный)||(Accusative)} **kokį? kokią?** {(какого? какой? какую?)||(what kind?)} | **palei upę** |
+| **link** | {к, в направлении||towards} | *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} | **link miško, miško link** |
 
 ### {Приставка pa- у существительных (место рядом)||The prefix pa- in nouns (the place beside)}
 

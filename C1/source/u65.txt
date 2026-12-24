@@ -249,7 +249,7 @@ __{Текст. Дело № 11 406||Text. File no. 11 406}__
 
 __{Читаем вслух: видел, слышал, чувствовал||Read aloud: saw, heard, felt}__
 
-| {Глагол восприятия||Verb of perception} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | {Деепричастие (-ant, -int): что делает||Gerund (-ant, -int): doing what} |
+| {Глагол восприятия||Verb of perception} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | {Деепричастие (-ant, -int): что делает||Gerund (-ant, -int): doing what} |
 |---|---|---|
 | **mačiau** | **minią** | **renkantis aikštėje** |
 | **girdėjo** | **kaimynus** | **kalbant** |
@@ -307,7 +307,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Винительный падеж с деепричастием (видел, как)||The accusative with the gerund (saw someone doing)}
+### *Galininkas* {(Винительный падеж с деепричастием, видел, как)||(The accusative with the gerund, saw someone doing)}
 
 {После глаголов **matyti, girdėti, jausti, pastebėti** деятель стоит в винительном, а действие в неизменяемой форме **-ant, -int**.||After **matyti, girdėti, jausti, pastebėti** the doer is in the accusative and the action in the unchanging form **-ant, -int**.}
 
@@ -321,15 +321,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Цепочка действий в одной фразе||A chain of actions in one sentence}
 
-| {Когда||When} | {Тот же деятель||Same doer} | {Другой деятель: дательный||Another doer: dative} **kam?** {(кому?)||(to whom?)} |
+| {Когда||When} | {Тот же деятель||Same doer} | {Другой деятель||Another doer}: *naudininkas* {(Дательный)||(Dative)} **kam?** {(кому?)||(to whom?)} |
 |---|---|---|
 | {Раньше||Earlier} | **Nuėmęs laikrodį, jis taisė dviratį.** | **Tėvui mirus, dukra rado voką.** |
 | {Одновременно||At the same time} | **Taisydamas dviratį, jis tylėjo.** | **Mamai dainuojant, tėvas daugino lapelius.** |
 | {Потом||Later} | **Atsikėlęs, apsirengęs, papusryčiavęs, išėjo.** | **Saulei nusileidus, visi išsiskirstė.** |
 
-### {Частицы точности||Particles of precision}
+### *Dalelytės* {(Частицы точности)||(Particles of precision)}
 
-| {Частица||Particle} | {Сколько уверенности||How sure} | {Пример||Example} |
+| *Dalelytė* {(Частица)||(Particle)} | {Сколько уверенности||How sure} | {Пример||Example} |
 |---|---|---|
 | **bene** | {пожалуй, самый||arguably the most} | **bene geriausias tekstas** |
 | **kone, bemaž** | {почти||almost} | **kone visi, bemaž pusė** |

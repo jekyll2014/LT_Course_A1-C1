@@ -248,31 +248,29 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Местоимения во всех падежах||Pronouns in all cases}
-
-{По-литовски||In Lithuanian}: *asmeniniai įvardžiai*
+### *Asmeniniai įvardžiai* {(Местоимения во всех падежах)||(Pronouns in all cases)}
 
 | | **aš** {(я)||(I)} | **tu** {(ты)||(you, one person)} | **mes** {(мы)||(we)} | **jūs** {(вы)||(you, several or polite)} | {Себя||Oneself} |
 |---|---|---|---|---|---|
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **manęs** | **tavęs** | **mūsų** | **jūsų** | **savęs** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **man** | **tau** | **mums** | **jums** | **sau** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **mane** | **tave** | **mus** | **jus** | **save** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **manimi** | **tavimi** | **mumis** | **jumis** | **savimi** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **manyje** | **tavyje** | **mumyse** | **jumyse** | **savyje** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko?** {(кого? чего?)||(of whom? of what?)} | **manęs** | **tavęs** | **mūsų** | **jūsų** | **savęs** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **man** | **tau** | **mums** | **jums** | **sau** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **mane** | **tave** | **mus** | **jus** | **save** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **manimi** | **tavimi** | **mumis** | **jumis** | **savimi** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **manyje** | **tavyje** | **mumyse** | **jumyse** | **savyje** |
 
 {Он, она, они:||He, she, they:}
 
 | | **jis** {(он)||(he)} | **ji** {(она)||(she)} | **jie** {(они)||(they)} | **jos** {(они, только женщины)||(they, women only)} |
 |---|---|---|---|---|
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **jo** | **jos** | **jų** | **jų** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **jam** | **jai** | **jiems** | **joms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **jį** | **ją** | **juos** | **jas** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **juo** | **ja** | **jais** | **jomis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **jame** | **joje** | **juose** | **jose** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **jo** | **jos** | **jų** | **jų** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **jam** | **jai** | **jiems** | **joms** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **jį** | **ją** | **juos** | **jas** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **juo** | **ja** | **jais** | **jomis** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **jame** | **joje** | **juose** | **jose** |
 
 {**Mano draugas** «мой друг», но **be manęs** «без меня»: **mano** отвечает на вопрос «чей».||**Mano draugas** is "my friend", but **be manęs** is "without me": **mano** answers "whose".}
 
-### {Родительный падеж цели (пойти за чем-то)||The genitive of purpose (going to get something)}
+### *Tikslo kilmininkas* {(Родительный падеж цели, пойти за чем-то)||(The genitive of purpose, going to get something)}
 
 {После глаголов движения (**eiti, važiuoti, ateiti**) дополнение инфинитива стоит в родительном.||After verbs of motion (**eiti, važiuoti, ateiti**) the object of the infinitive stands in the genitive.}
 

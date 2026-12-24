@@ -216,7 +216,7 @@ __{Текст. Последний на финише||Text. Last over the line}__
 
 __{Читаем вслух: одна основа, разные приставки||Read aloud: one root, many prefixes}__
 
-| {Приставка||Prefix} | {Значение||Meaning} | {Пример||Example} |
+| *Priešdėlis* {(Приставка)||(Prefix)} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **pa-** | {немного, какое-то время||a little, for a while} | **pabėgioti, pasėdėti, pagulėti, pasikalbėti** |
 | **pri-** + **-si-** | {вдоволь, много (родительный)||one's fill, a lot (genitive)} | **prisivalgyti uogų, prisigerti vandens** |
@@ -278,7 +278,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приставки меры (сколько и до чего)||Prefixes of measure (how much and how far)}
+### *Priešdėliai* {(Приставки меры, сколько и до чего)||(Prefixes of measure, how much and how far)}
 
 | {Без приставки||Without a prefix} | {С приставкой||With a prefix} | {Разница||Difference} |
 |---|---|---|
@@ -289,17 +289,17 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **stengiausi** | **persistengiau** | {старался → перестарался||tried → overdid it} |
 | **miegojau** | **pramiegojau darbą** | {спал → проспал||slept → overslept} |
 
-### {Вид глагола (процесс или результат)||Verb aspect (process or result)}
+### *Veikslas* {(Вид глагола, процесс или результат)||(Verb aspect, process or result)}
 
 | {Вопрос||Question} | {Процесс||Process} | {Результат||Result} |
 |---|---|---|
 | {Сколько времени?||How long?} | **Gydė ligonį mėnesį.** | {за сколько: **per mėnesį**||in how long: **per mėnesį**} **Išgydė per mėnesį.** |
 | {После **pradėti, baigti, nustoti**||After **pradėti, baigti, nustoti**} | **Pradėjo tvarstyti.** | {приставка результата не ставится||no result prefix here} |
-| {Настоящее время||Present tense} | **Dabar tvarsto.** | **Sutvarsto per minutę** {(каждый раз)||(every time)} |
+| *Esamasis laikas* {(Настоящее время)||(Present tense)} | **Dabar tvarsto.** | **Sutvarsto per minutę** {(каждый раз)||(every time)} |
 
-### {Родительный падеж количества (после «много» и «потери»)||The genitive of quantity (after "plenty" and "loss")}
+### *Kilmininkas* {(Родительный падеж количества, после «много» и «потери»)||(The genitive of quantity, after "plenty" and "loss")}
 
-| {Глагол||Verb} | {Пример||Example} |
+| *Veiksmažodis* {(Глагол)||(Verb)} | {Пример||Example} |
 |---|---|
 | **prisivalgyti, prisigerti** | **prisivalgyti braškių, prisigerti vandens** |
 | **numesti** {сколько-то||some} | **numesti svorio** {, но||, but} **numesti penkis kilogramus** |

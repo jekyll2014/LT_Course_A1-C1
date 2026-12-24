@@ -226,34 +226,34 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Родительный прилагательных||The genitive of adjectives}
+### *Būdvardžių kilmininkas* {(Родительный прилагательных)||(The genitive of adjectives)}
 
 {Окончания:||The endings:}
 
-| | {Именительный||Nominative} **koks? kokia?** {(какой? какая?)||(what kind?)} | {Родительный||Genitive} **kokio? kokios?** {(какого? какой?)||(of what kind?)} |
+| | *Vardininkas* {(Именительный)||(Nominative)} **koks? kokia?** {(какой? какая?)||(what kind?)} | *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} |
 |---|---|---|
-| {Мужской род||Masculine} | **-as** | **-o** |
-| {Мужской род||Masculine} | **-us** | **-aus** |
-| {Мужской род||Masculine} | **-is** | **-io** |
-| {Женский род||Feminine} | **-a** | **-os** |
-| {Женский род||Feminine} | **-i** | **-ios** |
-| {Женский род||Feminine} | **-ė** | **-ės** |
-| {Множественное число||Plural} | **-i, -os** | **-ų** |
-| {Множественное число||Plural} | **-ūs, -ios** | **-ių** |
-| {Множественное число||Plural} | **-iai, -ės** | **-ių** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} | **-as** | **-o** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} | **-us** | **-aus** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} | **-is** | **-io** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} | **-a** | **-os** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} | **-i** | **-ios** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} | **-ė** | **-ės** |
+| *Daugiskaita* {(Множественное число)||(Plural)} | **-i, -os** | **-ų** |
+| *Daugiskaita* {(Множественное число)||(Plural)} | **-ūs, -ios** | **-ių** |
+| *Daugiskaita* {(Множественное число)||(Plural)} | **-iai, -ės** | **-ių** |
 
 {Примеры:||Examples:}
 
-| | {Именительный||Nominative} **koks? kokia?** {(какой? какая?)||(what kind?)} | {Родительный||Genitive} **kokio? kokios?** {(какого? какой?)||(of what kind?)} |
+| | *Vardininkas* {(Именительный)||(Nominative)} **koks? kokia?** {(какой? какая?)||(what kind?)} | *Kilmininkas* {(Родительный)||(Genitive)} **kokio? kokios?** {(какого? какой?)||(of what kind?)} |
 |---|---|---|
-| {Мужской -as||Masculine -as} | **geras butas** | **gero buto** |
-| {Мужской -us||Masculine -us} | **šviesus butas** | **šviesaus buto** |
-| {Мужской -is||Masculine -is} | **medinis, didelis namas** | **medinio, didelio namo** |
-| {Женский -a||Feminine -a} | **gera virtuvė** | **geros virtuvės** |
-| {Женский -i||Feminine -i} | **šviesi virtuvė** | **šviesios virtuvės** |
-| {Женский -ė||Feminine -ė} | **medinė, didelė tvora** | **medinės, didelės tvoros** |
-| {Множественное число, -as||Plural, -as} | **geri baldai, geros gatvės** | **gerų baldų, gerų gatvių** |
-| {Множественное число, -us||Plural, -us} | **šviesūs kambariai** | **šviesių kambarių** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-as** | **geras butas** | **gero buto** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-us** | **šviesus butas** | **šviesaus buto** |
+| *Vyriškoji giminė* {(Мужской род)||(Masculine)} **-is** | **medinis, didelis namas** | **medinio, didelio namo** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-a** | **gera virtuvė** | **geros virtuvės** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-i** | **šviesi virtuvė** | **šviesios virtuvės** |
+| *Moteriškoji giminė* {(Женский род)||(Feminine)} **-ė** | **medinė, didelė tvora** | **medinės, didelės tvoros** |
+| *Daugiskaita* {(Множественное число)||(Plural)} **-as** | **geri baldai, geros gatvės** | **gerų baldų, gerų gatvių** |
+| *Daugiskaita* {(Множественное число)||(Plural)} **-us** | **šviesūs kambariai** | **šviesių kambarių** |
 
 {Так же: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.||In the same way: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.}
 

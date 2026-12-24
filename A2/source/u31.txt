@@ -256,35 +256,33 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Относительное местоимение kuris, kuri (который)||The relative pronoun kuris, kuri (who, which, that)}
-
-{По-литовски||In Lithuanian}: *santykinis įvardis*
+### *Santykinis įvardis* {(Относительное местоимение kuris, kuri, который)||(The relative pronoun kuris, kuri, who, which, that)}
 
 {Окончания те же, что у слова **šis**.||The endings are the same as those of **šis**.}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-is** | **-i** | **-ie** | **-ios** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-io** | **-ios** | **-ių** | **-ių** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-iam** | **-iai** | **-iems** | **-ioms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-į** | **-ią** | **-iuos** | **-ias** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-iuo** | **-ia** | **-iais** | **-iomis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **-iame** | **-ioje** | **-iuose** | **-iose** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **-is** | **-i** | **-ie** | **-ios** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **-io** | **-ios** | **-ių** | **-ių** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **-iam** | **-iai** | **-iems** | **-ioms** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **-į** | **-ią** | **-iuos** | **-ias** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **-iuo** | **-ia** | **-iais** | **-iomis** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **-iame** | **-ioje** | **-iuose** | **-iose** |
 
 {Примеры:||Examples:}
 
 | | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie, jos** {(они)||(they)} |
 |---|---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **kuris** | **kuri** | **kurie, kurios** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **kurio** | **kurios** | **kurių** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **kuriam** | **kuriai** | **kuriems, kurioms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **kurį** | **kurią** | **kuriuos, kurias** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **kuriuo** | **kuria** | **kuriais, kuriomis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **kuriame** | **kurioje** | **kuriuose, kuriose** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **kuris** | **kuri** | **kurie, kurios** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **kurio** | **kurios** | **kurių** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **kuriam** | **kuriai** | **kuriems, kurioms** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **kurį** | **kurią** | **kuriuos, kurias** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **kuriuo** | **kuria** | **kuriais, kuriomis** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **kuriame** | **kurioje** | **kuriuose, kuriose** |
 
 {Род берём от слова, к которому относится **kuris**, а падеж от глагола рядом: **Butas, kurį užsakėme** (заказали что?). Перед **kuris** всегда запятая.||The gender comes from the noun, the case from the verb inside the clause: **Butas, kurį užsakėme** ("which we booked", so accusative). There is always a comma before **kuris**.}
 
-### {Числительные vieneri, dveji, treji (слова без единственного числа)||The numbers vieneri, dveji, treji (plural-only words)}
+### *Dauginiai skaitvardžiai* {(Числительные vieneri, dveji, treji, слова без единственного числа)||(The numbers vieneri, dveji, treji, plural-only words)}
 
 | {Обычные слова||Ordinary words} | {Слова без единственного||Plural-only words} |
 |---|---|
@@ -293,7 +291,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **trys stalai** | **treji metai, trejos durys** |
 | **matau du, tris stalus** | **turiu dvejus, trejus akinius; dvejas, trejas kelnes** |
 
-### {Год в творительном падеже (kuriais metais? в каком году?)||The year in the instrumental (kuriais metais? in which year?)}
+### *Įnagininkas* {(Год в творительном падеже)||(The year in the instrumental)}: **kuriais metais?** {(в каком году?)||(in which year?)}
 
 {Меняется только последнее число, оно порядковое, в творительном множественного: **du tūkstančiai dvidešimt šeštais metais**.||Only the last number changes: it is an ordinal in the instrumental plural: **du tūkstančiai dvidešimt šeštais metais**.}
 

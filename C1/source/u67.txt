@@ -250,7 +250,7 @@ __{Текст. Лестница в никуда||Text. Stairs to nowhere}__
 
 __{Читаем вслух: здание в одной фразе||Read aloud: a building in one phrase}__
 
-| {Что||What} | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | {Прибавка: **su** + творительный||Extra: **su** + instrumental} |
+| {Что||What} | *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | {Прибавка||Extra}: **su** + *įnagininkas* {(творительный)||(instrumental)} |
 |---|---|---|
 | **bažnyčia** | **smailiais bokštais** | **su varpine** |
 | **vila** | **mėlynomis langinėmis** | **su veranda** |
@@ -306,7 +306,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Признак, без которого вещь не представить, стоит в творительном без предлога, обычно с прилагательным. Отдельная прибавка: **su**.||A feature that belongs to the thing takes the bare instrumental, usually with an adjective. A separate extra takes **su**.}
 
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | {Прибавка: **su** + творительный||Extra: **su** + instrumental} **su kuo?** {(с чем?)||(with what?)} |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | {Прибавка||Extra}: **su** + *įnagininkas* {(Творительный)||(Instrumental)} **su kuo?** {(с чем?)||(with what?)} |
 |---|---|
 | **namas raudonu stogu** | **namas su garažu** |
 | **senukas pilku paltu** | **senukas su šunimi** |
@@ -317,7 +317,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {Модель||Pattern} | {Пример||Example} |
 |---|---|
 | **nė vienas, nė kiek** | **Neįėjo nė vienas. Nepavargau nė kiek.** |
-| **nė** + {родительный||genitive} | **Nėra nė gyvos dvasios. Neištarė nė žodžio.** |
+| **nė** + *kilmininkas* {(родительный)||(genitive)} | **Nėra nė gyvos dvasios. Neištarė nė žodžio.** |
 | **nei …, nei …** | **Nei gražus, nei funkcionalus.** |
 | **nieku gyvu** | **Nieku gyvu nesutiksiu!** |
 
@@ -325,15 +325,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 **senas → posenis · kreivas → pokreivis · baltas → balkšvas · geltonas → gelsvas · didelis → didokas · brangus → brangokas**
 
-### {Возвратные существительные||Reflexive nouns}
+### *Sangrąžiniai daiktavardžiai* {(Возвратные существительные)||(Reflexive nouns)}
 
-| {Падеж||Case} | {Окончание||Ending} | **naudotis → naudojimasis** |
+| *Linksnis* {(Падеж)||(Case)} | *Galūnė* {(Окончание)||(Ending)} | **naudotis → naudojimasis** |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-imasis** | **naudojimasis** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-imosi** | **naudojimosi** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-imuisi** | **naudojimuisi** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-imąsi** | **naudojimąsi** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-imusi** | **naudojimusi** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **-imasis** | **naudojimasis** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **-imosi** | **naudojimosi** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **-imuisi** | **naudojimuisi** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **-imąsi** | **naudojimąsi** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **-imusi** | **naudojimusi** |
 
 {Местного падежа и множественного числа почти не бывает.||The locative and the plural are hardly ever used.}
 

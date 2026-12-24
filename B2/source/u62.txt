@@ -229,12 +229,12 @@ __{Текст. Чемодан прадеда||Text. Great-grandfather's suitcase
 
 __{Читаем вслух: числа в падежах||Read aloud: numbers in the cases}__
 
-| {Падеж||Case} | **225** | **1 001** |
+| *Linksnis* {(Падеж)||(Case)} | **225** | **1 001** |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **du šimtai dvidešimt penki tautiečiai** | **tūkstantis vienas tautietis** |
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **dviejų šimtų dvidešimt penkių tautiečių** | **tūkstančio vieno tautiečio** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **dviem šimtams dvidešimt penkiems tautiečiams** | **tūkstančiui vienam tautiečiui** |
-| {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **su dviem šimtais dvidešimt penkiais tautiečiais** | **su tūkstančiu vienu tautiečiu** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **du šimtai dvidešimt penki tautiečiai** | **tūkstantis vienas tautietis** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **dviejų šimtų dvidešimt penkių tautiečių** | **tūkstančio vieno tautiečio** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **dviem šimtams dvidešimt penkiems tautiečiams** | **tūkstančiui vienam tautiečiui** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **su dviem šimtais dvidešimt penkiais tautiečiais** | **su tūkstančiu vienu tautiečiu** |
 
 __{Читаем вслух: слова вместе||Read aloud: words together}__
 
@@ -283,7 +283,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приложение: тот же падеж||Apposition: the same case}
+### *Priedėlis* {(Приложение)||(Apposition)}{: тот же падеж||: the same case}
 
 | {Что||What} | {Пример||Example} |
 |---|---|
@@ -296,7 +296,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Подлежащее||Subject} | {Сказуемое||Verb or participle} | {Пример||Example} |
 |---|---|---|
-| **dauguma, pusė, dalis** + {родительный||genitive} (**ko?**) | {одна форма 3-го лица||the one third-person form} | **Dauguma emigrantų grįžo.** |
+| **dauguma, pusė, dalis** + *kilmininkas* {(родительный)||(genitive)} (**ko?**) | {одна форма 3-го лица||the one third-person form} | **Dauguma emigrantų grįžo.** |
 | {Мужчина и женщина||A man and a woman} | {мужской, множественное||masculine plural} | **Jonas ir Ona išvykę.** |
 | {Числа на 1: 21, 101||Numbers ending in 1: 21, 101} | {единственное||singular} | **Dvidešimt vienas tautietis pasiryžęs grįžti.** |
 | **Jūs** {(одна женщина)||(one woman)} | {женский, единственное||feminine singular} | **Ar jūs kilusi iš Kauno?** |
@@ -305,7 +305,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {**Šimtas, tūkstantis, milijonas** склоняются; **dvidešimt, trisdešimt** обычно не меняются; последняя цифра согласуется с существительным: **su šimtu trisdešimt dviem pabėgėliais**. **Pusantro, pusantros** + родительный единственного: **pusantro mėnesio, pusantros valandos**.||**Šimtas, tūkstantis, milijonas** decline; **dvidešimt, trisdešimt** usually stay as they are; the last digit agrees with the noun: **su šimtu trisdešimt dviem pabėgėliais**. **Pusantro, pusantros** + genitive singular: **pusantro mėnesio, pusantros valandos**.}
 
-### {Местоимённые прилагательные (известное всем)||Definite adjectives (known to all)}
+### *Įvardžiuotiniai būdvardžiai* {(Местоимённые прилагательные, известное всем)||(Definite adjectives, known to all)}
 
 **senoji karta, jaunoji karta, gimtasis kraštas, Naujasis Pasaulis, didžioji dalis**
 

@@ -321,7 +321,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Дроби и проценты||Fractions and percentages}
+### *Trupmenos ir procentai* {(Дроби и проценты)||(Fractions and percentages)}
 
 | {Что||What} | {Правило||Rule} | {Пример||Example} |
 |---|---|---|
@@ -339,7 +339,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Степени сравнения причастий (самый любимый)||Degrees of comparison of participles (the most loved)}
 
-| {Причастие||Participle} | {Сравнительная||Comparative} | {Превосходная||Superlative} |
+| *Dalyvis* {(Причастие)||(Participle)} | *Aukštesnysis laipsnis* {(Сравнительная степень)||(Comparative)} | *Aukščiausiasis laipsnis* {(Превосходная степень)||(Superlative)} |
 |---|---|---|
 | **mėgstamas** | **mėgstamesnis** | **mėgstamiausias** |
 | **perkamas** | **perkamesnis** | **perkamiausias** |

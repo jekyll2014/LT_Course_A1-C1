@@ -208,7 +208,7 @@ __{Текст. Улица, которая сузилась||Text. The street tha
 
 __{Читаем вслух: приставки в пути||Read aloud: prefixes on the road}__
 
-| {Приставка||Prefix} | {Куда||Direction} | {Едем||By vehicle} | {Идём, летим, везём||On foot, flying, carrying} |
+| *Priešdėlis* {(Приставка)||(Prefix)} | {Куда||Direction} | {Едем||By vehicle} | {Идём, летим, везём||On foot, flying, carrying} |
 |---|---|---|---|
 | **į-** | {внутрь||into} | **įvažiuoti į garažą** | **įlipti, įsukti, įeiti** |
 | **iš-** | {изнутри, прочь||out of, away} | **išvažiuoti iš kiemo** | **išlipti, išskristi, išvežti** |
@@ -277,7 +277,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приставки движения (куда?)||Prefixes of motion (which way?)}
+### *Krypties priešdėliai* {(Приставки движения)||(Prefixes of motion)}: **kur?** {(куда?)||(which way?)}
 
 | {Пара||Pair} | {Разница||Difference} | {Пример||Example} |
 |---|---|---|
@@ -290,7 +290,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Приставка и падеж||Prefix and case}
 
-| {Приставка||Prefix} | {Что после глагола||What follows} | {Пример||Example} |
+| *Priešdėlis* {(Приставка)||(Prefix)} | {Что после глагола||What follows} | {Пример||Example} |
 |---|---|---|
 | **per-, ap-, pra-** | {винительный без предлога||accusative, no preposition} | **pervažiuoti tiltą, apeiti balą, praeiti parduotuvę** |
 | **į-, iš-, pri-** | {тот же предлог: į, iš, prie||the matching preposition: į, iš, prie} | **įsukti į kiemą, išsukti iš kelio, privažiuoti prie namo** |

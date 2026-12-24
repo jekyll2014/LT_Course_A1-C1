@@ -258,7 +258,7 @@ __{Текст. Год без покупок||Text. A year without shopping}__
 
 __{Читаем вслух: как мы это делаем||Read aloud: how we do it}__
 
-| **be** + {родительный||genitive} (**ko?**) | **pagal** + {винительный||accusative} (**ką?**) | {наречие||adverb} |
+| **be** + *kilmininkas* {(родительный)||(genitive)} (**ko?**) | **pagal** + *galininkas* {(винительный)||(accusative)} (**ką?**) | {наречие||adverb} |
 |---|---|---|
 | **be džiaugsmo** | **pagal planą** | **sąmoningai** |
 | **be saiko** | **pagal madą** | **saikingai** |
@@ -317,8 +317,8 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Модель||Pattern} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
-| **be** + {родительный||genitive} (**ko?**) | {чего нет при действии||what is missing} | **Išėjo be žodžių. Dirba be noro.** |
-| **pagal** + {винительный||accusative} (**ką?**) | {по какому образцу||following what} | **Siuva pagal madą, kepa pagal receptą.** |
+| **be** + *kilmininkas* {(родительный)||(genitive)} (**ko?**) | {чего нет при действии||what is missing} | **Išėjo be žodžių. Dirba be noro.** |
+| **pagal** + *galininkas* {(винительный)||(accusative)} (**ką?**) | {по какому образцу||following what} | **Siuva pagal madą, kepa pagal receptą.** |
 | {Наречие||Adverb} | {каким образом||in what way} | **atidus → atidžiai, sąmoningas → sąmoningai** |
 | {Готовые||Set phrases} | | **iš lėto, be galo, kaipmat, veltui, savaip** |
 

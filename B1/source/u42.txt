@@ -198,14 +198,14 @@ __{Текст. Мотивационное письмо||Text. A cover letter}__
 
 __{Читаем вслух: который||Read aloud: which, who}__
 
-| {Падеж||Case} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
+| *Linksnis* {(Падеж)||(Case)} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **vyras, kuris dirba** | **moteris, kuri dirba** |
-| {Родительный||Genitive} **kieno?** {(чей?)||(whose?)} | **vyras, kurio telefonas skamba** | **moteris, kurios telefonas skamba** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **vyras, kuriam padedu** | **moteris, kuriai padedu** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **vyras, kurį pažįstu** | **moteris, kurią pažįstu** |
-| {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **vyras, su kuriuo dirbu** | **moteris, su kuria dirbu** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **namas, kuriame gyvenu** | **įmonė, kurioje dirbu** |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | **vyras, kuris dirba** | **moteris, kuri dirba** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **kieno?** {(чей?)||(whose?)} | **vyras, kurio telefonas skamba** | **moteris, kurios telefonas skamba** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **vyras, kuriam padedu** | **moteris, kuriai padedu** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **vyras, kurį pažįstu** | **moteris, kurią pažįstu** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **vyras, su kuriuo dirbu** | **moteris, su kuria dirbu** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **namas, kuriame gyvenu** | **įmonė, kurioje dirbu** |
 
 __{Читаем вслух: ещё раз||Read aloud: once more}__
 

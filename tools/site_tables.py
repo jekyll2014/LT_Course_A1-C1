@@ -4,7 +4,7 @@ import re
 import markdown
 from bs4 import BeautifulSoup
 from build import ed as edition
-from terms import glossary
+from terms import CASES, TERMS, glossary
 
 # anchor, unit of the tables, start of the topic in the Russian edition; then other topics that link to the same tables
 GROUPS = [
@@ -37,7 +37,7 @@ GROUPS = [
         ("verbs", "u27", "Все окончания глагола"),
         ("be", "u02", "Глагол būti"),
         ("present", "u08", "Настоящее время", "u03 Настоящее", "u05 Настоящее", "u06 Настоящее"),
-        ("past", "u11", "Прошедшее однократное время ("),
+        ("past", "u11", "Прошедшее однократное время,"),
         ("used-to", "u27", "Прошедшее многократное"),
         ("future", "u16", "Будущее время"),
         ("future-s", "u16", "Будущее время: если"),
@@ -69,25 +69,29 @@ GROUPS = [
         ("along", "u37", "Предлоги места ties")]),
 ]
 # the page shows more than the topic in the unit is called after
-NAMES = {"present": dict(ru="Настоящее время: все три типа", en="The present tense: all three types")}
-T = {"ru": dict(title="Все таблицы грамматики", lead="Окончания и формы из всех уроков на одной странице. Номер урока ведёт к объяснению и упражнениям.", link="Все таблицы", unit="Урок", terms="Термины", about="Все названия, которые встречаются в таблицах: по-русски, по-литовски и вопрос, на который отвечает слово."),
-     "en": dict(title="All grammar tables", lead="The endings and forms from all units on one page. The unit number leads to the explanation and the exercises.", link="All tables", unit="Unit", terms="Terms", about="Every name used in the tables: in English, in Lithuanian, and the question the word answers.")}
+NAMES = {"present": dict(ru='<b lang="lt">Esamasis laikas</b> (Настоящее время): все три типа', en='<b lang="lt">Esamasis laikas</b> (The present tense): all three types')}
+T = {"ru": dict(title="Все таблицы грамматики", lead="Окончания и формы из всех уроков на одной странице. Номер урока ведёт к объяснению и упражнениям.", link="Все таблицы", unit="Урок", terms="Термины", about="Все названия, которые встречаются в таблицах: сначала по-литовски, в скобках по-русски, и вопросы, на которые отвечает слово."),
+     "en": dict(title="All grammar tables", lead="The endings and forms from all units on one page. The unit number leads to the explanation and the exercises.", link="All tables", unit="Unit", terms="Terms", about="Every name used in the tables: in Lithuanian first, in English in brackets, and the questions the word answers.")}
+
+
+KNOWN = {w.lower() for w in [c[0] for c in CASES.values()] + list(TERMS.values())}
 
 
 def label(body):
-    """A case or a person in a table: the question or the translation goes under the name, smaller."""
-    body = re.sub(r"(<t[hd]>[^<]+?) (<strong>[^<]*\?</strong> \([^<>]*\))(?=</t[hd]>)", r'\1<span class="q">\2</span>', body)
+    """Lithuanian terms are Lithuanian; in a table the question or the translation of a person goes under the name, smaller."""
+    lt = lambda s: s.lower() in KNOWN
+    body = re.sub(r"(<t[hd]>)<em>([^<]*)</em>", r'\1<b lang="lt" class="name">\2</b>', body)
+    body = re.sub(r"(<h3>)<em>([^<]*)</em>", r'\1<b lang="lt">\2</b>', body)
+    body = re.sub(r"<em>([^<]*)</em>", lambda m: f'<b lang="lt">{m[1]}</b>' if lt(m[1]) else m[0], body)
+    body = re.sub(r"(<t[hd]>(?!<strong>)(?:(?!</t[hd]>).)*?\)) (<strong>[^<]*\?</strong> \([^<>]*\))(?=</t[hd]>)", r'\1<span class="q">\2</span>', body)
     body = re.sub(r"(<t[hd]><strong>[^<]*</strong>) (\([^<>]*\)(?:: [^<]*)?)(?=</t[hd]>)", r'\1<span class="q">\2</span>', body)
-    body = re.sub(r"<td>(?=<strong>-[^<\s]{1,9}(?:, -[^<\s]{1,9})?</strong></td>)", '<td class="nb">', body)      # an ending never breaks at its hyphen
-    body = re.sub(r"<th>(?=(?:По-литовски|По-русски)</th>)", '<th class="nb">', body)
-    body = re.sub(r"(<th>[^<]+?) (<em>[^<]*</em>(?: \([^<>]*\))?)(?=</th>)", r'\1<span class="q">\2</span>', body)
-    return re.sub(r"<p>((?:По-литовски|In Lithuanian): )<em>([^<]*)</em>\.?</p>", r'<p class="term">\1<b lang="lt">\2</b></p>', body)
+    return re.sub(r"<td>(?=<strong>-[^<\s]{1,9}(?:, -[^<\s]{1,9})?</strong></td>)", '<td class="nb">', body)      # an ending never breaks at its hyphen
 
 
 def topics(md):
     """Headings of the grammar step."""
     step = re.search(r"(?ms)^## (?:Шаг|Step) 3\..*?(?=^## (?:Шаг|Step) 4\.)", md)
-    return [h.replace("**", "") for h in re.findall(r"(?m)^### (.*)$", step[0])] if step else []
+    return [h.replace("*", "") for h in re.findall(r"(?m)^### (.*)$", step[0])] if step else []
 
 
 def plan(md_ru):
@@ -96,7 +100,7 @@ def plan(md_ru):
     for _, _, rows in GROUPS:
         for a, u, start, *more in rows:
             for k, (unit, text) in enumerate([(u, start)] + [m.split(" ", 1) for m in more]):
-                hit = [i for i, h in enumerate(topics(md_ru[unit])) if h.startswith(text)]
+                hit = [i for i, h in enumerate(topics(md_ru[unit])) if re.sub(r"^[^а-яёА-ЯЁ]*\((?=[А-ЯЁ])", "", h).replace(")", "", 1).startswith(text)]          # the Lithuanian term comes first
                 exact = hit if len(hit) == 1 else hit[:1] if a in ("future", "degrees") or text == "Кому?" else hit
                 assert len(exact) == 1, (a, unit, text, hit)
                 out.setdefault(unit, []).append((exact[0], a, k == 0))
@@ -121,8 +125,7 @@ def connect(body, md, rows, ed, store):
             while keep[0].name != "div" and not (keep[0].get_text().strip().endswith(":") and len(keep[0].get_text()) < 60):
                 keep.pop(0)                      # the explanation stays in the unit; short captions of tables go along
             cap = lambda x: "<p>" + x.get_text().strip().rsplit(". ", 1)[-1] + "</p>" if x.get_text().strip().endswith(":") else ""
-            term = next((str(x) for x in parts if "term" in x.get("class", [])), "")
-            store[a] = (NAMES.get(a, {}).get(ed) or h.decode_contents(), term + "".join(str(x) if x.name == "div" else cap(x) for x in keep))
+            store[a] = (NAMES.get(a, {}).get(ed) or h.decode_contents(), "".join(str(x) if x.name == "div" else cap(x) for x in keep))
         p = B.new_tag("p", attrs={"class": "all"})
         link = B.new_tag("a", href=f"tables.html#{a}")
         link.string = T[ed]["link"] + " →"
@@ -138,7 +141,7 @@ def tables_page(store, ed):
     out += f'<h2 id="terms">{t["terms"]}</h2>\n<p>{t["about"]}</p>\n'
     for name, table in glossary():
         part = label(markdown.markdown(edition(f"### {name}\n\n{table}", ed), extensions=["tables"]).replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>"))
-        out += re.sub(r"<(strong|em)>([^<]*)</\1>", r'<b lang="lt">\2</b>', part) + "\n"
+        out += re.sub(r"<strong>([^<]*)</strong>", r'<b lang="lt">\1</b>', part) + "\n"
     for i, (ru, en, rows) in enumerate(GROUPS):
         name = ru if ed == "ru" else en
         side += f'<a href="#s{i}">{name}</a>'

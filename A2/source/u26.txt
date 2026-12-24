@@ -154,11 +154,11 @@ __{Читаем вслух: числа в падежах||Read aloud: numbers in
 
 | | **du, dvi** | **trys** | **keturi, keturios** |
 |---|---|---|---|
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **dviejų** | **trijų** | **keturių** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **dviem** | **trims** | **keturiems, keturioms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **du, dvi** | **tris** | **keturis, keturias** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **dviem** | **trimis** | **keturiais, keturiomis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **dviejuose, dviejose** | **trijuose, trijose** | **keturiuose, keturiose** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **dviejų** | **trijų** | **keturių** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **dviem** | **trims** | **keturiems, keturioms** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **du, dvi** | **tris** | **keturis, keturias** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **dviem** | **trimis** | **keturiais, keturiomis** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **dviejuose, dviejose** | **trijuose, trijose** | **keturiuose, keturiose** |
 
 __{Читаем вслух: ещё раз||Read aloud: once more}__
 
@@ -228,7 +228,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Творительный падеж профессии (kuo? кем?)||The instrumental of occupation (kuo? as what?)}
+### *Įnagininkas* {(Творительный падеж профессии)||(The instrumental of occupation)}: **kuo?** {(кем?)||(as what?)}
 
 {**Dirbu vairuotoju. Ji dirba mokytoja. Tapo direktoriumi. Noriu būti gydytoja.** Как по-русски: «работаю водителем».||**Dirbu vairuotoju. Ji dirba mokytoja. Tapo direktoriumi. Noriu būti gydytoja.** Lithuanian says "I work by-means-of driver": no word for "as".}
 
@@ -236,20 +236,20 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | | **du, dvi** | **trys** | **penki, penkios** |
 |---|---|---|---|
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **dviejų** | **trijų** | **penkių** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **dviem** | **trims** | **penkiems, penkioms** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **du, dvi** | **tris** | **penkis, penkias** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **dviem** | **trimis** | **penkiais, penkiomis** |
-| {Местный||Locative} **kur?** {(где?)||(where?)} | **dviejuose, dviejose** | **trijuose, trijose** | **penkiuose, penkiose** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **dviejų** | **trijų** | **penkių** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **dviem** | **trims** | **penkiems, penkioms** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **du, dvi** | **tris** | **penkis, penkias** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **dviem** | **trimis** | **penkiais, penkiomis** |
+| *Vietininkas* {(Местный)||(Locative)} **kur? kame?** {(где? в ком? в чём?)||(where? in whom? in what?)} | **dviejuose, dviejose** | **trijuose, trijose** | **penkiuose, penkiose** |
 
 {Числа 6–9 меняются как **penki**. После **dešimt**, **dvidešimt** и так далее идёт родительный: **su dešimt žmonių**.||The numbers 6 to 9 change like **penki**. After **dešimt**, **dvidešimt** and so on the noun stands in the genitive: **su dešimt žmonių**.}
 
-### {Винительный и дательный падежи срока (kiek laiko? как долго? kuriam laikui? на какой срок?)||The accusative and dative of duration (kiek laiko? how long? kuriam laikui? for how long?)}
+### *Galininkas ir naudininkas* {(Винительный и дательный падежи срока)||(The accusative and dative of duration)}: **kiek laiko? kuriam laikui?** {(как долго? на какой срок?)||(how long? for how long?)}
 
-| {Вопрос||Question} | {Падеж||Case} | {Пример||Example} |
+| {Вопрос||Question} | *Linksnis* {(Падеж)||(Case)} | {Пример||Example} |
 |---|---|---|
-| **Kiek laiko?** {(как долго?)||(how long?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **Dirbau dvi savaites.** |
-| **Kuriam laikui?** {(на какой срок?)||(for what planned time?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **Išvykau dviem savaitėms.** |
+| **Kiek laiko?** {(как долго?)||(how long?)} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **Dirbau dvi savaites.** |
+| **Kuriam laikui?** {(на какой срок?)||(for what planned time?)} | *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **Išvykau dviem savaitėms.** |
 
 EX 6 2 {Выберите форму||Choose the form}
 

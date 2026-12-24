@@ -181,9 +181,7 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Настоящее время: глаголы на -i||The present tense: verbs in -i}
-
-{По-литовски||In Lithuanian}: *esamasis laikas*
+### *Esamasis laikas* {(Настоящее время)||(The present tense)}{: глаголы на -i||: verbs in -i}
 
 {Настоящее время, как и раньше, образуется от второй главной формы. У этих глаголов она оканчивается на **-i**: **turėti, turi**. Уберите это **-i** и добавьте окончание лица.||As before, the present tense is built from the second main form. In these verbs it ends in **-i**: **turėti, turi**. Drop this **-i** and add the personal ending.}
 
@@ -207,13 +205,11 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 {Сравните с глаголами на -a: **dirbame**, но **turime**. Отрицание, как раньше: **neturiu, nesėdi**. В слове **sėdžiu** звук **d** меняется на **dž**.||Compare the verbs in -a: **dirbame**, but **turime**. The negative works as before: **neturiu, nesėdi**. In **sėdžiu** the **d** turns into **dž**.}
 
-### {Винительный падеж (ką? кого? что?): turiu brolį||The accusative case (ką? whom? what?): turiu brolį}
-
-{По-литовски||In Lithuanian}: *galininkas*
+### *Galininkas* {(Винительный падеж)||(The accusative case)}: **ką?** {(кого? что?)||(whom? what?)}; turiu brolį
 
 {Кого? Что? После **turėti**, **mylėti**, **žiūrėti** слово получает «носик»: **ą, į, ų, ę**.||Whom? What? After **turėti**, **mylėti** and **žiūrėti** the word gets a letter with a tail: **ą, į, ų, ę**.}
 
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | {Примеры||Examples} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | {Примеры||Examples} |
 |---|---|---|
 | -as | -ą | **vaikas → vaiką, vyras → vyrą** |
 | -is | -į | **brolis → brolį, dviratis → dviratį** |
@@ -221,15 +217,13 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 | -a | -ą | **teta → tetą, šeima → šeimą** |
 | -ė | -ę | **katė → katę, dėdė → dėdę** |
 
-### {Родительный падеж при отрицании (у меня нет): neturiu brolio||The genitive with a negative verb (I do not have): neturiu brolio}
+### *Kilmininkas* {(Родительный падеж при отрицании, у меня нет)||(The genitive with a negative verb, I do not have)}: neturiu brolio
 
 {После **neturėti** стоит родительный падеж. Вы его знаете по уроку 4.||After **neturėti** use the genitive. You know it from unit 4.}
 
 **Turiu brolį. → Neturiu brolio. · Turiu tetą. → Neturiu tetos. · Turiu katę. → Neturiu katės. · Turiu sūnų. → Neturiu sūnaus.**
 
-### {Притяжательные местоимения (kieno? чей?): mano, tavo, jo, jos||Possessives (kieno? whose?): mano, tavo, jo, jos}
-
-{По-литовски||In Lithuanian}: *savybiniai įvardžiai*
+### *Savybiniai įvardžiai* {(Притяжательные местоимения)||(Possessives)}: **kieno?** {(чей?)||(whose?)}; mano, tavo, jo, jos
 
 {Эти слова не меняются и стоят первыми: **mano tėvas, mano mama, mano brolį**. Имя тоже стоит первым: **Martos vyras, dėdės automobilis**.||These words never change and come first: **mano tėvas, mano mama, mano brolį**. A name also comes first: **Martos vyras, dėdės automobilis**.}
 

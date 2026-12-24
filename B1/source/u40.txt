@@ -185,12 +185,12 @@ __{Читаем вслух: почему?||Read aloud: why?}__
 
 | {Причина||Cause} | {Пример||Example} |
 |---|---|
-| **dėl** + {родительный||genitive} | **Dėl ligos praleidau dvi treniruotes.** |
-| **iš** + {родительный: чувство||genitive: a feeling} | **Verkė iš džiaugsmo, drebėjo iš baimės.** |
-| **nuo** + {родительный: внешнее||genitive: something outside} | **Oda parausta nuo saulės.** |
-| **per** + {винительный: помеха||accusative: an obstacle} | **Per triukšmą nieko negirdėjau.** |
-| **už** + {винительный: благодарность, наказание||accusative: thanks, punishment} | **Ačiū už pagalbą. Bauda už greitį.** |
-| {родительный||genitive} + **dėka** | **Gydytojų dėka jis pasveiko.** |
+| **dėl** + *kilmininkas* {(родительный)||(genitive)} | **Dėl ligos praleidau dvi treniruotes.** |
+| **iš** + *kilmininkas* {(родительный): чувство||(genitive): a feeling} | **Verkė iš džiaugsmo, drebėjo iš baimės.** |
+| **nuo** + *kilmininkas* {(родительный): внешнее||(genitive): something outside} | **Oda parausta nuo saulės.** |
+| **per** + *galininkas* {(винительный): помеха||(accusative): an obstacle} | **Per triukšmą nieko negirdėjau.** |
+| **už** + *galininkas* {(винительный): благодарность, наказание||(accusative): thanks, punishment} | **Ačiū už pagalbą. Bauda už greitį.** |
+| *kilmininkas* {(родительный)||(genitive)} + **dėka** | **Gydytojų dėka jis pasveiko.** |
 
 {Слова к тексту: **drebėti, dreba, drebėjo** дрожать; **parausti, parausta, paraudo** покраснеть.||Words for the text: **drebėti, dreba, drebėjo** to tremble; **parausti, parausta, paraudo** to turn red.}
 
@@ -302,9 +302,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Предлоги причины: dėl, iš, nuo, per, už, dėka||Prepositions of cause: dėl, iš, nuo, per, už, dėka}
+### *Priežasties prielinksniai* {(Предлоги причины)||(Prepositions of cause)}: dėl, iš, nuo, per, už, dėka
 
-| {Предлог||Preposition} | {Когда||When} | {Пример||Example} |
+| *Prielinksnis* {(Предлог)||(Preposition)} | {Когда||When} | {Пример||Example} |
 |---|---|---|
 | **dėl** | {любая причина||any reason} | **dėl lietaus, dėl darbo** |
 | **iš** | {чувство внутри||a feeling inside} | **iš meilės, iš pykčio, iš nuobodulio** |
@@ -315,7 +315,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова к тексту: **pyktis (pykčio)** злость; **nuobodulys (nuobodulio)** скука.||Words for the text: **pyktis (pykčio)** anger; **nuobodulys (nuobodulio)** boredom.}
 
-### {Дательный падеж назначения (kam? для кого? для чего?)||The dative of purpose (kam? for whom? for what?)}
+### *Tikslo naudininkas* {(Дательный падеж назначения)||(The dative of purpose)}: **kam?** {(для кого? для чего?)||(for whom? for what?)}
 
 | {По-литовски||Lithuanian} | {Значение||Meaning} |
 |---|---|

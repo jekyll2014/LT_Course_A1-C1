@@ -281,7 +281,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Составные времена глагола (būti + причастие на -ęs, -usi)||Compound tenses (būti + the participle in -ęs, -usi)}
+### *Sudurtiniai laikai* {(Составные времена глагола, būti + причастие на -ęs, -usi)||(Compound tenses, būti + the participle in -ęs, -usi)}
 
 | | {Опыт||Experience} | {Раньше прошлого||Before the past} | {До будущего||Before the future} | {Могло быть||Would have} |
 |---|---|---|---|---|
@@ -293,7 +293,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Простое или составное время?||A simple or a compound tense?}
 
-| {Прошедшее однократное||Simple past} | {Составное||Compound} |
+| *Būtasis kartinis laikas* {(Прошедшее однократное время)||(Simple past tense)} | {Составное||Compound} |
 |---|---|
 | **Vakar rašiau ataskaitą.** {что делал||what I did} | **Kai atėjai, jau buvau ją parašęs.** {было готово раньше||it was ready earlier} |
 | **1999 metais gyvenau Rygoje.** {когда||when} | **Esu gyvenęs Rygoje.** {такое было, когда именно, неважно||it has happened, no matter when} |

@@ -281,9 +281,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Страдательный залог (строится или построен?)||The passive voice (being built or built?)}
-
-{По-литовски||In Lithuanian}: *neveikiamoji rūšis*
+### *Neveikiamoji rūšis* {(Страдательный залог, строится или построен?)||(The passive voice, being built or built?)}
 
 | | {Процесс: **-mas**||Process: **-mas**} | {Результат: **-tas**||Result: **-tas**} |
 |---|---|---|

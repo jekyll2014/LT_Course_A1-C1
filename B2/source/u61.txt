@@ -288,7 +288,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Порядок слов: известное вперёд, новое в конец||Word order: the known first, the news last}
+### *Žodžių tvarka* {(Порядок слов)||(Word order)}{: известное вперёд, новое в конец||: the known first, the news last}
 
 {Падежи показывают роль слова, поэтому порядок свободен, но не случаен. Он отвечает на немой вопрос слушателя.||Endings show what a word does, so the order is free, but it is not random. It answers the listener's silent question.}
 
@@ -301,9 +301,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {По-русски так же. По-английски часто нужен пассив или *It was… who*, а в литовском достаточно переставить слова.||Where English needs the passive or *It was… who*, Lithuanian simply moves the words: **Seimą renka piliečiai**, "parliament is elected by the citizens".}
 
-### {Частицы: прямо перед выделяемым словом||Particles: right before the word in focus}
+### *Dalelytės* {(Частицы)||(Particles)}{: прямо перед выделяемым словом||: right before the word in focus}
 
-| {Частица||Particle} | {Значение||Meaning} | {Пример||Example} |
+| *Dalelytė* {(Частица)||(Particle)} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **būtent, kaip tik** | {именно||exactly this one} | **Būtent čia pasirašytas aktas.** |
 | **tik, tiktai, vien** | {только||only} | **Balsavo tik du ministrai.** |

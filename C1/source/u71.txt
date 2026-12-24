@@ -313,11 +313,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Придаточные степени: taip…, kad и toks…, kad||Clauses of degree: taip…, kad and toks…, kad}
+### *Laipsnio sakiniai* {(Придаточные степени)||(Clauses of degree)}{: taip…, kad и toks…, kad||: taip…, kad and toks…, kad}
 
 | {К чему относится||What it goes with} | {Слово||Word} | {Пример||Example} |
 |---|---|---|
-| {Глагол, наречие||Verb, adverb} | **taip… kad** | **Taip juokėmės, kad net ašaros riedėjo.** |
+| *Veiksmažodis, prieveiksmis* {(Глагол, наречие)||(Verb, adverb)} | **taip… kad** | **Taip juokėmės, kad net ašaros riedėjo.** |
 | {Существительное, прилагательное||Noun, adjective} | **toks, tokia… kad** | **Tokia tyla, kad girdėti laikrodis.** |
 | {Количество||Quantity} | **tiek… kad** | **Tiek darbo, kad nėra kada pavalgyti.** |
 

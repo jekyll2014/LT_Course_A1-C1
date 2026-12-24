@@ -225,13 +225,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Дательный падеж местоимений (kam? кому?)||The dative of pronouns (kam? to whom?)}
-
-{По-литовски||In Lithuanian}: *naudininkas*
+### *Įvardžių naudininkas* {(Дательный падеж местоимений)||(The dative of pronouns)}: **kam?** {(кому?)||(to whom?)}
 
 {Вопрос: **Kam?**||The question is **Kam?**}
 
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|
 | **aš** {(я)||(I)} | **man** |
 | **tu** {(ты)||(you, one person)} | **tau** |
@@ -246,7 +244,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Глагол skaudėti с винительным падежом (болит): skauda||The verb skaudėti with the accusative (it hurts): skauda}
 
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | {Глагол||Verb} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | *Veiksmažodis* {(Глагол)||(Verb)} | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **man** | **skauda** | **galvą, gerklę, dantį** |
 | **jam** | **skaudėjo** | **akis, kojas** |
@@ -255,20 +253,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Глагол reikėti с родительным падежом (нужно): reikia||The verb reikėti with the genitive (need): reikia}
 
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | {Глагол||Verb} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | {Или инфинитив||Or an infinitive} **ką daryti?** {(что делать?)||(to do what?)} |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | *Veiksmažodis* {(Глагол)||(Verb)} | *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | {Или||Or} *bendratis* {(Инфинитив)||(Infinitive)} **ką daryti?** {(что делать?)||(to do what?)} |
 |---|---|---|---|
 | **man** | **reikia** | **vaistų, vandens** | **gulėti, miegoti** |
 | **mums** | **nereikia** | **recepto** | **laukti** |
 
-### {Родительный падеж с предлогом nuo (nuo ko? от чего?)||The genitive case with nuo (nuo ko? against what?)}
+### *Kilmininkas* {(Родительный падеж с предлогом nuo)||(The genitive case with nuo)}: **nuo ko?** {(от чего?)||(against what?)}
 
 {После **nuo** стоит родительный: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.||**Nuo** takes the genitive: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.}
 
-### {Возвратный глагол jaustis: как вы себя чувствуете?||The reflexive verb jaustis: how do you feel?}
+### *Sangrąžinis veiksmažodis* {(Возвратный глагол jaustis)||(The reflexive verb jaustis)}{: как вы себя чувствуете?||: how do you feel?}
 
-{По-литовски||In Lithuanian}: *sangrąžinis veiksmažodis*
-
-| | {Окончание||Ending} | **jaustis** |
+| | *Galūnė* {(Окончание)||(Ending)} | **jaustis** |
 |---|---|---|
 | **aš** {(я)||(I)} | **-iuosi** | **jaučiuosi** |
 | **tu** {(ты)||(you, one person)} | **-iesi** | **jautiesi** |

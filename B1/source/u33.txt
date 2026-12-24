@@ -268,9 +268,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Действительное причастие прошедшего времени (сделавший)||The past active participle (having done)}
-
-{По-литовски||In Lithuanian}: *būtojo kartinio laiko veikiamasis dalyvis*
+### *Būtojo kartinio laiko veikiamasis dalyvis* {(Действительное причастие прошедшего времени, сделавший)||(The past active participle, having done)}
 
 {Берём прошедшее время без окончания: **gyven-o → gyven-ęs, gyven-usi**. У глаголов на **-yti** с прошедшим на **-ė** в женском роде **-iusi**: **matė → mačiusi, sakė → sakiusi**.||Take the past tense without its ending: **gyven-o → gyven-ęs, gyven-usi**. Verbs in **-yti** with the past in **-ė** have **-iusi** in the feminine: **matė → mačiusi, sakė → sakiusi**.}
 

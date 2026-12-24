@@ -327,7 +327,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Сослагательное наклонение прошедшего времени (если бы тогда…)||The past conditional (if only, back then…)}
+### *Tariamosios nuosakos būtasis laikas* {(Сослагательное наклонение прошедшего времени, если бы тогда…)||(The past conditional, if only, back then…)}
 
 | {Кто||Who} | {Мужчина||Man} | {Женщина||Woman} |
 |---|---|---|
@@ -340,7 +340,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Обе части в этой форме: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** «Не» всегда у **būti**: **nebūčiau pavėlavęs**.||Both halves take this form: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** The "not" sticks to **būti**: **nebūčiau pavėlavęs**.}
 
-### {Частицы juk, gi, vis, nejaugi||The particles juk, gi, vis, nejaugi}
+### *Dalelytės* {(Частицы juk, gi, vis, nejaugi)||(The particles juk, gi, vis, nejaugi)}
 
 | {Слово||Word} | {Что добавляет||What it adds} | {Пример||Example} |
 |---|---|---|

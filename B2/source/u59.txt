@@ -287,7 +287,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Какое причастие вместо **kuris**||Which participle replaces **kuris**}
 
-| {В придаточном||In the clause} | {Причастие||Participle} | {Пример||Example} |
+| {В придаточном||In the clause} | *Dalyvis* {(Причастие)||(Participle)} | {Пример||Example} |
 |---|---|---|
 | **kuris** + {делает||is doing} | **-antis, -intis** | **šokanti moteris** |
 | **kuris** + {сделал||did} | **-ęs, -usi** | **operą režisavęs aktorius** |

@@ -208,9 +208,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Повелительное наклонение (сделай! сделайте!)||The imperative mood (do it!)}
-
-{По-литовски||In Lithuanian}: *liepiamoji nuosaka*
+### *Liepiamoji nuosaka* {(Повелительное наклонение, сделай! сделайте!)||(The imperative mood, do it!)}
 
 {Уберите **-ti** и добавьте **-k** для одного друга, **-kite** для нескольких людей или вежливо.||Take away **-ti** and add **-k** for one friend, **-kite** for several people or politely.}
 
@@ -232,9 +230,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Если перед -ti уже стоит **k** или **g**, второе k не добавляем: **sukti → suk, baigti → baik**. Слово **prašom** делает просьбу вежливой.||If there is already a **k** or **g** before -ti, do not add a second k: **sukti → suk, baigti → baik**. The word **prašom** makes the request polite.}
 
-### {Творительный падеж без предлога (kuo? на чём?)||The instrumental without a preposition (kuo? by what?)}
+### *Įnagininkas* {(Творительный падеж без предлога)||(The instrumental without a preposition)}: **kuo?** {(на чём?)||(by what?)}
 
-| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Творительный||Instrumental} **kuo?** {(на чём?)||(by what?)} |
+| *Vardininkas* {(Именительный)||(Nominative)} **kas?** {(кто? что?)||(who? what?)} | *Įnagininkas* {(Творительный)||(Instrumental)} **kuo?** {(на чём?)||(by what?)} |
 |---|---|
 | **autobusas, troleibusas, lėktuvas, laivas** | **važiuoju autobusu, troleibusu; keliauju lėktuvu, laivu** |
 | **traukinys, dviratis** | **važiuoju traukiniu, dviračiu** |
@@ -251,15 +249,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **dešinėje** | **į dešinę** |
 | **čia, ten** | **tiesiai, atgal** |
 
-### {Предлоги iki, už, per: до, за, через||The prepositions iki, už, per: as far as, behind, across}
+### *Prielinksniai* {(Предлоги iki, už, per)||(The prepositions iki, už, per)}{: до, за, через||: as far as, behind, across}
 
-{По-литовски||In Lithuanian}: *prielinksniai*
-
-| {Предлог||Preposition} | {Падеж||Case} | {Пример||Example} |
+| *Prielinksnis* {(Предлог)||(Preposition)} | *Linksnis* {(Падеж)||(Case)} | {Пример||Example} |
 |---|---|---|
-| **iki** | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **iki tilto, iki sankryžos, iki stoties** |
-| **už** ({за, позади||behind}) | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **už kampo, už parko** |
-| **per** | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **per tiltą, per gatvę** |
+| **iki** | *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **iki tilto, iki sankryžos, iki stoties** |
+| **už** ({за, позади||behind}) | *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **už kampo, už parko** |
+| **per** | *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **per tiltą, per gatvę** |
 
 {В уроке 9 **už** с винительным значило «за» о цене: **už kilogramą**.||In unit 9 **už** with the accusative meant "for" about a price: **už kilogramą**.}
 

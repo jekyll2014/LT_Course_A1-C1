@@ -207,14 +207,14 @@ __{Текст. Письмо, которое не отправили||Text. The l
 
 __{Читаем вслух: чувство и падеж||Read aloud: the feeling and its case}__
 
-| {Падеж||Case} | {Глаголы||Verbs} | {Пример||Example} |
+| *Linksnis* {(Падеж)||(Case)} | {Глаголы||Verbs} | {Пример||Example} |
 |---|---|---|
-| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **ilgėtis, pasiilgti, bijoti, išsigąsti, neapkęsti, pavydėti** | **Ilgiuosi draugų. Išsigandau šuns.** |
-| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **džiaugtis, didžiuotis, žavėtis, stebėtis, pasitikėti** | **Džiaugiuosi jų laiškais. Didžiuojuosi dukra.** |
-| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **mylėti, įsimylėti, užjausti, įžeisti, apgauti** | **Įsimylėjau aktorę. Užjaučiu tave.** |
-| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **priekaištauti, prieštarauti, keršyti, atleisti, jausti (ką kam)** | **Atleidau broliui. Nekeršyk jam.** |
-| **ant** + {родительный||genitive} | **pykti, supykti, rėkti, šaukti** | **Pykstu ant tavęs.** |
-| **iš** + {родительный||genitive} | **juoktis, šaipytis, tyčiotis** | **Nesišaipyk iš manęs!** |
+| *Kilmininkas* {(Родительный)||(Genitive)} **ko? kieno?** {(кого? чего? чей?)||(of whom? of what? whose?)} | **ilgėtis, pasiilgti, bijoti, išsigąsti, neapkęsti, pavydėti** | **Ilgiuosi draugų. Išsigandau šuns.** |
+| *Įnagininkas* {(Творительный)||(Instrumental)} **kuo? su kuo?** {(кем? чем? с кем? с чем?)||(by what? as what? with whom?)} | **džiaugtis, didžiuotis, žavėtis, stebėtis, pasitikėti** | **Džiaugiuosi jų laiškais. Didžiuojuosi dukra.** |
+| *Galininkas* {(Винительный)||(Accusative)} **ką?** {(кого? что?)||(whom? what?)} | **mylėti, įsimylėti, užjausti, įžeisti, apgauti** | **Įsimylėjau aktorę. Užjaučiu tave.** |
+| *Naudininkas* {(Дательный)||(Dative)} **kam?** {(кому? чему?)||(to whom? to what?)} | **priekaištauti, prieštarauti, keršyti, atleisti, jausti (ką kam)** | **Atleidau broliui. Nekeršyk jam.** |
+| **ant** + *kilmininkas* {(родительный)||(genitive)} | **pykti, supykti, rėkti, šaukti** | **Pykstu ant tavęs.** |
+| **iš** + *kilmininkas* {(родительный)||(genitive)} | **juoktis, šaipytis, tyčiotis** | **Nesišaipyk iš manęs!** |
 
 __{Читаем вслух: слова вместе||Read aloud: words together}__
 
