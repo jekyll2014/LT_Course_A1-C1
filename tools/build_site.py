@@ -134,8 +134,9 @@ def main():
     out, plan, names = ROOT / "site", order(), {}
     legal = re.split(r"(?m)^\[(en|ru)\]\n", (ROOT / "tools/site_disclaimer.txt").read_text(encoding="utf-8"))
     legal = {ed: markdown.markdown(x.replace("{email}", f"[{EMAIL}](mailto:{EMAIL})")) for ed, x in zip(legal[1::2], legal[2::2])}
-    shutil.rmtree(out, ignore_errors=True)
-    out.mkdir()
+    out.mkdir(exist_ok=True)
+    for f in out.iterdir():                    # the folder itself stays: it may be open in another program
+        shutil.rmtree(f) if f.is_dir() else f.unlink()
     for f in ("book.css", "book.js", "icon.svg"):
         shutil.copy(ASSETS / f, out / f)
     shutil.copytree(ASSETS / "fonts", out / "fonts")
