@@ -283,12 +283,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Составные времена глагола (būti + причастие на -ęs, -usi)||Compound tenses (būti + the participle in -ęs, -usi)}
 
-| | {Мужчина||Man} | {Женщина||Woman} | {Мы||We} |
-|---|---|---|---|
-| {опыт||experience} | **esu dirbęs** | **esu dirbusi** | **esame dirbę, dirbusios** |
-| {раньше прошлого||before the past} | **buvau dirbęs** | **buvau dirbusi** | **buvome dirbę, dirbusios** |
-| {до будущего||before the future} | **būsiu baigęs** | **būsiu baigusi** | **būsime baigę, baigusios** |
-| {могло быть||would have} | **būčiau baigęs** | **būčiau baigusi** | **būtume baigę, baigusios** |
+| | {опыт||experience} | {раньше прошлого||before the past} | {до будущего||before the future} | {могло быть||would have} |
+|---|---|---|---|---|
+| **aš**, {мужчина||man} | **esu dirbęs** | **buvau dirbęs** | **būsiu baigęs** | **būčiau baigęs** |
+| **aš**, {женщина||woman} | **esu dirbusi** | **buvau dirbusi** | **būsiu baigusi** | **būčiau baigusi** |
+| **mes** | **esame dirbę, dirbusios** | **buvome dirbę, dirbusios** | **būsime baigę, baigusios** | **būtume baigę, baigusios** |
 
 {Причастие согласуется с тем, кто делает: **Ona buvo parašiusi, Jonas buvo parašęs, mes buvome parašę.** «Не» ставится у **būti**: **nesu buvęs, nebuvau girdėjusi**.||The participle agrees with the doer: **Ona buvo parašiusi, Jonas buvo parašęs, mes buvome parašę.** The "not" goes on **būti**: **nesu buvęs, nebuvau girdėjusi**.}
 

@@ -338,10 +338,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Причастие состояния (в каком состоянии?)||The participle of state (in what state?)}
 
-| {Он||He} | {Она||She} | {Они||They} |
+| {Кто||Who} | {Вернулся усталым||Came back tired} | {Сидит грустный||Sits looking sad} |
 |---|---|---|
-| **Grįžo pavargęs.** | **Grįžo pavargusi.** | **Grįžo pavargę.** |
-| **Sėdi nusiminęs.** | **Sėdi nusiminusi.** | **Sėdi nusiminę.** |
+| **jis** | **Grįžo pavargęs.** | **Sėdi nusiminęs.** |
+| **ji** | **Grįžo pavargusi.** | **Sėdi nusiminusi.** |
+| **jie** | **Grįžo pavargę.** | **Sėdi nusiminę.** |
 
 {Причастие согласуется с тем, кто действует. Прилагательные работают так же: **užmigo laimingas**.||The participle agrees with the person. Adjectives work the same way: **užmigo laimingas**.}
 

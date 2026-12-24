@@ -229,9 +229,16 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Вопрос: **Kam?**||The question is **Kam?**}
 
-| **aš** | **tu** | **jis** | **ji** | **mes** | **jūs** | **jie** | **jos** |
-|---|---|---|---|---|---|---|---|
-| **man** | **tau** | **jam** | **jai** | **mums** | **jums** | **jiems** | **joms** |
+| {Кто?||Who?} | {Кому?||To whom?} |
+|---|---|
+| **aš** | **man** |
+| **tu** | **tau** |
+| **jis** | **jam** |
+| **ji** | **jai** |
+| **mes** | **mums** |
+| **jūs** | **jums** |
+| **jie** | **jiems** |
+| **jos** | **joms** |
 
 {Человек, который что-то чувствует, стоит в дательном падеже: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**||The person who feels something is in the dative: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**}
 

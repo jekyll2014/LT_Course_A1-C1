@@ -214,22 +214,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Окончания:||The endings:}
 
-| | {tu||tu} | {jūs||jūs} |
+| | {сделай||do} | {не делай||do not} |
 |---|---|---|
-| {сделай||do} | **-k** | **-kite** |
-| {не делай||do not} | **ne-…-k** | **ne-…-kite** |
+| **tu** | **-k** | **ne-…-k** |
+| **jūs** | **-kite** | **ne-…-kite** |
 
 {Примеры:||Examples:}
 
-| | {tu||tu} | {jūs||jūs} | {не надо||do not} |
-|---|---|---|---|
-| **eiti** | **eik!** | **eikite!** | **neik! neikite!** |
-| **važiuoti** | **važiuok!** | **važiuokite!** | **nevažiuok!** |
-| **parodyti** | **parodyk!** | **parodykite!** | |
-| **duoti** | **duok!** | **duokite!** | **neduok!** |
-| **rūkyti** | **rūkyk!** | **rūkykite!** | **nerūkykite!** |
-| **sukti** | **suk!** | **sukite!** | **nesuk!** |
-| **laukti** | **lauk!** | **laukite!** | **nelauk!** |
+| | **eiti** | **važiuoti** | **parodyti** | **duoti** | **rūkyti** | **sukti** | **laukti** |
+|---|---|---|---|---|---|---|---|
+| **tu** | **eik!** | **važiuok!** | **parodyk!** | **duok!** | **rūkyk!** | **suk!** | **lauk!** |
+| **jūs** | **eikite!** | **važiuokite!** | **parodykite!** | **duokite!** | **rūkykite!** | **sukite!** | **laukite!** |
+| **tu**, {не надо||do not} | **neik!** | **nevažiuok!** | **neparodyk!** | **neduok!** | **nerūkyk!** | **nesuk!** | **nelauk!** |
+| **jūs**, {не надо||do not} | **neikite!** | **nevažiuokite!** | **neparodykite!** | **neduokite!** | **nerūkykite!** | **nesukite!** | **nelaukite!** |
 
 {Если перед -ti уже стоит **k** или **g**, второе k не добавляем: **sukti → suk, baigti → baik**. Слово **prašom** делает просьбу вежливой.||If there is already a **k** or **g** before -ti, do not add a second k: **sukti → suk, baigti → baik**. The word **prašom** makes the request polite.}
 

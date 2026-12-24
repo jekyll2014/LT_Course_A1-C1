@@ -319,11 +319,12 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Двойственное число местоимений (для двоих)||The dual of pronouns (for two)}
 
-| {Им.||Nom.} | {Род.||Gen.} | {Дат.||Dat.} | {Женский род||Feminine} |
+| | {мы двое||we two} | {вы двое||you two} | {они двое||they two} |
 |---|---|---|---|
-| **mudu** | **mudviejų** | **mudviem** | **mudvi** |
-| **judu** | **judviejų** | **judviem** | **judvi** |
-| **juodu** | **juodviejų** | **juodviem** | **jiedvi** |
+| {именительный, мужской||nominative, masculine} | **mudu** | **judu** | **juodu** |
+| {именительный, женский||nominative, feminine} | **mudvi** | **judvi** | **jiedvi** |
+| {родительный||genitive} | **mudviejų** | **judviejų** | **juodviejų** |
+| {дательный||dative} | **mudviem** | **judviem** | **juodviem** |
 
 {Глагол обычный||The verb is the ordinary one}: **Mudu einame, judu tylite.** {В старых текстах есть и особое окончание||Old texts also have a special ending}: **einava, tylita**.
 
