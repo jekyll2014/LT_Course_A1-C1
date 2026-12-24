@@ -146,7 +146,7 @@ __{Текст. Семья бабушки Оны||Text. Grandmother Ona's family}
 
 __{Читаем вслух: кто? кому?||Read aloud: who? to whom?}__
 
-| {Кто?||Who?} | {Кому?||To whom?} |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|
 | **Kaimynas neša siuntinį.** | **Nešu siuntinį kaimynui.** |
 | **Brolis skolina dviratį.** | **Skolinu dviratį broliui.** |
@@ -228,9 +228,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Дательный падеж (кому?)||The dative case (to whom?)}
+### {Дательный падеж (kam? кому?)||The dative case (kam? to whom?)}
 
-| {Окончание||Ending} | {Кто?||Who?} | {Кому?||To whom?} |
+{По-литовски||In Lithuanian}: *naudininkas*
+
+| {Окончание||Ending} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|---|
 | **-as → -ui** | **kaimynas** | **kaimynui** |
 | **-is, -ys → -iui** | **brolis, traukinys** | **broliui, traukiniui** |
@@ -240,9 +242,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова-исключения: **sesuo → seseriai, duktė → dukteriai, moteris → moteriai, marti → marčiai, šuo → šuniui, žmogus → žmogui**. Перед -iui **t** и **d** меняются: **giminaitis → giminaičiui**.||Special words: **sesuo → seseriai, duktė → dukteriai, moteris → moteriai, marti → marčiai, šuo → šuniui, žmogus → žmogui**. Before -iui **t** and **d** change: **giminaitis → giminaičiui**.}
 
-### {Глаголы с дательным падежом (kam?)||Verbs with the dative (kam?)}
+### {Глаголы с дательным падежом (kam? кому?)||Verbs with the dative (kam? to whom?)}
 
-| {Что делаю?||Verb} | {Кому?||To whom?} | {Что?||What?} |
+| {Глагол||Verb} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **padedu, dėkoju, patariu, tikiu, trukdau, skambinu, atsakau** | **draugui** | |
 | **rašau, nešu, skolinu, dovanoju, perku, aiškinu, pasakoju** | **draugui** | **laišką, knygą…** |
@@ -253,7 +255,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {**Savo** не меняется и относится к тому, кто действует: **Tomas skambina savo broliui** (своему), **Tomas skambina jo broliui** (брату другого человека).||**Savo** never changes and points back to the person who acts: **Tomas skambina savo broliui** (his own brother), **Tomas skambina jo broliui** (another man's brother).}
 
-### {Предлог apie с винительным падежом (о чём?)||The preposition apie with the accusative (about what?)}
+### {Предлог apie с винительным падежом (apie ką? о ком? о чём?)||The preposition apie with the accusative (apie ką? about whom? about what?)}
 
 {После **apie** стоит винительный: **apie šeimą, apie darbą**.||**Apie** takes the accusative: **apie šeimą, apie darbą**.}
 
@@ -350,12 +352,12 @@ EX 16 5 {Мои близкие||The people close to me}. {Десять пред�
 | 2 | {Послушайте||Listen}. {О чём он просит?||What is he asking for?} | 1 | {Слова||Words} |
 | 3 | {Что значит **patarimas**?||What does **patarimas** mean?} | 1 | {Слова||Words} |
 | 4 | {Жена сына||A son's wife}: **uošvė / marti / pusseserė** | 1 | {Слова||Words} |
-| 5 | **Dėkoju kaimynę / kaimynei.** | 2 | {Кому?||Dative} |
+| 5 | **Dėkoju kaimynę / kaimynei.** | 2 | {Дательный||Dative} |
 | 6 | **Eglė skambina jos / savo vyrui.** | 2 | savo |
 | 7 | **Kalbame apie anūką / anūkui.** | 2 | apie |
-| 8 | **Padedu** + tėvas → … | 3 | {Кому?||Dative} |
-| 9 | **Rašau** + teta → … | 3 | {Кому?||Dative} |
-| 10 | **Netrukdau** + giminaitis → … | 3 | {Кому?||Dative} |
+| 8 | **Padedu** + tėvas → … | 3 | {Дательный||Dative} |
+| 9 | **Rašau** + teta → … | 3 | {Дательный||Dative} |
+| 10 | **Netrukdau** + giminaitis → … | 3 | {Дательный||Dative} |
 | 11 | **Skambinu** + sesuo → … | 3 | {Слова-исключения||Special words} |
 | 12 | **Vakar jis man …** (atsakyti) | 3 | {Глаголы||Verbs} |
 | 13 | {Составьте||Put in order}: **priklauso / šuo / kaimynui** | 4 | {Фразы||Phrases} |

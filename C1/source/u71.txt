@@ -317,15 +317,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {К чему относится||What it goes with} | {Слово||Word} | {Пример||Example} |
 |---|---|---|
-| {глагол, наречие||verb, adverb} | **taip… kad** | **Taip juokėmės, kad net ašaros riedėjo.** |
-| {существительное, прилагательное||noun, adjective} | **toks, tokia… kad** | **Tokia tyla, kad girdėti laikrodis.** |
-| {количество||quantity} | **tiek… kad** | **Tiek darbo, kad nėra kada pavalgyti.** |
+| {Глагол, наречие||Verb, adverb} | **taip… kad** | **Taip juokėmės, kad net ašaros riedėjo.** |
+| {Существительное, прилагательное||Noun, adjective} | **toks, tokia… kad** | **Tokia tyla, kad girdėti laikrodis.** |
+| {Количество||Quantity} | **tiek… kad** | **Tiek darbo, kad nėra kada pavalgyti.** |
 
 {Если следствие только желаемое, глагол в условном: **Ne toks kvailas, kad patikėtų**, «не настолько глуп, чтобы поверить».||If the result does not happen, use the conditional: **Ne toks kvailas, kad patikėtų**, "not so silly as to believe it".}
 
 ### **bent, nebent, labui**
 
-| {Слово||Word} | {Смысл||Meaning} | {Пример||Example} |
+| {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **bent** | {хотя бы||at least} | **Bent nusišypsok!** |
 | **nebent** | {разве что, если только не||unless, except perhaps} | **Neisiu, nebent paprašytum.** |

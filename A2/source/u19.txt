@@ -53,9 +53,9 @@ stovė́jimo aikštẽlė|автостоянка|car park|
 kẽlio žénklas|дорожный знак|road sign|
 vairúotojo pažymė́jimas|водительские права|driving licence|
 G {Коротко||Short words} (5)
-prõ|мимо; через, сквозь (+ вин.)|past; through (+ accusative)|
-põ|после (+ род.)|after (+ genitive)|
-priẽš|до, перед (+ вин.)|before (+ accusative)|
+prõ|мимо; через, сквозь (+ винительный)|past; through (+ accusative)|
+põ|после (+ родительный)|after (+ genitive)|
+priẽš|до, перед (+ винительный)|before (+ accusative)|
 laikù|вовремя|on time|
 pakeliuĩ|по пути|on the way|
 G {Какой? Какая?||What kind?} (4)
@@ -227,7 +227,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Приставки движения (куда идём?)||Prefixes of motion (which way?)}
+### {Приставки движения (kur? куда?)||Prefixes of motion (kur? where to?)}
+
+{По-литовски||In Lithuanian}: *priešdėliai*
 
 | {Приставка||Prefix} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
@@ -241,9 +243,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Прошедшее: **eina → ėjo**, поэтому **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. Отрицание **ne-** стоит впереди: **neišėjo**.||The past of **eina** is **ėjo**, so **išėjo, įėjo, nuėjo, parėjo, perėjo, priėjo, atėjo**. The negative **ne-** comes first: **neišėjo**.}
 
-### {Творительный падеж пути (какой дорогой?)||The instrumental of route (which way?)}
+### {Творительный падеж пути (kuo? какой дорогой?)||The instrumental of route (kuo? which way?)}
 
-| {Что?||What?} | {По чему?||Along what?} |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Творительный||Instrumental} **kuo?** {(по чему? какой дорогой?)||(along what? which way?)} |
 |---|---|
 | **gatvė** | **einu gatve** |
 | **takas** | **einu taku** |
@@ -254,9 +256,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Оба требуют винительного. **Per tiltą** значит «через мост, по мосту», **pro tiltą** значит «мимо моста». С окном и дверью **pro** значит «сквозь»: **žiūriu pro langą**.||Both take the accusative. **Per tiltą** is "across the bridge", **pro tiltą** is "past the bridge". With windows and doors **pro** means "through": **žiūriu pro langą**.}
 
-### {Предлоги времени po и prieš (когда?)||The prepositions of time po and prieš (when?)}
+### {Предлоги времени po и prieš (kada? когда?)||The prepositions of time po and prieš (kada? when?)}
 
-| {После + родительный||After + genitive} | {До + винительный||Before + accusative} |
+| {После: **po** + родительный||After: **po** + genitive} **ko?** {(чего?)||(what?)} | {До: **prieš** + винительный||Before: **prieš** + accusative} **ką?** {(чего?)||(what?)} |
 |---|---|
 | **po darbo** | **prieš darbą** |
 | **po paskaitos** | **prieš paskaitą** |

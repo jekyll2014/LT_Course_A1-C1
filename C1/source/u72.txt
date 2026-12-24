@@ -308,22 +308,22 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Функция||Function} | {Слова||Words} |
 |---|---|
-| {порядок||order} | **pirmiausia · toliau · galiausiai** |
-| {отсылка назад||pointing back} | **kaip minėta · šis · toks · pastarasis** |
-| {причина и следствие||cause and result} | **todėl · taigi · vadinasi** |
-| {противопоставление||contrast} | **tačiau · vis dėlto · priešingai** |
-| {уточнение||rephrasing} | **kitaip tariant · būtent** |
-| {итог||summing up} | **apibendrinant · trumpai tariant** |
+| {Порядок||Order} | **pirmiausia · toliau · galiausiai** |
+| {Отсылка назад||Pointing back} | **kaip minėta · šis · toks · pastarasis** |
+| {Причина и следствие||Cause and result} | **todėl · taigi · vadinasi** |
+| {Противопоставление||Contrast} | **tačiau · vis dėlto · priešingai** |
+| {Уточнение||Rephrasing} | **kitaip tariant · būtent** |
+| {Итог||Summing up} | **apibendrinant · trumpai tariant** |
 
 {Связывает и порядок слов: известное стоит в начале, новое в конце. **Apklausėme šimtą studentų. Studentai pildė klausimyną. Klausimyną sudarė trys dalys.**||Word order links too: the known comes first, the new comes last. **Apklausėme šimtą studentų. Studentai pildė klausimyną. Klausimyną sudarė trys dalys.**}
 
 ### {Бессоюзное предложение||Sentences without a conjunction}
 
-| {Знак||Mark} | {Смысл||Meaning} | {Пример||Example} |
+| {Знак||Mark} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
-| {двоеточие||colon} | {пояснение, причина||explanation, reason} | **Išvada aiški: hipotezė pasitvirtino.** |
-| {тире||dash} | {следствие, неожиданность, условие||result, surprise, condition} | **Nori suprasti – klausyk.** |
-| {запятая||comma} | {перечисление, одновременность||list, things going on together} | **Lyja, pučia vėjas, niekas neina.** |
+| {Двоеточие||Colon} | {пояснение, причина||explanation, reason} | **Išvada aiški: hipotezė pasitvirtino.** |
+| {Тире||Dash} | {следствие, неожиданность, условие||result, surprise, condition} | **Nori suprasti – klausyk.** |
+| {Запятая||Comma} | {перечисление, одновременность||list, things going on together} | **Lyja, pučia vėjas, niekas neina.** |
 
 ### {Выбор из синонимов||Choosing between synonyms}
 

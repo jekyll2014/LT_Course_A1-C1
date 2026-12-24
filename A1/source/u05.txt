@@ -64,7 +64,7 @@ ENDWORDS
 
 ### {Слова-исключения этого урока||Special words in this unit}
 
-| {Знак||Mark} | {Что особенного||What is special} | {Кто? Что?||Who? What?} | {turiu…||turiu…} | {neturiu…||neturiu…} |
+| {Знак||Mark} | {Что особенного||What is special} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} |
 |---|---|---|---|---|
 | E1 | {основа удлиняется||the stem grows} | **sesuo** | **seserį** | **sesers** |
 | E1 | {основа удлиняется||the stem grows} | **duktė** | **dukterį** | **dukters** |
@@ -183,33 +183,37 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ### {Настоящее время: глаголы на -i||The present tense: verbs in -i}
 
+{По-литовски||In Lithuanian}: *esamasis laikas*
+
 {Настоящее время, как и раньше, образуется от второй главной формы. У этих глаголов она оканчивается на **-i**: **turėti, turi**. Уберите это **-i** и добавьте окончание лица.||As before, the present tense is built from the second main form. In these verbs it ends in **-i**: **turėti, turi**. Drop this **-i** and add the personal ending.}
 
-| | **-i** | {сравните:||compare:} **-a**, **-ia** |
+| | **-i** | {Сравните:||Compare:} **-a**, **-ia** |
 |---|---|---|
-| **aš** | **-iu** | **-u, -iu** |
-| **tu** | **-i** | **-i** |
-| **jis, ji, jie, jos** | **-i** | **-a, -ia** |
-| **mes** | **-ime** | **-ame, -iame** |
-| **jūs** | **-ite** | **-ate, -iate** |
+| **aš** {(я)||(I)} | **-iu** | **-u, -iu** |
+| **tu** {(ты)||(you, one person)} | **-i** | **-i** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **-i** | **-a, -ia** |
+| **mes** {(мы)||(we)} | **-ime** | **-ame, -iame** |
+| **jūs** {(вы)||(you, several or polite)} | **-ite** | **-ate, -iate** |
 
 {Примеры:||Examples:}
 
 | | **turėti** | **mylėti** | **sėdėti** | **stovėti** | **gulėti** | **žiūrėti** |
 |---|---|---|---|---|---|---|
-| **aš** | **turiu** | **myliu** | **sėdžiu** | **stoviu** | **guliu** | **žiūriu** |
-| **tu** | **turi** | **myli** | **sėdi** | **stovi** | **guli** | **žiūri** |
-| **jis, ji, jie, jos** | **turi** | **myli** | **sėdi** | **stovi** | **guli** | **žiūri** |
-| **mes** | **turime** | **mylime** | **sėdime** | **stovime** | **gulime** | **žiūrime** |
-| **jūs** | **turite** | **mylite** | **sėdite** | **stovite** | **gulite** | **žiūrite** |
+| **aš** {(я)||(I)} | **turiu** | **myliu** | **sėdžiu** | **stoviu** | **guliu** | **žiūriu** |
+| **tu** {(ты)||(you, one person)} | **turi** | **myli** | **sėdi** | **stovi** | **guli** | **žiūri** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **turi** | **myli** | **sėdi** | **stovi** | **guli** | **žiūri** |
+| **mes** {(мы)||(we)} | **turime** | **mylime** | **sėdime** | **stovime** | **gulime** | **žiūrime** |
+| **jūs** {(вы)||(you, several or polite)} | **turite** | **mylite** | **sėdite** | **stovite** | **gulite** | **žiūrite** |
 
 {Сравните с глаголами на -a: **dirbame**, но **turime**. Отрицание, как раньше: **neturiu, nesėdi**. В слове **sėdžiu** звук **d** меняется на **dž**.||Compare the verbs in -a: **dirbame**, but **turime**. The negative works as before: **neturiu, nesėdi**. In **sėdžiu** the **d** turns into **dž**.}
 
-### {Винительный падеж: turiu brolį||The accusative case: turiu brolį}
+### {Винительный падеж (ką? кого? что?): turiu brolį||The accusative case (ką? whom? what?): turiu brolį}
+
+{По-литовски||In Lithuanian}: *galininkas*
 
 {Кого? Что? После **turėti**, **mylėti**, **žiūrėti** слово получает «носик»: **ą, į, ų, ę**.||Whom? What? After **turėti**, **mylėti** and **žiūrėti** the word gets a letter with a tail: **ą, į, ų, ę**.}
 
-| {Слово||Word} | {Новое окончание||New ending} | {Примеры||Examples} |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | {Примеры||Examples} |
 |---|---|---|
 | -as | -ą | **vaikas → vaiką, vyras → vyrą** |
 | -is | -į | **brolis → brolį, dviratis → dviratį** |
@@ -223,7 +227,9 @@ EX 5 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 **Turiu brolį. → Neturiu brolio. · Turiu tetą. → Neturiu tetos. · Turiu katę. → Neturiu katės. · Turiu sūnų. → Neturiu sūnaus.**
 
-### {Притяжательные местоимения (чей?): mano, tavo, jo, jos||Possessives (whose?): mano, tavo, jo, jos}
+### {Притяжательные местоимения (kieno? чей?): mano, tavo, jo, jos||Possessives (kieno? whose?): mano, tavo, jo, jos}
+
+{По-литовски||In Lithuanian}: *savybiniai įvardžiai*
 
 {Эти слова не меняются и стоят первыми: **mano tėvas, mano mama, mano brolį**. Имя тоже стоит первым: **Martos vyras, dėdės automobilis**.||These words never change and come first: **mano tėvas, mano mama, mano brolį**. A name also comes first: **Martos vyras, dėdės automobilis**.}
 
@@ -337,7 +343,7 @@ EX 17 5 {Напишите о своей семье||Write about your family}. {�
 | 9 | **turiu** + duktė → … | 3 | {Слова-исключения||Special words} |
 | 10 | **neturiu** + šuo → … | 3 | {Слова-исключения||Special words} |
 | 11 | **Jūs … nuotrauką.** (žiūrėti) | 3 | {Глаголы на -i||Verbs in -i} |
-| 12 | {Чей?||Whose?} Eglė, brolis → … | 3 | {Чей||Whose} |
+| 12 | {Чей?||Whose?} Eglė, brolis → … | 3 | {Притяжательные||Possessives} |
 | 13 | {Составьте||Put in order}: **metų / tau / kiek** | 4 | {Фразы||Phrases} |
 | 14 | {По-литовски: «У меня нет машины».||In Lithuanian: *I do not have a car.*} | 4 | {Фразы||Phrases} |
 | 15 | **iš** + viešbutis → … | 3 | {Урок 4||Unit 4} |

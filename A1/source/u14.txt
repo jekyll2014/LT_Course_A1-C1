@@ -68,13 +68,13 @@ ENDWORDS
 
 ### {Слова-исключения этого урока||Special words in this unit}
 
-| {Знак||Mark} | {Что||What} | {Нет||None of} | {Болит||Hurts} | {Много||Many} |
+| {Знак||Mark} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | {Родительный, множественное число||Genitive plural} **ko?** {(кого? чего?)||(of whom? of what?)} |
 |---|---|---|---|---|
-| E3 | **akis, akys** ({ж||f}) | **nėra akies** | **skauda akį, akis** | **daug akių** |
-| E3 | **ausis, ausys** ({ж||f}) | **nėra ausies** | **skauda ausį, ausis** | **daug ausų** |
-| E3 | **nosis** ({ж||f}) | **nėra nosies** | **skauda nosį** | |
-| E3 | **širdis** ({ж||f}) | **nėra širdies** | **skauda širdį** | |
-| E3 | **dantis, dantys** ({м||m}) | **nėra danties** | **skauda dantį, dantis** | **daug dantų** |
+| E3 | **akis, akys** ({женский род||feminine}) | **nėra akies** | **skauda akį, akis** | **daug akių** |
+| E3 | **ausis, ausys** ({женский род||feminine}) | **nėra ausies** | **skauda ausį, ausis** | **daug ausų** |
+| E3 | **nosis** ({женский род||feminine}) | **nėra nosies** | **skauda nosį** | |
+| E3 | **širdis** ({женский род||feminine}) | **nėra širdies** | **skauda širdį** | |
+| E3 | **dantis, dantys** ({мужской род||masculine}) | **nėra danties** | **skauda dantį, dantis** | **daug dantų** |
 
 ## {Шаг 1. Разминка: урок 13 и раньше||Step 1. Warm-up: unit 13 and earlier}
 
@@ -225,26 +225,28 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Дательный падеж местоимений (кому?)||The dative of pronouns (to whom?)}
+### {Дательный падеж местоимений (kam? кому?)||The dative of pronouns (kam? to whom?)}
+
+{По-литовски||In Lithuanian}: *naudininkas*
 
 {Вопрос: **Kam?**||The question is **Kam?**}
 
-| {Кто?||Who?} | {Кому?||To whom?} |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} |
 |---|---|
-| **aš** | **man** |
-| **tu** | **tau** |
-| **jis** | **jam** |
-| **ji** | **jai** |
-| **mes** | **mums** |
-| **jūs** | **jums** |
-| **jie** | **jiems** |
-| **jos** | **joms** |
+| **aš** {(я)||(I)} | **man** |
+| **tu** {(ты)||(you, one person)} | **tau** |
+| **jis** {(он)||(he)} | **jam** |
+| **ji** {(она)||(she)} | **jai** |
+| **mes** {(мы)||(we)} | **mums** |
+| **jūs** {(вы)||(you, several or polite)} | **jums** |
+| **jie** {(они)||(they)} | **jiems** |
+| **jos** {(они, только женщины)||(they, women only)} | **joms** |
 
 {Человек, который что-то чувствует, стоит в дательном падеже: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**||The person who feels something is in the dative: **Man šalta. Jam karšta. Ar jums gerai? Joms blogai.**}
 
 ### {Глагол skaudėti с винительным падежом (болит): skauda||The verb skaudėti with the accusative (it hurts): skauda}
 
-| {Кому?||To whom?} | {Глагол||Verb} | {Что? Винительный||What? Accusative} |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | {Глагол||Verb} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **man** | **skauda** | **galvą, gerklę, dantį** |
 | **jam** | **skaudėjo** | **akis, kojas** |
@@ -253,24 +255,26 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Глагол reikėti с родительным падежом (нужно): reikia||The verb reikėti with the genitive (need): reikia}
 
-| {Кому?||To whom?} | {Глагол||Verb} | {Чего? Родительный||What? Genitive} | {Или что делать?||Or an action} |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | {Глагол||Verb} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | {Или инфинитив||Or an infinitive} **ką daryti?** {(что делать?)||(to do what?)} |
 |---|---|---|---|
 | **man** | **reikia** | **vaistų, vandens** | **gulėti, miegoti** |
 | **mums** | **nereikia** | **recepto** | **laukti** |
 
-### {Родительный падеж с предлогом nuo (от чего?)||The genitive case with nuo (against what?)}
+### {Родительный падеж с предлогом nuo (nuo ko? от чего?)||The genitive case with nuo (nuo ko? against what?)}
 
 {После **nuo** стоит родительный: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.||**Nuo** takes the genitive: **vaistai nuo kosulio, tabletės nuo skausmo, sirupas nuo peršalimo**.}
 
 ### {Возвратный глагол jaustis: как вы себя чувствуете?||The reflexive verb jaustis: how do you feel?}
 
+{По-литовски||In Lithuanian}: *sangrąžinis veiksmažodis*
+
 | | {Окончание||Ending} | **jaustis** |
 |---|---|---|
-| **aš** | **-iuosi** | **jaučiuosi** |
-| **tu** | **-iesi** | **jautiesi** |
-| **jis, ji, jie, jos** | **-iasi** | **jaučiasi** |
-| **mes** | **-iamės** | **jaučiamės** |
-| **jūs** | **-iatės** | **jaučiatės** |
+| **aš** {(я)||(I)} | **-iuosi** | **jaučiuosi** |
+| **tu** {(ты)||(you, one person)} | **-iesi** | **jautiesi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **-iasi** | **jaučiasi** |
+| **mes** {(мы)||(we)} | **-iamės** | **jaučiamės** |
+| **jūs** {(вы)||(you, several or polite)} | **-iatės** | **jaučiatės** |
 
 **Kaip jaučiatės? Jaučiuosi gerai.**
 
@@ -367,10 +371,10 @@ EX 16 5 {Напишите коллеге, почему вы не на работ
 | 2 | {Послушайте||Listen}. {Что ему нужно?||What does he need?} | 1 | {Слова||Words} |
 | 3 | {Что значит **sloga**?||What does **sloga** mean?} | 1 | {Слова||Words} |
 | 4 | {Где покупают лекарство||Where do you buy medicine}: **vaistinė / vonia / paštas** | 1 | {Слова||Words} |
-| 5 | **Ji / Jai karšta.** | 2 | {Кому?||To whom?} |
+| 5 | **Ji / Jai karšta.** | 2 | {Дательный||Dative} |
 | 6 | **Man skauda koja / koją.** | 2 | skauda |
 | 7 | **Mums reikia muilo / muilą.** | 2 | reikia |
-| 8 | **… reikia miegoti.** (jie) | 3 | {Кому?||To whom?} |
+| 8 | **… reikia miegoti.** (jie) | 3 | {Дательный||Dative} |
 | 9 | **vaistai nuo** + sloga → … | 3 | nuo |
 | 10 | **man skauda** + akis → … | 3 | {Слова-исключения||Special words} |
 | 11 | **Vaikai vakar …** (sirgti) | 3 | {Глаголы||Verbs} |

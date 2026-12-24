@@ -18,7 +18,7 @@ skaičiúoti, skaičiúoja, skaičiãvo|считать|to count|
 kartóti, kartója, kartójo|повторять|to repeat, to revise|
 prisimiñti, prisìmena, prisìminė|вспоминать, помнить|to remember|
 svajóti, svajója, svajójo|мечтать|to dream, to daydream|
-bijóti, bìjo, bijójo|бояться (+ род.)|to be afraid (+ gen.)|
+bijóti, bìjo, bijójo|бояться (+ родительный)|to be afraid (+ genitive)|
 ver̃kti, ver̃kia, ver̃kė|плакать|to cry|
 prasidė́ti, prasìdeda, prasidė́jo|начаться|to begin (by itself)|
 gáuti, gáuna, gãvo|получить|to get, to receive|
@@ -233,45 +233,47 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Прошедшее многократное время (раньше часто)||The past frequentative tense (used to)}
 
+{По-литовски||In Lithuanian}: *būtasis dažninis laikas*
+
 {Берём инфинитив без **-ti** и ставим **-dav-**: **gyven-ti → gyvendavau**.||Take the infinitive without **-ti** and add **-dav-**: **gyven-ti → gyvendavau**.}
 
 {Окончания:||The endings:}
 
 | | {Окончание||Ending} | {С -si||With -si} |
 |---|---|---|
-| **aš** | **-davau** | **-davausi** |
-| **tu** | **-davai** | **-davaisi** |
-| **jis, ji, jie, jos** | **-davo** | **-davosi** |
-| **mes** | **-davome** | **-davomės** |
-| **jūs** | **-davote** | **-davotės** |
+| **aš** {(я)||(I)} | **-davau** | **-davausi** |
+| **tu** {(ты)||(you, one person)} | **-davai** | **-davaisi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **-davo** | **-davosi** |
+| **mes** {(мы)||(we)} | **-davome** | **-davomės** |
+| **jūs** {(вы)||(you, several or polite)} | **-davote** | **-davotės** |
 
 {Примеры:||Examples:}
 
 | | **gyventi** | **eiti** | **mokytis** |
 |---|---|---|---|
-| **aš** | **gyvendavau** | **eidavau** | **mokydavausi** |
-| **tu** | **gyvendavai** | **eidavai** | **mokydavaisi** |
-| **jis, ji, jie, jos** | **gyvendavo** | **eidavo** | **mokydavosi** |
-| **mes** | **gyvendavome** | **eidavome** | **mokydavomės** |
-| **jūs** | **gyvendavote** | **eidavote** | **mokydavotės** |
+| **aš** {(я)||(I)} | **gyvendavau** | **eidavau** | **mokydavausi** |
+| **tu** {(ты)||(you, one person)} | **gyvendavai** | **eidavai** | **mokydavaisi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **gyvendavo** | **eidavo** | **mokydavosi** |
+| **mes** {(мы)||(we)} | **gyvendavome** | **eidavome** | **mokydavomės** |
+| **jūs** {(вы)||(you, several or polite)} | **gyvendavote** | **eidavote** | **mokydavotės** |
 
 ### {Все окончания глагола||All verb endings}
 
 {Вы знаете все простые времена и сослагательное наклонение. Вот их окончания вместе.||You know all the simple tenses and the conditional. Here are their endings together.}
 
-| | {Настоящее||Present} | {Прошедшее однократное||Simple past} | {Прошедшее многократное (раньше часто)||Past frequentative (used to)} | {Будущее||Future} | {Сослагательное наклонение («бы»)||Conditional (would)} |
+| | {Настоящее||Present} *esamasis laikas* | {Прошедшее однократное||Simple past} *būtasis kartinis laikas* | {Прошедшее многократное||Past frequentative} *būtasis dažninis laikas* {(раньше часто)||(used to)} | {Будущее||Future} *būsimasis laikas* | {Сослагательное наклонение||Conditional} *tariamoji nuosaka* {(«бы»)||(would)} |
 |---|---|---|---|---|---|
-| **aš** | **-u, -iu, -au** | **-au, -iau** | **-davau** | **-siu** | **-čiau** |
-| **tu** | **-i, -ai** | **-ai, -ei** | **-davai** | **-si** | **-tum** |
-| **jis, ji, jie, jos** | **-a, -ia, -i, -o** | **-o, -ė** | **-davo** | **-s** | **-tų** |
-| **mes** | **-ame, -iame, -ime, -ome** | **-ome, -ėme** | **-davome** | **-sime** | **-tume** |
-| **jūs** | **-ate, -iate, -ite, -ote** | **-ote, -ėte** | **-davote** | **-site** | **-tumėte** |
+| **aš** {(я)||(I)} | **-u, -iu, -au** | **-au, -iau** | **-davau** | **-siu** | **-čiau** |
+| **tu** {(ты)||(you, one person)} | **-i, -ai** | **-ai, -ei** | **-davai** | **-si** | **-tum** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **-a, -ia, -i, -o** | **-o, -ė** | **-davo** | **-s** | **-tų** |
+| **mes** {(мы)||(we)} | **-ame, -iame, -ime, -ome** | **-ome, -ėme** | **-davome** | **-sime** | **-tume** |
+| **jūs** {(вы)||(you, several or polite)} | **-ate, -iate, -ite, -ote** | **-ote, -ėte** | **-davote** | **-site** | **-tumėte** |
 
 {Настоящее время берём от второй главной формы, прошедшее от третьей, а остальное от первой, без **-ti**.||The present comes from the second main form, the past from the third, and the rest from the first, without **-ti**.}
 
-### {Союзы времени kai, kol, kada (когда и пока)||The conjunctions of time kai, kol, kada (when and while)}
+### {Союзы времени kai, kol, kada (kada? когда?)||The conjunctions of time kai, kol, kada (kada? when?)}
 
-| {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
+| {Союз||Conjunction} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **kada?** | {вопрос||a question} | **Kada gimei?** |
 | **kai** | {когда, в придаточном||when, joining two parts} | **Kai buvau maža, bijojau šunų.** |

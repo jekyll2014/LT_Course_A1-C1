@@ -220,9 +220,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Прилагательные в винительном падеже (какой?)||Adjectives in the accusative (which?)}
+### {Прилагательные в винительном падеже (kokį? kokią? какой? какую?)||Adjectives in the accusative (kokį? kokią? what kind?)}
 
-| {Окончание||Ending} | {Что это?||What is it?} | {Вижу, покупаю: что?||I see, I buy: what?} |
+| {Окончание||Ending} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|---|
 | **-as → -ą** | **šiltas paltas** | **šiltą paltą** |
 | **-a → -ą** | **šilta striukė** | **šiltą striukę** |
@@ -233,15 +233,17 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Перед -ią **t** меняется на **č**, **d** на **dž**: **saldi → saldžią, plati → plačią**. Пока говорим так только об одном предмете.||Before -ią **t** turns into **č** and **d** into **dž**: **saldi → saldžią, plati → plačią**. For now we do this for one thing only.}
 
-### {Указательные местоимения (этот и тот)||Demonstrative pronouns (this and that)}
+### {Указательные местоимения (šis этот, tas тот)||Demonstrative pronouns (šis this, tas that)}
 
-| | {мужской||masculine} | {женский||feminine} |
+{По-литовски||In Lithuanian}: *parodomieji įvardžiai*
+
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {кто? что?||who? what?} | **šis, tas** | **ši, ta** |
-| {вижу: кого? что?||I see: whom? what?} | **šį, tą** | **šią, tą** |
-| {много||plural} | **šie, tie** | **šios, tos** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **šis, tas** | **ši, ta** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **šį, tą** | **šią, tą** |
+| {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | **šie, tie** | **šios, tos** |
 
-### {Винительный падеж времени (когда?): месяцы и времена года||The accusative of time (when?): months and seasons}
+### {Винительный падеж времени (kada? когда?): месяцы и времена года||The accusative of time (kada? when?): months and seasons}
 
 {Как и дни недели, они стоят в винительном падеже без предлога: **sausį, liepą, vasarą, rudenį**.||Like days of the week, they are in the accusative without a preposition: **sausį, liepą, vasarą, rudenį**.}
 
@@ -342,11 +344,11 @@ EX 16 5 {Моё время года||My season}. {Восемь предложе�
 | 2 | {Послушайте||Listen}. {Что она покупает?||What does she buy?} | 1 | {Слова||Words} |
 | 3 | {Что значит **pirštinė**?||What does **pirštinė** mean?} | 1 | {Слова||Words} |
 | 4 | {Какой месяц после **birželis**?||Which month comes after **birželis**?} | 1 | {Слова||Words} |
-| 5 | **Perku geltona / geltoną kepurę.** | 2 | {Какую?||Adjectives} |
+| 5 | **Perku geltona / geltoną kepurę.** | 2 | {Прилагательные||Adjectives} |
 | 6 | **Matau šį / šią paltą.** | 2 | šis, tas |
 | 7 | **Jai / Ji tinka šis sijonas.** | 2 | tinka |
-| 8 | **turiu** + gražus šalikas → … | 3 | {Какой?||Adjectives} |
-| 9 | **vilkiu** + ruda striukė → … | 3 | {Какую?||Adjectives} |
+| 8 | **turiu** + gražus šalikas → … | 3 | {Прилагательные||Adjectives} |
+| 9 | **vilkiu** + ruda striukė → … | 3 | {Прилагательные||Adjectives} |
 | 10 | {Когда?||When?} **ruduo** → … | 3 | {Слова-исключения||Special words} |
 | 11 | {Много||Many}: **daug** + mėnuo → … | 3 | {Слова-исключения||Special words} |
 | 12 | **Vakar …** (snigti) | 3 | {Глаголы||Verbs} |

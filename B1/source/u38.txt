@@ -182,7 +182,7 @@ __{Текст. Один день в очереди||Text. One day in the queue}_
 
 __{Читаем вслух: язык объявлений||Read aloud: the language of notices}__
 
-| {Объявление||Notice} | {Смысл||Meaning} |
+| {Объявление||Notice} | {Значение||Meaning} |
 |---|---|
 | **Rūkyti draudžiama!** | {курить запрещено||no smoking} |
 | **Dokumentai priimami iki 16 val.** | {документы принимаются до 16 ч.||documents are accepted until 4 p.m.} |
@@ -301,11 +301,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Страдательное причастие настоящего времени (принимается, выдаётся)||The present passive participle (is accepted, is issued)}
 
+{По-литовски||In Lithuanian}: *esamojo laiko neveikiamasis dalyvis*
+
 {Берём вторую главную форму и добавляем **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Кто делает, неважно или и так ясно.||Take the second main form and add **-mas, -ma, -mi, -mos**: **priima → priimamas, išduoda → išduodamas, teikia → teikiamas**. Who does it is unimportant or clear.}
 
 {Окончания:||The endings:}
 
-| {Вторая форма||Second form} | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+| {Вторая главная форма||Second main form} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
 | **-a** | **-amas** | **-ama** | **-ami** | **-amos** |
 | **-ia** | **-iamas** | **-iama** | **-iami** | **-iamos** |

@@ -199,7 +199,7 @@ __{Текст. Как мы тратим?||Text. How do we spend?}__
 
 __{Читаем вслух: части и проценты||Read aloud: parts and percentages}__
 
-| {Число||Number} | {Литовский||Lithuanian} | {Пример||Example} |
+| {Число||Number} | {По-литовски||Lithuanian} | {Пример||Example} |
 |---|---|---|
 | 1/2 | **pusė** | **pusė pajamų** |
 | 1/3, 2/3 | **trečdalis, du trečdaliai** | **du trečdaliai gyventojų** |
@@ -325,13 +325,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Что||What} | {Правило||Rule} | {Пример||Example} |
 |---|---|---|
-| {дробь||a fraction} | {после неё родительный||followed by the genitive} | **trečdalis žmonių, du trečdaliai pajamų** |
-| {процент||per cent} | {склоняется как обычное слово||declines like any noun} | **vienas procentas, penki procentai, dešimt procentų** |
-| {на сколько изменилось||changed by how much} | {творительный дроби, винительный или творительный процентов||instrumental of the fraction, accusative or instrumental of per cent} | **pabrango penktadaliu; pabrango penkis procentus, penkiais procentais** |
+| {Дробь||A fraction} | {после неё родительный||followed by the genitive} | **trečdalis žmonių, du trečdaliai pajamų** |
+| {Процент||Per cent} | {склоняется как обычное слово||declines like any noun} | **vienas procentas, penki procentai, dešimt procentų** |
+| {На сколько изменилось||Changed by how much} | {творительный дроби, винительный или творительный процентов||instrumental of the fraction, accusative or instrumental of per cent} | **pabrango penktadaliu; pabrango penkis procentus, penkiais procentais** |
 
 ### {Парные союзы (чем… тем, столько… сколько)||Paired conjunctions (the… the, as much… as)}
 
-| {Литовский||Lithuanian} | {Форма||Form} |
+| {По-литовски||Lithuanian} | {Форма||Form} |
 |---|---|
 | **Kuo daugiau dirbu, tuo mažiau miegu.** | {обе части со сравнительной степенью||a comparative in both parts} |
 | **Valgyk tiek, kiek nori.** | {количество||amount} |

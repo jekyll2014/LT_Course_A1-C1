@@ -249,7 +249,7 @@ __{Текст. Дело № 11 406||Text. File no. 11 406}__
 
 __{Читаем вслух: видел, слышал, чувствовал||Read aloud: saw, heard, felt}__
 
-| {Глагол восприятия||Verb of perception} | {Кого, что: винительный||Whom, what: accusative} | {Что делает: -ant, -int||Doing what: -ant, -int} |
+| {Глагол восприятия||Verb of perception} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | {Деепричастие (-ant, -int): что делает||Gerund (-ant, -int): doing what} |
 |---|---|---|
 | **mačiau** | **minią** | **renkantis aikštėje** |
 | **girdėjo** | **kaimynus** | **kalbant** |
@@ -321,11 +321,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Цепочка действий в одной фразе||A chain of actions in one sentence}
 
-| {Когда||When} | {Тот же деятель||Same doer} | {Другой деятель: дательный||Another doer: dative} |
+| {Когда||When} | {Тот же деятель||Same doer} | {Другой деятель: дательный||Another doer: dative} **kam?** {(кому?)||(to whom?)} |
 |---|---|---|
-| {раньше||earlier} | **Nuėmęs laikrodį, jis taisė dviratį.** | **Tėvui mirus, dukra rado voką.** |
-| {одновременно||at the same time} | **Taisydamas dviratį, jis tylėjo.** | **Mamai dainuojant, tėvas daugino lapelius.** |
-| {потом||later} | **Atsikėlęs, apsirengęs, papusryčiavęs, išėjo.** | **Saulei nusileidus, visi išsiskirstė.** |
+| {Раньше||Earlier} | **Nuėmęs laikrodį, jis taisė dviratį.** | **Tėvui mirus, dukra rado voką.** |
+| {Одновременно||At the same time} | **Taisydamas dviratį, jis tylėjo.** | **Mamai dainuojant, tėvas daugino lapelius.** |
+| {Потом||Later} | **Atsikėlęs, apsirengęs, papusryčiavęs, išėjo.** | **Saulei nusileidus, visi išsiskirstė.** |
 
 ### {Частицы точности||Particles of precision}
 

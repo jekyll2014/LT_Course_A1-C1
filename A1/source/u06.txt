@@ -178,11 +178,13 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Винительный падеж времени (когда?)||The accusative of time (when?)}
+### {Винительный падеж времени (kada? когда?)||The accusative of time (kada? when?)}
+
+{По-литовски||In Lithuanian}: *laiko galininkas*
 
 {Дни, ночь, неделя и час стоят в винительном падеже, без предлога.||Days, the night, the week and the hour stand in the accusative, with no small word before them.}
 
-| {Что?||What?} | {Когда?||When?} |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Винительный||Accusative} **kada?** {(когда?)||(when?)} |
 |---|---|
 | **pirmadienis, sekmadienis** | **pirmadienį, sekmadienį** |
 | **savaitgalis** | **savaitgalį** |
@@ -192,17 +194,17 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 {«Вечером» обычно говорят в местном падеже: **vakare**. «Утром» можно двумя способами: **rytą** или **ryte**.||For "in the evening" people usually say **vakare**, in the locative. "In the morning" can be **rytą** or **ryte**.}
 
-### {Винительный падеж направления (куда?): į и pas||The accusative of direction (where to?): į and pas}
+### {Винительный падеж направления (kur? куда?): į и pas||The accusative of direction (kur? where to?): į and pas}
 
-| {Вопрос||Question} | {Место||Place} | {Человек||Person} |
+| {Вопрос||Question} | {Место: **į** + винительный||Place: **į** + accusative} | {Человек: **pas** + винительный||Person: **pas** + accusative} |
 |---|---|---|
 | **Kur eini?** | **į banką, į mokyklą, į darbą** | **pas brolį, pas Oną, pas gydytoją** |
 
 {**Į** и **pas** берут винительный падеж. С местом всегда **į**, с человеком всегда **pas**. Домой одним словом: **namo**.||**Į** and **pas** take the accusative. Use **į** with a place and **pas** with a person. Going home is one word: **namo**.}
 
-### {Падежи места (где, куда, откуда)||The cases of place (where, where to, where from)}
+### {Падежи места (kur? где? куда? iš kur? откуда?)||The cases of place (kur? where? where to? iš kur? where from?)}
 
-| {Где?||Where?} | {Куда?||Where to?} | {Откуда?||Where from?} |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | {**į** + винительный||**į** + accusative} **kur?** {(куда?)||(where to?)} | {**iš** + родительный||**iš** + genitive} **iš kur?** {(откуда?)||(where from?)} |
 |---|---|---|
 | **banke** | **į banką** | **iš banko** |
 | **mokykloje** | **į mokyklą** | **iš mokyklos** |
@@ -211,13 +213,15 @@ EX 4 1 {Верно или неверно? Диалоги 1–4||True or false? D
 
 ### {Настоящее время: ещё четыре глагола||The present tense: four more verbs}
 
+{По-литовски||In Lithuanian}: *esamasis laikas*
+
 | | **važiuoti** | **gerti** | **baigti** | **eiti** |
 |---|---|---|---|---|
-| **aš** | **važiuoju** | **geriu** | **baigiu** | **einu** |
-| **tu** | **važiuoji** | **geri** | **baigi** | **eini** |
-| **jis, ji, jie, jos** | **važiuoja** | **geria** | **baigia** | **eina** |
-| **mes** | **važiuojame** | **geriame** | **baigiame** | **einame** |
-| **jūs** | **važiuojate** | **geriate** | **baigiate** | **einate** |
+| **aš** {(я)||(I)} | **važiuoju** | **geriu** | **baigiu** | **einu** |
+| **tu** {(ты)||(you, one person)} | **važiuoji** | **geri** | **baigi** | **eini** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **važiuoja** | **geria** | **baigia** | **eina** |
+| **mes** {(мы)||(we)} | **važiuojame** | **geriame** | **baigiame** | **einame** |
+| **jūs** {(вы)||(you, several or polite)} | **važiuojate** | **geriate** | **baigiate** | **einate** |
 
 {Это обычные глаголы на -a. Буква **i** в **geriu, geriame** показывает мягкий согласный, как в **laukiu**.||These are ordinary -a verbs. The **i** in **geriu, geriame** shows a soft consonant, as in **laukiu**.}
 

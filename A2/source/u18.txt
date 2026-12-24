@@ -43,10 +43,10 @@ vaĩzdas|вид|view|
 suvenỹras|сувенир|souvenir|
 grùpė|группа|group|
 G {Где?||Where?} (4)
-tar̃p|между (+ род.)|between (+ genitive)|
-apliñk|вокруг (+ вин.)|around (+ accusative)|
-netolì|недалеко от (+ род.)|not far from (+ genitive)|
-príešais|напротив (+ вин.)|opposite (+ accusative)|
+tar̃p|между (+ родительный)|between (+ genitive)|
+apliñk|вокруг (+ винительный)|around (+ accusative)|
+netolì|недалеко от (+ родительный)|not far from (+ genitive)|
+príešais|напротив (+ винительный)|opposite (+ accusative)|
 G {Глаголы||Verbs} (6)
 statýti, stãto, stãtė|строить; ставить|to build; to put|
 apžiūrė́ti, apžiū̃ri, apžiūrė́jo|осматривать, осмотреть|to look round, to view|
@@ -148,7 +148,7 @@ __{Текст. Экскурсия по столице||Text. A tour of the capit
 
 __{Читаем вслух: где? один и много||Read aloud: where? one and many}__
 
-| {Один||One} | {Много||Many} |
+| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} |
 |---|---|
 | **Vaikščioju parke.** | **Vaikščioju parkuose.** |
 | **Turistai kavinėje.** | **Turistai kavinėse.** |
@@ -217,9 +217,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Местный падеж множественного числа (где?)||The locative plural (where?)}
+### {Местный падеж множественного числа (kur? где?)||The locative plural (kur? where?)}
 
-| {Окончание||Ending} | {Где? один||Where? one} | {Где? много||Where? many} |
+{По-литовски||In Lithuanian}: *daugiskaitos vietininkas*
+
+| {Окончание||Ending} | {Местный, единственное число||Locative singular} **kur?** {(где?)||(where?)} | {Местный, множественное число||Locative plural} **kur?** {(где?)||(where?)} |
 |---|---|---|
 | **-uose** | **parke** | **parkuose** |
 | **-iuose** | **viešbutyje** | **viešbučiuose** |
@@ -229,9 +231,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {В единственном числе вы видите **j**, во множественном **s**: **kavinėje → kavinėse**.||The singular has **j**, the plural has **s**: **kavinėje → kavinėse**.}
 
-### {Порядковые числительные в местном падеже (на каком этаже?)||Ordinal numbers in the locative (on which floor?)}
+### {Порядковые числительные в местном падеже (kuriame aukšte? на каком этаже?)||Ordinal numbers in the locative (kuriame aukšte? on which floor?)}
 
-| {Какой?||Which?} | {Где? (он)||Where? (masculine)} | {Где? (она)||Where? (feminine)} |
+{По-литовски||In Lithuanian}: *kelintiniai skaitvardžiai*
+
+| **kelintas? kelinta?** {(какой по счёту?)||(which in order?)} | {Местный, мужской род||Locative masculine} **kur?** {(где?)||(where?)} | {Местный, женский род||Locative feminine} **kur?** {(где?)||(where?)} |
 |---|---|---|
 | **pirmas, pirma** | **pirmame aukšte** | **pirmoje gatvėje** |
 | **antras, antra** | **antrame aukšte** | **antroje klasėje** |
@@ -240,7 +244,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Предлоги места||Prepositions of place}
 
-| {С родительным||With the genitive} | {С винительным||With the accusative} |
+{По-литовски||In Lithuanian}: *prielinksniai*
+
+| {С родительным||With the genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | {С винительным||With the accusative} **ką?** {(кого? что?)||(whom? what?)} |
 |---|---|
 | **šalia rotušės** | **aplink rotušę** |
 | **netoli fontano** | **priešais fontaną** |
@@ -339,11 +345,11 @@ EX 16 5 {Мой город||My town}. {Восемь-десять предлож�
 | 2 | {Послушайте||Listen}. {Где ждёт группа?||Where is the group waiting?} | 1 | {Слова||Words} |
 | 3 | {Что значит **pastatas**?||What does **pastatas** mean?} | 1 | {Слова||Words} |
 | 4 | {Главный город страны||The main city of a country}: **rajonas / sostinė / savivaldybė** | 1 | {Слова||Words} |
-| 5 | **Vilniaus muziejuje / muziejuose daug paveikslų.** ({много музеев||many museums}) | 2 | {Где?||Locative} |
-| 6 | **Biuras yra šeštas / šeštame aukšte.** | 2 | {Где?||Locative} |
+| 5 | **Vilniaus muziejuje / muziejuose daug paveikslų.** ({много музеев||many museums}) | 2 | {Местный||Locative} |
+| 6 | **Biuras yra šeštas / šeštame aukšte.** | 2 | {Местный||Locative} |
 | 7 | **Stoviu priešais banką / banko.** | 2 | {Предлоги||Prepositions} |
-| 8 | **parkas** → {где? много||where? many} … | 3 | {Где?||Locative} |
-| 9 | **bažnyčia** → {где? много||where? many} … | 3 | {Где?||Locative} |
+| 8 | **parkas** → {где? много||where? many} … | 3 | {Местный||Locative} |
+| 9 | **bažnyčia** → {где? много||where? many} … | 3 | {Местный||Locative} |
 | 10 | **netoli** + pilis → … | 3 | {Слова-исключения||Special words} |
 | 11 | **aplink** + ežeras → … | 3 | {Предлоги||Prepositions} |
 | 12 | **Vakar turistai … perėją.** (rasti) | 3 | {Глаголы||Verbs} |

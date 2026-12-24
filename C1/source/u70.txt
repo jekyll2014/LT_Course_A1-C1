@@ -163,7 +163,7 @@ ENDWORDS
 | E9 | {общий род||common gender} | **valkata** | **tas valkata, ta valkata** |
 | E1 | {-ys, -is с -io||-ys, -is with -io} | **krioklys, denis, alkis** | **krioklio, denio, alkio** |
 | E5 | {-tis с -čio||-tis with -čio} | **akiratis** | **akiračio** |
-| {твор.||instr.} | {прилагательное + творительный||adjective + instrumental} | **nešinas, vedinas** | **nešina krepšiu, vedini vaikais** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | {прилагательное + творительный||adjective + instrumental} | **nešinas, vedinas** | **nešina krepšiu, vedini vaikais** |
 
 ## {Шаг 1. Разминка: урок 69 и раньше||Step 1. Warm-up: unit 69 and earlier}
 
@@ -310,18 +310,18 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {**Diena po dienos** и **diena iš dienos**||**Diena po dienos** and **diena iš dienos**}
 
-| {Модель||Pattern} | {Смысл||Meaning} | {Пример||Example} |
+| {Модель||Pattern} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
-| {им. + **po** + род.||nom. + **po** + gen.} | {одно за другим, движение вперёд||one after another, moving on} | **Diena po dienos artėjome prie jūros.** |
-| {им. + **iš** + род.||nom. + **iš** + gen.} | {всё то же, без перемен||always the same} | **Metai iš metų ta pati daina.** |
+| {Именительный + **po** + родительный||Nominative + **po** + genitive} | {одно за другим, движение вперёд||one after another, moving on} | **Diena po dienos artėjome prie jūros.** |
+| {Именительный + **iš** + родительный||Nominative + **iš** + genitive} | {всё то же, без перемен||always the same} | **Metai iš metų ta pati daina.** |
 
 ### {**nešinas, vedinas** + творительный||**nešinas, vedinas** + instrumental}
 
 | {Кто||Who} | {Несёт||Carrying} | {Ведёт за собой||With someone in tow} |
 |---|---|---|
-| {он||he} | **nešinas laikrodžiu** | **vedinas sūnumi** |
-| {она||she} | **nešina gėlėmis** | **vedina šunimi** |
-| {они||they} | **nešini kuprinėmis** | **vedini vaikais** |
+| **jis** {(он)||(he)} | **nešinas laikrodžiu** | **vedinas sūnumi** |
+| **ji** {(она)||(she)} | **nešina gėlėmis** | **vedina šunimi** |
+| **jie** {(они)||(they)} | **nešini kuprinėmis** | **vedini vaikais** |
 
 ### {Догадка||Guessing}
 

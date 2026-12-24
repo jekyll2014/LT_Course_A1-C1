@@ -283,17 +283,19 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Страдательный залог (строится или построен?)||The passive voice (being built or built?)}
 
+{По-литовски||In Lithuanian}: *neveikiamoji rūšis*
+
 | | {Процесс: **-mas**||Process: **-mas**} | {Результат: **-tas**||Result: **-tas**} |
 |---|---|---|
-| {сейчас||now} | **(yra) statomas, statoma** | **(yra) pastatytas, pastatyta** |
-| {в прошлом||past} | **buvo statomas** | **buvo pastatytas** |
-| {в будущем||future} | **bus statomas** | **bus pastatytas** |
+| {Сейчас||Now} | **(yra) statomas, statoma** | **(yra) pastatytas, pastatyta** |
+| {В прошлом||Past} | **buvo statomas** | **buvo pastatytas** |
+| {В будущем||Future} | **bus statomas** | **bus pastatytas** |
 
 {Кто делает, стоит в родительном перед причастием: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.||The doer goes in the genitive: **projektas valstybės finansuojamas**, **knyga parašyta mano senelio**.}
 
 ### {Безличный страдательный залог (никто не назван)||The impersonal passive (no one is named)}
 
-| {Безлично, форма на **-ta, -ma**||Impersonal, in **-ta, -ma**} | {Смысл||Meaning} |
+| {Безлично, форма на **-ta, -ma**||Impersonal, in **-ta, -ma**} | {Значение||Meaning} |
 |---|---|
 | **Buvo nuspręsta pastatyti mokyklą.** | {было решено||it was decided} |
 | **Kitąmet bus taupoma.** | {будут экономить||savings will be made} |

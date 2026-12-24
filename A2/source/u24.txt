@@ -64,7 +64,7 @@ arbà|или|or|
 tóks, tokià|такой|such, like this|tokio tokios tokį tokią tokie tokių tokius tokias
 tàs pàts, tà patì|тот же самый|the same (one)|to paties tos pačios tą patį tą pačią tie patys tuos pačius tas pačias pačių
 tóks pàts, tokià patì|такой же|the same (kind)|tokį patį tokią pačią tokie patys tokios pačios tokius pačius tokias
-viẽtoj|вместо (+ род.)|instead of (+ gen.)|
+viẽtoj|вместо (+ родительный)|instead of (+ genitive)|
 iš vìso|всего, итого|in total|
 šíek tíek|немного|a little|
 ýpač|особенно|especially|
@@ -229,34 +229,34 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Окончания:||The endings:}
 
-| | {Какие?||Nominative} | {Вижу, беру||Accusative} |
+| | {Именительный, множественное число||Nominative plural} **kokie? kokios?** {(какие?)||(what kind?)} | {Винительный, множественное число||Accusative plural} **kokius? kokias?** {(каких? какие?)||(what kind?)} |
 |---|---|---|
-| {мужской -as||masculine -as} | **-i** | **-us** |
-| {мужской -us||masculine -us} | **-ūs** | **-ius** |
-| {мужской -is||masculine -is} | **-iai, -i** | **-ius** |
-| {женский -a||feminine -a} | **-os** | **-as** |
-| {женский -i||feminine -i} | **-ios** | **-ias** |
-| {женский -ė||feminine -ė} | **-ės** | **-es** |
+| {Мужской -as||Masculine -as} | **-i** | **-us** |
+| {Мужской -us||Masculine -us} | **-ūs** | **-ius** |
+| {Мужской -is||Masculine -is} | **-iai, -i** | **-ius** |
+| {Женский -a||Feminine -a} | **-os** | **-as** |
+| {Женский -i||Feminine -i} | **-ios** | **-ias** |
+| {Женский -ė||Feminine -ė} | **-ės** | **-es** |
 
 {Примеры:||Examples:}
 
-| | {Какие?||Nominative} | {Вижу, беру||Accusative} |
+| | {Именительный, множественное число||Nominative plural} **kokie? kokios?** {(какие?)||(what kind?)} | {Винительный, множественное число||Accusative plural} **kokius? kokias?** {(каких? какие?)||(what kind?)} |
 |---|---|---|
-| {мужской -as||masculine -as} | **juodi batai** | **juodus batus** |
-| {мужской -us||masculine -us} | **sunkūs lagaminai** | **sunkius lagaminus** |
-| {мужской -is||masculine -is} | **mediniai, dideli stalai** | **medinius, didelius stalus** |
-| {женский -a||feminine -a} | **juodos kojinės** | **juodas kojines** |
-| {женский -i||feminine -i} | **sunkios rankinės** | **sunkias rankines** |
-| {этот||this} | **šie, šios** | **šiuos, šias** |
-| {тот||that} | **tie, tos** | **tuos, tas** |
+| {Мужской -as||Masculine -as} | **juodi batai** | **juodus batus** |
+| {Мужской -us||Masculine -us} | **sunkūs lagaminai** | **sunkius lagaminus** |
+| {Мужской -is||Masculine -is} | **mediniai, dideli stalai** | **medinius, didelius stalus** |
+| {Женский -a||Feminine -a} | **juodos kojinės** | **juodas kojines** |
+| {Женский -i||Feminine -i} | **sunkios rankinės** | **sunkias rankines** |
+| **šis, ši** {(этот, эта)||(this)} | **šie, šios** | **šiuos, šias** |
+| **tas, ta** {(тот, та)||(that)} | **tie, tos** | **tuos, tas** |
 
 ### {Тот же и такой же||The same and the same kind}
 
-| | {тот самый||the same one} | {такой же||the same kind} |
+| | {Тот самый||The same one} | {Такой же||The same kind} |
 |---|---|---|
-| {он, она||nominative} | **tas pats, ta pati** | **toks pats, tokia pati** |
-| {вижу||accusative} | **tą patį, tą pačią** | **tokį patį, tokią pačią** |
-| {вижу много||accusative plural} | **tuos pačius, tas pačias** | **tokius pačius, tokias pačias** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **tas pats, ta pati** | **toks pats, tokia pati** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **tą patį, tą pačią** | **tokį patį, tokią pačią** |
+| {Винительный, множественное число||Accusative plural} **ką?** {(кого? что?)||(whom? what?)} | **tuos pačius, tas pačias** | **tokius pačius, tokias pačias** |
 
 ### {Слишком: per||Too: per}
 

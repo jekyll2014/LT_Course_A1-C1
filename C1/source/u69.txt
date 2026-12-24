@@ -163,7 +163,7 @@ ENDWORDS
 | E4 | {только множественное||plural only} | **ištekliai, reikmenys, sąnaudos, mainai** | **išteklių, reikmenų, sąnaudų, mainų** |
 | E3 | {женский род на -is||feminine in -is} | **buitis** | **buities, buityje** |
 | E5 | {-tis с -čio||-tis with -čio} | **bendramintis** | **bendraminčio, bendraminčiai** |
-| {мест.||pronoun} | {местоимённая форма||pronominal form} | **manasis, manoji** | **manojo, manosios; manąjį, manąją** |
+| {Местоимение||Pronoun} | {местоимённая форма||pronominal form} | **manasis, manoji** | **manojo, manosios; manąjį, manąją** |
 
 ## {Шаг 1. Разминка: урок 68 и раньше||Step 1. Warm-up: unit 68 and earlier}
 
@@ -258,7 +258,7 @@ __{Текст. Год без покупок||Text. A year without shopping}__
 
 __{Читаем вслух: как мы это делаем||Read aloud: how we do it}__
 
-| **be** + {род.||gen.} | **pagal** + {вин.||acc.} | {наречие||adverb} |
+| **be** + {родительный||genitive} (**ko?**) | **pagal** + {винительный||accusative} (**ką?**) | {наречие||adverb} |
 |---|---|---|
 | **be džiaugsmo** | **pagal planą** | **sąmoningai** |
 | **be saiko** | **pagal madą** | **saikingai** |
@@ -315,20 +315,20 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Как? **be**, **pagal**, наречие||How? **be**, **pagal**, an adverb}
 
-| {Модель||Pattern} | {Смысл||Meaning} | {Пример||Example} |
+| {Модель||Pattern} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
-| **be** + {род.||gen.} | {чего нет при действии||what is missing} | **Išėjo be žodžių. Dirba be noro.** |
-| **pagal** + {вин.||acc.} | {по какому образцу||following what} | **Siuva pagal madą, kepa pagal receptą.** |
-| {наречие||adverb} | {каким образом||in what way} | **atidus → atidžiai, sąmoningas → sąmoningai** |
-| {готовые||set phrases} | | **iš lėto, be galo, kaipmat, veltui, savaip** |
+| **be** + {родительный||genitive} (**ko?**) | {чего нет при действии||what is missing} | **Išėjo be žodžių. Dirba be noro.** |
+| **pagal** + {винительный||accusative} (**ką?**) | {по какому образцу||following what} | **Siuva pagal madą, kepa pagal receptą.** |
+| {Наречие||Adverb} | {каким образом||in what way} | **atidus → atidžiai, sąmoningas → sąmoningai** |
+| {Готовые||Set phrases} | | **iš lėto, be galo, kaipmat, veltui, savaip** |
 
 ### {Слова уверенности: насколько я уверен||Words of certainty: how sure I am}
 
 | {Уверенность||Certainty} | {Слова||Words} |
 |---|---|
-| {да||yes} | **aišku, savaime suprantama, neabejotinai** |
-| {скорее да||probably} | **tikriausiai, turbūt, matyt, ko gero** |
-| {может быть||perhaps} | **galbūt, gal** |
+| {Да||Yes} | **aišku, savaime suprantama, neabejotinai** |
+| {Скорее да||Probably} | **tikriausiai, turbūt, matyt, ko gero** |
+| {Может быть||Perhaps} | **galbūt, gal** |
 
 ### {Совет и запрет: слова с инфинитивом||Advice and prohibition: words with the infinitive}
 

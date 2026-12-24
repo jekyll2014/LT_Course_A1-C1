@@ -70,7 +70,7 @@ ENDWORDS
 
 ### {Слова-исключения этого урока||Special words in this unit}
 
-| {Знак||Mark} | {Что особенного||What is special} | {Что?||What?} | {много…||many, much…} |
+| {Знак||Mark} | {Что особенного||What is special} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} |
 |---|---|---|---|
 | E4 | {только множественное||plural only} | **pinigai** | **daug pinigų** |
 | E4 | {только множественное||plural only} | **metai, sultys** | **daug metų, daug sulčių** |
@@ -205,11 +205,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Родительный падеж множественного числа||The genitive plural}
+### {Родительный падеж множественного числа (ko? kiek? чего? сколько?)||The genitive plural (ko? kiek? of what? how many?)}
+
+{По-литовски||In Lithuanian}: *daugiskaitos kilmininkas*
 
 {Окончания:||The endings:}
 
-| {Один||One} | {Много: что?||Many: what?} | {Сколько?||How many?} |
+| {Именительный, единственное число||Nominative singular} **kas?** {(кто? что?)||(who? what?)} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Родительный, множественное число||Genitive plural} **ko?** {(чего? сколько?)||(of what? how many?)} |
 |---|---|---|
 | **-as** | **-ai** | **-ų** |
 | **-is, -ys** | **-iai** | **-ių** |
@@ -220,7 +222,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Один||One} | {Много: что?||Many: what?} | {Сколько?||How many?} |
+| {Именительный, единственное число||Nominative singular} **kas?** {(кто? что?)||(who? what?)} | {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | {Родительный, множественное число||Genitive plural} **ko?** {(чего? сколько?)||(of what? how many?)} |
 |---|---|---|
 | **euras, grybas** | **eurai, grybai** | **daug eurų, grybų** |
 | **butelis, obuolys** | **buteliai, obuoliai** | **daug butelių, obuolių** |
@@ -239,7 +241,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **kilogramas, litras, butelis, pakelis** | **kilogramas bulvių** | **butelis vandens** |
 | **pusė, truputį** | **pusė kilogramo vyšnių** | **truputį cukraus** |
 | {10–20, 30, 40… 100, 1000||10 to 20, 30, 40… 100, 1000} | **dešimt eurų, šimtas eurų** | |
-| {глагол с ne-||a verb with ne-} | **nevalgau bananų** | **nevalgau mėsos** |
+| {Глагол с ne-||A verb with ne-} | **nevalgau bananų** | **nevalgau mėsos** |
 | **ieškau, laukiu** | **ieškau grybų** | **ieškau kasos, laukiu brolio** |
 
 {После 21, 31, 41 всё как после одного: **dvidešimt vienas euras**. После 22–29 как после 2–9: **dvidešimt penki eurai**.||After 21, 31, 41 the word is singular: **dvidešimt vienas euras**. After 22 to 29 it goes as after 2 to 9: **dvidešimt penki eurai**.}
@@ -248,7 +250,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {После **perku**, **moku** и **kainuoja** числа 1–9 тоже стоят в винительном падеже.||After **perku**, **moku** and **kainuoja** the numbers 1 to 9 go into the accusative too.}
 
-| | {мужской род||masculine} | {женский род||feminine} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
 | 1 | **vieną eurą** | **vieną slyvą** |
 | 2 | **du eurus** | **dvi slyvas** |

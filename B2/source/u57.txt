@@ -266,9 +266,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Придаточные времени (когда)||Clauses of time (when)}
+### {Придаточные времени (kada? когда?)||Clauses of time (kada? when?)}
 
-| {Союз||Linker} | {Значение||Meaning} | {Пример||Example} |
+| {Союз||Conjunction} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **kai tik, vos tik** | {как только||as soon as} | **Kai tik sušilo, ledas ištirpo.** |
 | **kol** | {пока (длится)||while} | **Kol lyja, sėdime namuose.** |
@@ -279,7 +279,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {О будущем в обеих частях стоит будущее время: **Kai tik grįšiu, paskambinsiu**.||For the future both clauses take the future tense: **Kai tik grįšiu, paskambinsiu**, *as soon as I **get** back I'll call*.}
 
-### {Придаточные места (где и куда)||Clauses of place (where)}
+### {Придаточные места (kur? где? куда?)||Clauses of place (kur? where?)}
 
 | {Пара||Pair} | {Пример||Example} |
 |---|---|
@@ -288,7 +288,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | **kur tik** | **Kur tik pažiūrėsi, visur plastikas.** |
 | **iš ten, kur** | **Vanduo teka iš ten, kur tirpsta ledynai.** |
 
-### {Придаточные образа действия (как)||Clauses of manner (how)}
+### {Придаточные образа действия (kaip? как?)||Clauses of manner (kaip? how?)}
 
 | {Средство||Means} | {Форма||Form} | {Пример||Example} |
 |---|---|---|

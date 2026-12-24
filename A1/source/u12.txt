@@ -210,40 +210,42 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Повелительное наклонение (сделай! сделайте!)||The imperative mood (do it!)}
 
+{По-литовски||In Lithuanian}: *liepiamoji nuosaka*
+
 {Уберите **-ti** и добавьте **-k** для одного друга, **-kite** для нескольких людей или вежливо.||Take away **-ti** and add **-k** for one friend, **-kite** for several people or politely.}
 
 {Окончания:||The endings:}
 
-| | {сделай||do} | {не делай||do not} |
+| | {Сделай||Do} | {Не делай||Do not} |
 |---|---|---|
-| **tu** | **-k** | **ne-…-k** |
-| **jūs** | **-kite** | **ne-…-kite** |
+| **tu** {(ты)||(you, one person)} | **-k** | **ne-…-k** |
+| **jūs** {(вы)||(you, several or polite)} | **-kite** | **ne-…-kite** |
 
 {Примеры:||Examples:}
 
 | | **eiti** | **važiuoti** | **parodyti** | **duoti** | **rūkyti** | **sukti** | **laukti** |
 |---|---|---|---|---|---|---|---|
-| **tu** | **eik!** | **važiuok!** | **parodyk!** | **duok!** | **rūkyk!** | **suk!** | **lauk!** |
-| **jūs** | **eikite!** | **važiuokite!** | **parodykite!** | **duokite!** | **rūkykite!** | **sukite!** | **laukite!** |
-| **tu**, {не надо||do not} | **neik!** | **nevažiuok!** | **neparodyk!** | **neduok!** | **nerūkyk!** | **nesuk!** | **nelauk!** |
-| **jūs**, {не надо||do not} | **neikite!** | **nevažiuokite!** | **neparodykite!** | **neduokite!** | **nerūkykite!** | **nesukite!** | **nelaukite!** |
+| **tu** {(ты)||(you, one person)} | **eik!** | **važiuok!** | **parodyk!** | **duok!** | **rūkyk!** | **suk!** | **lauk!** |
+| **jūs** {(вы)||(you, several or polite)} | **eikite!** | **važiuokite!** | **parodykite!** | **duokite!** | **rūkykite!** | **sukite!** | **laukite!** |
+| **tu** {(ты): не надо||(you, one person): do not} | **neik!** | **nevažiuok!** | **neparodyk!** | **neduok!** | **nerūkyk!** | **nesuk!** | **nelauk!** |
+| **jūs** {(вы): не надо||(you, several or polite): do not} | **neikite!** | **nevažiuokite!** | **neparodykite!** | **neduokite!** | **nerūkykite!** | **nesukite!** | **nelaukite!** |
 
 {Если перед -ti уже стоит **k** или **g**, второе k не добавляем: **sukti → suk, baigti → baik**. Слово **prašom** делает просьбу вежливой.||If there is already a **k** or **g** before -ti, do not add a second k: **sukti → suk, baigti → baik**. The word **prašom** makes the request polite.}
 
-### {Творительный падеж без предлога (на чём?)||The instrumental without a preposition (how do you travel?)}
+### {Творительный падеж без предлога (kuo? на чём?)||The instrumental without a preposition (kuo? by what?)}
 
-| {Что?||What?} | {На чём?||How?} |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | {Творительный||Instrumental} **kuo?** {(на чём?)||(by what?)} |
 |---|---|
 | **autobusas, troleibusas, lėktuvas, laivas** | **važiuoju autobusu, troleibusu; keliauju lėktuvu, laivu** |
 | **traukinys, dviratis** | **važiuoju traukiniu, dviračiu** |
 | **taksi** | **važiuoju taksi** |
-| {номер автобуса||bus number} | **pirmu, antru, trečiu, penktu autobusu** |
+| {Номер автобуса||Bus number} | **pirmu, antru, trečiu, penktu autobusu** |
 
 {Пешком: **einu pėsčiomis**.||On foot: **einu pėsčiomis**.}
 
 ### {Направление: слева или налево?||Direction: on the left or to the left?}
 
-| {Где?||Where?} | {Куда?||Where to?} |
+| **kur?** {(где?)||(where?)} | **kur?** {(куда?)||(where to?)} |
 |---|---|
 | **kairėje** | **į kairę** |
 | **dešinėje** | **į dešinę** |
@@ -251,11 +253,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Предлоги iki, už, per: до, за, через||The prepositions iki, už, per: as far as, behind, across}
 
-| {Слово||Word} | {Падеж||Case} | {Пример||Example} |
+{По-литовски||In Lithuanian}: *prielinksniai*
+
+| {Предлог||Preposition} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|
-| **iki** | {родительный||genitive} | **iki tilto, iki sankryžos, iki stoties** |
-| **už** ({за, позади||behind}) | {родительный||genitive} | **už kampo, už parko** |
-| **per** | {винительный||accusative} | **per tiltą, per gatvę** |
+| **iki** | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **iki tilto, iki sankryžos, iki stoties** |
+| **už** ({за, позади||behind}) | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **už kampo, už parko** |
+| **per** | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **per tiltą, per gatvę** |
 
 {В уроке 9 **už** с винительным значило «за» о цене: **už kilogramą**.||In unit 9 **už** with the accusative meant "for" about a price: **už kilogramą**.}
 
@@ -352,14 +356,14 @@ EX 16 5 {Напишите другу, как к вам доехать||Write to 
 | 2 | {Послушайте||Listen}. {Где туалет?||Where is the toilet?} | 1 | {Слова||Words} |
 | 3 | {Что значит **draudžiama**?||What does **draudžiama** mean?} | 1 | {Слова||Words} |
 | 4 | {Найдите противоположное слово||Give the opposite}: **įėjimas** | 1 | {Слова||Words} |
-| 5 | **Keliauju traukinys / traukiniu.** | 2 | {На чём?||How?} |
+| 5 | **Keliauju traukinys / traukiniu.** | 2 | {Творительный||Instrumental} |
 | 6 | **Sukite į dešinę / dešinėje.** | 2 | {Где, куда||Where, where to} |
 | 7 | **Eikite per aikštę / aikštės.** | 2 | iki, per, už |
 | 8 | **laukti, jūs** → … | 3 | {Просьба||Request} |
 | 9 | **važiuoti, tu** → … | 3 | {Просьба||Request} |
 | 10 | **iki** + stotis → … | 3 | {Слова-исключения||Special words} |
 | 11 | **už** + tiltas → … | 3 | iki, per, už |
-| 12 | **Važiuoju …** (dviratis) | 3 | {На чём?||How?} |
+| 12 | **Važiuoju …** (dviratis) | 3 | {Творительный||Instrumental} |
 | 13 | {Составьте||Put in order}: **kelią / parodykite / prašom / man** | 4 | {Фразы||Phrases} |
 | 14 | {По-литовски: «Автобус опаздывает».||In Lithuanian: *The bus is late.*} | 4 | {Фразы||Phrases} |
 | 15 | **Vakar aš … gitara.** (groti) | 3 | {Урок 11||Unit 11} |

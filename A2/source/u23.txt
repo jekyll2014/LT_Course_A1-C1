@@ -228,13 +228,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Сослагательное наклонение («бы»)||The conditional mood (would, could)}
 
+{По-литовски||In Lithuanian}: *tariamoji nuosaka*
+
 | | {Окончание||Ending} | **taisyti** | **kreiptis** |
 |---|---|---|---|
-| **aš** | **-čiau** | **taisyčiau** | **kreipčiausi** |
-| **tu** | **-tum** | **taisytum** | **kreiptumeisi** |
-| **jis, ji, jie, jos** | **-tų** | **taisytų** | **kreiptųsi** |
-| **mes** | **-tume** | **taisytume** | **kreiptumės** |
-| **jūs** | **-tumėte** | **taisytumėte** | **kreiptumėtės** |
+| **aš** {(я)||(I)} | **-čiau** | **taisyčiau** | **kreipčiausi** |
+| **tu** {(ты)||(you, one person)} | **-tum** | **taisytum** | **kreiptumeisi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **-tų** | **taisytų** | **kreiptųsi** |
+| **mes** {(мы)||(we)} | **-tume** | **taisytume** | **kreiptumės** |
+| **jūs** {(вы)||(you, several or polite)} | **-tumėte** | **taisytumėte** | **kreiptumėtės** |
 
 {Основа та же, что в инфинитиве: **pirk-ti → pirkčiau, pirktum, pirktų**.||The stem is that of the infinitive: **pirk-ti → pirkčiau, pirktum, pirktų**.}
 
@@ -242,17 +244,17 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Зачем||What for} | {Пример||Example} |
 |---|---|
-| {вежливая просьба||a polite request} | **Ar galėtumėte pataisyti dviratį iki penktadienio?** |
-| {желание||a wish} | **Norėčiau užsirašyti pas kirpėją.** |
-| {совет||advice} | **Aš tavo vietoje kreipčiausi į meistrą.** |
-| {условие||a condition} | **Pataisyčiau, jeigu turėčiau įrankių.** |
+| {Вежливая просьба||A polite request} | **Ar galėtumėte pataisyti dviratį iki penktadienio?** |
+| {Желание||A wish} | **Norėčiau užsirašyti pas kirpėją.** |
+| {Совет||Advice} | **Aš tavo vietoje kreipčiausi į meistrą.** |
+| {Условие||A condition} | **Pataisyčiau, jeigu turėčiau įrankių.** |
 
 ### {Po: «после» и «под»||Po: "after" and "under"}
 
 | {Значение||Meaning} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|
-| {после||after} | {родительный||genitive} | **po darbo, po valandos** |
-| {под (где?)||under (where?)} | {творительный||instrumental} | **po stalu, po lova, po kėde** |
+| {После||After} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **po darbo, po valandos** |
+| {Под (где?)||Under (where?)} | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **po stalu, po lova, po kėde** |
 
 EX 6 2 {Выберите форму||Choose the form}
 

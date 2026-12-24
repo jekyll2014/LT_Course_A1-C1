@@ -157,7 +157,7 @@ __{Текст. Год праздников||Text. A year of holidays}__
 
 __{Читаем вслух: желаем||Read aloud: wishes}__
 
-| {Что?||Nominative} | **Linkiu…** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **Linkiu ko?** {(желаю чего?)||(I wish what?)} |
 |---|---|
 | **sveikata ir laimė** | **sveikatos ir laimės** |
 | **gera kelionė** | **geros kelionės** |
@@ -257,55 +257,55 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Глагол||Verb} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|
-| **linkėti** | {родительный||genitive} | **Linkiu tau sveikatos.** |
-| **švęsti** | {винительный||accusative} | **Švenčiame gimtadienį.** |
-| **sveikinti su** | {творительный||instrumental} | **Sveikinu su jubiliejumi!** |
-| **ačiū už, dėkoju už** | {винительный||accusative} | **Ačiū už dovaną!** |
-| **kovoti už** | {винительный||accusative} | **Kovojo už laisvę.** |
+| **linkėti** | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **Linkiu tau sveikatos.** |
+| **švęsti** | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **Švenčiame gimtadienį.** |
+| **sveikinti su** | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **Sveikinu su jubiliejumi!** |
+| **ačiū už, dėkoju už** | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **Ačiū už dovaną!** |
+| **kovoti už** | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **Kovojo už laisvę.** |
 
 ### {Полная дата||The full date}
 
 | {Вопрос||Question} | {Форма||Form} | {Пример||Example} |
 |---|---|---|
-| **Kokia šiandien diena?** | {именительный||nominative} | **vasario šešiolikta** |
-| **Kada? Kurią dieną?** | {винительный||accusative} | **vasario šešioliktą** |
+| **Kokia šiandien diena?** {(какой сегодня день?)||(what is the date today?)} | {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **vasario šešiolikta** |
+| **Kada? Kurią dieną?** {(когда? в какой день?)||(when? on which day?)} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **vasario šešioliktą** |
 | {С годом||With the year} | {год в родительном||the year in the genitive} | **du tūkstančiai dvidešimt šeštų metų gegužės pirma diena** |
 
 {Пишут так: **2026 m. gegužės 1 d.** Сначала год, потом месяц, потом день.||In writing: **2026 m. gegužės 1 d.** The year comes first, then the month, then the day.}
 
 ### {Прилагательные во всех падежах||Adjectives in all cases}
 
-{Все окончания прилагательных. Один предмет:||All adjective endings. One thing:}
+{Все окончания прилагательных. Единственное число (один):||All adjective endings. Singular (one):}
 
 | | **geras** | **gera** | **gražus** | **graži** |
 |---|---|---|---|---|
-| {именительный||nominative} | **-as** | **-a** | **-us** | **-i** |
-| {родительный||genitive} | **-o** | **-os** | **-aus** | **-ios** |
-| {дательный||dative} | **-am** | **-ai** | **-iam** | **-iai** |
-| {винительный||accusative} | **-ą** | **-ą** | **-ų** | **-ią** |
-| {творительный||instrumental} | **-u** | **-a** | **-iu** | **-ia** |
-| {местный||locative} | **-ame** | **-oje** | **-iame** | **-ioje** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-as** | **-a** | **-us** | **-i** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-o** | **-os** | **-aus** | **-ios** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-am** | **-ai** | **-iam** | **-iai** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-ą** | **-ą** | **-ų** | **-ią** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-u** | **-a** | **-iu** | **-ia** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **-ame** | **-oje** | **-iame** | **-ioje** |
 
-{Много:||Plural:}
+{Множественное число (много):||Plural (many):}
 
 | | **geras** | **gera** | **gražus** | **graži** |
 |---|---|---|---|---|
-| {именительный||nominative} | **-i** | **-os** | **-ūs** | **-ios** |
-| {родительный||genitive} | **-ų** | **-ų** | **-ių** | **-ių** |
-| {дательный||dative} | **-iems** | **-oms** | **-iems** | **-ioms** |
-| {винительный||accusative} | **-us** | **-as** | **-ius** | **-ias** |
-| {творительный||instrumental} | **-ais** | **-omis** | **-iais** | **-iomis** |
-| {местный||locative} | **-uose** | **-ose** | **-iuose** | **-iose** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-i** | **-os** | **-ūs** | **-ios** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-ų** | **-ų** | **-ių** | **-ių** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-iems** | **-oms** | **-iems** | **-ioms** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-us** | **-as** | **-ius** | **-ias** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-ais** | **-omis** | **-iais** | **-iomis** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **-uose** | **-ose** | **-iuose** | **-iose** |
 
 {Примеры:||Examples:}
 
-| | {он||masculine} | {она||feminine} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {кому||dative} | **jam, geram draugui** | **jai, gerai draugei** |
-| {с кем||instrumental} | **su juo, geru draugu** | **su ja, gera drauge** |
-| {в чём||locative} | **naujame name** | **naujoje mokykloje** |
-| {кому, много||dative plural} | **jiems, geriems draugams** | **joms, geroms draugėms** |
-| {с кем, много||instrumental plural} | **su jais, gerais draugais** | **su jomis, geromis draugėmis** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **jam, geram draugui** | **jai, gerai draugei** |
+| {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **su juo, geru draugu** | **su ja, gera drauge** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **naujame name** | **naujoje mokykloje** |
+| {Дательный, множественное число||Dative plural} **kam?** {(кому? чему?)||(to whom? to what?)} | **jiems, geriems draugams** | **joms, geroms draugėms** |
+| {Творительный, множественное число||Instrumental plural} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **su jais, gerais draugais** | **su jomis, geromis draugėmis** |
 
 EX 6 2 {Выберите форму||Choose the form}
 

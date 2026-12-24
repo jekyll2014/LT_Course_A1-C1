@@ -245,13 +245,15 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Зачем||What for} | {Пример||Example} |
 |---|---|
-| {просьба, желание||a request or wish} | **Prašau, kad paskambintumėte. Noriu, kad ateitum.** |
-| {цель||a purpose} | **Rašau, kad patvirtinčiau vizitą.** |
-| {совет||advice} | **Gydytojas pataria, kad daugiau vaikščiočiau.** |
+| {Просьба, желание||A request or wish} | **Prašau, kad paskambintumėte. Noriu, kad ateitum.** |
+| {Цель||A purpose} | **Rašau, kad patvirtinčiau vizitą.** |
+| {Совет||Advice} | **Gydytojas pataria, kad daugiau vaikščiočiau.** |
 
 {Если действует тот же человек, хватит инфинитива: **Noriu ateiti**. Если другой, нужен **kad**: **Noriu, kad tu ateitum**.||If the same person acts, the infinitive is enough: **Noriu ateiti**. If it is someone else, use **kad**: **Noriu, kad tu ateitum**.}
 
 ### {Косвенная речь (пересказ): sakė, kad||Indirect speech (reporting): sakė, kad}
+
+{По-литовски||In Lithuanian}: *netiesioginė kalba*
 
 {Время глагола остаётся таким, каким было в речи.||The verb keeps the tense the speaker used.}
 
@@ -263,7 +265,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Союзы kadangi, nors, tačiau||The conjunctions kadangi, nors, tačiau}
 
-| {Слово||Word} | {Значение||Meaning} | {Пример||Example} |
+| {Союз||Conjunction} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **kadangi** | {так как||since} | **Kadangi sergu, nedirbu.** |
 | **nors** | {хотя||although} | **Nors sergu, dirbu.** |

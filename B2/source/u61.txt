@@ -303,7 +303,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Частицы: прямо перед выделяемым словом||Particles: right before the word in focus}
 
-| {Частица||Particle} | {Смысл||Meaning} | {Пример||Example} |
+| {Частица||Particle} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **būtent, kaip tik** | {именно||exactly this one} | **Būtent čia pasirašytas aktas.** |
 | **tik, tiktai, vien** | {только||only} | **Balsavo tik du ministrai.** |

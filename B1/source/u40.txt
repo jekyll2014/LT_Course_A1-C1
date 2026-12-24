@@ -304,7 +304,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Предлоги причины: dėl, iš, nuo, per, už, dėka||Prepositions of cause: dėl, iš, nuo, per, už, dėka}
 
-| {Слово||Word} | {Когда||When} | {Пример||Example} |
+| {Предлог||Preposition} | {Когда||When} | {Пример||Example} |
 |---|---|---|
 | **dėl** | {любая причина||any reason} | **dėl lietaus, dėl darbo** |
 | **iš** | {чувство внутри||a feeling inside} | **iš meilės, iš pykčio, iš nuobodulio** |
@@ -315,9 +315,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова к тексту: **pyktis (pykčio)** злость; **nuobodulys (nuobodulio)** скука.||Words for the text: **pyktis (pykčio)** anger; **nuobodulys (nuobodulio)** boredom.}
 
-### {Дательный падеж назначения (для кого, для чего)||The dative of purpose (for whom, for what)}
+### {Дательный падеж назначения (kam? для кого? для чего?)||The dative of purpose (kam? for whom? for what?)}
 
-| {Литовский||Lithuanian} | {Смысл||Meaning} |
+| {По-литовски||Lithuanian} | {Значение||Meaning} |
 |---|---|
 | **vaistai širdžiai** | {лекарство для сердца||medicine for the heart} |
 | **laikas poilsiui** | {время для отдыха||time for rest} |

@@ -65,7 +65,7 @@ saugùs, saugì|безопасный|safe|
 tiñkamas, tinkamà|подходящий|suitable|
 medìnis, medìnė|деревянный|wooden|medinio medinės mediniai medinių medinį medinę
 G {Коротко||Short words} (3)
-dėl|насчёт, из-за (+ род.)|about, because of (+ gen.)|
+dėl|насчёт, из-за (+ родительный)|about, because of (+ genitive)|
 bejè|кстати|by the way|
 kõl kàs|пока что|for now|
 ENDWORDS
@@ -230,30 +230,30 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Окончания:||The endings:}
 
-| | {Какой?||Nominative} | {Какого?||Genitive} |
+| | {Именительный||Nominative} **koks? kokia?** {(какой? какая?)||(what kind?)} | {Родительный||Genitive} **kokio? kokios?** {(какого? какой?)||(of what kind?)} |
 |---|---|---|
-| {мужской||masculine} | **-as** | **-o** |
-| {мужской||masculine} | **-us** | **-aus** |
-| {мужской||masculine} | **-is** | **-io** |
-| {женский||feminine} | **-a** | **-os** |
-| {женский||feminine} | **-i** | **-ios** |
-| {женский||feminine} | **-ė** | **-ės** |
-| {много||plural} | **-i, -os** | **-ų** |
-| {много||plural} | **-ūs, -ios** | **-ių** |
-| {много||plural} | **-iai, -ės** | **-ių** |
+| {Мужской род||Masculine} | **-as** | **-o** |
+| {Мужской род||Masculine} | **-us** | **-aus** |
+| {Мужской род||Masculine} | **-is** | **-io** |
+| {Женский род||Feminine} | **-a** | **-os** |
+| {Женский род||Feminine} | **-i** | **-ios** |
+| {Женский род||Feminine} | **-ė** | **-ės** |
+| {Множественное число||Plural} | **-i, -os** | **-ų** |
+| {Множественное число||Plural} | **-ūs, -ios** | **-ių** |
+| {Множественное число||Plural} | **-iai, -ės** | **-ių** |
 
 {Примеры:||Examples:}
 
-| | {Какой?||Nominative} | {Какого?||Genitive} |
+| | {Именительный||Nominative} **koks? kokia?** {(какой? какая?)||(what kind?)} | {Родительный||Genitive} **kokio? kokios?** {(какого? какой?)||(of what kind?)} |
 |---|---|---|
-| {мужской -as||masculine -as} | **geras butas** | **gero buto** |
-| {мужской -us||masculine -us} | **šviesus butas** | **šviesaus buto** |
-| {мужской -is||masculine -is} | **medinis, didelis namas** | **medinio, didelio namo** |
-| {женский -a||feminine -a} | **gera virtuvė** | **geros virtuvės** |
-| {женский -i||feminine -i} | **šviesi virtuvė** | **šviesios virtuvės** |
-| {женский -ė||feminine -ė} | **medinė, didelė tvora** | **medinės, didelės tvoros** |
-| {много: -as||plural of -as} | **geri baldai, geros gatvės** | **gerų baldų, gerų gatvių** |
-| {много: -us||plural of -us} | **šviesūs kambariai** | **šviesių kambarių** |
+| {Мужской -as||Masculine -as} | **geras butas** | **gero buto** |
+| {Мужской -us||Masculine -us} | **šviesus butas** | **šviesaus buto** |
+| {Мужской -is||Masculine -is} | **medinis, didelis namas** | **medinio, didelio namo** |
+| {Женский -a||Feminine -a} | **gera virtuvė** | **geros virtuvės** |
+| {Женский -i||Feminine -i} | **šviesi virtuvė** | **šviesios virtuvės** |
+| {Женский -ė||Feminine -ė} | **medinė, didelė tvora** | **medinės, didelės tvoros** |
+| {Множественное число, -as||Plural, -as} | **geri baldai, geros gatvės** | **gerų baldų, gerų gatvių** |
+| {Множественное число, -us||Plural, -us} | **šviesūs kambariai** | **šviesių kambarių** |
 
 {Так же: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.||In the same way: **šis, tas → šio, to namo; ši, ta → šios, tos gatvės; šie, tie → šių, tų namų**.}
 

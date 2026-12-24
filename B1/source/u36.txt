@@ -275,11 +275,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Страдательное причастие прошедшего времени (сделано)||The past passive participle (done)}
 
+{По-литовски||In Lithuanian}: *būtojo laiko neveikiamasis dalyvis*
+
 {Инфинитив без **-ti** и окончание причастия: **nudažyti → nudažytas**. Причастие согласуется с тем, что сделано.||The infinitive without **-ti** plus the participle ending: **nudažyti → nudažytas**. The participle agrees with the thing that is done.}
 
 {Окончания:||The endings:}
 
-| {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+| **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|
 | **-tas** | **-ta** | **-ti** | **-tos** |
 
@@ -296,9 +298,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Слова к тексту: **suremontuoti, suremontuoja, suremontavo** отремонтировать.||Words for the text: **suremontuoti, suremontuoja, suremontavo** to renovate.}
 
-### {Родительный падеж деятеля (кем сделано?)||The genitive of agent (by whom?)}
+### {Родительный падеж деятеля (kieno? кем сделано?)||The genitive of agent (kieno? by whom?)}
 
-| {Литовский||Lithuanian} | {Смысл||Meaning} |
+| {По-литовски||Lithuanian} | {Значение||Meaning} |
 |---|---|
 | **Namas senelio statytas.** | {Дом построен дедушкой.||The house was built by grandfather.} |
 | **mano rašytas laiškas** | {письмо, написанное мной||a letter written by me} |
@@ -306,7 +308,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Суффиксы -inis и -inti||The suffixes -inis and -inti}
 
-| {Суффикс||Suffix} | {Смысл||Meaning} | {Примеры||Examples} |
+| {Суффикс||Suffix} | {Значение||Meaning} | {Примеры||Examples} |
 |---|---|---|
 | **-inis, -inė** | {из чего, для чего||made of, meant for} | **stiklas → stiklinis, virtuvė → virtuvinis** |
 | **-inti** | {делать таким||to make it so} | **ilgas → ilginti, gražus → gražinti** |
@@ -406,7 +408,7 @@ EX 16 5 {До и после||Before and after}. {Опишите ремонт и�
 | 3 | {Что значит **greičiausiai**?||What does **greičiausiai** mean?} | 1 | {Слова||Words} |
 | 4 | {По ней поднимаются наверх||You climb up on it}: **kopėčios / replės / plytelės** | 1 | {Слова||Words} |
 | 5 | **Grindys jau išplauti / išplautos.** | 2 | {Причастие||Participle} |
-| 6 | **Tai mano / aš parašytas laiškas.** | 2 | {Кем?||By whom?} |
+| 6 | **Tai mano / aš parašytas laiškas.** | 2 | {Родительный деятеля||Genitive of agent} |
 | 7 | **Stalas yra metalas / metalinis.** | 2 | **-inis** |
 | 8 | **Automobilis jau …** (sutaisyti) | 3 | {Причастие||Participle} |
 | 9 | **Užuolaidos dar …** (nepakabinti) | 3 | {Причастие||Participle} |

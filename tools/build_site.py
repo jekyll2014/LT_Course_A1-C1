@@ -6,7 +6,7 @@ The .md files stay the source of truth; never edit site/ by hand.
 import hashlib, html, json, pathlib, re, shutil
 import markdown
 from site_layout import fold, index, lithuanian, plain, shape
-from site_tables import T as TABLES, connect, plan as table_plan, tables_page
+from site_tables import T as TABLES, connect, label as labels, plan as table_plan, tables_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -75,6 +75,7 @@ def add_scripts(body, t):
 def convert(text, t):
     body = markdown.markdown(text, extensions=["tables", "sane_lists"])
     body = body.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
+    body = labels(body)
     group = r'(?:<h3>[^\n]*</h3>|<p><strong>[^\n]*</strong></p>)\n<div class="scroll">(?:(?!</div>).)*</div>\n'
     words, rest = re.split(r"(?=<h2>[^<]* 1\. )", body, maxsplit=1) if re.search(r"<h2>[^<]* 1\. ", body) else ("", body)
     words = re.sub(rf"(?:{group}){{2,}}", lambda m: '<div class="groups">' + re.sub(group, r"<section>\g<0></section>", m[0], flags=re.S)

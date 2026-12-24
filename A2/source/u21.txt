@@ -227,25 +227,27 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Возвратные глаголы: настоящее, прошедшее и будущее время||Reflexive verbs: the present, past and future tenses}
 
+{По-литовски||In Lithuanian}: *sangrąžiniai veiksmažodžiai*
+
 {Возвратное **-si** сливается с личным окончанием.||The reflexive **-si** joins the personal ending.}
 
 | | {Настоящее: -a, -ia||Present: -a, -ia} | {Прошедшее: -o||Past: -o} | {Прошедшее: -ė||Past: -ė} | {Будущее||Future} |
 |---|---|---|---|---|
-| **aš** | **-uosi, -iuosi** | **-ausi** | **-iausi** | **-siuosi** |
-| **tu** | **-iesi** | **-aisi** | **-eisi** | **-siesi** |
-| **jis, ji, jie, jos** | **-asi, -iasi** | **-osi** | **-ėsi** | **-sis** |
-| **mes** | **-amės, -iamės** | **-omės** | **-ėmės** | **-simės** |
-| **jūs** | **-atės, -iatės** | **-otės** | **-ėtės** | **-sitės** |
+| **aš** {(я)||(I)} | **-uosi, -iuosi** | **-ausi** | **-iausi** | **-siuosi** |
+| **tu** {(ты)||(you, one person)} | **-iesi** | **-aisi** | **-eisi** | **-siesi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **-asi, -iasi** | **-osi** | **-ėsi** | **-sis** |
+| **mes** {(мы)||(we)} | **-amės, -iamės** | **-omės** | **-ėmės** | **-simės** |
+| **jūs** {(вы)||(you, several or polite)} | **-atės, -iatės** | **-otės** | **-ėtės** | **-sitės** |
 
 {Примеры:||Examples:}
 
 | | {Настоящее||Present} | {Прошедшее||Past} | {Будущее||Future} |
 |---|---|---|---|
-| **aš** | **keliuosi** | **kėliausi** | **kelsiuosi** |
-| **tu** | **keliesi** | **kėleisi** | **kelsiesi** |
-| **jis, ji, jie, jos** | **keliasi** | **kėlėsi** | **kelsis** |
-| **mes** | **keliamės** | **kėlėmės** | **kelsimės** |
-| **jūs** | **keliatės** | **kėlėtės** | **kelsitės** |
+| **aš** {(я)||(I)} | **keliuosi** | **kėliausi** | **kelsiuosi** |
+| **tu** {(ты)||(you, one person)} | **keliesi** | **kėleisi** | **kelsiesi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **keliasi** | **kėlėsi** | **kelsis** |
+| **mes** {(мы)||(we)} | **keliamės** | **kėlėmės** | **kelsimės** |
+| **jūs** {(вы)||(you, several or polite)} | **keliatės** | **kėlėtės** | **kelsitės** |
 
 {Просьба: **kelkis! kelkitės! kelkimės!** Инфинитив: **keltis**.||Imperative: **kelkis! kelkitės! kelkimės!** Infinitive: **keltis**.}
 
@@ -253,10 +255,10 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Глагол||Verb} | {Место||Place} | {Пример||Example} |
 |---|---|---|
-| {без приставки||no prefix} | {в конце||at the end} | **keliuosi, prausiuosi** |
-| {с приставкой||with a prefix} | {после приставки||after the prefix} | **atsikeliu, nusiprausiu, apsirengiu** |
-| {с отрицанием **ne**||with **ne**} | {после **ne**||after **ne**} | **nesikeliu, nesiprausiu** |
-| {приставка и **ne**||prefix and **ne**} | {после приставки||after the prefix} | **neatsikeliu, nenusiprausiau** |
+| {Без приставки||No prefix} | {в конце||at the end} | **keliuosi, prausiuosi** |
+| {С приставкой||With a prefix} | {после приставки||after the prefix} | **atsikeliu, nusiprausiu, apsirengiu** |
+| {С отрицанием **ne**||With **ne**} | {после **ne**||after **ne**} | **nesikeliu, nesiprausiu** |
+| {Приставка и **ne**||Prefix and **ne**} | {после приставки||after the prefix} | **neatsikeliu, nenusiprausiau** |
 
 {С **-si-** внутри окончания обычные: **atsikeliu, atsikeli, atsikelia, atsikeliame, atsikeliate**.||When **-si-** is inside the word, the endings are the ordinary ones: **atsikeliu, atsikeli, atsikelia, atsikeliame, atsikeliate**.}
 

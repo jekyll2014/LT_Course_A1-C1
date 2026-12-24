@@ -1,7 +1,10 @@
 """The page with all grammar tables (tables.html), made from the grammar step of the units, and the links between it and the units.
 Used by build_site.py. Nothing is typed twice: a table changed in a unit changes here too."""
 import re
+import markdown
 from bs4 import BeautifulSoup
+from build import ed as edition
+from terms import glossary
 
 # anchor, unit of the tables, start of the topic in the Russian edition; then other topics that link to the same tables
 GROUPS = [
@@ -67,8 +70,18 @@ GROUPS = [
 ]
 # the page shows more than the topic in the unit is called after
 NAMES = {"present": dict(ru="Настоящее время: все три типа", en="The present tense: all three types")}
-T = {"ru": dict(title="Все таблицы грамматики", lead="Окончания и формы из всех уроков на одной странице. Номер урока ведёт к объяснению и упражнениям.", link="Все таблицы", unit="Урок"),
-     "en": dict(title="All grammar tables", lead="The endings and forms from all units on one page. The unit number leads to the explanation and the exercises.", link="All tables", unit="Unit")}
+T = {"ru": dict(title="Все таблицы грамматики", lead="Окончания и формы из всех уроков на одной странице. Номер урока ведёт к объяснению и упражнениям.", link="Все таблицы", unit="Урок", terms="Термины", about="Все названия, которые встречаются в таблицах: по-русски, по-литовски и вопрос, на который отвечает слово."),
+     "en": dict(title="All grammar tables", lead="The endings and forms from all units on one page. The unit number leads to the explanation and the exercises.", link="All tables", unit="Unit", terms="Terms", about="Every name used in the tables: in English, in Lithuanian, and the question the word answers.")}
+
+
+def label(body):
+    """A case or a person in a table: the question or the translation goes under the name, smaller."""
+    body = re.sub(r"(<t[hd]>[^<]+?) (<strong>[^<]*\?</strong> \([^<>]*\))(?=</t[hd]>)", r'\1<span class="q">\2</span>', body)
+    body = re.sub(r"(<t[hd]><strong>[^<]*</strong>) (\([^<>]*\)(?:: [^<]*)?)(?=</t[hd]>)", r'\1<span class="q">\2</span>', body)
+    body = re.sub(r"<td>(?=<strong>-[^<\s]{1,9}(?:, -[^<\s]{1,9})?</strong></td>)", '<td class="nb">', body)      # an ending never breaks at its hyphen
+    body = re.sub(r"<th>(?=(?:По-литовски|По-русски)</th>)", '<th class="nb">', body)
+    body = re.sub(r"(<th>[^<]+?) (<em>[^<]*</em>(?: \([^<>]*\))?)(?=</th>)", r'\1<span class="q">\2</span>', body)
+    return re.sub(r"<p>((?:По-литовски|In Lithuanian): )<em>([^<]*)</em>\.?</p>", r'<p class="term">\1<b lang="lt">\2</b></p>', body)
 
 
 def topics(md):
@@ -108,7 +121,8 @@ def connect(body, md, rows, ed, store):
             while keep[0].name != "div" and not (keep[0].get_text().strip().endswith(":") and len(keep[0].get_text()) < 60):
                 keep.pop(0)                      # the explanation stays in the unit; short captions of tables go along
             cap = lambda x: "<p>" + x.get_text().strip().rsplit(". ", 1)[-1] + "</p>" if x.get_text().strip().endswith(":") else ""
-            store[a] = (NAMES.get(a, {}).get(ed) or h.decode_contents(), "".join(str(x) if x.name == "div" else cap(x) for x in keep))
+            term = next((str(x) for x in parts if "term" in x.get("class", [])), "")
+            store[a] = (NAMES.get(a, {}).get(ed) or h.decode_contents(), term + "".join(str(x) if x.name == "div" else cap(x) for x in keep))
         p = B.new_tag("p", attrs={"class": "all"})
         link = B.new_tag("a", href=f"tables.html#{a}")
         link.string = T[ed]["link"] + " →"
@@ -120,6 +134,11 @@ def connect(body, md, rows, ed, store):
 def tables_page(store, ed):
     """(side menu, body)"""
     t, side, out = T[ed], "", f'<h1>{T[ed]["title"]}</h1>\n<p>{T[ed]["lead"]}</p>\n'
+    side += f'<a href="#terms">{t["terms"]}</a>'
+    out += f'<h2 id="terms">{t["terms"]}</h2>\n<p>{t["about"]}</p>\n'
+    for name, table in glossary():
+        part = label(markdown.markdown(edition(f"### {name}\n\n{table}", ed), extensions=["tables"]).replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>"))
+        out += re.sub(r"<(strong|em)>([^<]*)</\1>", r'<b lang="lt">\2</b>', part) + "\n"
     for i, (ru, en, rows) in enumerate(GROUPS):
         name = ru if ed == "ru" else en
         side += f'<a href="#s{i}">{name}</a>'

@@ -331,12 +331,12 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Кто||Who} | {Мужчина||Man} | {Женщина||Woman} |
 |---|---|---|
-| **aš** | **būčiau žinojęs** | **būčiau žinojusi** |
-| **tu** | **būtum žinojęs** | **būtum žinojusi** |
-| **jis, ji** | **būtų žinojęs** | **būtų žinojusi** |
-| **mes** | **būtume žinoję** | **būtume žinojusios** |
-| **jūs** | **būtumėte žinoję** | **būtumėte žinojusios** |
-| **jie, jos** | **būtų žinoję** | **būtų žinojusios** |
+| **aš** {(я)||(I)} | **būčiau žinojęs** | **būčiau žinojusi** |
+| **tu** {(ты)||(you, one person)} | **būtum žinojęs** | **būtum žinojusi** |
+| **jis, ji** {(он, она)||(he, she)} | **būtų žinojęs** | **būtų žinojusi** |
+| **mes** {(мы)||(we)} | **būtume žinoję** | **būtume žinojusios** |
+| **jūs** {(вы)||(you, several or polite)} | **būtumėte žinoję** | **būtumėte žinojusios** |
+| **jie, jos** {(они)||(they)} | **būtų žinoję** | **būtų žinojusios** |
 
 {Обе части в этой форме: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** «Не» всегда у **būti**: **nebūčiau pavėlavęs**.||Both halves take this form: **Jeigu būtume žinoję kelią, nebūtume pasiklydę.** The "not" sticks to **būti**: **nebūčiau pavėlavęs**.}
 

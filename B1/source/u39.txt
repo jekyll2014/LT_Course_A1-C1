@@ -296,24 +296,26 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Деепричастие padalyvis (когда что-то делает другой)||The gerund, padalyvis (when someone else does it)}
 
+{По-литовски||In Lithuanian}: *padalyvis*
+
 {Если в двух частях **разные** люди или предметы, первое действие стоит в неизменяемой форме, а тот, кто его делает, в **дательном**.||When the two parts have **different** subjects, the first action takes an unchanging form, and its doer stands in the **dative**.}
 
 {Окончания:||The endings:}
 
 | {От какой формы||From which form} | {Она оканчивается на||It ends in} | {Окончание||Ending} |
 |---|---|---|
-| {вторая: одновременно||second: at the same time} | **-a, -o** | **-ant** |
-| {вторая: одновременно||second: at the same time} | **-ia** | **-iant** |
-| {вторая: одновременно||second: at the same time} | **-i** | **-int** |
-| {третья: раньше||third: earlier} | **-o, -ė** | **-us** |
-| {третья, глаголы на -yti||third, verbs in -yti} | **-ė** | **-ius** |
+| {Вторая: одновременно||Second: at the same time} | **-a, -o** | **-ant** |
+| {Вторая: одновременно||Second: at the same time} | **-ia** | **-iant** |
+| {Вторая: одновременно||Second: at the same time} | **-i** | **-int** |
+| {Третья: раньше||Third: earlier} | **-o, -ė** | **-us** |
+| {Третья, глаголы на -yti||Third, verbs in -yti} | **-ė** | **-ius** |
 
 {Примеры:||Examples:}
 
 | {Время||Time} | {Как строится||How to build it} | {Пример||Example} |
 |---|---|---|
-| {одновременно||at the same time} | {настоящее + **-ant, -int**||present + **-ant, -int**}: **eina → einant, tyli → tylint** | **Vaikams miegant, skaitome.** |
-| {раньше||earlier} | {прошедшее + **-us**||past + **-us**}: **atėjo → atėjus, pasibaigė → pasibaigus** | **Mamai atėjus, vakarieniavome.** |
+| {Одновременно||At the same time} | {настоящее + **-ant, -int**||present + **-ant, -int**}: **eina → einant, tyli → tylint** | **Vaikams miegant, skaitome.** |
+| {Раньше||Earlier} | {прошедшее + **-us**||past + **-us**}: **atėjo → atėjus, pasibaigė → pasibaigus** | **Mamai atėjus, vakarieniavome.** |
 
 {Возвратные: **leidžiantis, juokiantis**.||Reflexive verbs: **leidžiantis, juokiantis**.}
 

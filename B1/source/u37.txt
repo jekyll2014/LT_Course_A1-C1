@@ -304,43 +304,45 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Местоимённые прилагательные (определённая форма)||Definite adjectives (the long form)}
 
+{По-литовски||In Lithuanian}: *įvardžiuotiniai būdvardžiai*
+
 {Прилагательное плюс старое местоимение **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. Такая форма говорит, что предмет известен, единственный или входит в название.||The adjective plus the old pronoun **jis, ji**: **senas + jis → senasis, sena + ji → senoji**. It says that the thing is known, the only one, or part of a name.}
 
 {Окончания:||The endings:}
 
-| | {он||masculine} | {она||feminine} | {они||plural m} | {они (женский род)||plural f} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {именительный||nominative} | **-asis** | **-oji** | **-ieji** | **-osios** |
-| {родительный||genitive} | **-ojo** | **-osios** | **-ųjų** | **-ųjų** |
-| {дательный||dative} | **-ajam** | **-ajai** | **-iesiems** | **-osioms** |
-| {винительный||accusative} | **-ąjį** | **-ąją** | **-uosius** | **-ąsias** |
-| {творительный||instrumental} | **-uoju** | **-ąja** | **-aisiais** | **-osiomis** |
-| {местный||locative} | **-ajame** | **-ojoje** | **-uosiuose** | **-osiose** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-asis** | **-oji** | **-ieji** | **-osios** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-ojo** | **-osios** | **-ųjų** | **-ųjų** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-ajam** | **-ajai** | **-iesiems** | **-osioms** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-ąjį** | **-ąją** | **-uosius** | **-ąsias** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-uoju** | **-ąja** | **-aisiais** | **-osiomis** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **-ajame** | **-ojoje** | **-uosiuose** | **-osiose** |
 
 {Примеры:||Examples:}
 
-| | {он||masculine} | {она||feminine} | {они||plural m / f} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie, jos** {(они)||(they)} |
 |---|---|---|---|
-| {именительный||nominative} | **senasis** | **senoji** | **senieji / senosios** |
-| {родительный||genitive} | **senojo** | **senosios** | **senųjų** |
-| {винительный||accusative} | **senąjį** | **senąją** | **senuosius / senąsias** |
-| {местный||locative} | **senajame** | **senojoje** | **senuosiuose / senosiose** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **senasis** | **senoji** | **senieji / senosios** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **senojo** | **senosios** | **senųjų** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **senąjį** | **senąją** | **senuosius / senąsias** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **senajame** | **senojoje** | **senuosiuose / senosiose** |
 
 | {Когда нужна||When you need it} | {Пример||Example} |
 |---|---|
-| {порядковые: дни, века||ordinals: days, centuries} | **pirmąją dieną, devynioliktasis amžius** |
-| {названия||names} | **Raudonoji jūra, Didysis kanjonas, baltasis lokys** |
-| {выбор: тот, а не другой||choosing one of several} | **Kurį batą? – Raudonąjį, ne juodąjį.** |
+| {Порядковые: дни, века||Ordinals: days, centuries} | **pirmąją dieną, devynioliktasis amžius** |
+| {Названия||Names} | **Raudonoji jūra, Didysis kanjonas, baltasis lokys** |
+| {Выбор: тот, а не другой||Choosing one of several} | **Kurį batą? – Raudonąjį, ne juodąjį.** |
 
 {Слова к тексту: **kanjonas** каньон.||Words for the text: **kanjonas** canyon.}
 
 ### {Предлоги места ties, palei, link||The prepositions of place ties, palei, link}
 
-| {Предлог||Word} | {Смысл||Meaning} | {Падеж||Case} | {Пример||Example} |
+| {Предлог||Preposition} | {Значение||Meaning} | {Падеж||Case} | {Пример||Example} |
 |---|---|---|---|
-| **ties** | {у, на уровне||at, level with} | {творительный||instrumental} | **ties tiltu** |
-| **palei** | {вдоль||along} | {винительный||accusative} | **palei upę** |
-| **link** | {к, в направлении||towards} | {родительный||genitive} | **link miško, miško link** |
+| **ties** | {у, на уровне||at, level with} | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **ties tiltu** |
+| **palei** | {вдоль||along} | {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **palei upę** |
+| **link** | {к, в направлении||towards} | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **link miško, miško link** |
 
 ### {Приставка pa- у существительных (место рядом)||The prefix pa- in nouns (the place beside)}
 

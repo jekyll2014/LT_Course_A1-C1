@@ -216,7 +216,7 @@ __{Текст. Последний на финише||Text. Last over the line}__
 
 __{Читаем вслух: одна основа, разные приставки||Read aloud: one root, many prefixes}__
 
-| {Приставка||Prefix} | {Смысл||Meaning} | {Пример||Example} |
+| {Приставка||Prefix} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **pa-** | {немного, какое-то время||a little, for a while} | **pabėgioti, pasėdėti, pagulėti, pasikalbėti** |
 | **pri-** + **-si-** | {вдоволь, много (родительный)||one's fill, a lot (genitive)} | **prisivalgyti uogų, prisigerti vandens** |
@@ -293,9 +293,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Вопрос||Question} | {Процесс||Process} | {Результат||Result} |
 |---|---|---|
-| {сколько времени?||how long?} | **Gydė ligonį mėnesį.** | {за сколько: **per mėnesį**||in how long: **per mėnesį**} **Išgydė per mėnesį.** |
-| {после **pradėti, baigti, nustoti**||after **pradėti, baigti, nustoti**} | **Pradėjo tvarstyti.** | {приставка результата не ставится||no result prefix here} |
-| {настоящее время||present tense} | **Dabar tvarsto.** | **Sutvarsto per minutę** {(каждый раз)||(every time)} |
+| {Сколько времени?||How long?} | **Gydė ligonį mėnesį.** | {за сколько: **per mėnesį**||in how long: **per mėnesį**} **Išgydė per mėnesį.** |
+| {После **pradėti, baigti, nustoti**||After **pradėti, baigti, nustoti**} | **Pradėjo tvarstyti.** | {приставка результата не ставится||no result prefix here} |
+| {Настоящее время||Present tense} | **Dabar tvarsto.** | **Sutvarsto per minutę** {(каждый раз)||(every time)} |
 
 ### {Родительный падеж количества (после «много» и «потери»)||The genitive of quantity (after "plenty" and "loss")}
 

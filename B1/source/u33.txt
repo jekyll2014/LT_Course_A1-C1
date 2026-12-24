@@ -270,18 +270,20 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Действительное причастие прошедшего времени (сделавший)||The past active participle (having done)}
 
+{По-литовски||In Lithuanian}: *būtojo kartinio laiko veikiamasis dalyvis*
+
 {Берём прошедшее время без окончания: **gyven-o → gyven-ęs, gyven-usi**. У глаголов на **-yti** с прошедшим на **-ė** в женском роде **-iusi**: **matė → mačiusi, sakė → sakiusi**.||Take the past tense without its ending: **gyven-o → gyven-ęs, gyven-usi**. Verbs in **-yti** with the past in **-ė** have **-iusi** in the feminine: **matė → mačiusi, sakė → sakiusi**.}
 
 {Окончания:||The endings:}
 
-| | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {большинство глаголов||most verbs} | **-ęs** | **-usi** | **-ę** | **-usios** |
-| {глаголы на -yti, прошедшее на -ė||verbs in -yti with the past in -ė} | **-ęs** | **-iusi** | **-ę** | **-iusios** |
+| {Большинство глаголов||Most verbs} | **-ęs** | **-usi** | **-ę** | **-usios** |
+| {Глаголы на -yti, прошедшее на -ė||Verbs in -yti with the past in -ė} | **-ęs** | **-iusi** | **-ę** | **-iusios** |
 
 {Примеры:||Examples:}
 
-| {Когда||When} | {Форма||Form} | {Смысл||Meaning} |
+| {Когда||When} | {Форма||Form} | {Значение||Meaning} |
 |---|---|---|
 | **esu gyvenęs, gyvenusi** | {būti сейчас||būti, present} | {есть такой опыт||experience up to now} |
 | **buvau išėjęs, išėjusi** | {būti в прошлом||būti, past} | {раньше другого события||earlier than another past event} |
@@ -291,7 +293,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Приставки tebe-, nebe- и наречие ką tik (всё ещё, уже не, только что)||The prefixes tebe-, nebe- and the adverb ką tik (still, no longer, just)}
 
-| {Слово||Word} | {Пример||Example} | {Смысл||Meaning} |
+| {Слово||Word} | {Пример||Example} | {Значение||Meaning} |
 |---|---|---|
 | **tebe-** | **Jis tebedirba.** | {всё ещё работает||he still works} |
 | **nebe-** | **Jis nebedirba.** | {больше не работает||he no longer works} |

@@ -288,12 +288,12 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Роль||Role} | {Дружески||Friendly} | {Официально||Formal} |
 |---|---|---|
-| {добавить||to add} | **dar, taip pat** | **be to, maža to** |
-| {противопоставить||to contrast} | **bet, o** | **kita vertus, vis dėlto** |
-| {пояснить||to clarify} | **na, tai** | **kitaip tariant, tai yra** |
-| {пример||example} | **pavyzdžiui** | **kaip antai, tarkime** |
-| {вывод||conclusion} | **tai, tad** | **taigi, trumpai tariant** |
-| {мнение||opinion} | **man atrodo** | **mano manymu** |
+| {Добавить||To add} | **dar, taip pat** | **be to, maža to** |
+| {Противопоставить||To contrast} | **bet, o** | **kita vertus, vis dėlto** |
+| {Пояснить||To clarify} | **na, tai** | **kitaip tariant, tai yra** |
+| {Пример||Example} | **pavyzdžiui** | **kaip antai, tarkime** |
+| {Вывод||Conclusion} | **tai, tad** | **taigi, trumpai tariant** |
+| {Мнение||Opinion} | **man atrodo** | **mano manymu** |
 
 {Вводные обороты выделяются запятыми с двух сторон: **Tai, mano manymu, klaida.** После **taigi** и **tad** запятой нет.||Opinion phrases take commas on both sides: **Tai, mano manymu, klaida.** There is no comma after **taigi** and **tad**.}
 

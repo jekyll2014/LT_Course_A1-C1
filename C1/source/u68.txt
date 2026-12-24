@@ -310,27 +310,29 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Кто||Who} | {Форма||Form} | {Пример||Example} |
 |---|---|---|
-| {он||he} | **beišeinąs** | **Jis buvo beišeinąs, kai suskambo telefonas.** |
-| {она||she} | **beišeinanti** | **Buvau beišeinanti, kai prasidėjo pūga.** |
-| {они, м.||they, m.} | **beišeiną** | **Mudu buvome beišeiną.** |
-| {они, ж.||they, f.} | **beišeinančios** | **Mudvi buvome beišeinančios.** |
+| **jis** {(он)||(he)} | **beišeinąs** | **Jis buvo beišeinąs, kai suskambo telefonas.** |
+| **ji** {(она)||(she)} | **beišeinanti** | **Buvau beišeinanti, kai prasidėjo pūga.** |
+| **jie** {(они)||(they)} | **beišeiną** | **Mudu buvome beišeiną.** |
+| **jos** {(они, только женщины)||(they, women only)} | **beišeinančios** | **Mudvi buvome beišeinančios.** |
 
 {В разговоре то же говорят проще||In speech people say it more simply}: **Jau ėjau, kai…**
 
 ### {Двойственное число местоимений (для двоих)||The dual of pronouns (for two)}
 
-| | {мы двое||we two} | {вы двое||you two} | {они двое||they two} |
+{По-литовски||In Lithuanian}: *dviskaita*
+
+| | {Мы двое||We two} | {Вы двое||You two} | {Они двое||They two} |
 |---|---|---|---|
-| {именительный, мужской||nominative, masculine} | **mudu** | **judu** | **juodu** |
-| {именительный, женский||nominative, feminine} | **mudvi** | **judvi** | **jiedvi** |
-| {родительный||genitive} | **mudviejų** | **judviejų** | **juodviejų** |
-| {дательный||dative} | **mudviem** | **judviem** | **juodviem** |
+| {Именительный, мужской род||Nominative masculine} **kas?** {(кто?)||(who?)} | **mudu** | **judu** | **juodu** |
+| {Именительный, женский род||Nominative feminine} **kas?** {(кто?)||(who?)} | **mudvi** | **judvi** | **jiedvi** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **mudviejų** | **judviejų** | **juodviejų** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **mudviem** | **judviem** | **juodviem** |
 
 {Глагол обычный||The verb is the ordinary one}: **Mudu einame, judu tylite.** {В старых текстах есть и особое окончание||Old texts also have a special ending}: **einava, tylita**.
 
 ### {Старые падежи места (только узнавать)||The old cases of place (recognise only)}
 
-| {Форма||Form} | {Смысл||Meaning} | {Где живёт сегодня||Where it lives today} |
+| {Форма||Form} | {Значение||Meaning} | {Где живёт сегодня||Where it lives today} |
 |---|---|---|
 | **miškan, dangun, širdin** | {в лес, в небо, в сердце||into the forest, sky, heart} | **laukan, vidun, šalin** |
 | **vakarop, rudeniop** | {к вечеру, к осени||towards evening, autumn} | **galop, velniop** |
@@ -339,10 +341,10 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Знак||Sign} | {Когда||When} | {Пример||Example} |
 |---|---|---|
-| {тире||dash} | {вместо **yra**||instead of **yra**} | **Miškas – mano namai.** |
-| {двоеточие||colon} | {объяснение, перечень||explanation, list} | **Regi: žiburėlis.** |
-| {точка с запятой||semicolon} | {между длинными частями||between long parts} | **Temo; upelis čiurleno.** |
-| {кавычки||quotation marks} | {внизу и вверху||low, then high} | **„Eik artyn“, – tarė.** |
+| {Тире||Dash} | {вместо **yra**||instead of **yra**} | **Miškas – mano namai.** |
+| {Двоеточие||Colon} | {объяснение, перечень||explanation, list} | **Regi: žiburėlis.** |
+| {Точка с запятой||Semicolon} | {между длинными частями||between long parts} | **Temo; upelis čiurleno.** |
+| {Кавычки||Quotation marks} | {внизу и вверху||low, then high} | **„Eik artyn“, – tarė.** |
 
 {Слова к тексту: **galop** наконец; **velniop** к чёрту; **žiburėlis** огонёк; **tarti, tarė** молвить; **suskambėti, suskambo** зазвонить.||Words for the text: **galop** at last; **velniop** to hell; **žiburėlis** little light; **tarti, tarė** to say; **suskambėti, suskambo** to ring.}
 

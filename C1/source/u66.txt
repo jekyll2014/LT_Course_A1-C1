@@ -302,7 +302,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Двойное отрицание (два «не» дают сильное «да»)||The double negative (two negatives make a strong yes)}
 
-| {Фраза||Sentence} | {Смысл||Meaning} |
+| {Фраза||Sentence} | {Значение||Meaning} |
 |---|---|
 | **Nebuvo nė vieno, kuris nebūtų plojęs.** | {хлопали все||everybody clapped} |
 | **Negalėjau nesijuokti.** | {не мог не смеяться||I could not help laughing} |
@@ -324,11 +324,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Оттенок||Shade} | {Пример||Example} |
 |---|---|
-| {причина||cause} | **verkė iš džiaugsmo, dreba iš jaudulio** |
-| {признак||sign} | **pažino iš balso, iš eisenos** |
-| {материал||material} | **smuikas iš klevo** |
-| {часть группы||part of a group} | **vienas iš solistų** |
-| {способ||manner} | **iš širdies, iš atminties, iš naujo** |
+| {Причина||Cause} | **verkė iš džiaugsmo, dreba iš jaudulio** |
+| {Признак||Sign} | **pažino iš balso, iš eisenos** |
+| {Материал||Material} | **smuikas iš klevo** |
+| {Часть группы||Part of a group} | **vienas iš solistų** |
+| {Способ||Manner} | **iš širdies, iš atminties, iš naujo** |
 
 ### {Суффиксы **-smas, -sena**||The suffixes **-smas, -sena**}
 

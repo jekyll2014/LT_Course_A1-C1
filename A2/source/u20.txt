@@ -147,7 +147,7 @@ __{Текст. Блины с ягодами||Text. Pancakes with berries}__
 
 __{Читаем вслух: с чем?||Read aloud: with what?}__
 
-| {Один||One} | {Много||Many} |
+| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} |
 |---|---|
 | **pyragas su obuoliu** | **pyragas su obuoliais** |
 | **sriuba su grybu** | **sriuba su grybais** |
@@ -220,9 +220,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ## {Шаг 3. Новая грамматика||Step 3. New grammar}
 
-### {Творительный падеж множественного числа (с чем? с кем?)||The instrumental plural (with what? with whom?)}
+### {Творительный падеж множественного числа (su kuo? с кем? с чем?)||The instrumental plural (su kuo? with whom? with what?)}
 
-| {Окончание||Ending} | {Один||One} | {Много||Many} |
+{По-литовски||In Lithuanian}: *daugiskaitos įnagininkas*
+
+| {Окончание||Ending} | {Творительный, единственное число||Instrumental singular} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | {Творительный, множественное число||Instrumental plural} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} |
 |---|---|---|
 | **-ais** | **su grybu** | **su grybais** |
 | **-iais** | **su obuoliu, su svečiu** | **su obuoliais, su svečiais** |
@@ -345,12 +347,12 @@ EX 16 5 {Мой рецепт||My recipe}. {Восемь-десять предл�
 | 2 | {Послушайте||Listen}. {Что уже сделано?||What is already done?} | 1 | {Слова||Words} |
 | 3 | {Что значит **keptuvė**?||What does **keptuvė** mean?} | 1 | {Слова||Words} |
 | 4 | {Из этого делают тесто||You make dough from this}: **krapai / miltai / pipirai** | 1 | {Слова||Words} |
-| 5 | **Košė su avietėmis / avietės.** | 2 | {С чем?||Instrumental} |
+| 5 | **Košė su avietėmis / avietės.** | 2 | {Творительный||Instrumental} |
 | 6 | **Dabar pjaustau / supjaustau dešrą.** | 2 | {Пары||Pairs} |
 | 7 | **Jau gėriau / išgėriau kavą, kavos nėra.** | 2 | {Пары||Pairs} |
-| 8 | **su** + riešutai → … | 3 | {С чем?||Instrumental} |
-| 9 | **su** + draugės → … | 3 | {С кем?||Instrumental} |
-| 10 | **su** + pusbroliai → … | 3 | {С кем?||Instrumental} |
+| 8 | **su** + riešutai → … | 3 | {Творительный||Instrumental} |
+| 9 | **su** + draugės → … | 3 | {Творительный||Instrumental} |
+| 10 | **su** + pusbroliai → … | 3 | {Творительный||Instrumental} |
 | 11 | **į** + dubuo → … | 3 | {Слова-исключения||Special words} |
 | 12 | **Vakar Tomas … vakarienę.** (pagaminti) | 3 | {Глаголы||Verbs} |
 | 13 | {Составьте||Put in order}: **orkaitėje / kepa / pyragas** | 4 | {Фразы||Phrases} |

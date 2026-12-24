@@ -250,7 +250,7 @@ __{Текст. Лестница в никуда||Text. Stairs to nowhere}__
 
 __{Читаем вслух: здание в одной фразе||Read aloud: a building in one phrase}__
 
-| {Что||What} | {Чем: творительный||Feature: instrumental} | {Прибавка: **su**||Extra: **su**} |
+| {Что||What} | {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | {Прибавка: **su** + творительный||Extra: **su** + instrumental} |
 |---|---|---|
 | **bažnyčia** | **smailiais bokštais** | **su varpine** |
 | **vila** | **mėlynomis langinėmis** | **su veranda** |
@@ -306,7 +306,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Признак, без которого вещь не представить, стоит в творительном без предлога, обычно с прилагательным. Отдельная прибавка: **su**.||A feature that belongs to the thing takes the bare instrumental, usually with an adjective. A separate extra takes **su**.}
 
-| {Признак||Feature} | {Прибавка||Extra} |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | {Прибавка: **su** + творительный||Extra: **su** + instrumental} **su kuo?** {(с чем?)||(with what?)} |
 |---|---|
 | **namas raudonu stogu** | **namas su garažu** |
 | **senukas pilku paltu** | **senukas su šunimi** |
@@ -329,11 +329,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Падеж||Case} | {Окончание||Ending} | **naudotis → naudojimasis** |
 |---|---|---|
-| {Им.||Nom.} | **-imasis** | **naudojimasis** |
-| {Род.||Gen.} | **-imosi** | **naudojimosi** |
-| {Дат.||Dat.} | **-imuisi** | **naudojimuisi** |
-| {Вин.||Acc.} | **-imąsi** | **naudojimąsi** |
-| {Тв.||Ins.} | **-imusi** | **naudojimusi** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **-imasis** | **naudojimasis** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **-imosi** | **naudojimosi** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **-imuisi** | **naudojimuisi** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **-imąsi** | **naudojimąsi** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **-imusi** | **naudojimusi** |
 
 {Местного падежа и множественного числа почти не бывает.||The locative and the plural are hardly ever used.}
 

@@ -154,13 +154,13 @@ EX 5 1 {Соедините страну и людей||Match the country and the
 
 ### {Глагол būti: я есть, ты есть||The verb būti: I am, you are}
 
-| | {да||yes} | {нет||no} |
+| | {Да||Yes} | {Нет||No} |
 |---|---|---|
-| **aš** | **esu** | **nesu** |
-| **tu** | **esi** | **nesi** |
-| **jis, ji, jie, jos** | **yra** | **nėra** |
-| **mes** | **esame** | **nesame** |
-| **jūs** | **esate** | **nesate** |
+| **aš** {(я)||(I)} | **esu** | **nesu** |
+| **tu** {(ты)||(you, one person)} | **esi** | **nesi** |
+| **jis, ji, jie, jos** {(он, она, они)||(he, she, they)} | **yra** | **nėra** |
+| **mes** {(мы)||(we)} | **esame** | **nesame** |
+| **jūs** {(вы)||(you, several or polite)} | **esate** | **nesate** |
 
 {Для «он», «она» и «они» форма одна: **yra**. В отрицании **ne** сливается с глаголом, а вместо «ne yra» говорят **nėra**.||One form, **yra**, serves he, she and they. In the negative, **ne** joins the verb, and instead of "ne yra" people say **nėra**.}
 
@@ -175,14 +175,18 @@ EX 5 1 {Соедините страну и людей||Match the country and the
 
 ### {Мужской и женский род||Masculine and feminine}
 
+{По-литовски||In Lithuanian}: *vyriškoji ir moteriškoji giminė*
+
 | {Род||Gender} | {Окончание||Ending} | {Знакомые слова||Words you know} |
 |---|---|---|
-| {мужской||masculine} | -as, -is | **rytas**, **vardas**, **žodis**, **draugas**, **lietuvis** |
-| {женский||feminine} | -a, -ė | **diena**, **kava**, **upė**, **draugė**, **lietuvė** |
+| **jis** {(он, мужской род)||(he, masculine)} | -as, -is | **rytas**, **vardas**, **žodis**, **draugas**, **lietuvis** |
+| **ji** {(она, женский род)||(she, feminine)} | -a, -ė | **diena**, **kava**, **upė**, **draugė**, **lietuvė** |
 
 {Среднего рода у существительных нет.||Every noun is one or the other; there is no "it" gender.}
 
 ### {Звательный падеж (как позвать по имени)||The vocative case (calling someone by name)}
+
+{По-литовски||In Lithuanian}: *šauksmininkas*
 
 | {Имя||Name} | {Зовём||Calling} | {Правило||Rule} |
 |---|---|---|

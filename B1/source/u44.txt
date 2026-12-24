@@ -192,14 +192,14 @@ __{Текст. Сто подписчиков||Text. A hundred followers}__
 
 __{Читаем вслух: читающий во всех падежах||Read aloud: reading, in every case}__
 
-| {Падеж||Case} | {Он||He} | {Она||She} |
+| {Падеж||Case} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
-| {кто?||who?} | **skaitantis vyras** | **skaitanti moteris** |
-| {чей?||whose?} | **skaitančio vyro** | **skaitančios moters** |
-| {кому?||to whom?} | **skaitančiam vyrui** | **skaitančiai moteriai** |
-| {кого?||whom?} | **skaitantį vyrą** | **skaitančią moterį** |
-| {с кем?||with whom?} | **su skaitančiu vyru** | **su skaitančia moterimi** |
-| {они||they} | **skaitantys vyrai** | **skaitančios moterys** |
+| {Именительный||Nominative} **kas?** {(кто? что?)||(who? what?)} | **skaitantis vyras** | **skaitanti moteris** |
+| {Родительный||Genitive} **kieno?** {(чей?)||(whose?)} | **skaitančio vyro** | **skaitančios moters** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **skaitančiam vyrui** | **skaitančiai moteriai** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **skaitantį vyrą** | **skaitančią moterį** |
+| {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **su skaitančiu vyru** | **su skaitančia moterimi** |
+| {Именительный, множественное число||Nominative plural} **kas?** {(кто? что?)||(who? what?)} | **skaitantys vyrai** | **skaitančios moterys** |
 
 __{Читаем вслух: ещё раз||Read aloud: once more}__
 
@@ -320,11 +320,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Действительное причастие настоящего времени (читающий вместо kuris)||The present active participle (reading instead of kuris)}
 
+{По-литовски||In Lithuanian}: *esamojo laiko veikiamasis dalyvis*
+
 {Возьмите вторую главную форму, ту же, что для настоящего времени, и замените окончание.||Take the second main form, the one used for the present tense, and change the ending.}
 
 {Окончания:||The endings:}
 
-| {Вторая форма||Second form} | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+| {Вторая главная форма||Second main form} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
 | **-a, -o** | **-antis** | **-anti** | **-antys** | **-ančios** |
 | **-ia** | **-iantis** | **-ianti** | **-iantys** | **-iančios** |
@@ -332,7 +334,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| {Вторая форма||Second form} | {Он||He} | {Она||She} | {Чей? он, она||Whose? he, she} |
+| {Вторая главная форма||Second main form} | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | {Родительный||Genitive} **kieno?** {(чей? он, она)||(whose? he, she)} |
 |---|---|---|---|
 | **skaito** | **skaitantis** | **skaitanti** | **skaitančio, skaitančios** |
 | **dirba** | **dirbantis** | **dirbanti** | **dirbančio, dirbančios** |
@@ -343,7 +345,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Неопределённые местоимения (кто-то, кто-нибудь, кто угодно)||Indefinite pronouns (someone, anyone, whoever)}
 
-| {Ряд||Set} | {Смысл||Meaning} | {Пример||Example} |
+{По-литовски||In Lithuanian}: *neapibrėžtiniai įvardžiai*
+
+| {Ряд||Set} | {Значение||Meaning} | {Пример||Example} |
 |---|---|---|
 | **kažkas, kažkur, kažkada** | {есть, но я не знаю||it exists, but I do not know which} | **Kažkas skambino.** |
 | **kas nors, kur nors, kada nors** | {всё равно какой, вопрос, просьба||any one, questions, requests} | **Ar kas nors skambino?** |

@@ -367,7 +367,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Союзы kol и tol: пока… до тех пор||The conjunctions kol and tol: as long as}
 
-| {Литовский||Lithuanian} | {Смысл||Meaning} |
+| {По-литовски||Lithuanian} | {Значение||Meaning} |
 |---|---|
 | **Kol lijo, (tol) beržyne laukėme saulės.** | {пока шёл||while it was raining} |
 | **Tol ieškojo, kol rado.** | {до тех пор, пока не: по-литовски без «не»||until: no "not" in Lithuanian} |

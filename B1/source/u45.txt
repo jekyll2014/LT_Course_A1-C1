@@ -338,9 +338,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Кто варит? Кто режет?||Who boils? Who cuts?} | {Форма||Form} |
 |---|---|
-| {я и я||I and I} | **Virdama sriubą, pjaustau duoną.** |
-| {картошка и вы||the potatoes and you} | **Bulvėms verdant, supjaustykite svogūną.** |
-| {я и муж||I and my husband} | **Man verdant sriubą, vyras pjausto duoną.** |
+| {Я и я||I and I} | **Virdama sriubą, pjaustau duoną.** |
+| {Картошка и вы||The potatoes and you} | **Bulvėms verdant, supjaustykite svogūną.** |
+| {Я и муж||I and my husband} | **Man verdant sriubą, vyras pjausto duoną.** |
 
 {В рецептах чаще всего второе: варится одно, вы делаете другое. Ошибка **Virdamos bulvės, supjaustykite…** означала бы, что картошка режет лук.||Recipes mostly need the second: one thing cooks while you do another. **Virdamos bulvės…** would mean the potatoes are cutting the onion.}
 

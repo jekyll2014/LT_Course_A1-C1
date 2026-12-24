@@ -62,7 +62,7 @@ ENDWORDS
 
 ### {Слова-исключения этого урока||Special words in this unit}
 
-| {Знак||Mark} | {Что особенного||What is special} | {Один||One} | {Много||Many} |
+| {Знак||Mark} | {Что особенного||What is special} | {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} |
 |---|---|---|---|
 | E2 | {две основы, как «человек» и «люди»||two stems, like "person" and "people"} | **žmogus** | **žmonės** |
 | E3 | {на -is, но женский род||ends in -is but is feminine} | **moteris** | **moterys** |
@@ -124,7 +124,7 @@ __{Текст. Класс Оксаны||Text. Oksana's classroom}__
 
 __{Читаем вслух: один и много||Read aloud: one and many}__
 
-| {Один||One} | {Много||Many} |
+| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} |
 |---|---|
 | **vienas senas stalas, viena bloga kėdė** | **trys seni stalai, trys blogos kėdės** |
 | **vienas įdomus paveikslas, viena įdomi knyga** | **du įdomūs paveikslai, dvi įdomios knygos** |
@@ -175,7 +175,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Множественное число||The plural}
 
-| {Один||One} | {Много||Many} | {Примеры||Examples} |
+{По-литовски||In Lithuanian}: *daugiskaita*
+
+| {Единственное число (один)||Singular (one)} | {Множественное число (много)||Plural (many)} | {Примеры||Examples} |
 |---|---|---|
 | -as | -ai | **stalas → stalai, langas → langai** |
 | -is, -ys | -iai | **brolis → broliai, kambarys → kambariai** |
@@ -189,9 +191,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Прилагательные: род и число||Adjectives: gender and number}
 
+{По-литовски||In Lithuanian}: *būdvardžiai*
+
 {Окончания:||The endings:}
 
-| {Он||He} | {Она||She} | {Они||They (men, mixed)} | {Они (женский род)||They (women)} |
+| **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|
 | **-as** | **-a** | **-i** | **-os** |
 | **-us** | **-i** | **-ūs** | **-ios** |
@@ -199,7 +203,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 {Примеры:||Examples:}
 
-| | {Он||He} | {Она||She} | {Они||They (men, mixed)} | {Они (женский род)||They (women)} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
 | -as | **geras** | **gera** | **geri** | **geros** |
 | -us | **gražus** | **graži** | **gražūs** | **gražios** |
@@ -211,7 +215,9 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Числа 1–9: мужской и женский род||Numbers 1 to 9: masculine and feminine}
 
-| | {мужской||masculine} | {женский||feminine} |
+{По-литовски||In Lithuanian}: *skaitvardžiai*
+
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} |
 |---|---|---|
 | 1 | **vienas** | **viena** |
 | 2 | **du** | **dvi** |

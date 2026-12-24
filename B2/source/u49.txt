@@ -208,7 +208,7 @@ __{Текст. Лестница без верха||Text. A ladder without a top}
 
 __{Читаем вслух: я это уже сделал||Read aloud: I have done it}__
 
-| {Время||Tense} | {Пример||Example} | {Смысл||Meaning} |
+| {Время||Tense} | {Пример||Example} | {Значение||Meaning} |
 |---|---|---|
 | **esu + -ęs, -usi** | **Esu vadovavusi komandai.** | {опыт: такое в моей жизни было||experience: it has happened in my life} |
 | **buvau + -ęs, -usi** | **Iki pietų buvau parašiusi ataskaitą.** | {раньше другого момента в прошлом||before another moment in the past} |
@@ -283,17 +283,17 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Составные времена глагола (būti + причастие на -ęs, -usi)||Compound tenses (būti + the participle in -ęs, -usi)}
 
-| | {опыт||experience} | {раньше прошлого||before the past} | {до будущего||before the future} | {могло быть||would have} |
+| | {Опыт||Experience} | {Раньше прошлого||Before the past} | {До будущего||Before the future} | {Могло быть||Would have} |
 |---|---|---|---|---|
-| **aš**, {мужчина||man} | **esu dirbęs** | **buvau dirbęs** | **būsiu baigęs** | **būčiau baigęs** |
-| **aš**, {женщина||woman} | **esu dirbusi** | **buvau dirbusi** | **būsiu baigusi** | **būčiau baigusi** |
-| **mes** | **esame dirbę, dirbusios** | **buvome dirbę, dirbusios** | **būsime baigę, baigusios** | **būtume baigę, baigusios** |
+| **aš** {(я, мужчина)||(I, a man)} | **esu dirbęs** | **buvau dirbęs** | **būsiu baigęs** | **būčiau baigęs** |
+| **aš** {(я, женщина)||(I, a woman)} | **esu dirbusi** | **buvau dirbusi** | **būsiu baigusi** | **būčiau baigusi** |
+| **mes** {(мы)||(we)} | **esame dirbę, dirbusios** | **buvome dirbę, dirbusios** | **būsime baigę, baigusios** | **būtume baigę, baigusios** |
 
 {Причастие согласуется с тем, кто делает: **Ona buvo parašiusi, Jonas buvo parašęs, mes buvome parašę.** «Не» ставится у **būti**: **nesu buvęs, nebuvau girdėjusi**.||The participle agrees with the doer: **Ona buvo parašiusi, Jonas buvo parašęs, mes buvome parašę.** The "not" goes on **būti**: **nesu buvęs, nebuvau girdėjusi**.}
 
 ### {Простое или составное время?||A simple or a compound tense?}
 
-| {Простое прошедшее||Simple past} | {Составное||Compound} |
+| {Прошедшее однократное||Simple past} | {Составное||Compound} |
 |---|---|
 | **Vakar rašiau ataskaitą.** {что делал||what I did} | **Kai atėjai, jau buvau ją parašęs.** {было готово раньше||it was ready earlier} |
 | **1999 metais gyvenau Rygoje.** {когда||when} | **Esu gyvenęs Rygoje.** {такое было, когда именно, неважно||it has happened, no matter when} |

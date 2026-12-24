@@ -276,25 +276,27 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Косвенное наклонение (пересказ с причастием)||The indirect mood (reporting with a participle)}
 
+{По-литовски||In Lithuanian}: *netiesioginė nuosaka*
+
 {Если тот, кто говорит, и тот, о ком речь, это одно лицо, вместо **kad** можно поставить причастие в именительном падеже. Оно согласуется с подлежащим.||When the speaker talks about himself or herself, a nominative participle can replace **kad**. It agrees with the subject.}
 
 {Окончания:||The endings:}
 
-| | {настоящее: вторая форма на -a, -o||present: second form in -a, -o} | {настоящее: на -i||present: in -i} | {прошедшее||past} |
+| | {Настоящее: вторая форма на -a, -o||Present: second form in -a, -o} | {Настоящее: на -i||Present: in -i} | {Прошедшее||Past} |
 |---|---|---|---|
-| **jis** | **-ąs** | **-įs** | **-ęs** |
-| **ji** | **-anti** | **-inti** | **-usi** |
-| **jie** | **-ą** | **-į** | **-ę** |
-| **jos** | **-ančios** | **-inčios** | **-usios** |
+| **jis** {(он)||(he)} | **-ąs** | **-įs** | **-ęs** |
+| **ji** {(она)||(she)} | **-anti** | **-inti** | **-usi** |
+| **jie** {(они)||(they)} | **-ą** | **-į** | **-ę** |
+| **jos** {(они, только женщины)||(they, women only)} | **-ančios** | **-inčios** | **-usios** |
 
 {Примеры:||Examples:}
 
 | {Кто||Who} | {Настоящее||Present} | {Прошедшее||Past} |
 |---|---|---|
-| **jis** | **sakosi žinąs** | **sakosi matęs** |
-| **ji** | **sakosi žinanti** | **sakosi mačiusi** |
-| **jie** | **sakosi žiną** | **sakosi matę** |
-| **jos** | **sakosi žinančios** | **sakosi mačiusios** |
+| **jis** {(он)||(he)} | **sakosi žinąs** | **sakosi matęs** |
+| **ji** {(она)||(she)} | **sakosi žinanti** | **sakosi mačiusi** |
+| **jie** {(они)||(they)} | **sakosi žiną** | **sakosi matę** |
+| **jos** {(они, только женщины)||(they, women only)} | **sakosi žinančios** | **sakosi mačiusios** |
 
 {Глаголы: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. В настоящем времени мужской род короткий: **žinąs, dirbąs, esąs**.||Verbs: **sakosi, tvirtina, teigia, prisipažįsta, neigia**. In the present the masculine is short: **žinąs, dirbąs, esąs**.}
 
@@ -303,12 +305,12 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {Средство||Means} | {Пример||Example} | {Что слышит собеседник||What the listener hears} |
 |---|---|---|
 | **esą, neva, tariamai** | **Jis esą sirgęs.** | {так говорят, я не ручаюсь||so they say, I do not vouch for it} |
-| {причастие вместо глагола||a participle instead of a verb} | **Direktorius pabėgęs.** | {по слухам||by hearsay} |
+| {Причастие вместо глагола||A participle instead of a verb} | **Direktorius pabėgęs.** | {по слухам||by hearsay} |
 | **pasak, anot** | **Anot tyrėjos, jis kaltas.** | {источник назван||the source is named} |
 
 ### {Страдательный залог без деятеля: **-ta, -ma**||The neuter passive: **-ta, -ma**}
 
-| {Форма||Form} | {Пример||Example} | {Смысл||Meaning} |
+| {Форма||Form} | {Пример||Example} | {Значение||Meaning} |
 |---|---|---|
 | **-ta** + {родительный||genitive} | **Čia būta žmonių. Palikta pėdsakų.** | {судя по следам||judging by the traces} |
 | **-ta** | **Įsilaužta naktį. Nieko nerasta.** | {сделано, кем, неизвестно||done, by whom is unknown} |

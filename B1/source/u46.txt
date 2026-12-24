@@ -201,7 +201,7 @@ __{Текст. Год по-литовски||Text. The Lithuanian year}__
 
 __{Читаем вслух: хотя||Read aloud: although}__
 
-| {Литовский||Lithuanian} | {Смысл||Meaning} |
+| {По-литовски||Lithuanian} | {Значение||Meaning} |
 |---|---|
 | **Nors lijo, visi atėjo į šventę.** | {хотя||although} |
 | **Nors ir pavargęs, jis šoko.** | {хоть и||even though} |
@@ -353,10 +353,10 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Падеж||Case} | **visi** | **kiekvienas** | **niekas** |
 |---|---|---|---|
-| {кого? чего?||of whom?} | **visų** | **kiekvieno** | **nieko** |
-| {кому?||to whom?} | **visiems** | **kiekvienam** | **niekam** |
-| {кого? (винительный)||whom?} | **visus** | **kiekvieną** | **nieko** {(с **ne-**)||(with **ne-**)} |
-| {с кем?||with whom?} | **su visais** | **su kiekvienu** | **su niekuo** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **visų** | **kiekvieno** | **nieko** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **visiems** | **kiekvienam** | **niekam** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **visus** | **kiekvieną** | **nieko** {(с **ne-**)||(with **ne-**)} |
+| {Творительный||Instrumental} **su kuo?** {(с кем? с чем?)||(with whom? with what?)} | **su visais** | **su kiekvienu** | **su niekuo** |
 
 {**Kiekvienas** с глаголом в единственном числе, **visi** во множественном. С **niekas** всегда **ne-**.||**Kiekvienas** goes with a singular verb, **visi** with the plural. **Niekas** always needs **ne-**.}
 

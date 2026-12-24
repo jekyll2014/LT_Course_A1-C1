@@ -295,7 +295,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 | {Что||What} | {С чем||With what} | {Пример||Example} |
 |---|---|---|
 | **nors** | {предложение||a clause} | **Nors lijo, minia stovėjo.** |
-| **nepaisant, nežiūrint** | {родительный||the genitive} | **Nepaisant lietaus, minia stovėjo.** |
+| **nepaisant, nežiūrint** | {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **Nepaisant lietaus, minia stovėjo.** |
 | **kad ir** | {слово или предложение||a word or a clause} | **Kad ir silpna, ji nepasidavė.** |
 | **kad ir kaip, kad ir kas** | {условное или изъявительное||conditional or indicative} | **Kad ir kas nutiktų, būsime kartu.** |
 

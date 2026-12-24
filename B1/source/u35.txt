@@ -277,23 +277,25 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Полупричастие (делая)||The half-participle, pusdalyvis (while doing)}
 
+{По-литовски||In Lithuanian}: *pusdalyvis*
+
 {Берём инфинитив без **-ti** и добавляем окончание: **ei-ti → eidamas**. Оба действия делает **один и тот же человек**.||Take the infinitive without **-ti** and add the ending: **ei-ti → eidamas**. Both actions are done by **the same person**.}
 
 {Окончания:||The endings:}
 
-| | {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+| | **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|---|
-| {обычные||plain verbs} | **-damas** | **-dama** | **-dami** | **-damos** |
-| {возвратные||reflexive verbs} | **-damasis** | **-damasi** | **-damiesi** | **-damosi** |
+| {Обычные||Plain verbs} | **-damas** | **-dama** | **-dami** | **-damos** |
+| {Возвратные||Reflexive verbs} | **-damasis** | **-damasi** | **-damiesi** | **-damosi** |
 
 {Примеры:||Examples:}
 
 | {Кто||Who} | {Пример||Example} |
 |---|---|
-| **jis** | **Jonas valgydamas skaito.** |
-| **ji** | **Ona valgydama skaito.** |
-| **jie** | **Vaikai valgydami juokiasi.** |
-| **jos** | **Merginos valgydamos šneka.** |
+| **jis** {(он)||(he)} | **Jonas valgydamas skaito.** |
+| **ji** {(она)||(she)} | **Ona valgydama skaito.** |
+| **jie** {(они)||(they)} | **Vaikai valgydami juokiasi.** |
+| **jos** {(они, только женщины)||(they, women only)} | **Merginos valgydamos šneka.** |
 
 {У возвратных глаголов **-si** уходит в конец: **mokytis → mokydamasis, mokydamasi**.||With reflexive verbs **-si** moves to the end: **mokytis → mokydamasis, mokydamasi**.}
 

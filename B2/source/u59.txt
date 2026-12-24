@@ -300,8 +300,8 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Где||Where} | {Запятая||Comma} | {Пример||Example} |
 |---|---|---|
-| {перед словом||before the noun} | {нет||none} | **Mokytojos nutapyta freska dingo.** |
-| {после слова||after the noun} | {с двух сторон||on both sides} | **Freska, nutapyta mokytojos, dingo.** |
+| {Перед словом||Before the noun} | {нет||none} | **Mokytojos nutapyta freska dingo.** |
+| {После слова||After the noun} | {с двух сторон||on both sides} | **Freska, nutapyta mokytojos, dingo.** |
 
 ### {Когда причастие нельзя||When a participle will not do}
 

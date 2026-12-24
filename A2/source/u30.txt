@@ -250,23 +250,25 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Местоимения во всех падежах||Pronouns in all cases}
 
-| | **aš** | **tu** | **mes** | **jūs** | {себя||oneself} |
+{По-литовски||In Lithuanian}: *asmeniniai įvardžiai*
+
+| | **aš** {(я)||(I)} | **tu** {(ты)||(you, one person)} | **mes** {(мы)||(we)} | **jūs** {(вы)||(you, several or polite)} | {Себя||Oneself} |
 |---|---|---|---|---|---|
-| {родительный||genitive} | **manęs** | **tavęs** | **mūsų** | **jūsų** | **savęs** |
-| {дательный||dative} | **man** | **tau** | **mums** | **jums** | **sau** |
-| {винительный||accusative} | **mane** | **tave** | **mus** | **jus** | **save** |
-| {творительный||instrumental} | **manimi** | **tavimi** | **mumis** | **jumis** | **savimi** |
-| {местный||locative} | **manyje** | **tavyje** | **mumyse** | **jumyse** | **savyje** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **manęs** | **tavęs** | **mūsų** | **jūsų** | **savęs** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **man** | **tau** | **mums** | **jums** | **sau** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **mane** | **tave** | **mus** | **jus** | **save** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **manimi** | **tavimi** | **mumis** | **jumis** | **savimi** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **manyje** | **tavyje** | **mumyse** | **jumyse** | **savyje** |
 
 {Он, она, они:||He, she, they:}
 
-| | **jis** | **ji** | **jie** | **jos** |
+| | **jis** {(он)||(he)} | **ji** {(она)||(she)} | **jie** {(они)||(they)} | **jos** {(они, только женщины)||(they, women only)} |
 |---|---|---|---|---|
-| {родительный||genitive} | **jo** | **jos** | **jų** | **jų** |
-| {дательный||dative} | **jam** | **jai** | **jiems** | **joms** |
-| {винительный||accusative} | **jį** | **ją** | **juos** | **jas** |
-| {творительный||instrumental} | **juo** | **ja** | **jais** | **jomis** |
-| {местный||locative} | **jame** | **joje** | **juose** | **jose** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **jo** | **jos** | **jų** | **jų** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **jam** | **jai** | **jiems** | **joms** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **jį** | **ją** | **juos** | **jas** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **juo** | **ja** | **jais** | **jomis** |
+| {Местный||Locative} **kur?** {(где?)||(where?)} | **jame** | **joje** | **juose** | **jose** |
 
 {**Mano draugas** «мой друг», но **be manęs** «без меня»: **mano** отвечает на вопрос «чей».||**Mano draugas** is "my friend", but **be manęs** is "without me": **mano** answers "whose".}
 

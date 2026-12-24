@@ -27,7 +27,7 @@ susižavė́ti, susìžavi, susižavė́jo|увлечься (кем)|to be taken
 įsimylė́ti, įsimýli, įsimylė́jo|влюбиться (в кого)|to fall in love (with)|
 apkabìnti, apkabìna, apkabìno|обнять|to hug|
 bučiúoti, bučiúoja, bučiãvo|целовать|to kiss|
-neapkę̃sti, neapkeñčia, neàpkentė|ненавидеть (кого: род.)|to hate (genitive)|
+neapkę̃sti, neapkeñčia, neàpkentė|ненавидеть (+ родительный)|to hate (genitive)|
 kivir̃čytis, kivir̃čijasi, kivir̃čijosi|ссориться|to quarrel|
 susibárti, susìbara, susìbarė|поругаться|to have a row|
 įžeĩsti, įžeĩdžia, į̃žeidė|оскорбить|to insult|
@@ -39,9 +39,9 @@ prisipažìnti, prisipažį́sta, prisipažìno|признаться|to confess|
 išsikalbė̃ti, išsìkalba, išsikalbė́jo|выговориться|to talk it out|
 išklausýti, išklaũso, išklaũsė|выслушать|to hear out|
 pagúosti, pagúodžia, pagúodė|утешить|to comfort|
-užjaũsti, užjaũčia, ùžjautė|сочувствовать (кому: вин.)|to sympathise with (accusative)|
+užjaũsti, užjaũčia, ùžjautė|сочувствовать (+ винительный)|to sympathise with (accusative)|
 prieštaráuti, prieštaráuja, prieštarãvo|возражать|to object|
-priekaištáuti, priekaištáuja, priekaištãvo|упрекать (кого: дат.)|to reproach (dative)|
+priekaištáuti, priekaištáuja, priekaištãvo|упрекать (+ дательный)|to reproach (dative)|
 rė̃kti, rė̃kia, rė̃kė|орать|to yell|
 šaũkti, šaũkia, šaũkė|кричать; звать|to shout; to call|
 pértraukti, pértraukia, pértraukė|перебить|to interrupt|
@@ -209,10 +209,10 @@ __{Читаем вслух: чувство и падеж||Read aloud: the feelin
 
 | {Падеж||Case} | {Глаголы||Verbs} | {Пример||Example} |
 |---|---|---|
-| {родительный||genitive} | **ilgėtis, pasiilgti, bijoti, išsigąsti, neapkęsti, pavydėti** | **Ilgiuosi draugų. Išsigandau šuns.** |
-| {творительный||instrumental} | **džiaugtis, didžiuotis, žavėtis, stebėtis, pasitikėti** | **Džiaugiuosi jų laiškais. Didžiuojuosi dukra.** |
-| {винительный||accusative} | **mylėti, įsimylėti, užjausti, įžeisti, apgauti** | **Įsimylėjau aktorę. Užjaučiu tave.** |
-| {дательный||dative} | **priekaištauti, prieštarauti, keršyti, atleisti, jausti (ką kam)** | **Atleidau broliui. Nekeršyk jam.** |
+| {Родительный||Genitive} **ko?** {(кого? чего?)||(of whom? of what?)} | **ilgėtis, pasiilgti, bijoti, išsigąsti, neapkęsti, pavydėti** | **Ilgiuosi draugų. Išsigandau šuns.** |
+| {Творительный||Instrumental} **kuo?** {(кем? чем?)||(by whom? with what?)} | **džiaugtis, didžiuotis, žavėtis, stebėtis, pasitikėti** | **Džiaugiuosi jų laiškais. Didžiuojuosi dukra.** |
+| {Винительный||Accusative} **ką?** {(кого? что?)||(whom? what?)} | **mylėti, įsimylėti, užjausti, įžeisti, apgauti** | **Įsimylėjau aktorę. Užjaučiu tave.** |
+| {Дательный||Dative} **kam?** {(кому? чему?)||(to whom? to what?)} | **priekaištauti, prieštarauti, keršyti, atleisti, jausti (ką kam)** | **Atleidau broliui. Nekeršyk jam.** |
 | **ant** + {родительный||genitive} | **pykti, supykti, rėkti, šaukti** | **Pykstu ant tavęs.** |
 | **iš** + {родительный||genitive} | **juoktis, šaipytis, tyčiotis** | **Nesišaipyk iš manęs!** |
 
@@ -280,12 +280,12 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Значение||Meaning} | {Без **-si**||Without **-si**} | {С **-si**||With **-si**} |
 |---|---|---|
-| {себя||oneself} | **prausti vaiką** | **praustis** |
-| {друг друга||each other} | **bučiuoti mamą** | **bučiuotis, apsikabinti, kivirčytis** |
-| {для себя||for oneself} | **pirkti duonos** | **pirktis batus** |
-| {само собой||by itself} | **atidaryti duris** | **durys atsidarė** |
-| {обычай, свойство||habit, quality} | **šuo įkando** | **šuo kandžiojasi** {(кусается)||(it bites)} |
-| {без **-si** не бывает||never without it} | | **juoktis, šypsotis, didžiuotis, stebėtis** |
+| {Себя||Oneself} | **prausti vaiką** | **praustis** |
+| {Друг друга||Each other} | **bučiuoti mamą** | **bučiuotis, apsikabinti, kivirčytis** |
+| {Для себя||For oneself} | **pirkti duonos** | **pirktis batus** |
+| {Само собой||By itself} | **atidaryti duris** | **durys atsidarė** |
+| {Обычай, свойство||Habit, quality} | **šuo įkando** | **šuo kandžiojasi** {(кусается)||(it bites)} |
+| {Без **-si** не бывает||Never without it} | | **juoktis, šypsotis, didžiuotis, stebėtis** |
 
 {Смысл может измениться: **įžeisti** «обидеть», **įsižeisti** «обидеться». После приставки **-si-** стоит в середине: **nu-si-šypsoti, ne-si-šaipyk**.||The meaning may shift: **įžeisti** is to insult, **įsižeisti** to take offence. After a prefix **-si-** sits in the middle: **nu-si-šypsoti, ne-si-šaipyk**.}
 

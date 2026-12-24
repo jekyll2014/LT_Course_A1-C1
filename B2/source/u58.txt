@@ -279,11 +279,13 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 ### {Причастие необходимости на **-tinas** (что нужно сделать)||The participle of necessity in **-tinas** (what must be done)}
 
+{По-литовски||In Lithuanian}: *reikiamybės dalyvis*
+
 {От инфинитива: **spręs-ti → spręstinas**. Значит «то, что следует (или стоит) сделать». Согласуется с существительным.||From the infinitive: **spręs-ti → spręstinas**. It means "to be done" or "worth doing" and agrees with its noun.}
 
 {Окончания:||The endings:}
 
-| {он||he} | {она||she} | {они||they} | {они (женский род)||they (women)} |
+| **jis** {(он, мужской род)||(he, masculine)} | **ji** {(она, женский род)||(she, feminine)} | **jie** {(они, мужской род)||(they, masculine)} | **jos** {(они, женский род)||(they, feminine)} |
 |---|---|---|---|
 | **-tinas** | **-tina** | **-tini** | **-tinos** |
 
@@ -291,11 +293,11 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 
 | {Род, число||Gender, number} | {Форма||Form} | {Пример||Example} |
 |---|---|---|
-| {м., ед.||m. sg.} | **spręstinas** | **Klausimas spręstinas šiandien.** |
-| {ж., ед.||f. sg.} | **spręstina** | **Problema spręstina greitai.** |
-| {м., мн.||m. pl.} | **spręstini** | **Uždaviniai spręstini kitaip.** |
-| {ж., мн.||f. pl.} | **spręstinos** | **Problemos spręstinos kartu.** |
-| {безличное||impersonal} | **pageidautina, tikėtina, būtina** | **Pageidautina žinoti anglų kalbą.** |
+| **jis** {(он, мужской род)||(he, masculine)} | **spręstinas** | **Klausimas spręstinas šiandien.** |
+| **ji** {(она, женский род)||(she, feminine)} | **spręstina** | **Problema spręstina greitai.** |
+| **jie** {(они, мужской род)||(they, masculine)} | **spręstini** | **Uždaviniai spręstini kitaip.** |
+| **jos** {(они, женский род)||(they, feminine)} | **spręstinos** | **Problemos spręstinos kartu.** |
+| {Безличное||Impersonal} | **pageidautina, tikėtina, būtina** | **Pageidautina žinoti anglų kalbą.** |
 
 {Сравните||Compare}: **spręstinas klausimas** {(нужно решить)||(must be solved)}, **sprendžiamas klausimas** {(решается сейчас)||(is being solved)}, **išspręstas klausimas** {(решён)||(solved)}.
 
@@ -413,8 +415,8 @@ EX 16 5 {Изобретение, без которого я не могу||An in
 | 6 | **Tikėtina / Tikėtinas, kad vėluosime.** | 2 | {Причастие -tinas||The -tinas participle} |
 | 7 | **Jų darbas …** (pagirti, **-tinas**) | 3 | {Причастие -tinas||The -tinas participle} |
 | 8 | **Šios klaidos …** (taisyti, **-tinas**) | 3 | {Причастие -tinas||The -tinas participle} |
-| 9 | **… durys** (laboratorija) | 3 | {Родительный||The genitive} |
-| 10 | **mokslininkų … rezultatai** (tyrimas) | 3 | {Родительный||The genitive} |
+| 9 | **… durys** (laboratorija) | 3 | {Родительный||Genitive} |
+| 10 | **mokslininkų … rezultatai** (tyrimas) | 3 | {Родительный||Genitive} |
 | 11 | **iš** + geležis → … | 3 | {Слова-исключения||Special words} |
 | 12 | **Negaliu …** (prisijungti) | 3 | {Глаголы||Verbs} |
 | 13 | {Составьте||Put in order}: **telefonus / prašome / išjungti** | 4 | {Фразы||Phrases} |
